@@ -483,7 +483,7 @@
         </div>
       </div>
       <div class="summary-grid">
-        <div class="summary-item"><strong>Cibersegurança e PQC</strong><span>Estudo de ameaças, defesa e criptografia pós-quântica (Kyber, NIST).</span></div>
+        <div class="summary-item"><strong>Cibersegurança e PQC</strong><span>Estudo de ameaças, defesa e criptografia pós-quântica (ML-KEM, ML-DSA, NIST).</span></div>
         <div class="summary-item"><strong>Redes e Emulação</strong><span>Experimentos com PNetLab, topologias, DNS, SMTP e tráfego seguro.</span></div>
         <div class="summary-item"><strong>Criptografia Aplicada</strong><span>Laboratórios com OpenSSL, AES-GCM, RSA, curvas elípticas e TLS 1.3.</span></div>
         <div class="summary-item"><strong>Ambientes de Teste</strong><span>Roteiros de Kali Linux, Metasploitable2 e práticas de ataque e defesa.</span></div>
@@ -579,7 +579,7 @@ cd ravens</div>
             <div class="code-box" onclick="copyCommand(this, 'sudo apt update && sudo apt install -y openssl dnsutils python3')">sudo apt update && sudo apt install -y openssl dnsutils python3</div>
             <span class="code-box-tip">Clique no bloco acima para copiar o comando</span>
             <div class="button-row">
-              <a class="button button-secondary" href="https://github.com/peotta/ravens/blob/main/Kali/01%20Roteiro%20de%20instala%C3%A7%C3%A3o%20Kali%20Linux.md" target="_blank" rel="noreferrer">Pré-requisito - Instalar Kali Linux</a>
+              <a class="button button-secondary" href="https://peotta.github.io/ravens/labs/#/lab/07" target="_blank" rel="noreferrer">Pré-requisito - Instalar Kali Linux</a>
             </div>
           </article>
         </div>
@@ -594,67 +594,67 @@ cd ravens</div>
         <div class="lab-grid">
 
           <article class="lab-card">
-            <h3>Lab Kali 01 - Instalação do Kali Linux</h3>
+            <h3>Lab 7 - Instalação do Kali Linux</h3>
             <p class="muted">Preparação da máquina Kali Linux para uso nos laboratórios de segurança ofensiva, análise e testes controlados.</p>
             <p class="muted">Pré-requisito para os laboratórios que utilizam ferramentas de segurança, validação de ambiente e experimentação em máquina virtual.</p>
             <div class="lab-meta">Kali Linux - Virtualização - Ambiente de laboratório</div>
-            <a class="button button-secondary" href="https://github.com/peotta/ravens/blob/main/Kali/01%20Roteiro%20de%20instala%C3%A7%C3%A3o%20Kali%20Linux.md" target="_blank" rel="noreferrer">Abrir laboratório</a>
+            <a class="button button-secondary" href="https://peotta.github.io/ravens/labs/#/lab/07" target="_blank" rel="noreferrer">Abrir laboratório</a>
           </article>
 
           <article class="lab-card">
-            <h3>Lab Kali 02 - Instalação do Metasploitable2 no VirtualBox</h3>
+            <h3>Lab 8 - Metasploitable 2 no VirtualBox e exploração controlada</h3>
             <p class="muted">Configuração do Metasploitable2 como ambiente vulnerável controlado para práticas de segurança e análise.</p>
-            <p class="muted">Conteúdos: VirtualBox, importação de máquina virtual, rede de laboratório e preparação de ambiente para testes.</p>
+            <p class="muted">Conteúdos: VirtualBox, rede Host-Only, varredura com Nmap e exploração do vsftpd 2.3.4 com Metasploit.</p>
             <div class="lab-meta">Metasploitable2 - VirtualBox - Ambiente vulnerável</div>
-            <a class="button button-secondary" href="https://github.com/peotta/ravens/blob/main/Kali/02%20Roteriro%20de%20instala%C3%A7%C3%A3o%20do%20Metasploitable2%20no%20VirtualBox.md" target="_blank" rel="noreferrer">Abrir laboratório</a>
+            <a class="button button-secondary" href="https://peotta.github.io/ravens/labs/#/lab/08" target="_blank" rel="noreferrer">Abrir laboratório</a>
           </article>
 
           <article class="lab-card">
-            <h3>Lab - PNetLab: Plataforma de Emulação de Redes</h3>
+            <h3>Lab 6 - PNetLab: Plataforma de Emulação de Redes</h3>
             <p class="muted">Guia essencial de instalação e uso do PNetLab para virtualização de redes e cibersegurança com suporte a múltiplos fabricantes.</p>
             <p class="muted">Conteúdos: virtualização KVM/QEMU, suporte a imagens Cisco, Fortinet, Mikrotik e Linux, simulação de ataques e incidentes de segurança.</p>
             <div class="lab-meta">PNetLab - Virtualização - Redes - Emulação</div>
-            <a class="button button-secondary" href="https://github.com/peotta/ravens/blob/main/labs/lab-pnetLab.md" target="_blank" rel="noreferrer">Abrir laboratório</a>
+            <a class="button button-secondary" href="https://peotta.github.io/ravens/labs/#/lab/06" target="_blank" rel="noreferrer">Abrir laboratório</a>
           </article>
 
           <article class="lab-card">
-            <h3>Lab - Criptografia Pós-Quântica com OQS-OpenSSL</h3>
-            <p class="muted">Operações práticas de criptografia pós-quântica (PQC) com OQS-OpenSSL e assinaturas digitais modernas.</p>
-            <p class="muted">Conteúdos: algoritmos NIST PQC, KEM Kyber, assinaturas Dilithium e SPHINCS+, sessões TLS 1.3 híbridas (Kyber + ECC) e certificados.</p>
-            <div class="lab-meta">PQC - Kyber - OQS-OpenSSL - TLS 1.3 - NIST</div>
-            <a class="button button-secondary" href="https://github.com/peotta/ravens/blob/main/labs/lab-quantico.md" target="_blank" rel="noreferrer">Abrir laboratório</a>
+            <h3>Lab 3 - Criptografia Pós-Quântica com OpenSSL 3.5</h3>
+            <p class="muted">Troca de chaves e assinaturas pós-quânticas padronizadas pelo NIST, executadas diretamente no OpenSSL 3.5.</p>
+            <p class="muted">Conteúdos: ML-KEM, ML-DSA e SLH-DSA, PKI de laboratório, TLS 1.3 híbrido (X25519MLKEM768) e custo em bytes frente a RSA e ECC.</p>
+            <div class="lab-meta">PQC - ML-KEM - ML-DSA - OpenSSL 3.5 - TLS 1.3</div>
+            <a class="button button-secondary" href="https://peotta.github.io/ravens/labs/#/lab/03" target="_blank" rel="noreferrer">Abrir laboratório</a>
           </article>
 
           <article class="lab-card">
-            <h3>Lab - Criptografia Simétrica</h3>
-            <p class="muted">Uso prático de algoritmos simétricos como AES e modos de operação como CBC e GCM.</p>
-            <p class="muted">Conteúdos: geração de chaves, IV, PBKDF2, padding, integridade e riscos de reutilização de IV com OpenSSL.</p>
-            <div class="lab-meta">AES - CBC - GCM - OpenSSL</div>
-            <a class="button button-secondary" href="https://github.com/peotta/ravens/blob/main/labs/lab-simetrico.md" target="_blank" rel="noreferrer">Abrir laboratório</a>
+            <h3>Lab 1 - Criptografia Simétrica</h3>
+            <p class="muted">Uso prático de algoritmos simétricos como AES, ChaCha20 e seus modos de operação, com cifra autenticada e HMAC.</p>
+            <p class="muted">Conteúdos: ECB, CBC, CFB, OFB e CTR, vetor de inicialização, AEAD, HMAC e desempenho com OpenSSL.</p>
+            <div class="lab-meta">AES - ChaCha20 - AEAD - HMAC - OpenSSL</div>
+            <a class="button button-secondary" href="https://peotta.github.io/ravens/labs/#/lab/01" target="_blank" rel="noreferrer">Abrir laboratório</a>
           </article>
 
           <article class="lab-card">
-            <h3>Lab - Criptografia Assimétrica com OpenSSL</h3>
-            <p class="muted">Aplicação de RSA e curvas elípticas em geração de chaves, assinatura digital e certificados.</p>
-            <p class="muted">Conteúdos: genpkey, assinatura, verificação, CSR e certificado autoassinado com OpenSSL 3.x.</p>
-            <div class="lab-meta">RSA - ECC - CSR - Certificados</div>
-            <a class="button button-secondary" href="https://github.com/peotta/ravens/blob/main/labs/lab-assimetrico.md" target="_blank" rel="noreferrer">Abrir laboratório</a>
+            <h3>Lab 2 - Criptografia Assimétrica, Assinaturas e Hash</h3>
+            <p class="muted">Aplicação de RSA, curvas elípticas e funções hash em cifragem, assinatura digital e acordo de chaves.</p>
+            <p class="muted">Conteúdos: RSA-OAEP, RSA-PSS, Ed25519, X25519, HKDF, cifragem híbrida e armazenamento de senhas.</p>
+            <div class="lab-meta">RSA - Ed25519 - X25519 - HKDF - Hash</div>
+            <a class="button button-secondary" href="https://peotta.github.io/ravens/labs/#/lab/02" target="_blank" rel="noreferrer">Abrir laboratório</a>
           </article>
 
           <article class="lab-card">
-            <h3>Lab - DNS</h3>
+            <h3>Lab 4 - DNS</h3>
             <p class="muted">Compreensão da resolução de nomes, registros DNS e práticas seguras de infraestrutura.</p>
             <p class="muted">Conteúdos: dig, TTL, DNSSEC, CAA, transferência de zona e análise de riscos de amplificação.</p>
             <div class="lab-meta">DNS - dig - DNSSEC - CAA</div>
-            <a class="button button-secondary" href="https://github.com/peotta/ravens/blob/main/labs/lab-dns.md" target="_blank" rel="noreferrer">Abrir laboratório</a>
+            <a class="button button-secondary" href="https://peotta.github.io/ravens/labs/#/lab/04" target="_blank" rel="noreferrer">Abrir laboratório</a>
           </article>
 
           <article class="lab-card">
-            <h3>Lab 1 - Enviando e-mail via SMTP do Google</h3>
+            <h3>Lab 5 - Enviando e-mail via SMTP do Google</h3>
             <p class="muted">Compreensão do fluxo SMTP autenticado com STARTTLS e boas práticas no uso de correio eletrônico seguro.</p>
             <p class="muted">Conteúdos: senhas de aplicativo, handshake TLS, cabeçalhos SMTP, envio automatizado e autenticação.</p>
             <div class="lab-meta">SMTP - Gmail - STARTTLS - Python</div>
-            <a class="button button-secondary" href="https://github.com/peotta/ravens/blob/main/labs/lab-smtp.md" target="_blank" rel="noreferrer">Abrir laboratório</a>
+            <a class="button button-secondary" href="https://peotta.github.io/ravens/labs/#/lab/05" target="_blank" rel="noreferrer">Abrir laboratório</a>
           </article>
         </div>
       </div>
