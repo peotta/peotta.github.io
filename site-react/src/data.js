@@ -245,9 +245,9 @@ const allItems = [
     code: 'PGA0009',
     unb: true,
     categories: ['disciplines'],
-    href: 'https://github.com/peotta/PGA0009',
+    href: 'https://peotta.github.io/PGA0009/',
     external: true,
-    cta: cta.repo,
+    cta: cta.discipline,
     meta: {
       pt: 'MBA em Privacidade e Segurança da Informação (PGAP/FACE/UnB)',
       en: 'MBA in Privacy and Information Security (PGAP/FACE/UnB)',
@@ -255,11 +255,11 @@ const allItems = [
     },
     title: { pt: 'Gestão de Operações de Segurança', en: 'Security Operations Management', es: 'Gestión de Operaciones de Seguridad' },
     text: {
-      pt: 'Fundamentos de segurança da informação, gestão de identidade e acesso, criptografia, segurança em redes, IDS/IPS, monitoramento, SOC, backup e Security by Design.',
-      en: 'Information security fundamentals, identity and access management, cryptography, network security, IDS/IPS, monitoring, SOC, backup, and Security by Design.',
-      es: 'Fundamentos de seguridad de la información, gestión de identidad y acceso, criptografía, seguridad en redes, IDS/IPS, monitoreo, SOC, backup y Security by Design.',
+      pt: 'Fundamentos de segurança da informação, gestão de identidade e acesso, criptografia, segurança em redes, IDS/IPS, monitoramento e SOC, com seminários sobre backup, Security by Design e inteligência artificial aplicada à cibersegurança.',
+      en: 'Information security fundamentals, identity and access management, cryptography, network security, IDS/IPS, monitoring, and SOC, with seminars on backup, Security by Design, and artificial intelligence applied to cybersecurity.',
+      es: 'Fundamentos de seguridad de la información, gestión de identidad y acceso, criptografía, seguridad en redes, IDS/IPS, monitoreo y SOC, con seminarios sobre backup, Security by Design e inteligencia artificial aplicada a la ciberseguridad.',
     },
-    tags: ['MBA', 'SOC', 'IAM'],
+    tags: ['MBA', 'SOC', 'IA'],
   },
   {
     id: 'ppee-orientacao',
