@@ -3,7 +3,7 @@
 export const SIMULNET = {
   url: 'https://peotta.github.io/Simul-Net/',
   repo: 'https://github.com/peotta/Simul-Net',
-  image: '/assets/img/simul-net.svg',
+  image: '/assets/img/simul-net-unb.svg',
 };
 
 export default function SimulNet({ t }) {

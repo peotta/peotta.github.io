@@ -84,7 +84,15 @@ export function About({ t, lang }) {
               {t.metrics.map((m) => (
                 <div key={m.title}>
                   <dt>{m.title}</dt>
-                  <dd>{m.text}</dd>
+                  <dd>
+                    {m.link && m.text.includes(m.linkWord) ? (
+                      <>
+                        {m.text.split(m.linkWord)[0]}
+                        <a className="inline-link" href={m.link} target="_blank" rel="noreferrer">{m.linkWord}</a>
+                        {m.text.split(m.linkWord).slice(1).join(m.linkWord)}
+                      </>
+                    ) : m.text}
+                  </dd>
                 </div>
               ))}
             </dl>

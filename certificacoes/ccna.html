@@ -7,17 +7,17 @@
   <meta name="description" content="Plano de estudos para a certificação Cisco CCNA 200-301, organizado em 16 semanas com 60 minutos por dia.">
   <style>
 :root{
-  --bg:#020504;
-  --bg2:#03140a;
-  --panel:rgba(2, 20, 10, .78);
-  --panel2:rgba(0, 35, 17, .72);
-  --text:#d9ffe7;
-  --muted:#80d99b;
-  --line:rgba(0,255,102,.28);
-  --green:#00ff66;
-  --green2:#39ff14;
-  --green3:#00cc44;
-  --shadow:0 0 24px rgba(0,255,102,.18), 0 24px 70px rgba(0,0,0,.75);
+  --bg:#ffffff;
+  --bg2:#f3f6fa;
+  --panel:#f3f6fa;
+  --panel2:#f3f6fa;
+  --text:#1d2733;
+  --muted:#5b6776;
+  --line:rgba(0, 51, 102, 0.22);
+  --green:#006633;
+  --green2:#006633;
+  --green3:#006633;
+  --shadow:0 1px 3px rgba(16, 32, 56, 0.08);
   --radius:18px;
 }
 *{box-sizing:border-box}
@@ -28,85 +28,85 @@ body{
   color:var(--text);
   line-height:1.7;
   background:
-    radial-gradient(circle at 18% 8%, rgba(0,255,102,.12), transparent 28%),
-    radial-gradient(circle at 78% 18%, rgba(57,255,20,.09), transparent 24%),
-    linear-gradient(180deg,#000 0%,#020504 42%,#000 100%);
+    radial-gradient(circle at 18% 8%, rgba(0, 51, 102, 0.07), transparent 28%),
+    radial-gradient(circle at 78% 18%, rgba(0, 51, 102, 0.05), transparent 24%),
+    linear-gradient(180deg,#ffffff 0%,#ffffff 42%,#ffffff 100%);
   overflow-x:hidden;
 }
 body::before{
   content:"";
   position:fixed; inset:0; pointer-events:none; z-index:-2;
   background-image:
-    linear-gradient(rgba(0,255,102,.055) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(0,255,102,.045) 1px, transparent 1px);
+    linear-gradient(rgba(0, 51, 102, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0, 51, 102, 0.03) 1px, transparent 1px);
   background-size:42px 42px;
-  mask-image:linear-gradient(to bottom, rgba(0,0,0,.9), rgba(0,0,0,.45));
+  mask-image:linear-gradient(to bottom, rgba(255, 255, 255, 0.90), rgba(255, 255, 255, 0.45));
 }
 body::after{
   content:"";
   position:fixed; inset:0; pointer-events:none; z-index:60;
-  background:repeating-linear-gradient(to bottom, rgba(255,255,255,.035), rgba(255,255,255,.035) 1px, transparent 1px, transparent 4px);
+  background:repeating-linear-gradient(to bottom, rgba(255, 255, 255, 0.04), rgba(255, 255, 255, 0.04) 1px, transparent 1px, transparent 4px);
   mix-blend-mode:overlay;
   opacity:.34;
 }
 #matrixRain{position:fixed; inset:0; z-index:-1; opacity:.26; pointer-events:none;}
-a{color:var(--green);text-decoration:none;text-shadow:0 0 8px rgba(0,255,102,.35)}
-a:hover{text-decoration:none;color:#b8ffd0;text-shadow:0 0 12px rgba(0,255,102,.75)}
+a{color:var(--green);text-decoration:none;text-shadow:none}
+a:hover{text-decoration:none;color:#1d2733;text-shadow:none}
 .site-header{
   position:sticky; top:0; z-index:30;
-  background:rgba(0,8,3,.86); backdrop-filter:blur(14px);
+  background:#f3f6fa; backdrop-filter:blur(14px);
   border-bottom:1px solid var(--line);
-  box-shadow:0 0 22px rgba(0,255,102,.14);
+  box-shadow:0 1px 3px rgba(16, 32, 56, 0.08);
 }
 .nav{max-width:1180px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:18px;padding:14px 22px}
-.brand{font-weight:900;letter-spacing:.4px;color:#c9ffda;text-transform:uppercase;text-shadow:0 0 14px rgba(0,255,102,.7)}
+.brand{font-weight:900;letter-spacing:.4px;color:#1d2733;text-transform:uppercase;text-shadow:none}
 .brand::before{content:"> ";color:var(--green)}
 .brand span{display:block;font-size:.74rem;color:var(--muted);font-weight:700;text-transform:none;text-shadow:none}
 .nav-links{display:flex;gap:12px;flex-wrap:wrap}
 .nav-links a{font-size:.88rem;color:var(--muted);padding:7px 10px;border:1px solid transparent;border-radius:999px}
-.nav-links a:hover{color:var(--green);border-color:var(--line);background:rgba(0,255,102,.08)}
+.nav-links a:hover{color:var(--green);border-color:var(--line);background:rgba(0, 51, 102, 0.05)}
 .hero{max-width:1180px;margin:0 auto;padding:72px 22px 30px;display:grid;grid-template-columns:1.45fr .8fr;gap:34px;align-items:center}
-.eyebrow{display:inline-flex;align-items:center;gap:8px;color:#07150a;background:linear-gradient(90deg,var(--green),#b6ffbf);padding:8px 12px;border-radius:999px;font-weight:900;font-size:.85rem;box-shadow:0 0 22px rgba(0,255,102,.42)}
-.eyebrow::before{content:"SYSTEM ONLINE";color:#001b08;background:rgba(255,255,255,.55);padding:2px 8px;border-radius:999px}
-.hero h1{font-size:clamp(2.05rem,5vw,4.4rem);line-height:1.03;margin:18px 0 14px;letter-spacing:-.055em;color:#eaffef;text-shadow:0 0 16px rgba(0,255,102,.45), 0 0 44px rgba(0,255,102,.16)}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;color:#ffffff;background:linear-gradient(90deg,var(--green),#f3f6fa);padding:8px 12px;border-radius:999px;font-weight:900;font-size:.85rem;box-shadow:0 1px 3px rgba(16, 32, 56, 0.08)}
+.eyebrow::before{content:"SYSTEM ONLINE";color:#ffffff;background:rgba(255, 255, 255, 0.55);padding:2px 8px;border-radius:999px}
+.hero h1{font-size:clamp(2.05rem,5vw,4.4rem);line-height:1.03;margin:18px 0 14px;letter-spacing:-.055em;color:#1d2733;text-shadow:none}
 .hero h1::after{content:"_";color:var(--green);animation:blink 1s steps(2,end) infinite;text-shadow:0 0 18px var(--green)}
 @keyframes blink{50%{opacity:0}}
-.hero p{color:#a8f5bf;font-size:1.05rem;max-width:760px}
+.hero p{color:#006633;font-size:1.05rem;max-width:760px}
 .hero-card,.content,.toc{
   border:1px solid var(--line);
-  background:linear-gradient(180deg,var(--panel),rgba(0,10,5,.82));
-  box-shadow:var(--shadow), inset 0 1px 0 rgba(184,255,208,.08);
+  background:linear-gradient(180deg,var(--panel),#f3f6fa);
+  box-shadow:0 1px 3px rgba(16, 32, 56, 0.08);
 }
 .hero-card{border-radius:var(--radius);padding:24px;position:relative;overflow:hidden}
-.hero-card::before,.content::before,.toc::before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:linear-gradient(135deg,rgba(0,255,102,.12),transparent 28%,rgba(0,255,102,.055));}
+.hero-card::before,.content::before,.toc::before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:linear-gradient(135deg,rgba(0, 51, 102, 0.07),transparent 28%,rgba(0, 51, 102, 0.03));}
 .stat{display:flex;justify-content:space-between;gap:14px;border-bottom:1px solid var(--line);padding:12px 0;position:relative}
-.stat:last-child{border-bottom:0}.stat b{color:#e8fff0;text-shadow:0 0 8px rgba(0,255,102,.38)}.stat span{color:var(--muted)}
+.stat:last-child{border-bottom:0}.stat b{color:#1d2733;text-shadow:none}.stat span{color:var(--muted)}
 .wrap{max-width:1180px;margin:0 auto;padding:22px;display:grid;grid-template-columns:290px minmax(0,1fr);gap:28px}
-.toc{position:sticky;top:78px;align-self:start;max-height:calc(100vh - 100px);overflow:auto;border-radius:18px;padding:18px;scrollbar-color:var(--green) #031006}
-.toc h2{font-size:1rem;margin:0 0 10px;color:#d9ffe7;text-shadow:0 0 10px rgba(0,255,102,.4)}
+.toc{position:sticky;top:78px;align-self:start;max-height:calc(100vh - 100px);overflow:auto;border-radius:18px;padding:18px;scrollbar-color:var(--green) #ffffff}
+.toc h2{font-size:1rem;margin:0 0 10px;color:#1d2733;text-shadow:none}
 .toc h2::before{content:"./";color:var(--green)}
-.toc ul{list-style:none;padding-left:0;margin:0}.toc li{margin:6px 0}.toc a{font-size:.84rem;color:#8fe9a8}.toc a:hover{color:#eaffef}
+.toc ul{list-style:none;padding-left:0;margin:0}.toc li{margin:6px 0}.toc a{font-size:.84rem;color:#006633}.toc a:hover{color:#1d2733}
 main{min-width:0}.content{position:relative;border-radius:var(--radius);padding:30px;overflow:hidden}
 .content h1{display:none}
-.content h2,.content h1:not(:first-child){margin-top:34px;padding-top:10px;font-size:1.62rem;letter-spacing:-.02em;border-top:1px solid var(--line);color:#eaffef;text-shadow:0 0 13px rgba(0,255,102,.38)}
+.content h2,.content h1:not(:first-child){margin-top:34px;padding-top:10px;font-size:1.62rem;letter-spacing:-.02em;border-top:1px solid var(--line);color:#1d2733;text-shadow:none}
 .content h2::before,.content h1:not(:first-child)::before{content:"# ";color:var(--green)}
-.content h3{margin-top:24px;color:#c8ffd6;text-shadow:0 0 8px rgba(0,255,102,.25)}
+.content h3{margin-top:24px;color:#1d2733;text-shadow:none}
 .content h3::before{content:"> ";color:var(--green)}
-.content h4{color:#b6ffbf}.content p,.content li{color:#c3f7cf}.content strong{color:#fff;text-shadow:0 0 7px rgba(0,255,102,.28)}
+.content h4{color:#1d2733}.content p,.content li{color:#1d2733}.content strong{color:#1d2733;text-shadow:none}
 .content hr{border:0;border-top:1px dashed var(--line);margin:30px 0}
-.content table{width:100%;border-collapse:separate;border-spacing:0;margin:18px 0;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:rgba(0,20,8,.55);box-shadow:0 0 18px rgba(0,255,102,.08)}
-.content th,.content td{padding:12px 14px;border-bottom:1px solid rgba(0,255,102,.18);vertical-align:top}
-.content th{background:linear-gradient(90deg,rgba(0,255,102,.22),rgba(0,64,22,.34));text-align:left;color:#eaffef;font-size:.92rem;text-transform:uppercase;letter-spacing:.04em}
-.content tr:hover td{background:rgba(0,255,102,.045)}.content tr:last-child td{border-bottom:0}.content td:last-child,.content th:last-child{text-align:right}.content ul{padding-left:1.35rem}.content li::marker{color:var(--green)}
-pre{position:relative;background:#000b04;border:1px solid rgba(0,255,102,.42);border-radius:14px;padding:18px;overflow:auto;box-shadow:inset 0 0 24px rgba(0,255,102,.08), 0 0 20px rgba(0,255,102,.12)}
-pre::before{content:"terminal@ccna:~$";display:block;color:var(--green);font-size:.82rem;margin-bottom:10px;text-shadow:0 0 8px rgba(0,255,102,.65)}
-code{font-family:"Courier New",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.92em;color:#b9ffc9;text-shadow:0 0 5px rgba(0,255,102,.25)}
-p code,li code{background:rgba(0,255,102,.1);border:1px solid rgba(0,255,102,.24);padding:2px 6px;border-radius:7px;color:#d8ffe5}
-.badge-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}.badge{border:1px solid var(--line);background:rgba(0,255,102,.07);padding:8px 11px;border-radius:999px;color:#a6f7ba;font-size:.9rem;box-shadow:0 0 10px rgba(0,255,102,.08)}
-.callout{border:1px solid rgba(0,255,102,.48);background:rgba(0,255,102,.09);border-radius:18px;padding:16px;margin:18px 0;color:#dcffe5;box-shadow:0 0 18px rgba(0,255,102,.1)}
-.callout::before{content:"[ALERTA] ";color:var(--green);font-weight:900}.footer{max-width:1180px;margin:36px auto 0;padding:30px 22px 46px;color:#86d99d;border-top:1px solid var(--line);text-align:center;text-shadow:0 0 8px rgba(0,255,102,.22)}
+.content table{width:100%;border-collapse:separate;border-spacing:0;margin:18px 0;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:#f3f6fa;box-shadow:0 1px 3px rgba(16, 32, 56, 0.08)}
+.content th,.content td{padding:12px 14px;border-bottom:1px solid rgba(0, 51, 102, 0.22);vertical-align:top}
+.content th{background:linear-gradient(90deg,rgba(0, 51, 102, 0.10),rgba(0, 51, 102, 0.04));text-align:left;color:#1d2733;font-size:.92rem;text-transform:uppercase;letter-spacing:.04em}
+.content tr:hover td{background:rgba(0, 51, 102, 0.03)}.content tr:last-child td{border-bottom:0}.content td:last-child,.content th:last-child{text-align:right}.content ul{padding-left:1.35rem}.content li::marker{color:var(--green)}
+pre{position:relative;background:#ffffff;border:1px solid rgba(0, 51, 102, 0.22);border-radius:14px;padding:18px;overflow:auto;box-shadow:0 1px 3px rgba(16, 32, 56, 0.08)}
+pre::before{content:"terminal@ccna:~$";display:block;color:var(--green);font-size:.82rem;margin-bottom:10px;text-shadow:none}
+code{font-family:"Courier New",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.92em;color:#1d2733;text-shadow:none}
+p code,li code{background:rgba(0, 51, 102, 0.06);border:1px solid rgba(0, 51, 102, 0.22);padding:2px 6px;border-radius:7px;color:#1d2733}
+.badge-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}.badge{border:1px solid var(--line);background:rgba(0, 51, 102, 0.04);padding:8px 11px;border-radius:999px;color:#006633;font-size:.9rem;box-shadow:0 1px 3px rgba(16, 32, 56, 0.08)}
+.callout{border:1px solid rgba(0, 51, 102, 0.22);background:rgba(0, 51, 102, 0.05);border-radius:18px;padding:16px;margin:18px 0;color:#1d2733;box-shadow:0 1px 3px rgba(16, 32, 56, 0.08)}
+.callout::before{content:"[ALERTA] ";color:var(--green);font-weight:900}.footer{max-width:1180px;margin:36px auto 0;padding:30px 22px 46px;color:#5b6776;border-top:1px solid var(--line);text-align:center;text-shadow:none}
 @media(max-width:900px){.hero{grid-template-columns:1fr;padding-top:46px}.wrap{grid-template-columns:1fr}.toc{position:relative;top:0}.content{padding:20px}.nav{align-items:flex-start;flex-direction:column}.content table{display:block;overflow-x:auto}.content td:last-child,.content th:last-child{text-align:left}}
-@media print{#matrixRain,.site-header,.toc,body::before,body::after{display:none}body{background:white;color:#111}.hero,.wrap{display:block;max-width:none}.hero-card,.content{box-shadow:none;border:1px solid #ddd;background:white;color:#111}.content p,.content li,.hero p{color:#222}.content h2,.content h3{color:#111;text-shadow:none}a{color:#0645ad;text-shadow:none}pre{white-space:pre-wrap;background:#f6f8fa;color:#111}}
+@media print{#matrixRain,.site-header,.toc,body::before,body::after{display:none}body{background:white;color:#ffffff}.hero,.wrap{display:block;max-width:none}.hero-card,.content{box-shadow:none;border:1px solid #d9dee5;background:white;color:#ffffff}.content p,.content li,.hero p{color:#ffffff}.content h2,.content h3{color:#ffffff;text-shadow:none}a{color:#0b6e80;text-shadow:none}pre{white-space:pre-wrap;background:#f6f8fa;color:#ffffff}}
 </style>
   <link rel="canonical" href="https://peotta.github.io/certificacoes/ccna.html">
   <meta property="og:type" content="website">
@@ -114,6 +114,27 @@ p code,li code{background:rgba(0,255,102,.1);border:1px solid rgba(0,255,102,.24
   <meta property="og:description" content="Plano de estudos para a certificação Cisco CCNA 200-301, organizado em 16 semanas com 60 minutos por dia.">
   <meta property="og:url" content="https://peotta.github.io/certificacoes/ccna.html">
   <meta property="og:image" content="https://peotta.github.io/assets/img/foto-perfil-og.jpg">
+
+<style id="tema-unb">
+/* Tema institucional UnB: mesma paleta das páginas das disciplinas */
+body { background: #ffffff !important; color: #1d2733; font-family: Inter, "Segoe UI", system-ui, -apple-system, sans-serif !important; }
+pre, code, kbd, samp, .mono, [class*="code"], [class*="terminal"], [class*="cmd"] { font-family: "JetBrains Mono", Consolas, "Courier New", monospace; }
+body::before, body::after { background-image: none !important; opacity: 0 !important; }
+canvas[id*="atrix"], canvas[id*="rain"] { display: none !important; }
+h1, h2 { color: #003366; text-shadow: none !important; }
+::selection { background: #cfe3d6; color: #1d2733; }
+a { text-shadow: none !important; }
+/* Links clicáveis no meio do texto: cor, peso e sublinhado visíveis */
+:where(p, td, dd, li, blockquote, figcaption, small, label, .callout, .note, .notice, .alert) a:not([class*="btn"]):not([class*="button"]):not([class*="pill"]):not([class*="chip"]):not([class*="tag"]):not([class*="cta"]):not(nav a):not(header a):not(aside a) {
+  color: #0b5cad !important; font-weight: 600; text-decoration: underline !important;
+  text-decoration-thickness: 1.5px !important; text-underline-offset: 3px; text-decoration-color: rgba(11, 92, 173, 0.45) !important;
+  border: 0 !important; background: transparent !important; padding: 0 !important; box-shadow: none !important; border-radius: 0 !important; transition: color .15s, text-decoration-color .15s;
+}
+:where(p, td, dd, li, blockquote, figcaption, small, label, .callout, .note, .notice, .alert) a:not([class*="btn"]):not([class*="button"]):not([class*="pill"]):not([class*="chip"]):not([class*="tag"]):not([class*="cta"]):not(nav a):not(header a):not(aside a):hover {
+  color: #006633 !important; text-decoration-color: currentColor !important; background: rgba(0, 102, 51, 0.07) !important;
+}
+a:focus-visible { outline: 2px solid #0b5cad; outline-offset: 2px; border-radius: 2px; }
+</style>
 </head>
 <body>
   <canvas id="matrixRain" aria-hidden="true"></canvas>

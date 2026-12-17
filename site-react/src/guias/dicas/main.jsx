@@ -3,6 +3,8 @@ import { createRoot } from 'react-dom/client';
 import DicasApp from './DicasApp.jsx';
 import '../../styles.css';
 import '../shared/guia.css';
+import '../../theme-unb.css';
+import '../shared/theme-unb-guia.css';
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>

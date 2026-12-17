@@ -13,6 +13,27 @@
   <meta property="og:description" content="Curso Linux Essentials &amp; Security para Engenharia de Redes - teoria, prática, diagramas e avaliações.">
   <meta property="og:url" content="https://peotta.github.io/guias/index-linux.html">
   <meta property="og:image" content="https://peotta.github.io/assets/img/foto-perfil-og.jpg">
+
+<style id="tema-unb">
+/* Tema institucional UnB: mesma paleta das páginas das disciplinas */
+body { background: #ffffff !important; color: #1d2733; font-family: Inter, "Segoe UI", system-ui, -apple-system, sans-serif !important; }
+pre, code, kbd, samp, .mono, [class*="code"], [class*="terminal"], [class*="cmd"] { font-family: "JetBrains Mono", Consolas, "Courier New", monospace; }
+body::before, body::after { background-image: none !important; opacity: 0 !important; }
+canvas[id*="atrix"], canvas[id*="rain"] { display: none !important; }
+h1, h2 { color: #003366; text-shadow: none !important; }
+::selection { background: #cfe3d6; color: #1d2733; }
+a { text-shadow: none !important; }
+/* Links clicáveis no meio do texto: cor, peso e sublinhado visíveis */
+:where(p, td, dd, li, blockquote, figcaption, small, label, .callout, .note, .notice, .alert) a:not([class*="btn"]):not([class*="button"]):not([class*="pill"]):not([class*="chip"]):not([class*="tag"]):not([class*="cta"]):not(nav a):not(header a):not(aside a) {
+  color: #0b5cad !important; font-weight: 600; text-decoration: underline !important;
+  text-decoration-thickness: 1.5px !important; text-underline-offset: 3px; text-decoration-color: rgba(11, 92, 173, 0.45) !important;
+  border: 0 !important; background: transparent !important; padding: 0 !important; box-shadow: none !important; border-radius: 0 !important; transition: color .15s, text-decoration-color .15s;
+}
+:where(p, td, dd, li, blockquote, figcaption, small, label, .callout, .note, .notice, .alert) a:not([class*="btn"]):not([class*="button"]):not([class*="pill"]):not([class*="chip"]):not([class*="tag"]):not([class*="cta"]):not(nav a):not(header a):not(aside a):hover {
+  color: #006633 !important; text-decoration-color: currentColor !important; background: rgba(0, 102, 51, 0.07) !important;
+}
+a:focus-visible { outline: 2px solid #0b5cad; outline-offset: 2px; border-radius: 2px; }
+</style>
 </head>
 <body>
 <div class="wrap">
@@ -111,35 +132,35 @@
   <div class="card span-6" id="login-card">
     <h3>Sessão do aluno</h3>
     <p style="color:var(--muted);font-size:.85rem;margin-bottom:.9rem">Autentique com sua conta GitHub para manter o progresso vinculado ao seu perfil. O progresso é salvo localmente neste dispositivo.</p>
-    <button id="gh-btn" onclick="openGHModal()" style="display:flex;align-items:center;gap:.6rem;background:#24292f;border:1px solid rgba(255,255,255,.15);color:#eafff0;border-radius:8px;padding:.6rem 1.1rem;font-size:.85rem;font-weight:700;cursor:pointer;width:100%;justify-content:center;">
-      <svg width="20" height="20" viewBox="0 0 24 24" fill="#eafff0"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.385-1.335-1.755-1.335-1.755-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.418-1.305.762-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 21.795 24 17.295 24 12c0-6.63-5.37-12-12-12z"/></svg>
+    <button id="gh-btn" onclick="openGHModal()" style="display:flex;align-items:center;gap:.6rem;background:#f3f6fa;border:1px solid rgba(217, 222, 229, 0.60);color:#1d2733;border-radius:8px;padding:.6rem 1.1rem;font-size:.85rem;font-weight:700;cursor:pointer;width:100%;justify-content:center;">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="#1d2733"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.385-1.335-1.755-1.335-1.755-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.418-1.305.762-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 21.795 24 17.295 24 12c0-6.63-5.37-12-12-12z"/></svg>
       Entrar com GitHub
     </button>
   </div>
 
   <!-- ── GitHub Login Modal ── -->
-  <div id="gh-modal" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,.75);z-index:999;align-items:center;justify-content:center;backdrop-filter:blur(4px);">
-    <div style="background:#0d1117;border:1px solid rgba(57,255,122,.25);border-radius:14px;padding:2rem;width:min(400px,90vw);box-shadow:0 0 60px rgba(57,255,122,.12);">
+  <div id="gh-modal" style="display:none;position:fixed;inset:0;background:#f3f6fa;z-index:999;align-items:center;justify-content:center;backdrop-filter:blur(4px);">
+    <div style="background:#f3f6fa;border:1px solid rgba(0, 51, 102, 0.22);border-radius:14px;padding:2rem;width:min(400px,90vw);box-shadow:0 1px 3px rgba(16, 32, 56, 0.08);">
       <div style="display:flex;align-items:center;gap:.7rem;margin-bottom:1.2rem;">
-        <svg width="28" height="28" viewBox="0 0 24 24" fill="#39ff7a"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.385-1.335-1.755-1.335-1.755-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.418-1.305.762-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 21.795 24 17.295 24 12c0-6.63-5.37-12-12-12z"/></svg>
-        <span style="font-family:'Courier New',monospace;font-size:1.1rem;font-weight:900;color:#eafff0;">Sign in with GitHub</span>
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="#006633"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.385-1.335-1.755-1.335-1.755-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.418-1.305.762-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 21.795 24 17.295 24 12c0-6.63-5.37-12-12-12z"/></svg>
+        <span style="font-family:'Courier New',monospace;font-size:1.1rem;font-weight:900;color:#1d2733;">Sign in with GitHub</span>
       </div>
-      <p style="font-family:'Courier New',monospace;color:#8ec9a4;font-size:.82rem;margin-bottom:1rem;">Digite seu <strong style="color:#39ff7a">username do GitHub</strong> para vincular sua sessão. O nome de usuário é verificado pela API pública do GitHub.</p>
-      <label style="display:block;font-family:'Courier New',monospace;font-size:.78rem;color:#5a8f6e;margin-bottom:.35rem;">GitHub username</label>
+      <p style="font-family:'Courier New',monospace;color:#5b6776;font-size:.82rem;margin-bottom:1rem;">Digite seu <strong style="color:#006633">username do GitHub</strong> para vincular sua sessão. O nome de usuário é verificado pela API pública do GitHub.</p>
+      <label style="display:block;font-family:'Courier New',monospace;font-size:.78rem;color:#5b6776;margin-bottom:.35rem;">GitHub username</label>
       <input id="gh-input" type="text" placeholder="seu-usuario" onkeydown="if(event.key==='Enter')doGHLogin()"
-        style="width:100%;background:#010403;border:1px solid rgba(57,255,122,.3);color:#eafff0;border-radius:7px;padding:.6rem .8rem;font-family:'Courier New',monospace;font-size:.9rem;outline:none;box-sizing:border-box;margin-bottom:.5rem;"/>
-      <p id="gh-error" style="font-family:'Courier New',monospace;font-size:.78rem;color:#ff6b6b;min-height:1rem;margin-bottom:.6rem;"></p>
+        style="width:100%;background:#ffffff;border:1px solid rgba(0, 51, 102, 0.22);color:#1d2733;border-radius:7px;padding:.6rem .8rem;font-family:'Courier New',monospace;font-size:.9rem;outline:none;box-sizing:border-box;margin-bottom:.5rem;"/>
+      <p id="gh-error" style="font-family:'Courier New',monospace;font-size:.78rem;color:#b3261e;min-height:1rem;margin-bottom:.6rem;"></p>
       <div style="display:flex;gap:.6rem;">
         <button id="gh-login-btn" onclick="doGHLogin()"
-          style="flex:1;background:linear-gradient(135deg,#39ff7a,#00d26a);border:0;border-radius:8px;color:#010403;font-weight:900;padding:.65rem;cursor:pointer;font-family:'Courier New',monospace;font-size:.88rem;">
+          style="flex:1;background:linear-gradient(135deg,#003366,#003366);border:0;border-radius:8px;color:#ffffff;font-weight:900;padding:.65rem;cursor:pointer;font-family:'Courier New',monospace;font-size:.88rem;">
           Verificar e entrar
         </button>
         <button onclick="closeGHModal()"
-          style="background:transparent;border:1px solid rgba(57,255,122,.25);border-radius:8px;color:#5a8f6e;padding:.65rem 1rem;cursor:pointer;font-family:'Courier New',monospace;font-size:.88rem;">
+          style="background:transparent;border:1px solid rgba(0, 51, 102, 0.22);border-radius:8px;color:#5b6776;padding:.65rem 1rem;cursor:pointer;font-family:'Courier New',monospace;font-size:.88rem;">
           Cancelar
         </button>
       </div>
-      <p style="font-family:'Courier New',monospace;font-size:.72rem;color:#5a8f6e;margin-top:.9rem;text-align:center;">Apenas o username é usado. Nenhuma senha ou token é solicitado.</p>
+      <p style="font-family:'Courier New',monospace;font-size:.72rem;color:#5b6776;margin-top:.9rem;text-align:center;">Apenas o username é usado. Nenhuma senha ou token é solicitado.</p>
     </div>
   </div>
 </div>
@@ -261,67 +282,67 @@ ID=debian
 <svg viewBox="0 0 680 340" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:680px;display:block;margin:0 auto;">
   <defs>
     <marker id="arw" markerWidth="7" markerHeight="5" refX="7" refY="2.5" orient="auto">
-      <polygon points="0 0,7 2.5,0 5" fill="#39ff7a"/>
+      <polygon points="0 0,7 2.5,0 5" fill="#006633"/>
     </marker>
   </defs>
-  <rect width="680" height="340" fill="#010403" rx="10"/>
+  <rect width="680" height="340" fill="#ffffff" rx="10"/>
   <!-- Hardware -->
-  <rect x="10" y="285" width="660" height="46" fill="rgba(90,143,110,.14)" rx="7" stroke="rgba(90,143,110,.4)" stroke-width="1"/>
-  <text x="340" y="302" text-anchor="middle" font-family="Courier New" font-size="9" font-weight="900" fill="#5a8f6e" letter-spacing="2">HARDWARE</text>
-  <text x="90"  y="321" text-anchor="middle" font-family="Courier New" font-size="9" fill="#64d2ff">CPU</text>
-  <text x="210" y="321" text-anchor="middle" font-family="Courier New" font-size="9" fill="#64d2ff">RAM</text>
-  <text x="340" y="321" text-anchor="middle" font-family="Courier New" font-size="9" fill="#64d2ff">DISCO</text>
-  <text x="470" y="321" text-anchor="middle" font-family="Courier New" font-size="9" fill="#64d2ff">PLACA DE REDE</text>
-  <text x="600" y="321" text-anchor="middle" font-family="Courier New" font-size="9" fill="#64d2ff">USB/PCI</text>
+  <rect x="10" y="285" width="660" height="46" fill="rgba(91, 103, 118, 0.14)" rx="7" stroke="rgba(217, 222, 229, 0.60)" stroke-width="1"/>
+  <text x="340" y="302" text-anchor="middle" font-family="Courier New" font-size="9" font-weight="900" fill="#5b6776" letter-spacing="2">HARDWARE</text>
+  <text x="90"  y="321" text-anchor="middle" font-family="Courier New" font-size="9" fill="#0b6e80">CPU</text>
+  <text x="210" y="321" text-anchor="middle" font-family="Courier New" font-size="9" fill="#0b6e80">RAM</text>
+  <text x="340" y="321" text-anchor="middle" font-family="Courier New" font-size="9" fill="#0b6e80">DISCO</text>
+  <text x="470" y="321" text-anchor="middle" font-family="Courier New" font-size="9" fill="#0b6e80">PLACA DE REDE</text>
+  <text x="600" y="321" text-anchor="middle" font-family="Courier New" font-size="9" fill="#0b6e80">USB/PCI</text>
   <!-- Kernel Space -->
-  <rect x="10" y="120" width="660" height="155" fill="rgba(255,107,107,.05)" rx="7" stroke="rgba(255,107,107,.35)" stroke-width="1"/>
-  <text x="340" y="138" text-anchor="middle" font-family="Courier New" font-size="9" font-weight="900" fill="#ff6b6b" letter-spacing="2">KERNEL SPACE - Ring 0</text>
+  <rect x="10" y="120" width="660" height="155" fill="rgba(179, 38, 30, 0.05)" rx="7" stroke="rgba(179, 38, 30, 0.22)" stroke-width="1"/>
+  <text x="340" y="138" text-anchor="middle" font-family="Courier New" font-size="9" font-weight="900" fill="#b3261e" letter-spacing="2">KERNEL SPACE - Ring 0</text>
   <!-- Scheduler -->
-  <rect x="22"  y="148" width="130" height="42" fill="rgba(255,107,107,.13)" rx="5" stroke="rgba(255,107,107,.4)" stroke-width="1"/>
-  <text x="87"  y="165" text-anchor="middle" font-family="Courier New" font-size="8" font-weight="700" fill="#ff8e8e">Scheduler</text>
-  <text x="87"  y="178" text-anchor="middle" font-family="Courier New" font-size="7" fill="#ffa0a0">Processos/CPU</text>
+  <rect x="22"  y="148" width="130" height="42" fill="rgba(179, 38, 30, 0.13)" rx="5" stroke="rgba(179, 38, 30, 0.22)" stroke-width="1"/>
+  <text x="87"  y="165" text-anchor="middle" font-family="Courier New" font-size="8" font-weight="700" fill="#b3261e">Scheduler</text>
+  <text x="87"  y="178" text-anchor="middle" font-family="Courier New" font-size="7" fill="#b3261e">Processos/CPU</text>
   <!-- Memory -->
-  <rect x="160" y="148" width="130" height="42" fill="rgba(255,107,107,.13)" rx="5" stroke="rgba(255,107,107,.4)" stroke-width="1"/>
-  <text x="225" y="165" text-anchor="middle" font-family="Courier New" font-size="8" font-weight="700" fill="#ff8e8e">Memória</text>
-  <text x="225" y="178" text-anchor="middle" font-family="Courier New" font-size="7" fill="#ffa0a0">Paginação/Swap</text>
+  <rect x="160" y="148" width="130" height="42" fill="rgba(179, 38, 30, 0.13)" rx="5" stroke="rgba(179, 38, 30, 0.22)" stroke-width="1"/>
+  <text x="225" y="165" text-anchor="middle" font-family="Courier New" font-size="8" font-weight="700" fill="#b3261e">Memória</text>
+  <text x="225" y="178" text-anchor="middle" font-family="Courier New" font-size="7" fill="#b3261e">Paginação/Swap</text>
   <!-- Network Stack -->
-  <rect x="298" y="148" width="130" height="42" fill="rgba(255,107,107,.13)" rx="5" stroke="rgba(255,107,107,.4)" stroke-width="1"/>
-  <text x="363" y="165" text-anchor="middle" font-family="Courier New" font-size="8" font-weight="700" fill="#ff8e8e">Stack TCP/IP</text>
-  <text x="363" y="178" text-anchor="middle" font-family="Courier New" font-size="7" fill="#ffa0a0">Sockets/Filtros</text>
+  <rect x="298" y="148" width="130" height="42" fill="rgba(179, 38, 30, 0.13)" rx="5" stroke="rgba(179, 38, 30, 0.22)" stroke-width="1"/>
+  <text x="363" y="165" text-anchor="middle" font-family="Courier New" font-size="8" font-weight="700" fill="#b3261e">Stack TCP/IP</text>
+  <text x="363" y="178" text-anchor="middle" font-family="Courier New" font-size="7" fill="#b3261e">Sockets/Filtros</text>
   <!-- VFS -->
-  <rect x="436" y="148" width="100" height="42" fill="rgba(255,107,107,.13)" rx="5" stroke="rgba(255,107,107,.4)" stroke-width="1"/>
-  <text x="486" y="165" text-anchor="middle" font-family="Courier New" font-size="8" font-weight="700" fill="#ff8e8e">VFS</text>
-  <text x="486" y="178" text-anchor="middle" font-family="Courier New" font-size="7" fill="#ffa0a0">ext4/xfs/tmpfs</text>
+  <rect x="436" y="148" width="100" height="42" fill="rgba(179, 38, 30, 0.13)" rx="5" stroke="rgba(179, 38, 30, 0.22)" stroke-width="1"/>
+  <text x="486" y="165" text-anchor="middle" font-family="Courier New" font-size="8" font-weight="700" fill="#b3261e">VFS</text>
+  <text x="486" y="178" text-anchor="middle" font-family="Courier New" font-size="7" fill="#b3261e">ext4/xfs/tmpfs</text>
   <!-- LSM -->
-  <rect x="544" y="148" width="116" height="42" fill="rgba(199,146,234,.1)" rx="5" stroke="rgba(199,146,234,.38)" stroke-width="1"/>
-  <text x="602" y="165" text-anchor="middle" font-family="Courier New" font-size="8" font-weight="700" fill="#c792ea">LSM</text>
-  <text x="602" y="178" text-anchor="middle" font-family="Courier New" font-size="7" fill="#c792ea">SELinux/AppArmor</text>
+  <rect x="544" y="148" width="116" height="42" fill="rgba(106, 61, 168, 0.10)" rx="5" stroke="rgba(106, 61, 168, 0.22)" stroke-width="1"/>
+  <text x="602" y="165" text-anchor="middle" font-family="Courier New" font-size="8" font-weight="700" fill="#6a3da8">LSM</text>
+  <text x="602" y="178" text-anchor="middle" font-family="Courier New" font-size="7" fill="#6a3da8">SELinux/AppArmor</text>
   <!-- Device Drivers -->
-  <rect x="22" y="200" width="638" height="36" fill="rgba(255,209,102,.07)" rx="5" stroke="rgba(255,209,102,.3)" stroke-width="1"/>
-  <text x="341" y="215" text-anchor="middle" font-family="Courier New" font-size="8" font-weight="700" fill="#ffd166">Drivers de Dispositivo</text>
-  <text x="341" y="228" text-anchor="middle" font-family="Courier New" font-size="7" fill="#ffd166">placa de rede · controladora de disco · USB · áudio · framebuffer · serial…</text>
+  <rect x="22" y="200" width="638" height="36" fill="rgba(168, 80, 10, 0.07)" rx="5" stroke="rgba(168, 80, 10, 0.22)" stroke-width="1"/>
+  <text x="341" y="215" text-anchor="middle" font-family="Courier New" font-size="8" font-weight="700" fill="#a8500a">Drivers de Dispositivo</text>
+  <text x="341" y="228" text-anchor="middle" font-family="Courier New" font-size="7" fill="#a8500a">placa de rede · controladora de disco · USB · áudio · framebuffer · serial…</text>
   <!-- Syscall line -->
-  <line x1="10" y1="118" x2="670" y2="118" stroke="#39ff7a" stroke-width="2" stroke-dasharray="5,3"/>
-  <rect x="218" y="108" width="244" height="14" fill="#010403" rx="3"/>
-  <text x="340" y="119" text-anchor="middle" font-family="Courier New" font-size="8" font-weight="900" fill="#39ff7a" letter-spacing="1">── INTERFACE DE SYSCALLS ──</text>
+  <line x1="10" y1="118" x2="670" y2="118" stroke="#003366" stroke-width="2" stroke-dasharray="5,3"/>
+  <rect x="218" y="108" width="244" height="14" fill="#ffffff" rx="3"/>
+  <text x="340" y="119" text-anchor="middle" font-family="Courier New" font-size="8" font-weight="900" fill="#006633" letter-spacing="1">── INTERFACE DE SYSCALLS ──</text>
   <!-- User Space -->
-  <rect x="10" y="15" width="660" height="96" fill="rgba(100,210,255,.05)" rx="7" stroke="rgba(100,210,255,.28)" stroke-width="1"/>
-  <text x="340" y="32" text-anchor="middle" font-family="Courier New" font-size="9" font-weight="900" fill="#64d2ff" letter-spacing="2">USER SPACE - Ring 3</text>
+  <rect x="10" y="15" width="660" height="96" fill="rgba(11, 110, 128, 0.05)" rx="7" stroke="rgba(11, 110, 128, 0.22)" stroke-width="1"/>
+  <text x="340" y="32" text-anchor="middle" font-family="Courier New" font-size="9" font-weight="900" fill="#0b6e80" letter-spacing="2">USER SPACE - Ring 3</text>
   <!-- Applications -->
-  <rect x="22" y="40" width="175" height="42" fill="rgba(100,210,255,.1)" rx="5" stroke="rgba(100,210,255,.3)" stroke-width="1"/>
-  <text x="109" y="57" text-anchor="middle" font-family="Courier New" font-size="8" font-weight="700" fill="#94e3ff">Aplicações</text>
-  <text x="109" y="70" text-anchor="middle" font-family="Courier New" font-size="7" fill="#94e3ff">curl ssh vim ping ps nmap…</text>
+  <rect x="22" y="40" width="175" height="42" fill="rgba(11, 110, 128, 0.10)" rx="5" stroke="rgba(11, 110, 128, 0.22)" stroke-width="1"/>
+  <text x="109" y="57" text-anchor="middle" font-family="Courier New" font-size="8" font-weight="700" fill="#0b6e80">Aplicações</text>
+  <text x="109" y="70" text-anchor="middle" font-family="Courier New" font-size="7" fill="#0b6e80">curl ssh vim ping ps nmap…</text>
   <!-- Shell -->
-  <rect x="207" y="40" width="175" height="42" fill="rgba(57,255,122,.08)" rx="5" stroke="rgba(57,255,122,.3)" stroke-width="1"/>
-  <text x="294" y="57" text-anchor="middle" font-family="Courier New" font-size="8" font-weight="700" fill="#39ff7a">Shell</text>
-  <text x="294" y="70" text-anchor="middle" font-family="Courier New" font-size="7" fill="#39ff7a">bash · zsh · fish · dash</text>
+  <rect x="207" y="40" width="175" height="42" fill="rgba(0, 102, 51, 0.08)" rx="5" stroke="rgba(0, 51, 102, 0.22)" stroke-width="1"/>
+  <text x="294" y="57" text-anchor="middle" font-family="Courier New" font-size="8" font-weight="700" fill="#006633">Shell</text>
+  <text x="294" y="70" text-anchor="middle" font-family="Courier New" font-size="7" fill="#006633">bash · zsh · fish · dash</text>
   <!-- Libraries -->
-  <rect x="392" y="40" width="268" height="42" fill="rgba(255,209,102,.07)" rx="5" stroke="rgba(255,209,102,.28)" stroke-width="1"/>
-  <text x="526" y="57" text-anchor="middle" font-family="Courier New" font-size="8" font-weight="700" fill="#ffd166">Bibliotecas de Sistema</text>
-  <text x="526" y="70" text-anchor="middle" font-family="Courier New" font-size="7" fill="#ffd166">glibc · musl · libpthread · OpenSSL…</text>
+  <rect x="392" y="40" width="268" height="42" fill="rgba(168, 80, 10, 0.07)" rx="5" stroke="rgba(168, 80, 10, 0.22)" stroke-width="1"/>
+  <text x="526" y="57" text-anchor="middle" font-family="Courier New" font-size="8" font-weight="700" fill="#a8500a">Bibliotecas de Sistema</text>
+  <text x="526" y="70" text-anchor="middle" font-family="Courier New" font-size="7" fill="#a8500a">glibc · musl · libpthread · OpenSSL…</text>
   <!-- Arrows -->
-  <line x1="340" y1="91"  x2="340" y2="108" stroke="#39ff7a" stroke-width="1.5" marker-end="url(#arw)"/>
-  <line x1="340" y1="248" x2="340" y2="280" stroke="#39ff7a" stroke-width="1.5" marker-end="url(#arw)"/>
+  <line x1="340" y1="91"  x2="340" y2="108" stroke="#003366" stroke-width="1.5" marker-end="url(#arw)"/>
+  <line x1="340" y1="248" x2="340" y2="280" stroke="#003366" stroke-width="1.5" marker-end="url(#arw)"/>
 </svg>
 <figcaption>Fig. 1 - Arquitetura de camadas do Linux. O kernel media todo acesso ao hardware; aplicações nunca acessam hardware diretamente.</figcaption>
 </div>
@@ -395,154 +416,154 @@ connect(3, {sa_family=AF_INET, sin_port=htons(80), sin_addr=...}, 16)</code></pr
 <h4>Mapa visual da hierarquia</h4>
 <div class="svg-wrap">
 <svg viewBox="0 0 960 430" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:960px;display:block;margin:0 auto;">
-  <rect width="960" height="430" fill="#010403" rx="10"/>
+  <rect width="960" height="430" fill="#ffffff" rx="10"/>
 
   <!-- ROOT -->
-  <rect x="420" y="10" width="120" height="34" fill="rgba(57,255,122,.15)" rx="6" stroke="rgba(57,255,122,.5)" stroke-width="1.5"/>
-  <text x="480" y="33" text-anchor="middle" font-family="Courier New" font-size="13" font-weight="900" fill="#39ff7a">/</text>
+  <rect x="420" y="10" width="120" height="34" fill="rgba(0, 102, 51, 0.15)" rx="6" stroke="rgba(0, 51, 102, 0.22)" stroke-width="1.5"/>
+  <text x="480" y="33" text-anchor="middle" font-family="Courier New" font-size="13" font-weight="900" fill="#006633">/</text>
 
   <!-- Root drop + horizontal trunk -->
-  <line x1="480" y1="44" x2="480" y2="58" stroke="#39ff7a" stroke-width="1" stroke-dasharray="3,2"/>
-  <line x1="48"  y1="58" x2="912" y2="58" stroke="rgba(57,255,122,.35)" stroke-width="1"/>
+  <line x1="480" y1="44" x2="480" y2="58" stroke="#003366" stroke-width="1" stroke-dasharray="3,2"/>
+  <line x1="48"  y1="58" x2="912" y2="58" stroke="rgba(0, 51, 102, 0.22)" stroke-width="1"/>
 
   <!-- Vertical drops to L1 boxes (centers: 48,144,240,336,432,528,624,720,816,912) -->
-  <line x1="48"  y1="58" x2="48"  y2="68" stroke="rgba(57,255,122,.35)" stroke-width="1"/>
-  <line x1="144" y1="58" x2="144" y2="68" stroke="rgba(57,255,122,.35)" stroke-width="1"/>
-  <line x1="240" y1="58" x2="240" y2="68" stroke="rgba(57,255,122,.35)" stroke-width="1"/>
-  <line x1="336" y1="58" x2="336" y2="68" stroke="rgba(57,255,122,.35)" stroke-width="1"/>
-  <line x1="432" y1="58" x2="432" y2="68" stroke="rgba(57,255,122,.35)" stroke-width="1"/>
-  <line x1="528" y1="58" x2="528" y2="68" stroke="rgba(57,255,122,.35)" stroke-width="1"/>
-  <line x1="624" y1="58" x2="624" y2="68" stroke="rgba(57,255,122,.35)" stroke-width="1"/>
-  <line x1="720" y1="58" x2="720" y2="68" stroke="rgba(57,255,122,.35)" stroke-width="1"/>
-  <line x1="816" y1="58" x2="816" y2="68" stroke="rgba(57,255,122,.35)" stroke-width="1"/>
-  <line x1="912" y1="58" x2="912" y2="68" stroke="rgba(57,255,122,.35)" stroke-width="1"/>
+  <line x1="48"  y1="58" x2="48"  y2="68" stroke="rgba(0, 51, 102, 0.22)" stroke-width="1"/>
+  <line x1="144" y1="58" x2="144" y2="68" stroke="rgba(0, 51, 102, 0.22)" stroke-width="1"/>
+  <line x1="240" y1="58" x2="240" y2="68" stroke="rgba(0, 51, 102, 0.22)" stroke-width="1"/>
+  <line x1="336" y1="58" x2="336" y2="68" stroke="rgba(0, 51, 102, 0.22)" stroke-width="1"/>
+  <line x1="432" y1="58" x2="432" y2="68" stroke="rgba(0, 51, 102, 0.22)" stroke-width="1"/>
+  <line x1="528" y1="58" x2="528" y2="68" stroke="rgba(0, 51, 102, 0.22)" stroke-width="1"/>
+  <line x1="624" y1="58" x2="624" y2="68" stroke="rgba(0, 51, 102, 0.22)" stroke-width="1"/>
+  <line x1="720" y1="58" x2="720" y2="68" stroke="rgba(0, 51, 102, 0.22)" stroke-width="1"/>
+  <line x1="816" y1="58" x2="816" y2="68" stroke="rgba(0, 51, 102, 0.22)" stroke-width="1"/>
+  <line x1="912" y1="58" x2="912" y2="68" stroke="rgba(0, 51, 102, 0.22)" stroke-width="1"/>
 
   <!-- ── L1 BOXES (x=center-44, width=88, height=66) ── -->
   <!-- /bin  center=48  x=4 -->
-  <rect x="4"   y="68" width="88" height="66" fill="rgba(100,210,255,.08)" rx="5" stroke="rgba(100,210,255,.3)"  stroke-width="1"/>
-  <text x="48"  y="88"  text-anchor="middle" font-family="Courier New" font-size="11" font-weight="900" fill="#64d2ff">/bin</text>
-  <text x="48"  y="104" text-anchor="middle" font-family="Courier New" font-size="10" fill="#8ec9a4">Binários</text>
-  <text x="48"  y="128" text-anchor="middle" font-family="Courier New" font-size="10" fill="#8ec9a4">essenciais</text>
+  <rect x="4"   y="68" width="88" height="66" fill="rgba(11, 110, 128, 0.08)" rx="5" stroke="rgba(11, 110, 128, 0.22)"  stroke-width="1"/>
+  <text x="48"  y="88"  text-anchor="middle" font-family="Courier New" font-size="11" font-weight="900" fill="#0b6e80">/bin</text>
+  <text x="48"  y="104" text-anchor="middle" font-family="Courier New" font-size="10" fill="#5b6776">Binários</text>
+  <text x="48"  y="128" text-anchor="middle" font-family="Courier New" font-size="10" fill="#5b6776">essenciais</text>
 
   <!-- /boot center=144 x=100 -->
-  <rect x="100" y="68" width="88" height="66" fill="rgba(100,210,255,.08)" rx="5" stroke="rgba(100,210,255,.3)"  stroke-width="1"/>
-  <text x="144" y="88"  text-anchor="middle" font-family="Courier New" font-size="11" font-weight="900" fill="#64d2ff">/boot</text>
-  <text x="144" y="104" text-anchor="middle" font-family="Courier New" font-size="10" fill="#8ec9a4">Kernel e</text>
-  <text x="144" y="120" text-anchor="middle" font-family="Courier New" font-size="10" fill="#8ec9a4">bootloader</text>
+  <rect x="100" y="68" width="88" height="66" fill="rgba(11, 110, 128, 0.08)" rx="5" stroke="rgba(11, 110, 128, 0.22)"  stroke-width="1"/>
+  <text x="144" y="88"  text-anchor="middle" font-family="Courier New" font-size="11" font-weight="900" fill="#0b6e80">/boot</text>
+  <text x="144" y="104" text-anchor="middle" font-family="Courier New" font-size="10" fill="#5b6776">Kernel e</text>
+  <text x="144" y="120" text-anchor="middle" font-family="Courier New" font-size="10" fill="#5b6776">bootloader</text>
 
   <!-- /dev  center=240 x=196 -->
-  <rect x="196" y="68" width="88" height="66" fill="rgba(255,209,102,.07)" rx="5" stroke="rgba(255,209,102,.28)" stroke-width="1"/>
-  <text x="240" y="88"  text-anchor="middle" font-family="Courier New" font-size="11" font-weight="900" fill="#ffd166">/dev</text>
-  <text x="240" y="104" text-anchor="middle" font-family="Courier New" font-size="10" fill="#8ec9a4">Dispositivos</text>
-  <text x="240" y="120" text-anchor="middle" font-family="Courier New" font-size="10" fill="#8ec9a4">(virtual)</text>
+  <rect x="196" y="68" width="88" height="66" fill="rgba(168, 80, 10, 0.07)" rx="5" stroke="rgba(168, 80, 10, 0.22)" stroke-width="1"/>
+  <text x="240" y="88"  text-anchor="middle" font-family="Courier New" font-size="11" font-weight="900" fill="#a8500a">/dev</text>
+  <text x="240" y="104" text-anchor="middle" font-family="Courier New" font-size="10" fill="#5b6776">Dispositivos</text>
+  <text x="240" y="120" text-anchor="middle" font-family="Courier New" font-size="10" fill="#5b6776">(virtual)</text>
 
   <!-- /etc  center=336 x=292 ★ -->
-  <rect x="292" y="68" width="88" height="66" fill="rgba(57,255,122,.1)"   rx="5" stroke="rgba(57,255,122,.38)"  stroke-width="1.5"/>
-  <text x="336" y="88"  text-anchor="middle" font-family="Courier New" font-size="11" font-weight="900" fill="#39ff7a">/etc</text>
-  <text x="336" y="104" text-anchor="middle" font-family="Courier New" font-size="10" fill="#8ec9a4">Configs</text>
-  <text x="336" y="120" text-anchor="middle" font-family="Courier New" font-size="10" fill="#8ec9a4">do sistema</text>
+  <rect x="292" y="68" width="88" height="66" fill="rgba(0, 102, 51, 0.10)"   rx="5" stroke="rgba(0, 51, 102, 0.22)"  stroke-width="1.5"/>
+  <text x="336" y="88"  text-anchor="middle" font-family="Courier New" font-size="11" font-weight="900" fill="#006633">/etc</text>
+  <text x="336" y="104" text-anchor="middle" font-family="Courier New" font-size="10" fill="#5b6776">Configs</text>
+  <text x="336" y="120" text-anchor="middle" font-family="Courier New" font-size="10" fill="#5b6776">do sistema</text>
 
   <!-- /home center=432 x=388 -->
-  <rect x="388" y="68" width="88" height="66" fill="rgba(100,210,255,.08)" rx="5" stroke="rgba(100,210,255,.3)"  stroke-width="1"/>
-  <text x="432" y="88"  text-anchor="middle" font-family="Courier New" font-size="11" font-weight="900" fill="#64d2ff">/home</text>
-  <text x="432" y="104" text-anchor="middle" font-family="Courier New" font-size="10" fill="#8ec9a4">Diretórios</text>
-  <text x="432" y="120" text-anchor="middle" font-family="Courier New" font-size="10" fill="#8ec9a4">usuários</text>
+  <rect x="388" y="68" width="88" height="66" fill="rgba(11, 110, 128, 0.08)" rx="5" stroke="rgba(11, 110, 128, 0.22)"  stroke-width="1"/>
+  <text x="432" y="88"  text-anchor="middle" font-family="Courier New" font-size="11" font-weight="900" fill="#0b6e80">/home</text>
+  <text x="432" y="104" text-anchor="middle" font-family="Courier New" font-size="10" fill="#5b6776">Diretórios</text>
+  <text x="432" y="120" text-anchor="middle" font-family="Courier New" font-size="10" fill="#5b6776">usuários</text>
 
   <!-- /proc center=528 x=484 ★ virtual -->
-  <rect x="484" y="68" width="88" height="66" fill="rgba(199,146,234,.1)"  rx="5" stroke="rgba(199,146,234,.38)" stroke-width="1.5"/>
-  <text x="528" y="88"  text-anchor="middle" font-family="Courier New" font-size="11" font-weight="900" fill="#c792ea">/proc</text>
-  <text x="528" y="104" text-anchor="middle" font-family="Courier New" font-size="10" fill="#8ec9a4">Processos</text>
-  <text x="528" y="120" text-anchor="middle" font-family="Courier New" font-size="10" fill="#8ec9a4">(virtual)</text>
+  <rect x="484" y="68" width="88" height="66" fill="rgba(106, 61, 168, 0.10)"  rx="5" stroke="rgba(106, 61, 168, 0.22)" stroke-width="1.5"/>
+  <text x="528" y="88"  text-anchor="middle" font-family="Courier New" font-size="11" font-weight="900" fill="#6a3da8">/proc</text>
+  <text x="528" y="104" text-anchor="middle" font-family="Courier New" font-size="10" fill="#5b6776">Processos</text>
+  <text x="528" y="120" text-anchor="middle" font-family="Courier New" font-size="10" fill="#5b6776">(virtual)</text>
 
   <!-- /sys  center=624 x=580 ★ virtual -->
-  <rect x="580" y="68" width="88" height="66" fill="rgba(199,146,234,.1)"  rx="5" stroke="rgba(199,146,234,.38)" stroke-width="1.5"/>
-  <text x="624" y="88"  text-anchor="middle" font-family="Courier New" font-size="11" font-weight="900" fill="#c792ea">/sys</text>
-  <text x="624" y="104" text-anchor="middle" font-family="Courier New" font-size="10" fill="#8ec9a4">Hardware</text>
-  <text x="624" y="120" text-anchor="middle" font-family="Courier New" font-size="10" fill="#8ec9a4">(virtual)</text>
+  <rect x="580" y="68" width="88" height="66" fill="rgba(106, 61, 168, 0.10)"  rx="5" stroke="rgba(106, 61, 168, 0.22)" stroke-width="1.5"/>
+  <text x="624" y="88"  text-anchor="middle" font-family="Courier New" font-size="11" font-weight="900" fill="#6a3da8">/sys</text>
+  <text x="624" y="104" text-anchor="middle" font-family="Courier New" font-size="10" fill="#5b6776">Hardware</text>
+  <text x="624" y="120" text-anchor="middle" font-family="Courier New" font-size="10" fill="#5b6776">(virtual)</text>
 
   <!-- /usr  center=720 x=676 -->
-  <rect x="676" y="68" width="88" height="66" fill="rgba(100,210,255,.08)" rx="5" stroke="rgba(100,210,255,.3)"  stroke-width="1"/>
-  <text x="720" y="88"  text-anchor="middle" font-family="Courier New" font-size="11" font-weight="900" fill="#64d2ff">/usr</text>
-  <text x="720" y="104" text-anchor="middle" font-family="Courier New" font-size="10" fill="#8ec9a4">Programas</text>
-  <text x="720" y="120" text-anchor="middle" font-family="Courier New" font-size="10" fill="#8ec9a4">e libs</text>
+  <rect x="676" y="68" width="88" height="66" fill="rgba(11, 110, 128, 0.08)" rx="5" stroke="rgba(11, 110, 128, 0.22)"  stroke-width="1"/>
+  <text x="720" y="88"  text-anchor="middle" font-family="Courier New" font-size="11" font-weight="900" fill="#0b6e80">/usr</text>
+  <text x="720" y="104" text-anchor="middle" font-family="Courier New" font-size="10" fill="#5b6776">Programas</text>
+  <text x="720" y="120" text-anchor="middle" font-family="Courier New" font-size="10" fill="#5b6776">e libs</text>
 
   <!-- /var  center=816 x=772 ★ -->
-  <rect x="772" y="68" width="88" height="66" fill="rgba(57,255,122,.1)"   rx="5" stroke="rgba(57,255,122,.38)"  stroke-width="1.5"/>
-  <text x="816" y="88"  text-anchor="middle" font-family="Courier New" font-size="11" font-weight="900" fill="#39ff7a">/var</text>
-  <text x="816" y="104" text-anchor="middle" font-family="Courier New" font-size="10" fill="#8ec9a4">Logs e</text>
-  <text x="816" y="120" text-anchor="middle" font-family="Courier New" font-size="10" fill="#8ec9a4">dados var.</text>
+  <rect x="772" y="68" width="88" height="66" fill="rgba(0, 102, 51, 0.10)"   rx="5" stroke="rgba(0, 51, 102, 0.22)"  stroke-width="1.5"/>
+  <text x="816" y="88"  text-anchor="middle" font-family="Courier New" font-size="11" font-weight="900" fill="#006633">/var</text>
+  <text x="816" y="104" text-anchor="middle" font-family="Courier New" font-size="10" fill="#5b6776">Logs e</text>
+  <text x="816" y="120" text-anchor="middle" font-family="Courier New" font-size="10" fill="#5b6776">dados var.</text>
 
   <!-- /tmp  center=912 x=868 -->
-  <rect x="868" y="68" width="88" height="66" fill="rgba(255,107,107,.07)" rx="5" stroke="rgba(255,107,107,.28)" stroke-width="1"/>
-  <text x="912" y="88"  text-anchor="middle" font-family="Courier New" font-size="11" font-weight="900" fill="#ff6b6b">/tmp</text>
-  <text x="912" y="104" text-anchor="middle" font-family="Courier New" font-size="10" fill="#8ec9a4">Temporários</text>
-  <text x="912" y="120" text-anchor="middle" font-family="Courier New" font-size="10" fill="#8ec9a4">limpos boot</text>
+  <rect x="868" y="68" width="88" height="66" fill="rgba(179, 38, 30, 0.07)" rx="5" stroke="rgba(179, 38, 30, 0.22)" stroke-width="1"/>
+  <text x="912" y="88"  text-anchor="middle" font-family="Courier New" font-size="11" font-weight="900" fill="#b3261e">/tmp</text>
+  <text x="912" y="104" text-anchor="middle" font-family="Courier New" font-size="10" fill="#5b6776">Temporários</text>
+  <text x="912" y="120" text-anchor="middle" font-family="Courier New" font-size="10" fill="#5b6776">limpos boot</text>
 
   <!-- ── /etc SUBDIRS branch ── -->
   <!-- Connector: /etc center=336, bottom of L1=134 -->
-  <line x1="336" y1="134" x2="336" y2="150" stroke="rgba(57,255,122,.4)" stroke-width="1" stroke-dasharray="3,2"/>
+  <line x1="336" y1="134" x2="336" y2="150" stroke="rgba(0, 51, 102, 0.22)" stroke-width="1" stroke-dasharray="3,2"/>
   <!-- Horizontal branch: spans 5 L2 boxes centered at 116,222,328,434,540 -->
-  <line x1="116" y1="150" x2="540" y2="150" stroke="rgba(57,255,122,.3)" stroke-width="1"/>
+  <line x1="116" y1="150" x2="540" y2="150" stroke="rgba(0, 51, 102, 0.22)" stroke-width="1"/>
   <!-- Drops to L2 -->
-  <line x1="116" y1="150" x2="116" y2="162" stroke="rgba(57,255,122,.3)" stroke-width="1"/>
-  <line x1="222" y1="150" x2="222" y2="162" stroke="rgba(57,255,122,.3)" stroke-width="1"/>
-  <line x1="328" y1="150" x2="328" y2="162" stroke="rgba(57,255,122,.3)" stroke-width="1"/>
-  <line x1="434" y1="150" x2="434" y2="162" stroke="rgba(57,255,122,.3)" stroke-width="1"/>
-  <line x1="540" y1="150" x2="540" y2="162" stroke="rgba(57,255,122,.3)" stroke-width="1"/>
+  <line x1="116" y1="150" x2="116" y2="162" stroke="rgba(0, 51, 102, 0.22)" stroke-width="1"/>
+  <line x1="222" y1="150" x2="222" y2="162" stroke="rgba(0, 51, 102, 0.22)" stroke-width="1"/>
+  <line x1="328" y1="150" x2="328" y2="162" stroke="rgba(0, 51, 102, 0.22)" stroke-width="1"/>
+  <line x1="434" y1="150" x2="434" y2="162" stroke="rgba(0, 51, 102, 0.22)" stroke-width="1"/>
+  <line x1="540" y1="150" x2="540" y2="162" stroke="rgba(0, 51, 102, 0.22)" stroke-width="1"/>
 
   <!-- L2 /etc boxes (width=96, height=48, x=center-48) -->
-  <rect x="68"  y="162" width="96" height="48" fill="rgba(57,255,122,.07)" rx="4" stroke="rgba(57,255,122,.25)" stroke-width="1"/>
-  <text x="116" y="181" text-anchor="middle" font-family="Courier New" font-size="11" font-weight="700" fill="#39ff7a">passwd</text>
-  <text x="116" y="199" text-anchor="middle" font-family="Courier New" font-size="10" fill="#5a8f6e">shadow · group</text>
+  <rect x="68"  y="162" width="96" height="48" fill="rgba(0, 102, 51, 0.07)" rx="4" stroke="rgba(0, 51, 102, 0.22)" stroke-width="1"/>
+  <text x="116" y="181" text-anchor="middle" font-family="Courier New" font-size="11" font-weight="700" fill="#006633">passwd</text>
+  <text x="116" y="199" text-anchor="middle" font-family="Courier New" font-size="10" fill="#5b6776">shadow · group</text>
 
-  <rect x="174" y="162" width="96" height="48" fill="rgba(57,255,122,.07)" rx="4" stroke="rgba(57,255,122,.25)" stroke-width="1"/>
-  <text x="222" y="181" text-anchor="middle" font-family="Courier New" font-size="11" font-weight="700" fill="#39ff7a">network/</text>
-  <text x="222" y="199" text-anchor="middle" font-family="Courier New" font-size="10" fill="#5a8f6e">netplan/ iface</text>
+  <rect x="174" y="162" width="96" height="48" fill="rgba(0, 102, 51, 0.07)" rx="4" stroke="rgba(0, 51, 102, 0.22)" stroke-width="1"/>
+  <text x="222" y="181" text-anchor="middle" font-family="Courier New" font-size="11" font-weight="700" fill="#006633">network/</text>
+  <text x="222" y="199" text-anchor="middle" font-family="Courier New" font-size="10" fill="#5b6776">netplan/ iface</text>
 
-  <rect x="280" y="162" width="96" height="48" fill="rgba(57,255,122,.07)" rx="4" stroke="rgba(57,255,122,.25)" stroke-width="1"/>
-  <text x="328" y="181" text-anchor="middle" font-family="Courier New" font-size="11" font-weight="700" fill="#39ff7a">ssh/</text>
-  <text x="328" y="199" text-anchor="middle" font-family="Courier New" font-size="10" fill="#5a8f6e">sshd_config</text>
+  <rect x="280" y="162" width="96" height="48" fill="rgba(0, 102, 51, 0.07)" rx="4" stroke="rgba(0, 51, 102, 0.22)" stroke-width="1"/>
+  <text x="328" y="181" text-anchor="middle" font-family="Courier New" font-size="11" font-weight="700" fill="#006633">ssh/</text>
+  <text x="328" y="199" text-anchor="middle" font-family="Courier New" font-size="10" fill="#5b6776">sshd_config</text>
 
-  <rect x="386" y="162" width="96" height="48" fill="rgba(57,255,122,.07)" rx="4" stroke="rgba(57,255,122,.25)" stroke-width="1"/>
-  <text x="434" y="181" text-anchor="middle" font-family="Courier New" font-size="11" font-weight="700" fill="#39ff7a">hosts</text>
-  <text x="434" y="199" text-anchor="middle" font-family="Courier New" font-size="10" fill="#5a8f6e">resolv.conf</text>
+  <rect x="386" y="162" width="96" height="48" fill="rgba(0, 102, 51, 0.07)" rx="4" stroke="rgba(0, 51, 102, 0.22)" stroke-width="1"/>
+  <text x="434" y="181" text-anchor="middle" font-family="Courier New" font-size="11" font-weight="700" fill="#006633">hosts</text>
+  <text x="434" y="199" text-anchor="middle" font-family="Courier New" font-size="10" fill="#5b6776">resolv.conf</text>
 
-  <rect x="492" y="162" width="96" height="48" fill="rgba(57,255,122,.07)" rx="4" stroke="rgba(57,255,122,.25)" stroke-width="1"/>
-  <text x="540" y="181" text-anchor="middle" font-family="Courier New" font-size="11" font-weight="700" fill="#39ff7a">fstab</text>
-  <text x="540" y="199" text-anchor="middle" font-family="Courier New" font-size="10" fill="#5a8f6e">crontab · sysctl</text>
+  <rect x="492" y="162" width="96" height="48" fill="rgba(0, 102, 51, 0.07)" rx="4" stroke="rgba(0, 51, 102, 0.22)" stroke-width="1"/>
+  <text x="540" y="181" text-anchor="middle" font-family="Courier New" font-size="11" font-weight="700" fill="#006633">fstab</text>
+  <text x="540" y="199" text-anchor="middle" font-family="Courier New" font-size="10" fill="#5b6776">crontab · sysctl</text>
 
   <!-- ── /var SUBDIRS branch ── -->
   <!-- Connector: /var center=816, bottom of L1=134 -->
-  <line x1="816" y1="134" x2="816" y2="150" stroke="rgba(57,255,122,.4)" stroke-width="1" stroke-dasharray="3,2"/>
+  <line x1="816" y1="134" x2="816" y2="150" stroke="rgba(0, 51, 102, 0.22)" stroke-width="1" stroke-dasharray="3,2"/>
   <!-- Horizontal branch: 3 L2 boxes centered at 720,816,912 -->
-  <line x1="720" y1="150" x2="912" y2="150" stroke="rgba(57,255,122,.3)" stroke-width="1"/>
-  <line x1="720" y1="150" x2="720" y2="162" stroke="rgba(57,255,122,.3)" stroke-width="1"/>
-  <line x1="816" y1="150" x2="816" y2="162" stroke="rgba(57,255,122,.3)" stroke-width="1"/>
-  <line x1="912" y1="150" x2="912" y2="162" stroke="rgba(57,255,122,.3)" stroke-width="1"/>
+  <line x1="720" y1="150" x2="912" y2="150" stroke="rgba(0, 51, 102, 0.22)" stroke-width="1"/>
+  <line x1="720" y1="150" x2="720" y2="162" stroke="rgba(0, 51, 102, 0.22)" stroke-width="1"/>
+  <line x1="816" y1="150" x2="816" y2="162" stroke="rgba(0, 51, 102, 0.22)" stroke-width="1"/>
+  <line x1="912" y1="150" x2="912" y2="162" stroke="rgba(0, 51, 102, 0.22)" stroke-width="1"/>
 
   <!-- L2 /var boxes (width=96, height=48) -->
-  <rect x="672" y="162" width="96" height="48" fill="rgba(57,255,122,.07)" rx="4" stroke="rgba(57,255,122,.25)" stroke-width="1"/>
-  <text x="720" y="181" text-anchor="middle" font-family="Courier New" font-size="11" font-weight="700" fill="#39ff7a">log/</text>
-  <text x="720" y="199" text-anchor="middle" font-family="Courier New" font-size="10" fill="#5a8f6e">syslog · auth.log</text>
+  <rect x="672" y="162" width="96" height="48" fill="rgba(0, 102, 51, 0.07)" rx="4" stroke="rgba(0, 51, 102, 0.22)" stroke-width="1"/>
+  <text x="720" y="181" text-anchor="middle" font-family="Courier New" font-size="11" font-weight="700" fill="#006633">log/</text>
+  <text x="720" y="199" text-anchor="middle" font-family="Courier New" font-size="10" fill="#5b6776">syslog · auth.log</text>
 
-  <rect x="768" y="162" width="96" height="48" fill="rgba(57,255,122,.07)" rx="4" stroke="rgba(57,255,122,.25)" stroke-width="1"/>
-  <text x="816" y="181" text-anchor="middle" font-family="Courier New" font-size="11" font-weight="700" fill="#39ff7a">cache/</text>
-  <text x="816" y="199" text-anchor="middle" font-family="Courier New" font-size="10" fill="#5a8f6e">apt/ pip/</text>
+  <rect x="768" y="162" width="96" height="48" fill="rgba(0, 102, 51, 0.07)" rx="4" stroke="rgba(0, 51, 102, 0.22)" stroke-width="1"/>
+  <text x="816" y="181" text-anchor="middle" font-family="Courier New" font-size="11" font-weight="700" fill="#006633">cache/</text>
+  <text x="816" y="199" text-anchor="middle" font-family="Courier New" font-size="10" fill="#5b6776">apt/ pip/</text>
 
-  <rect x="864" y="162" width="96" height="48" fill="rgba(57,255,122,.07)" rx="4" stroke="rgba(57,255,122,.25)" stroke-width="1"/>
-  <text x="912" y="181" text-anchor="middle" font-family="Courier New" font-size="11" font-weight="700" fill="#39ff7a">spool/</text>
-  <text x="912" y="199" text-anchor="middle" font-family="Courier New" font-size="10" fill="#5a8f6e">mail · cron</text>
+  <rect x="864" y="162" width="96" height="48" fill="rgba(0, 102, 51, 0.07)" rx="4" stroke="rgba(0, 51, 102, 0.22)" stroke-width="1"/>
+  <text x="912" y="181" text-anchor="middle" font-family="Courier New" font-size="11" font-weight="700" fill="#006633">spool/</text>
+  <text x="912" y="199" text-anchor="middle" font-family="Courier New" font-size="10" fill="#5b6776">mail · cron</text>
 
   <!-- ── LEGEND ── -->
-  <rect x="10" y="358" width="940" height="62" fill="rgba(1,6,3,.7)" rx="6" stroke="rgba(57,255,122,.12)" stroke-width="1"/>
-  <text x="22" y="375" font-family="Courier New" font-size="11" font-weight="700" fill="#8ec9a4">Legenda:</text>
-  <rect x="90"  y="365" width="12" height="12" fill="rgba(57,255,122,.15)" rx="2" stroke="rgba(57,255,122,.4)"  stroke-width="1"/>
-  <text x="108" y="376" font-family="Courier New" font-size="10" fill="#8ec9a4">Configs/logs (mais usados em administração)</text>
-  <rect x="380" y="365" width="12" height="12" fill="rgba(199,146,234,.12)" rx="2" stroke="rgba(199,146,234,.4)" stroke-width="1"/>
-  <text x="398" y="376" font-family="Courier New" font-size="10" fill="#8ec9a4">Sistema de arquivos virtual (kernel)</text>
-  <rect x="640" y="365" width="12" height="12" fill="rgba(100,210,255,.1)" rx="2" stroke="rgba(100,210,255,.35)" stroke-width="1"/>
-  <text x="658" y="376" font-family="Courier New" font-size="10" fill="#8ec9a4">Binários / dados de sistema</text>
-  <text x="22"  y="408" font-family="Courier New" font-size="10" fill="#5a8f6e">Arquivos virtuais em /proc e /sys não estão em disco - são gerados pelo kernel em tempo real e refletem o estado atual do sistema.</text>
+  <rect x="10" y="358" width="940" height="62" fill="rgba(255, 255, 255, 0.70)" rx="6" stroke="rgba(0, 51, 102, 0.22)" stroke-width="1"/>
+  <text x="22" y="375" font-family="Courier New" font-size="11" font-weight="700" fill="#5b6776">Legenda:</text>
+  <rect x="90"  y="365" width="12" height="12" fill="rgba(0, 102, 51, 0.15)" rx="2" stroke="rgba(0, 51, 102, 0.22)"  stroke-width="1"/>
+  <text x="108" y="376" font-family="Courier New" font-size="10" fill="#5b6776">Configs/logs (mais usados em administração)</text>
+  <rect x="380" y="365" width="12" height="12" fill="rgba(106, 61, 168, 0.12)" rx="2" stroke="rgba(106, 61, 168, 0.22)" stroke-width="1"/>
+  <text x="398" y="376" font-family="Courier New" font-size="10" fill="#5b6776">Sistema de arquivos virtual (kernel)</text>
+  <rect x="640" y="365" width="12" height="12" fill="rgba(11, 110, 128, 0.10)" rx="2" stroke="rgba(11, 110, 128, 0.22)" stroke-width="1"/>
+  <text x="658" y="376" font-family="Courier New" font-size="10" fill="#5b6776">Binários / dados de sistema</text>
+  <text x="22"  y="408" font-family="Courier New" font-size="10" fill="#5b6776">Arquivos virtuais em /proc e /sys não estão em disco - são gerados pelo kernel em tempo real e refletem o estado atual do sistema.</text>
 </svg>
 <figcaption>Fig. 2 - Hierarquia FHS com subdiretórios de /etc e /var mais relevantes para administração de redes.</figcaption>
 </div>
@@ -817,50 +838,50 @@ Cada binário SUID mal configurado é um vetor de escalonamento de privilégios.
 <svg viewBox="0 0 680 220" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:680px;display:block;margin:0 auto;">
   <defs>
     <marker id="pa" markerWidth="7" markerHeight="5" refX="7" refY="2.5" orient="auto">
-      <polygon points="0 0,7 2.5,0 5" fill="#39ff7a"/>
+      <polygon points="0 0,7 2.5,0 5" fill="#006633"/>
     </marker>
     <marker id="pa2" markerWidth="7" markerHeight="5" refX="7" refY="2.5" orient="auto">
-      <polygon points="0 0,7 2.5,0 5" fill="#8ec9a4"/>
+      <polygon points="0 0,7 2.5,0 5" fill="#5b6776"/>
     </marker>
   </defs>
-  <rect width="680" height="220" fill="#010403" rx="10"/>
+  <rect width="680" height="220" fill="#ffffff" rx="10"/>
   <!-- Created -->
-  <rect x="20"  y="85" width="90" height="40" fill="rgba(57,255,122,.12)" rx="7" stroke="rgba(57,255,122,.4)" stroke-width="1.5"/>
-  <text x="65"  y="106" text-anchor="middle" font-family="Courier New" font-size="9" font-weight="900" fill="#39ff7a">CRIADO</text>
-  <text x="65"  y="118" text-anchor="middle" font-family="Courier New" font-size="7" fill="#5a8f6e">fork()</text>
+  <rect x="20"  y="85" width="90" height="40" fill="rgba(0, 102, 51, 0.12)" rx="7" stroke="rgba(0, 51, 102, 0.22)" stroke-width="1.5"/>
+  <text x="65"  y="106" text-anchor="middle" font-family="Courier New" font-size="9" font-weight="900" fill="#006633">CRIADO</text>
+  <text x="65"  y="118" text-anchor="middle" font-family="Courier New" font-size="7" fill="#5b6776">fork()</text>
   <!-- Ready -->
-  <rect x="160" y="85" width="90" height="40" fill="rgba(100,210,255,.12)" rx="7" stroke="rgba(100,210,255,.4)" stroke-width="1.5"/>
-  <text x="205" y="106" text-anchor="middle" font-family="Courier New" font-size="9" font-weight="900" fill="#64d2ff">PRONTO</text>
-  <text x="205" y="118" text-anchor="middle" font-family="Courier New" font-size="7" fill="#5a8f6e">aguarda CPU</text>
+  <rect x="160" y="85" width="90" height="40" fill="rgba(11, 110, 128, 0.12)" rx="7" stroke="rgba(11, 110, 128, 0.22)" stroke-width="1.5"/>
+  <text x="205" y="106" text-anchor="middle" font-family="Courier New" font-size="9" font-weight="900" fill="#0b6e80">PRONTO</text>
+  <text x="205" y="118" text-anchor="middle" font-family="Courier New" font-size="7" fill="#5b6776">aguarda CPU</text>
   <!-- Running -->
-  <rect x="300" y="85" width="90" height="40" fill="rgba(57,255,122,.2)" rx="7" stroke="rgba(57,255,122,.6)" stroke-width="2"/>
-  <text x="345" y="106" text-anchor="middle" font-family="Courier New" font-size="9" font-weight="900" fill="#39ff7a">RODANDO</text>
-  <text x="345" y="118" text-anchor="middle" font-family="Courier New" font-size="7" fill="#5a8f6e">na CPU (R)</text>
+  <rect x="300" y="85" width="90" height="40" fill="rgba(0, 102, 51, 0.20)" rx="7" stroke="rgba(0, 51, 102, 0.22)" stroke-width="2"/>
+  <text x="345" y="106" text-anchor="middle" font-family="Courier New" font-size="9" font-weight="900" fill="#006633">RODANDO</text>
+  <text x="345" y="118" text-anchor="middle" font-family="Courier New" font-size="7" fill="#5b6776">na CPU (R)</text>
   <!-- Sleeping -->
-  <rect x="440" y="35" width="110" height="40" fill="rgba(100,210,255,.1)" rx="7" stroke="rgba(100,210,255,.35)" stroke-width="1"/>
-  <text x="495" y="51" text-anchor="middle" font-family="Courier New" font-size="8" font-weight="700" fill="#64d2ff">DORMINDO</text>
-  <text x="495" y="64" text-anchor="middle" font-family="Courier New" font-size="7" fill="#5a8f6e">interruptível S</text>
+  <rect x="440" y="35" width="110" height="40" fill="rgba(11, 110, 128, 0.10)" rx="7" stroke="rgba(11, 110, 128, 0.22)" stroke-width="1"/>
+  <text x="495" y="51" text-anchor="middle" font-family="Courier New" font-size="8" font-weight="700" fill="#0b6e80">DORMINDO</text>
+  <text x="495" y="64" text-anchor="middle" font-family="Courier New" font-size="7" fill="#5b6776">interruptível S</text>
   <!-- Unint Sleep -->
-  <rect x="440" y="135" width="110" height="40" fill="rgba(255,209,102,.1)" rx="7" stroke="rgba(255,209,102,.35)" stroke-width="1"/>
-  <text x="495" y="151" text-anchor="middle" font-family="Courier New" font-size="8" font-weight="700" fill="#ffd166">ESPERANDO</text>
-  <text x="495" y="164" text-anchor="middle" font-family="Courier New" font-size="7" fill="#5a8f6e">ininterrupt. D</text>
+  <rect x="440" y="135" width="110" height="40" fill="rgba(168, 80, 10, 0.10)" rx="7" stroke="rgba(168, 80, 10, 0.22)" stroke-width="1"/>
+  <text x="495" y="151" text-anchor="middle" font-family="Courier New" font-size="8" font-weight="700" fill="#a8500a">ESPERANDO</text>
+  <text x="495" y="164" text-anchor="middle" font-family="Courier New" font-size="7" fill="#5b6776">ininterrupt. D</text>
   <!-- Stopped -->
-  <rect x="560" y="85" width="90" height="40" fill="rgba(255,209,102,.12)" rx="7" stroke="rgba(255,209,102,.4)" stroke-width="1.5"/>
-  <text x="605" y="101" text-anchor="middle" font-family="Courier New" font-size="9" font-weight="900" fill="#ffd166">PARADO</text>
-  <text x="605" y="116" text-anchor="middle" font-family="Courier New" font-size="7" fill="#5a8f6e">SIGSTOP (T)</text>
+  <rect x="560" y="85" width="90" height="40" fill="rgba(168, 80, 10, 0.12)" rx="7" stroke="rgba(168, 80, 10, 0.22)" stroke-width="1.5"/>
+  <text x="605" y="101" text-anchor="middle" font-family="Courier New" font-size="9" font-weight="900" fill="#a8500a">PARADO</text>
+  <text x="605" y="116" text-anchor="middle" font-family="Courier New" font-size="7" fill="#5b6776">SIGSTOP (T)</text>
   <!-- Zombie -->
-  <rect x="300" y="160" width="90" height="40" fill="rgba(255,107,107,.12)" rx="7" stroke="rgba(255,107,107,.4)" stroke-width="1.5"/>
-  <text x="345" y="176" text-anchor="middle" font-family="Courier New" font-size="9" font-weight="900" fill="#ff6b6b">ZUMBI</text>
-  <text x="345" y="189" text-anchor="middle" font-family="Courier New" font-size="7" fill="#5a8f6e">sem wait() Z</text>
+  <rect x="300" y="160" width="90" height="40" fill="rgba(179, 38, 30, 0.12)" rx="7" stroke="rgba(179, 38, 30, 0.22)" stroke-width="1.5"/>
+  <text x="345" y="176" text-anchor="middle" font-family="Courier New" font-size="9" font-weight="900" fill="#b3261e">ZUMBI</text>
+  <text x="345" y="189" text-anchor="middle" font-family="Courier New" font-size="7" fill="#5b6776">sem wait() Z</text>
   <!-- Arrows -->
-  <line x1="110" y1="105" x2="158" y2="105" stroke="#39ff7a" stroke-width="1.5" marker-end="url(#pa)"/>
-  <line x1="250" y1="105" x2="298" y2="105" stroke="#39ff7a" stroke-width="1.5" marker-end="url(#pa)"/>
-  <line x1="390" y1="95" x2="438" y2="68"  stroke="#8ec9a4" stroke-width="1" marker-end="url(#pa2)"/>
-  <line x1="390" y1="115" x2="438" y2="148" stroke="#8ec9a4" stroke-width="1" marker-end="url(#pa2)"/>
-  <line x1="440" y1="59" x2="345" y2="85"  stroke="#8ec9a4" stroke-width="1" stroke-dasharray="3,2" marker-end="url(#pa2)"/>
-  <line x1="440" y1="155" x2="390" y2="130" stroke="#8ec9a4" stroke-width="1" stroke-dasharray="3,2" marker-end="url(#pa2)"/>
-  <line x1="390" y1="105" x2="558" y2="105" stroke="#ffd166" stroke-width="1" marker-end="url(#pa)"/>
-  <line x1="345" y1="125" x2="345" y2="158" stroke="#ff6b6b" stroke-width="1" marker-end="url(#pa)"/>
+  <line x1="110" y1="105" x2="158" y2="105" stroke="#003366" stroke-width="1.5" marker-end="url(#pa)"/>
+  <line x1="250" y1="105" x2="298" y2="105" stroke="#003366" stroke-width="1.5" marker-end="url(#pa)"/>
+  <line x1="390" y1="95" x2="438" y2="68"  stroke="#d9dee5" stroke-width="1" marker-end="url(#pa2)"/>
+  <line x1="390" y1="115" x2="438" y2="148" stroke="#d9dee5" stroke-width="1" marker-end="url(#pa2)"/>
+  <line x1="440" y1="59" x2="345" y2="85"  stroke="#d9dee5" stroke-width="1" stroke-dasharray="3,2" marker-end="url(#pa2)"/>
+  <line x1="440" y1="155" x2="390" y2="130" stroke="#d9dee5" stroke-width="1" stroke-dasharray="3,2" marker-end="url(#pa2)"/>
+  <line x1="390" y1="105" x2="558" y2="105" stroke="#a8500a" stroke-width="1" marker-end="url(#pa)"/>
+  <line x1="345" y1="125" x2="345" y2="158" stroke="#b3261e" stroke-width="1" marker-end="url(#pa)"/>
 </svg>
 <figcaption>Fig. 3 - Estados de processo no Linux. Processos no estado D (uninterruptible sleep) geralmente aguardam I/O de disco ou rede - importante para diagnóstico de travamentos.</figcaption>
 </div>

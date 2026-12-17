@@ -20,7 +20,7 @@ export const strings = {
       { title: 'Ensino', text: 'Graduação, especialização, mestrado e doutorado em Cibersegurança, Engenharia de Redes e Ciência da Computação' },
       { title: 'Pesquisa', text: 'Segurança cibernética, vulnerabilidades, investigação e defesa' },
       { title: 'Mercado', text: 'Red Team, Blue Team, Threat Hunting e inteligência cibernética' },
-      { title: 'Inovação', text: 'Criador do BBCode para autorização segura de transações' },
+      { title: 'Inovação', text: 'Criador do BBCode para autorização segura de transações', link: 'https://peotta.github.io/CryptoNet/#/lab/dap', linkWord: 'BBCode' },
     ],
     featured: {
       kicker: 'Projeto em andamento',
@@ -176,7 +176,7 @@ export const strings = {
       { title: 'Teaching', text: 'Undergraduate, specialization, master’s, and doctoral education in Cybersecurity, Network Engineering, and Computer Science' },
       { title: 'Research', text: 'Cybersecurity, vulnerabilities, investigation, and defense' },
       { title: 'Professional practice', text: 'Red Team, Blue Team, Threat Hunting, and cyber intelligence' },
-      { title: 'Innovation', text: 'Creator of BBCode for secure transaction authorization' },
+      { title: 'Innovation', text: 'Creator of BBCode for secure transaction authorization', link: 'https://peotta.github.io/CryptoNet/#/lab/dap', linkWord: 'BBCode' },
     ],
     featured: {
       kicker: 'Work in progress',
@@ -332,7 +332,7 @@ export const strings = {
       { title: 'Docencia', text: 'Grado, especialización, maestría y doctorado en Ciberseguridad, Ingeniería de Redes y Ciencias de la Computación' },
       { title: 'Investigación', text: 'Seguridad cibernética, vulnerabilidades, investigación y defensa' },
       { title: 'Mercado', text: 'Red Team, Blue Team, Threat Hunting e inteligencia cibernética' },
-      { title: 'Innovación', text: 'Creador de BBCode para autorización segura de transacciones' },
+      { title: 'Innovación', text: 'Creador de BBCode para autorización segura de transacciones', link: 'https://peotta.github.io/CryptoNet/#/lab/dap', linkWord: 'BBCode' },
     ],
     featured: {
       kicker: 'Proyecto en curso',

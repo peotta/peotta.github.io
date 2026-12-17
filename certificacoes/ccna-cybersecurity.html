@@ -9,18 +9,18 @@
 
   <style>
     :root {
-      --bg: #020403;
-      --bg-soft: rgba(2, 15, 9, 0.86);
-      --panel: rgba(0, 22, 13, 0.82);
-      --panel-2: rgba(0, 36, 20, 0.72);
-      --text: #d9ffe9;
-      --muted: #8ad9ac;
-      --green: #00ff7f;
-      --green-2: #20ff9a;
-      --green-dark: #006b3c;
-      --line: rgba(0, 255, 127, 0.28);
-      --warning: #ffcc66;
-      --shadow: 0 0 26px rgba(0, 255, 127, 0.22);
+      --bg: #ffffff;
+      --bg-soft: #f3f6fa;
+      --panel: #f3f6fa;
+      --panel-2: #f3f6fa;
+      --text: #1d2733;
+      --muted: #5b6776;
+      --green: #006633;
+      --green-2: #006633;
+      --green-dark: #5b6776;
+      --line: rgba(0, 51, 102, 0.22);
+      --warning: #a8500a;
+      --shadow: 0 1px 3px rgba(16, 32, 56, 0.08);
       --radius: 22px;
       --max: 1180px;
       --mono: "Cascadia Code", "Fira Code", "Consolas", monospace;
@@ -34,9 +34,9 @@
       margin: 0;
       min-height: 100vh;
       color: var(--text);
-      background: radial-gradient(circle at 20% 10%, rgba(0, 255, 127, 0.14), transparent 30%),
-                  radial-gradient(circle at 80% 20%, rgba(32, 255, 154, 0.10), transparent 25%),
-                  linear-gradient(180deg, #020403 0%, #031008 45%, #010302 100%);
+      background: radial-gradient(circle at 20% 10%, rgba(0, 51, 102, 0.08), transparent 30%),
+                  radial-gradient(circle at 80% 20%, rgba(0, 51, 102, 0.06), transparent 25%),
+                  linear-gradient(180deg, #ffffff 0%, #f3f6fa 45%, #ffffff 100%);
       font-family: var(--sans);
       line-height: 1.62;
       overflow-x: hidden;
@@ -47,7 +47,7 @@
       inset: 0;
       z-index: -2;
       opacity: 0.48;
-      background: #020403;
+      background: #ffffff;
     }
 
     .overlay {
@@ -55,12 +55,12 @@
       inset: 0;
       z-index: -1;
       pointer-events: none;
-      background: linear-gradient(180deg, rgba(0,0,0,.16), rgba(0,0,0,.72)),
-                  repeating-linear-gradient(0deg, rgba(255,255,255,.025) 0, rgba(255,255,255,.025) 1px, transparent 1px, transparent 4px);
+      background: linear-gradient(180deg, rgba(0, 51, 102, 0.04), #f3f6fa),
+                  repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.03) 0, rgba(255, 255, 255, 0.03) 1px, transparent 1px, transparent 4px);
     }
 
     a { color: var(--green-2); text-decoration: none; }
-    a:hover { text-shadow: 0 0 12px rgba(0,255,127,.9); }
+    a:hover { text-shadow: none; }
 
     .wrap {
       width: min(calc(100% - 32px), var(--max));
@@ -79,7 +79,7 @@
     .brand {
       font-family: var(--mono);
       font-weight: 900;
-      color: #ecfff3;
+      color: #1d2733;
       letter-spacing: .05em;
       text-transform: uppercase;
       text-shadow: var(--shadow);
@@ -108,9 +108,9 @@
       justify-content: center;
       padding: 10px 14px;
       border-radius: 14px;
-      border: 1px solid rgba(0,255,127,.28);
-      background: rgba(0,255,127,.08);
-      color: #dfffe9;
+      border: 1px solid rgba(0, 51, 102, 0.22);
+      background: rgba(0, 51, 102, 0.05);
+      color: #1d2733;
       font-weight: 800;
       text-transform: uppercase;
       letter-spacing: .04em;
@@ -120,7 +120,7 @@
 
     .nav a:hover, .exam-link:hover {
       transform: translateY(-2px);
-      background: rgba(0,255,127,.18);
+      background: rgba(0, 51, 102, 0.10);
       box-shadow: var(--shadow);
     }
 
@@ -135,8 +135,8 @@
 
     .hero-card, .stat-card, section.card, .week-card, .mini-card {
       border: 1px solid var(--line);
-      background: linear-gradient(180deg, rgba(0, 22, 13, .88), rgba(0, 12, 7, .78));
-      box-shadow: 0 20px 70px rgba(0,0,0,.38), var(--shadow);
+      background: linear-gradient(180deg, #f3f6fa, #f3f6fa);
+      box-shadow: 0 1px 3px rgba(16, 32, 56, 0.08);
       backdrop-filter: blur(12px);
     }
 
@@ -154,11 +154,11 @@
       left: 0;
       right: 0;
       height: 34px;
-      background: radial-gradient(circle at 18px 17px, #00ff7f 0 4px, transparent 4.5px),
-                  radial-gradient(circle at 38px 17px, #20ff9a 0 4px, transparent 4.5px),
-                  radial-gradient(circle at 58px 17px, #b8ffd0 0 4px, transparent 4.5px),
-                  linear-gradient(180deg, rgba(0,255,127,.12), rgba(0,255,127,.035));
-      border-bottom: 1px solid rgba(0,255,127,.18);
+      background: radial-gradient(circle at 18px 17px, #003366 0 4px, transparent 4.5px),
+                  radial-gradient(circle at 38px 17px, #003366 0 4px, transparent 4.5px),
+                  radial-gradient(circle at 58px 17px, #f3f6fa 0 4px, transparent 4.5px),
+                  linear-gradient(180deg, rgba(0, 51, 102, 0.07), rgba(0, 51, 102, 0.02));
+      border-bottom: 1px solid rgba(0, 51, 102, 0.22);
     }
 
     .eyebrow {
@@ -167,9 +167,9 @@
       margin-bottom: 14px;
       padding: 8px 12px;
       border-radius: 999px;
-      border: 1px solid rgba(0,255,127,.24);
-      background: rgba(0,255,127,.08);
-      color: #effff4;
+      border: 1px solid rgba(0, 51, 102, 0.22);
+      background: rgba(0, 51, 102, 0.05);
+      color: #1d2733;
       font-family: var(--mono);
       font-size: .86rem;
       letter-spacing: .04em;
@@ -177,11 +177,11 @@
 
     h1 {
       margin: 0;
-      color: #f2fff6;
+      color: #1d2733;
       font-size: clamp(2.2rem, 4.8vw, 4.7rem);
       line-height: 1.02;
       letter-spacing: -.055em;
-      text-shadow: 0 0 22px rgba(0,255,127,.18);
+      text-shadow: none;
     }
 
     .lead {
@@ -199,12 +199,12 @@
     }
 
     .tag {
-      border: 1px solid rgba(0,255,127,.22);
-      background: rgba(0,255,127,.07);
+      border: 1px solid rgba(0, 51, 102, 0.22);
+      background: rgba(0, 51, 102, 0.04);
       padding: 8px 12px;
       border-radius: 999px;
       font-family: var(--mono);
-      color: #eafff0;
+      color: #1d2733;
       font-size: .88rem;
     }
 
@@ -257,7 +257,7 @@
       height: 12px;
       border-radius: 999px;
       background: var(--green);
-      box-shadow: 0 0 18px rgba(0,255,127,.8);
+      box-shadow: 0 1px 3px rgba(16, 32, 56, 0.08);
       flex: 0 0 auto;
     }
 
@@ -266,10 +266,10 @@
       font-size: clamp(1.45rem, 2.8vw, 2.2rem);
       letter-spacing: -.03em;
       text-transform: uppercase;
-      color: #effff4;
+      color: #1d2733;
     }
 
-    h3 { margin: 0 0 8px; color: #effff4; }
+    h3 { margin: 0 0 8px; color: #1d2733; }
     h4 { margin: 18px 0 8px; color: var(--green-2); }
 
     p { margin: 0 0 12px; }
@@ -284,8 +284,8 @@
 
     .summary-list a, .mini-card {
       border-radius: 18px;
-      border: 1px solid rgba(0,255,127,.18);
-      background: rgba(0,255,127,.055);
+      border: 1px solid rgba(0, 51, 102, 0.22);
+      background: rgba(0, 51, 102, 0.03);
       padding: 16px;
     }
 
@@ -301,14 +301,14 @@
       margin: 18px 0 0;
       padding: 16px;
       border-radius: 18px;
-      border: 1px solid rgba(0,255,127,.28);
-      background: linear-gradient(135deg, rgba(0,255,127,.12), rgba(0,255,127,.035));
-      color: #eafff0;
+      border: 1px solid rgba(0, 51, 102, 0.22);
+      background: linear-gradient(135deg, rgba(0, 51, 102, 0.07), rgba(0, 51, 102, 0.02));
+      color: #1d2733;
     }
 
     .callout.warning {
-      border-color: rgba(255,204,102,.38);
-      background: linear-gradient(135deg, rgba(255,204,102,.11), rgba(0,255,127,.03));
+      border-color: rgba(168, 80, 10, 0.22);
+      background: linear-gradient(135deg, rgba(168, 80, 10, 0.07), rgba(0, 51, 102, 0.02));
     }
 
     table {
@@ -316,20 +316,20 @@
       border-collapse: collapse;
       overflow: hidden;
       border-radius: 18px;
-      border: 1px solid rgba(0,255,127,.20);
+      border: 1px solid rgba(0, 51, 102, 0.22);
       margin-top: 12px;
     }
 
     th, td {
       padding: 13px 14px;
-      border-bottom: 1px solid rgba(0,255,127,.14);
+      border-bottom: 1px solid rgba(0, 51, 102, 0.22);
       vertical-align: top;
       text-align: left;
     }
 
     th {
-      background: rgba(0,255,127,.12);
-      color: #f0fff5;
+      background: rgba(0, 51, 102, 0.07);
+      color: #1d2733;
       font-family: var(--mono);
       font-size: .88rem;
       text-transform: uppercase;
@@ -351,10 +351,10 @@
     pre {
       white-space: pre-wrap;
       word-break: break-word;
-      background: rgba(0,0,0,.34);
-      border: 1px solid rgba(0,255,127,.18);
+      background: rgba(0, 51, 102, 0.04);
+      border: 1px solid rgba(0, 51, 102, 0.22);
       border-radius: 18px;
-      color: #eafff0;
+      color: #1d2733;
       padding: 16px;
       overflow: auto;
     }
@@ -382,7 +382,7 @@
       font-weight: 900;
       font-size: 4rem;
       line-height: 1;
-      color: rgba(0,255,127,.08);
+      color: rgba(0, 102, 51, 0.08);
     }
 
     footer {
@@ -403,8 +403,8 @@
     @media (max-width: 640px) {
       .hero-card, .stat-card, section.card, .week-card, .mini-card, table, pre { border-radius: 16px; }
       th, td { display: block; width: 100%; }
-      th { border-bottom: 1px solid rgba(0,255,127,.18); }
-      tr { display: block; border-bottom: 1px solid rgba(0,255,127,.14); }
+      th { border-bottom: 1px solid rgba(0, 51, 102, 0.22); }
+      tr { display: block; border-bottom: 1px solid rgba(0, 51, 102, 0.22); }
       tr:last-child { border-bottom: 0; }
     }
   </style>
@@ -414,6 +414,27 @@
   <meta property="og:description" content="Plano de estudos para a certificação Cisco CCNA Cybersecurity 200-201 CCNACBR, com rotina semanal, laboratórios, revisão e preparação para atuação em SOC.">
   <meta property="og:url" content="https://peotta.github.io/certificacoes/ccna-cybersecurity.html">
   <meta property="og:image" content="https://peotta.github.io/assets/img/foto-perfil-og.jpg">
+
+<style id="tema-unb">
+/* Tema institucional UnB: mesma paleta das páginas das disciplinas */
+body { background: #ffffff !important; color: #1d2733; font-family: Inter, "Segoe UI", system-ui, -apple-system, sans-serif !important; }
+pre, code, kbd, samp, .mono, [class*="code"], [class*="terminal"], [class*="cmd"] { font-family: "JetBrains Mono", Consolas, "Courier New", monospace; }
+body::before, body::after { background-image: none !important; opacity: 0 !important; }
+canvas[id*="atrix"], canvas[id*="rain"] { display: none !important; }
+h1, h2 { color: #003366; text-shadow: none !important; }
+::selection { background: #cfe3d6; color: #1d2733; }
+a { text-shadow: none !important; }
+/* Links clicáveis no meio do texto: cor, peso e sublinhado visíveis */
+:where(p, td, dd, li, blockquote, figcaption, small, label, .callout, .note, .notice, .alert) a:not([class*="btn"]):not([class*="button"]):not([class*="pill"]):not([class*="chip"]):not([class*="tag"]):not([class*="cta"]):not(nav a):not(header a):not(aside a) {
+  color: #0b5cad !important; font-weight: 600; text-decoration: underline !important;
+  text-decoration-thickness: 1.5px !important; text-underline-offset: 3px; text-decoration-color: rgba(11, 92, 173, 0.45) !important;
+  border: 0 !important; background: transparent !important; padding: 0 !important; box-shadow: none !important; border-radius: 0 !important; transition: color .15s, text-decoration-color .15s;
+}
+:where(p, td, dd, li, blockquote, figcaption, small, label, .callout, .note, .notice, .alert) a:not([class*="btn"]):not([class*="button"]):not([class*="pill"]):not([class*="chip"]):not([class*="tag"]):not([class*="cta"]):not(nav a):not(header a):not(aside a):hover {
+  color: #006633 !important; text-decoration-color: currentColor !important; background: rgba(0, 102, 51, 0.07) !important;
+}
+a:focus-visible { outline: 2px solid #0b5cad; outline-offset: 2px; border-radius: 2px; }
+</style>
 </head>
 <body>
   <canvas id="matrix" aria-hidden="true"></canvas>

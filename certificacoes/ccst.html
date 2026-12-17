@@ -9,18 +9,18 @@
 
   <style>
     :root {
-      --bg: #020403;
-      --bg-soft: rgba(2, 15, 9, 0.86);
-      --panel: rgba(0, 22, 13, 0.82);
-      --panel-2: rgba(0, 36, 20, 0.72);
-      --text: #d9ffe9;
-      --muted: #8ad9ac;
-      --green: #00ff7f;
-      --green-2: #20ff9a;
-      --green-dark: #006b3c;
-      --line: rgba(0, 255, 127, 0.28);
-      --danger: #ffcc66;
-      --shadow: 0 0 26px rgba(0, 255, 127, 0.22);
+      --bg: #ffffff;
+      --bg-soft: #f3f6fa;
+      --panel: #f3f6fa;
+      --panel-2: #f3f6fa;
+      --text: #1d2733;
+      --muted: #5b6776;
+      --green: #006633;
+      --green-2: #006633;
+      --green-dark: #5b6776;
+      --line: rgba(0, 51, 102, 0.22);
+      --danger: #a8500a;
+      --shadow: 0 1px 3px rgba(16, 32, 56, 0.08);
       --radius: 22px;
       --max: 1180px;
       --mono: "Cascadia Code", "Fira Code", "Consolas", monospace;
@@ -35,9 +35,9 @@
       margin: 0;
       min-height: 100vh;
       color: var(--text);
-      background: radial-gradient(circle at 20% 10%, rgba(0, 255, 127, 0.14), transparent 30%),
-                  radial-gradient(circle at 80% 20%, rgba(32, 255, 154, 0.10), transparent 25%),
-                  linear-gradient(180deg, #020403 0%, #031008 45%, #010302 100%);
+      background: radial-gradient(circle at 20% 10%, rgba(0, 51, 102, 0.08), transparent 30%),
+                  radial-gradient(circle at 80% 20%, rgba(0, 51, 102, 0.06), transparent 25%),
+                  linear-gradient(180deg, #ffffff 0%, #f3f6fa 45%, #ffffff 100%);
       font-family: var(--sans);
       line-height: 1.65;
       overflow-x: hidden;
@@ -48,7 +48,7 @@
       inset: 0;
       z-index: -2;
       opacity: 0.48;
-      background: #020403;
+      background: #ffffff;
     }
 
     .overlay {
@@ -56,12 +56,12 @@
       inset: 0;
       z-index: -1;
       pointer-events: none;
-      background: linear-gradient(180deg, rgba(0,0,0,.16), rgba(0,0,0,.72)),
-                  repeating-linear-gradient(0deg, rgba(255,255,255,.025) 0, rgba(255,255,255,.025) 1px, transparent 1px, transparent 4px);
+      background: linear-gradient(180deg, rgba(0, 51, 102, 0.04), #f3f6fa),
+                  repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.03) 0, rgba(255, 255, 255, 0.03) 1px, transparent 1px, transparent 4px);
     }
 
     a { color: var(--green-2); text-decoration: none; }
-    a:hover { text-shadow: 0 0 12px rgba(0,255,127,.9); }
+    a:hover { text-shadow: none; }
 
     .exam-link {
       display: inline-flex;
@@ -70,9 +70,9 @@
       margin-top: 8px;
       padding: 10px 14px;
       border-radius: 14px;
-      border: 1px solid rgba(0,255,127,.28);
-      background: rgba(0,255,127,.08);
-      color: #dfffe9;
+      border: 1px solid rgba(0, 51, 102, 0.22);
+      background: rgba(0, 51, 102, 0.05);
+      color: #1d2733;
       font-weight: 800;
       text-transform: uppercase;
       letter-spacing: .04em;
@@ -80,8 +80,8 @@
     }
 
     .exam-link:hover {
-      background: rgba(0,255,127,.14);
-      border-color: rgba(0,255,127,.45);
+      background: rgba(0, 51, 102, 0.08);
+      border-color: rgba(0, 51, 102, 0.22);
     }
 
     .wrap {
@@ -128,12 +128,12 @@
 
     .nav a {
       border: 1px solid var(--line);
-      background: rgba(0, 20, 10, .72);
+      background: #f3f6fa;
       padding: 9px 13px;
       border-radius: 999px;
       color: var(--text);
       font-size: .9rem;
-      box-shadow: 0 0 12px rgba(0,255,127,.10);
+      box-shadow: 0 1px 3px rgba(16, 32, 56, 0.08);
     }
 
     .hero-grid {
@@ -145,8 +145,8 @@
 
     .hero-card, .stat-card, section.card, .week-card {
       border: 1px solid var(--line);
-      background: linear-gradient(180deg, rgba(2, 25, 12, .90), rgba(0, 10, 6, .90));
-      box-shadow: var(--shadow), inset 0 0 28px rgba(0,255,127,.035);
+      background: linear-gradient(180deg, #f3f6fa, #f3f6fa);
+      box-shadow: 0 1px 3px rgba(16, 32, 56, 0.08);
       border-radius: var(--radius);
       backdrop-filter: blur(8px);
     }
@@ -165,7 +165,7 @@
       right: -120px;
       top: -120px;
       border-radius: 50%;
-      background: radial-gradient(circle, rgba(0,255,127,.24), transparent 60%);
+      background: radial-gradient(circle, rgba(0, 51, 102, 0.10), transparent 60%);
     }
 
     .eyebrow {
@@ -182,18 +182,18 @@
       font-size: clamp(2.2rem, 5vw, 4.6rem);
       line-height: 1.03;
       letter-spacing: -1.8px;
-      color: #ecfff4;
-      text-shadow: 0 0 22px rgba(0,255,127,.36);
+      color: #1d2733;
+      text-shadow: none;
     }
 
-    h2, h3, h4 { color: #effff6; line-height: 1.25; }
+    h2, h3, h4 { color: #1d2733; line-height: 1.25; }
     h2 { font-size: clamp(1.55rem, 2.5vw, 2.2rem); margin: 0 0 16px; }
     h3 { font-size: 1.28rem; margin: 26px 0 10px; }
     h4 { font-size: 1.05rem; margin: 20px 0 8px; color: var(--green-2); }
 
     .lead {
       font-size: 1.12rem;
-      color: #c7f7d9;
+      color: #1d2733;
       max-width: 760px;
       margin: 18px 0 0;
     }
@@ -206,9 +206,9 @@
     }
 
     .tag {
-      border: 1px solid rgba(0,255,127,.32);
+      border: 1px solid rgba(0, 51, 102, 0.22);
       color: var(--green-2);
-      background: rgba(0, 255, 127, .08);
+      background: rgba(0, 51, 102, 0.05);
       padding: 8px 12px;
       border-radius: 999px;
       font-family: var(--mono);
@@ -253,7 +253,7 @@
       height: 13px;
       border-radius: 50%;
       background: var(--green);
-      box-shadow: 0 0 18px rgba(0,255,127,.9);
+      box-shadow: 0 1px 3px rgba(16, 32, 56, 0.08);
       flex: 0 0 auto;
     }
 
@@ -270,35 +270,35 @@
     }
 
     .mini-card {
-      border: 1px solid rgba(0,255,127,.20);
-      background: rgba(0, 12, 7, .70);
+      border: 1px solid rgba(0, 51, 102, 0.22);
+      background: #f3f6fa;
       border-radius: 18px;
       padding: 18px;
     }
 
-    .mini-card p { margin: 6px 0 0; color: #c2f0d4; }
+    .mini-card p { margin: 6px 0 0; color: #1d2733; }
 
     table {
       width: 100%;
       border-collapse: collapse;
       overflow: hidden;
       border-radius: 16px;
-      border: 1px solid rgba(0,255,127,.24);
+      border: 1px solid rgba(0, 51, 102, 0.22);
       margin: 16px 0 8px;
-      background: rgba(0, 10, 6, .70);
+      background: #f3f6fa;
     }
 
     th, td {
       padding: 12px 14px;
       text-align: left;
-      border-bottom: 1px solid rgba(0,255,127,.16);
+      border-bottom: 1px solid rgba(0, 51, 102, 0.22);
       vertical-align: top;
     }
 
     th {
       color: var(--green);
       font-family: var(--mono);
-      background: rgba(0,255,127,.08);
+      background: rgba(0, 51, 102, 0.05);
       font-weight: 700;
     }
 
@@ -313,8 +313,8 @@
 
     code {
       color: var(--green-2);
-      background: rgba(0,255,127,.08);
-      border: 1px solid rgba(0,255,127,.18);
+      background: rgba(0, 51, 102, 0.05);
+      border: 1px solid rgba(0, 51, 102, 0.22);
       border-radius: 6px;
       padding: 2px 6px;
     }
@@ -324,10 +324,10 @@
       padding: 18px;
       overflow-x: auto;
       border-radius: 18px;
-      border: 1px solid rgba(0,255,127,.22);
-      background: rgba(0, 4, 3, .88);
-      color: #d7ffe7;
-      box-shadow: inset 0 0 20px rgba(0,255,127,.06);
+      border: 1px solid rgba(0, 51, 102, 0.22);
+      background: #f3f6fa;
+      color: #1d2733;
+      box-shadow: 0 1px 3px rgba(16, 32, 56, 0.08);
     }
 
     .weeks {
@@ -348,7 +348,7 @@
       top: 10px;
       font-family: var(--mono);
       font-size: 3.3rem;
-      color: rgba(0,255,127,.07);
+      color: rgba(0, 102, 51, 0.07);
       font-weight: 800;
     }
 
@@ -359,7 +359,7 @@
 
     .callout {
       border-left: 4px solid var(--green);
-      background: rgba(0,255,127,.07);
+      background: rgba(0, 51, 102, 0.04);
       padding: 16px 18px;
       border-radius: 14px;
       margin: 18px 0;
@@ -367,7 +367,7 @@
 
     .warning {
       border-left-color: var(--danger);
-      background: rgba(255,204,102,.08);
+      background: rgba(168, 80, 10, 0.05);
     }
 
     .summary-list {
@@ -380,10 +380,10 @@
     .summary-list a {
       display: block;
       padding: 12px 14px;
-      border: 1px solid rgba(0,255,127,.20);
+      border: 1px solid rgba(0, 51, 102, 0.22);
       border-radius: 14px;
-      background: rgba(0, 14, 8, .76);
-      color: #dfffe9;
+      background: #f3f6fa;
+      color: #1d2733;
     }
 
     footer {
@@ -404,15 +404,15 @@
 
     @media print {
       canvas#matrix, .overlay, .nav { display: none; }
-      body { background: #fff; color: #111; }
+      body { background: #ffffff; color: #ffffff; }
       .hero-card, .stat-card, section.card, .week-card, .mini-card, table, pre {
         box-shadow: none;
-        background: #fff;
-        border-color: #aaa;
-        color: #111;
+        background: #ffffff;
+        border-color: #d9dee5;
+        color: #ffffff;
       }
-      h1, h2, h3, h4, .eyebrow, .stat-card strong, th, a { color: #111; text-shadow: none; }
-      .tag, code { color: #111; border-color: #aaa; background: #f1f1f1; }
+      h1, h2, h3, h4, .eyebrow, .stat-card strong, th, a { color: #ffffff; text-shadow: none; }
+      .tag, code { color: #ffffff; border-color: #d9dee5; background: #f1f1f1; }
     }
   </style>
   <link rel="canonical" href="https://peotta.github.io/certificacoes/ccst.html">
@@ -421,6 +421,27 @@
   <meta property="og:description" content="Plano de estudos para a certificação Cisco Certified Support Technician CCST Cybersecurity 100-160, com rotina semanal, revisão, laboratórios e critérios de prontidão.">
   <meta property="og:url" content="https://peotta.github.io/certificacoes/ccst.html">
   <meta property="og:image" content="https://peotta.github.io/assets/img/foto-perfil-og.jpg">
+
+<style id="tema-unb">
+/* Tema institucional UnB: mesma paleta das páginas das disciplinas */
+body { background: #ffffff !important; color: #1d2733; font-family: Inter, "Segoe UI", system-ui, -apple-system, sans-serif !important; }
+pre, code, kbd, samp, .mono, [class*="code"], [class*="terminal"], [class*="cmd"] { font-family: "JetBrains Mono", Consolas, "Courier New", monospace; }
+body::before, body::after { background-image: none !important; opacity: 0 !important; }
+canvas[id*="atrix"], canvas[id*="rain"] { display: none !important; }
+h1, h2 { color: #003366; text-shadow: none !important; }
+::selection { background: #cfe3d6; color: #1d2733; }
+a { text-shadow: none !important; }
+/* Links clicáveis no meio do texto: cor, peso e sublinhado visíveis */
+:where(p, td, dd, li, blockquote, figcaption, small, label, .callout, .note, .notice, .alert) a:not([class*="btn"]):not([class*="button"]):not([class*="pill"]):not([class*="chip"]):not([class*="tag"]):not([class*="cta"]):not(nav a):not(header a):not(aside a) {
+  color: #0b5cad !important; font-weight: 600; text-decoration: underline !important;
+  text-decoration-thickness: 1.5px !important; text-underline-offset: 3px; text-decoration-color: rgba(11, 92, 173, 0.45) !important;
+  border: 0 !important; background: transparent !important; padding: 0 !important; box-shadow: none !important; border-radius: 0 !important; transition: color .15s, text-decoration-color .15s;
+}
+:where(p, td, dd, li, blockquote, figcaption, small, label, .callout, .note, .notice, .alert) a:not([class*="btn"]):not([class*="button"]):not([class*="pill"]):not([class*="chip"]):not([class*="tag"]):not([class*="cta"]):not(nav a):not(header a):not(aside a):hover {
+  color: #006633 !important; text-decoration-color: currentColor !important; background: rgba(0, 102, 51, 0.07) !important;
+}
+a:focus-visible { outline: 2px solid #0b5cad; outline-offset: 2px; border-radius: 2px; }
+</style>
 </head>
 
 <body>

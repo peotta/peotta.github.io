@@ -1,0 +1,54 @@
+/* Tema institucional UnB para os guias (complementa theme-unb.css). */
+.guide-toc { background: #fff; border-color: var(--linha); }
+.guide-toc a { color: var(--muted); }
+.guide-toc a:hover { color: var(--azul); }
+.guide-toc a.is-active { color: var(--azul); background: var(--painel-unb); border-color: var(--verde); box-shadow: none; }
+.toc-title, .guide-toc .toc-group-label { color: var(--verde-esc); }
+.guide-section .section-head h2 { color: var(--azul); }
+.eyebrow { color: #9fe0b2; }
+.hero-summary { background: rgba(255, 255, 255, 0.08); border-color: rgba(255, 255, 255, 0.25); }
+.hero-summary dt { color: #9fe0b2; }
+.hero-summary dd { color: #fff; }
+.hero-summary .disc-codes code { background: #fff; color: var(--azul); }
+
+.mini-card { background: #fff; border: 1px solid var(--linha); }
+.mini-card-avoid { background: #fdf6f0; border-color: #f0d9c4; }
+.x-list li::before { color: var(--ambar); }
+.dash-list li::before, .check-list li::before { color: var(--verde); }
+.number-list li::before, .step-list li::before { background: var(--azul); color: #fff; }
+.step-list li { background: #fff; border: 1px solid var(--linha); }
+.timeline li::before { background: var(--verde); box-shadow: none; }
+
+.callout { background: var(--painel-unb); border-left: 5px solid var(--verde); border-radius: 0 10px 10px 0; color: var(--text); }
+.example, .figure-demo { background: #fff; border: 1px dashed #b9c3cf; }
+.example-label { color: var(--verde-esc); }
+mark { background: #fff1c2; color: var(--text); }
+
+.code-box { background: #0b2440; border-color: #0b2440; }
+.code-body { color: #e8eef6; }
+.code-body strong { color: #9fe0b2; }
+.code-label { color: #9fb3c8; }
+.copy-btn { background: #fff; color: var(--azul); border-color: var(--linha); }
+.copy-btn:hover { background: var(--verde); color: #fff; border-color: var(--verde); }
+
+table { color: var(--text); }
+th { background: var(--azul); color: #fff; }
+td { border-color: var(--linha); }
+table.quadro th, table.quadro td { border: 1px solid var(--linha); }
+table.quadro th { border-color: var(--azul); }
+table .row-group th { background: var(--painel-unb); color: var(--verde-esc); }
+caption, .table-note { color: var(--muted); }
+table.tabela-ibge thead th { background: #fff; color: var(--azul); border-top: 2px solid var(--azul); border-bottom: 2px solid var(--azul); }
+
+.disc-codes code { background: var(--azul); color: #fff; border: 0; }
+.disc-card { background: var(--painel-unb); border: 0; border-top: 4px solid var(--azul); }
+.disc-steps li::before { background: var(--verde); color: #fff; }
+.phase-banner { background: var(--azul); border: 0; border-bottom: 5px solid var(--verde); color: #fff; }
+.phase-banner .phase-title { color: #fff; }
+.phase-banner .phase-foco { color: rgba(255, 255, 255, 0.85); }
+.phase-banner .disc-codes code { background: #fff; color: var(--azul); }
+.overleaf-cta { background: var(--painel-unb); border: 1px solid var(--linha); border-top: 4px solid var(--verde); }
+.overleaf-kicker { color: var(--verde-esc); }
+.doc-links a { background: #fff; border-color: var(--linha); color: var(--azul); }
+.doc-links a:hover { border-color: var(--azul); color: var(--azul); }
+.number-list li::before, .disc-steps li::before { padding: 0 0.3em; border-radius: 4px; }

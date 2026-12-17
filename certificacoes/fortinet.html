@@ -7,19 +7,19 @@
   <meta name="description" content="Guia de estudos em português para as certificações Fortinet NSE 1 a NSE 3, FCF e FCA, com tópicos, custos, links oficiais, cadastro de usuário e plano de estudo." />
   <style>
     :root {
-      --bg: #010302;
-      --bg-2: #03110a;
-      --panel: rgba(3, 17, 10, 0.9);
-      --panel-2: rgba(4, 24, 12, 0.82);
-      --line: rgba(46, 255, 120, 0.22);
-      --green: #2dff7c;
-      --green-2: #9ef3c1;
-      --text: #e7ffee;
-      --muted: #9bc6ab;
-      --warn: #ffd166;
-      --danger: #ff6b6b;
-      --red: #ee3124;
-      --shadow: 0 0 28px rgba(45, 255, 124, 0.14);
+      --bg: #ffffff;
+      --bg-2: #f3f6fa;
+      --panel: #f3f6fa;
+      --panel-2: #f3f6fa;
+      --line: rgba(0, 51, 102, 0.22);
+      --green: #006633;
+      --green-2: #006633;
+      --text: #1d2733;
+      --muted: #5b6776;
+      --warn: #a8500a;
+      --danger: #b3261e;
+      --red: #b3261e;
+      --shadow: 0 1px 3px rgba(16, 32, 56, 0.08);
       --radius: 18px;
       --max: 1200px;
     }
@@ -32,7 +32,7 @@
       font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
       color: var(--text);
       background:
-        radial-gradient(circle at 50% 0%, #062112 0%, #010302 35%, #000 100%);
+        radial-gradient(circle at 50% 0%, #f3f6fa 0%, #ffffff 35%, #ffffff 100%);
       min-height: 100vh;
       overflow-x: hidden;
       position: relative;
@@ -53,17 +53,17 @@
       position: fixed;
       inset: 0;
       background:
-        linear-gradient(rgba(0,0,0,0.12) 50%, rgba(0,0,0,0.20) 50%),
-        radial-gradient(circle at 20% 10%, rgba(45,255,124,0.05), transparent 22%),
-        radial-gradient(circle at 80% 12%, rgba(45,255,124,0.04), transparent 28%),
-        linear-gradient(180deg, rgba(0,0,0,0.2), rgba(0,0,0,0.42));
+        linear-gradient(rgba(0, 51, 102, 0.04) 50%, rgba(0, 51, 102, 0.04) 50%),
+        radial-gradient(circle at 20% 10%, rgba(0, 51, 102, 0.03), transparent 22%),
+        radial-gradient(circle at 80% 12%, rgba(0, 51, 102, 0.02), transparent 28%),
+        linear-gradient(180deg, rgba(0, 51, 102, 0.04), #f3f6fa);
       background-size: 100% 4px, auto, auto, auto;
       pointer-events: none;
       z-index: -2;
     }
 
     a { color: var(--green-2); text-decoration: none; }
-    a:hover { color: var(--green); text-shadow: 0 0 8px rgba(45,255,124,0.5); }
+    a:hover { color: var(--green); text-shadow: none; }
 
     .wrap { max-width: var(--max); margin: 0 auto; padding: 28px 22px 82px; }
 
@@ -71,9 +71,9 @@
       position: sticky;
       top: 0;
       z-index: 20;
-      background: rgba(0, 8, 3, 0.88);
+      background: #f3f6fa;
       backdrop-filter: blur(12px);
-      border-block: 1px solid rgba(45,255,124,0.17);
+      border-block: 1px solid rgba(0, 51, 102, 0.22);
     }
 
     .nav-inner {
@@ -87,8 +87,8 @@
 
     nav a {
       flex: 0 0 auto;
-      border: 1px solid rgba(45,255,124,0.18);
-      background: rgba(0,0,0,0.36);
+      border: 1px solid rgba(0, 51, 102, 0.22);
+      background: #f3f6fa;
       border-radius: 999px;
       padding: 9px 13px;
       font-size: 0.88rem;
@@ -105,11 +105,11 @@
     .hero-card {
       position: relative;
       overflow: hidden;
-      background: linear-gradient(145deg, rgba(1, 12, 7, 0.96), rgba(5, 33, 18, 0.82));
+      background: linear-gradient(145deg, #ffffff, #f3f6fa);
       border: 1px solid var(--line);
       border-radius: 28px;
       padding: clamp(24px, 5vw, 50px);
-      box-shadow: var(--shadow), inset 0 0 58px rgba(45,255,124,0.035);
+      box-shadow: 0 1px 3px rgba(16, 32, 56, 0.08);
     }
 
     .hero-card::before {
@@ -121,7 +121,7 @@
       font-family: "Courier New", monospace;
       font-size: 3.6rem;
       font-weight: 800;
-      color: rgba(45,255,124,0.04);
+      color: rgba(0, 102, 51, 0.04);
       white-space: nowrap;
       pointer-events: none;
     }
@@ -141,11 +141,11 @@
       align-items: center;
       gap: 8px;
       border: 1px solid var(--line);
-      background: rgba(0, 16, 8, 0.76);
+      background: #f3f6fa;
       color: var(--green-2);
       border-radius: 999px;
       padding: 8px 12px;
-      box-shadow: 0 0 18px rgba(45,255,124,0.06);
+      box-shadow: 0 1px 3px rgba(16, 32, 56, 0.08);
       font-size: 0.88rem;
     }
 
@@ -162,11 +162,11 @@
       align-content: center;
       gap: 16px;
       min-height: 220px;
-      border: 1px solid rgba(238,49,36,0.25);
-      background: rgba(0,0,0,0.18);
+      border: 1px solid rgba(179, 38, 30, 0.22);
+      background: rgba(0, 51, 102, 0.04);
       border-radius: 24px;
       padding: 22px;
-      box-shadow: inset 0 0 30px rgba(238,49,36,0.04);
+      box-shadow: 0 1px 3px rgba(16, 32, 56, 0.08);
     }
 
     .fortinet-logo {
@@ -186,7 +186,7 @@
       height: 16px;
       background: var(--red);
       border-radius: 2px;
-      box-shadow: 0 0 10px rgba(238,49,36,0.22);
+      box-shadow: 0 1px 3px rgba(16, 32, 56, 0.08);
     }
 
     .fortinet-logo span.center-top,
@@ -198,11 +198,11 @@
       font-size: clamp(1.5rem, 2.2vw, 2rem);
       letter-spacing: 0.28em;
       font-weight: 800;
-      color: #fff4f3;
+      color: #1d2733;
     }
 
     .fortinet-subtext {
-      color: #ffb4ae;
+      color: #b3261e;
       text-align: center;
       line-height: 1.6;
       max-width: 280px;
@@ -213,8 +213,8 @@
       font-size: clamp(2.4rem, 6vw, 5rem);
       line-height: 0.98;
       letter-spacing: -0.06em;
-      color: #f2fff5;
-      text-shadow: 0 0 24px rgba(45,255,124,0.26);
+      color: #1d2733;
+      text-shadow: none;
       max-width: 860px;
     }
 
@@ -234,8 +234,8 @@
     }
 
     .stat {
-      border: 1px solid rgba(45,255,124,0.19);
-      background: rgba(0,0,0,0.28);
+      border: 1px solid rgba(0, 51, 102, 0.22);
+      background: rgba(0, 51, 102, 0.04);
       border-radius: 16px;
       padding: 16px;
     }
@@ -248,7 +248,7 @@
     h2 {
       font-size: clamp(1.65rem, 3vw, 2.55rem);
       line-height: 1.1;
-      color: #edfff2;
+      color: #1d2733;
       margin: 0 0 20px;
       letter-spacing: -0.04em;
     }
@@ -261,7 +261,7 @@
     }
 
     h3 { color: var(--green-2); font-size: 1.24rem; margin: 0 0 12px; }
-    p { color: #d7f4df; line-height: 1.72; }
+    p { color: #1d2733; line-height: 1.72; }
 
     .grid { display: grid; gap: 18px; }
     .grid.two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -269,21 +269,21 @@
 
     .card {
       background: var(--panel);
-      border: 1px solid rgba(45,255,124,0.17);
+      border: 1px solid rgba(0, 51, 102, 0.22);
       border-radius: var(--radius);
       padding: 22px;
-      box-shadow: 0 0 24px rgba(0,0,0,0.22);
+      box-shadow: 0 1px 3px rgba(16, 32, 56, 0.08);
     }
 
     .card.highlight {
-      border-color: rgba(45,255,124,0.35);
+      border-color: rgba(0, 51, 102, 0.22);
       box-shadow: var(--shadow);
     }
 
     .callout {
       border-left: 4px solid var(--warn);
-      background: rgba(255, 209, 102, 0.10);
-      color: #fff3c6;
+      background: rgba(168, 80, 10, 0.06);
+      color: #1d2733;
       border-radius: 12px;
       padding: 16px 18px;
       line-height: 1.65;
@@ -296,30 +296,30 @@
       border-collapse: collapse;
       overflow: hidden;
       border-radius: var(--radius);
-      border: 1px solid rgba(45,255,124,0.18);
-      background: rgba(0,0,0,0.30);
+      border: 1px solid rgba(0, 51, 102, 0.22);
+      background: rgba(0, 51, 102, 0.04);
     }
 
     th, td {
       padding: 14px 15px;
       text-align: left;
       vertical-align: top;
-      border-bottom: 1px solid rgba(45,255,124,0.11);
+      border-bottom: 1px solid rgba(0, 51, 102, 0.22);
       line-height: 1.55;
     }
 
     th {
       color: var(--green);
-      background: rgba(45,255,124,0.06);
+      background: rgba(0, 51, 102, 0.04);
       font-size: 0.9rem;
       text-transform: uppercase;
       letter-spacing: 0.05em;
     }
 
-    td { color: #dffbe7; }
+    td { color: #1d2733; }
     tr:last-child td { border-bottom: 0; }
 
-    ul, ol { color: #dffbe7; line-height: 1.75; padding-left: 1.2rem; }
+    ul, ol { color: #1d2733; line-height: 1.75; padding-left: 1.2rem; }
     li + li { margin-top: 7px; }
 
     .timeline { display: grid; gap: 14px; }
@@ -330,7 +330,7 @@
       gap: 18px;
       align-items: stretch;
       background: var(--panel-2);
-      border: 1px solid rgba(45,255,124,0.15);
+      border: 1px solid rgba(0, 51, 102, 0.22);
       border-radius: var(--radius);
       padding: 16px;
     }
@@ -339,11 +339,11 @@
       display: grid;
       place-items: center;
       border-radius: 14px;
-      color: #001b09;
-      background: linear-gradient(180deg, var(--green), #0db954);
+      color: #ffffff;
+      background: linear-gradient(180deg, var(--green), #003366);
       font-weight: 800;
       text-align: center;
-      box-shadow: 0 0 16px rgba(45,255,124,0.18);
+      box-shadow: 0 1px 3px rgba(16, 32, 56, 0.08);
     }
 
     .link-grid {
@@ -353,8 +353,8 @@
     }
 
     .link-card {
-      border: 1px solid rgba(45,255,124,0.16);
-      background: rgba(0,0,0,0.24);
+      border: 1px solid rgba(0, 51, 102, 0.22);
+      background: rgba(0, 51, 102, 0.04);
       border-radius: 16px;
       padding: 16px;
     }
@@ -363,9 +363,9 @@
 
     .pill-list { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
     .pill {
-      border: 1px solid rgba(45,255,124,0.2);
+      border: 1px solid rgba(0, 51, 102, 0.22);
       color: var(--green-2);
-      background: rgba(0,0,0,0.28);
+      background: rgba(0, 51, 102, 0.04);
       padding: 8px 11px;
       border-radius: 999px;
       font-size: 0.88rem;
@@ -381,8 +381,8 @@
       grid-template-columns: 56px 1fr;
       gap: 16px;
       align-items: start;
-      border: 1px solid rgba(45,255,124,0.16);
-      background: rgba(0,0,0,0.26);
+      border: 1px solid rgba(0, 51, 102, 0.22);
+      background: rgba(0, 51, 102, 0.04);
       border-radius: 16px;
       padding: 16px;
     }
@@ -393,26 +393,26 @@
       border-radius: 50%;
       display: grid;
       place-items: center;
-      background: rgba(45,255,124,0.12);
-      border: 1px solid rgba(45,255,124,0.22);
+      background: rgba(0, 51, 102, 0.07);
+      border: 1px solid rgba(0, 51, 102, 0.22);
       color: var(--green);
       font-weight: 800;
       font-size: 1.1rem;
-      box-shadow: 0 0 12px rgba(45,255,124,0.08);
+      box-shadow: 0 1px 3px rgba(16, 32, 56, 0.08);
     }
 
     .note {
-      border: 1px solid rgba(238,49,36,0.20);
-      background: rgba(238,49,36,0.07);
+      border: 1px solid rgba(179, 38, 30, 0.22);
+      background: rgba(179, 38, 30, 0.04);
       border-radius: 14px;
       padding: 16px;
-      color: #ffd7d3;
+      color: #1d2733;
       line-height: 1.65;
     }
 
     code {
       color: var(--green-2);
-      background: rgba(45,255,124,0.10);
+      background: rgba(0, 51, 102, 0.06);
       padding: 2px 6px;
       border-radius: 6px;
     }
@@ -434,10 +434,10 @@
       place-items: center;
       margin: 0 auto;
       border-radius: 24px;
-      background: rgba(0,0,0,0.22);
-      border: 1px solid rgba(255,255,255,0.08);
+      background: rgba(0, 51, 102, 0.04);
+      border: 1px solid rgba(217, 222, 229, 0.60);
       overflow: hidden;
-      box-shadow: 0 0 22px rgba(45,255,124,0.10);
+      box-shadow: 0 1px 3px rgba(16, 32, 56, 0.08);
     }
 
     .official-badge-img {
@@ -461,9 +461,9 @@
       align-items: stretch;
       padding: 16px;
       border-radius: 18px;
-      border: 1px solid rgba(45,255,124,0.16);
-      background: rgba(0,0,0,0.25);
-      box-shadow: 0 0 22px rgba(0,0,0,0.18);
+      border: 1px solid rgba(0, 51, 102, 0.22);
+      background: rgba(0, 51, 102, 0.04);
+      box-shadow: 0 1px 3px rgba(16, 32, 56, 0.08);
     }
 
     .level-name,
@@ -472,15 +472,15 @@
       align-content: center;
       border-radius: 14px;
       padding: 14px;
-      background: rgba(255,255,255,0.04);
-      border: 1px solid rgba(255,255,255,0.08);
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(217, 222, 229, 0.60);
       min-height: 84px;
     }
 
     .level-name strong,
     .exam-name strong {
       display: block;
-      color: #ffffff;
+      color: #1d2733;
       font-size: 1.05rem;
       margin-bottom: 4px;
     }
@@ -495,8 +495,8 @@
     .level-detail {
       border-radius: 14px;
       padding: 14px 16px;
-      background: rgba(3, 17, 10, 0.72);
-      border: 1px solid rgba(45,255,124,0.12);
+      background: #f3f6fa;
+      border: 1px solid rgba(0, 51, 102, 0.22);
     }
 
     .level-detail p {
@@ -518,30 +518,30 @@
       padding: 6px 9px;
       border-radius: 999px;
       font-size: 0.82rem;
-      border: 1px solid rgba(255,255,255,0.13);
-      background: rgba(0,0,0,0.25);
-      color: #ecffee;
+      border: 1px solid rgba(217, 222, 229, 0.60);
+      background: rgba(0, 51, 102, 0.04);
+      color: #1d2733;
     }
 
-    .level-row.expert { border-color: rgba(190,190,190,0.32); }
-    .level-row.expert .level-name { background: linear-gradient(135deg, rgba(32,32,32,0.86), rgba(90,90,90,0.28)); }
+    .level-row.expert { border-color: rgba(217, 222, 229, 0.60); }
+    .level-row.expert .level-name { background: linear-gradient(135deg, #f3f6fa, rgba(243, 246, 250, 0.28)); }
 
-    .level-row.specialist { border-color: rgba(72,207,137,0.34); }
-    .level-row.specialist .level-name { background: linear-gradient(135deg, rgba(25,120,75,0.70), rgba(48,170,105,0.28)); }
+    .level-row.specialist { border-color: rgba(0, 51, 102, 0.22); }
+    .level-row.specialist .level-name { background: linear-gradient(135deg, rgba(243, 246, 250, 0.70), rgba(0, 51, 102, 0.10)); }
 
-    .level-row.professional { border-color: rgba(238,49,36,0.34); }
-    .level-row.professional .level-name { background: linear-gradient(135deg, rgba(185,31,22,0.72), rgba(238,49,36,0.24)); }
+    .level-row.professional { border-color: rgba(179, 38, 30, 0.22); }
+    .level-row.professional .level-name { background: linear-gradient(135deg, #b3261e, rgba(179, 38, 30, 0.10)); }
 
-    .level-row.associate { border-color: rgba(139,93,215,0.40); }
-    .level-row.associate .level-name { background: linear-gradient(135deg, rgba(91,49,150,0.82), rgba(139,93,215,0.30)); }
+    .level-row.associate { border-color: rgba(106, 61, 168, 0.22); }
+    .level-row.associate .level-name { background: linear-gradient(135deg, rgba(243, 246, 250, 0.82), rgba(106, 61, 168, 0.10)); }
 
-    .level-row.fundamentals { border-color: rgba(34,197,203,0.40); }
-    .level-row.fundamentals .level-name { background: linear-gradient(135deg, rgba(8,132,146,0.76), rgba(34,197,203,0.24)); }
+    .level-row.fundamentals { border-color: rgba(11, 110, 128, 0.22); }
+    .level-row.fundamentals .level-name { background: linear-gradient(135deg, #0b6e80, rgba(11, 110, 128, 0.10)); }
 
     .source-box {
       margin-top: 18px;
-      border: 1px solid rgba(255, 209, 102, 0.24);
-      background: rgba(255, 209, 102, 0.08);
+      border: 1px solid rgba(168, 80, 10, 0.22);
+      background: rgba(168, 80, 10, 0.05);
       border-radius: 18px;
       padding: 18px;
       display: grid;
@@ -565,8 +565,8 @@
 
     .mini-summary {
       border-radius: 16px;
-      border: 1px solid rgba(45,255,124,0.15);
-      background: rgba(0,0,0,0.24);
+      border: 1px solid rgba(0, 51, 102, 0.22);
+      background: rgba(0, 51, 102, 0.04);
       padding: 16px;
     }
 
@@ -586,7 +586,7 @@
     footer {
       margin-top: 70px;
       padding-top: 28px;
-      border-top: 1px solid rgba(45,255,124,0.18);
+      border-top: 1px solid rgba(0, 51, 102, 0.22);
       color: var(--muted);
       font-size: 0.92rem;
       line-height: 1.7;
@@ -613,6 +613,27 @@
   <meta property="og:description" content="Guia de estudos em português para as certificações Fortinet NSE 1 a NSE 3, FCF e FCA, com tópicos, custos, links oficiais, cadastro de usuário e plano de estudo.">
   <meta property="og:url" content="https://peotta.github.io/certificacoes/fortinet.html">
   <meta property="og:image" content="https://peotta.github.io/assets/img/foto-perfil-og.jpg">
+
+<style id="tema-unb">
+/* Tema institucional UnB: mesma paleta das páginas das disciplinas */
+body { background: #ffffff !important; color: #1d2733; font-family: Inter, "Segoe UI", system-ui, -apple-system, sans-serif !important; }
+pre, code, kbd, samp, .mono, [class*="code"], [class*="terminal"], [class*="cmd"] { font-family: "JetBrains Mono", Consolas, "Courier New", monospace; }
+body::before, body::after { background-image: none !important; opacity: 0 !important; }
+canvas[id*="atrix"], canvas[id*="rain"] { display: none !important; }
+h1, h2 { color: #003366; text-shadow: none !important; }
+::selection { background: #cfe3d6; color: #1d2733; }
+a { text-shadow: none !important; }
+/* Links clicáveis no meio do texto: cor, peso e sublinhado visíveis */
+:where(p, td, dd, li, blockquote, figcaption, small, label, .callout, .note, .notice, .alert) a:not([class*="btn"]):not([class*="button"]):not([class*="pill"]):not([class*="chip"]):not([class*="tag"]):not([class*="cta"]):not(nav a):not(header a):not(aside a) {
+  color: #0b5cad !important; font-weight: 600; text-decoration: underline !important;
+  text-decoration-thickness: 1.5px !important; text-underline-offset: 3px; text-decoration-color: rgba(11, 92, 173, 0.45) !important;
+  border: 0 !important; background: transparent !important; padding: 0 !important; box-shadow: none !important; border-radius: 0 !important; transition: color .15s, text-decoration-color .15s;
+}
+:where(p, td, dd, li, blockquote, figcaption, small, label, .callout, .note, .notice, .alert) a:not([class*="btn"]):not([class*="button"]):not([class*="pill"]):not([class*="chip"]):not([class*="tag"]):not([class*="cta"]):not(nav a):not(header a):not(aside a):hover {
+  color: #006633 !important; text-decoration-color: currentColor !important; background: rgba(0, 102, 51, 0.07) !important;
+}
+a:focus-visible { outline: 2px solid #0b5cad; outline-offset: 2px; border-radius: 2px; }
+</style>
 </head>
 <body>
   <canvas id="matrix-canvas" aria-hidden="true"></canvas>

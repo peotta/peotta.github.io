@@ -7,21 +7,21 @@
 <meta name="description" content="Guia em estilo PowerShell com comandos Windows para administração de redes de computadores, cmd, PowerShell e troubleshooting.">
 <style>
 :root{
-  --bg:#010712;
-  --bg2:#011638;
-  --ps-navy:#012456;
-  --panel:rgba(1,20,50,.86);
-  --panel2:rgba(1,36,86,.76);
-  --text:#f0f6fc;
-  --muted:#93b4d4;
-  --line:rgba(56,189,248,.30);
-  --ps-blue:#0078d4;
-  --ps-cyan:#38bdf8;
-  --ps-yellow:#ffd166;
-  --ps-green:#34d399;
-  --ps-soft:rgba(56,189,248,.10);
-  --ps-mid:rgba(56,189,248,.22);
-  --shadow:0 0 32px rgba(0,120,212,.22),0 24px 80px rgba(0,0,0,.78);
+  --bg:#f3f6fa;
+  --bg2:#f3f6fa;
+  --ps-navy:#f3f6fa;
+  --panel:#f3f6fa;
+  --panel2:#f3f6fa;
+  --text:#1d2733;
+  --muted:#5b6776;
+  --line:rgba(11, 110, 128, 0.22);
+  --ps-blue:#0b6e80;
+  --ps-cyan:#0b6e80;
+  --ps-yellow:#a8500a;
+  --ps-green:#006633;
+  --ps-soft:rgba(11, 110, 128, 0.06);
+  --ps-mid:rgba(11, 110, 128, 0.10);
+  --shadow:0 1px 3px rgba(16, 32, 56, 0.08);
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -30,9 +30,9 @@ body{
   color:var(--text);
   font-family:"JetBrains Mono","Cascadia Code",Consolas,"Courier New",monospace;
   background:
-    radial-gradient(circle at 18% 8%,rgba(0,120,212,.22),transparent 32%),
-    radial-gradient(circle at 82% 4%,rgba(56,189,248,.16),transparent 35%),
-    linear-gradient(180deg,#010610 0%,#011638 45%,#010610 100%);
+    radial-gradient(circle at 18% 8%,rgba(11, 110, 128, 0.10),transparent 32%),
+    radial-gradient(circle at 82% 4%,rgba(11, 110, 128, 0.10),transparent 35%),
+    linear-gradient(180deg,#f3f6fa 0%,#f3f6fa 45%,#f3f6fa 100%);
   overflow-x:hidden;
 }
 body:before{
@@ -42,10 +42,10 @@ body:before{
   pointer-events:none;
   opacity:.16;
   background-image:
-    linear-gradient(rgba(56,189,248,.16) 1px,transparent 1px),
-    linear-gradient(90deg,rgba(56,189,248,.12) 1px,transparent 1px);
+    linear-gradient(rgba(11, 110, 128, 0.10) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(11, 110, 128, 0.07) 1px,transparent 1px);
   background-size:42px 42px;
-  mask-image:linear-gradient(to bottom,#000,transparent 92%);
+  mask-image:linear-gradient(to bottom,#ffffff,transparent 92%);
   z-index:-2;
 }
 body:after{
@@ -58,7 +58,7 @@ body:after{
   word-spacing:34px;
   line-height:34px;
   letter-spacing:6px;
-  color:rgba(56,189,248,.07);
+  color:rgba(11, 110, 128, 0.07);
   font-size:18px;
   animation:matrixRain 32s linear infinite;
   z-index:-1;
@@ -71,14 +71,14 @@ a{color:inherit}
   top:0;
   height:100vh;
   padding:24px 18px;
-  background:linear-gradient(180deg,rgba(1,12,32,.96),rgba(1,22,54,.88));
+  background:linear-gradient(180deg,#f3f6fa,#f3f6fa);
   border-right:1px solid var(--line);
-  box-shadow:8px 0 34px rgba(0,120,212,.10);
+  box-shadow:0 1px 3px rgba(16, 32, 56, 0.08);
   backdrop-filter:blur(14px);
   overflow:auto;
 }
 .sidebar::-webkit-scrollbar, pre::-webkit-scrollbar{width:9px;height:9px}
-.sidebar::-webkit-scrollbar-thumb, pre::-webkit-scrollbar-thumb{background:rgba(56,189,248,.30);border-radius:999px}
+.sidebar::-webkit-scrollbar-thumb, pre::-webkit-scrollbar-thumb{background:rgba(11, 110, 128, 0.10);border-radius:999px}
 .brand{display:flex;align-items:center;gap:12px;margin-bottom:20px;padding-bottom:18px;border-bottom:1px solid var(--line)}
 .logo{
   width:52px;height:52px;border-radius:10px;
@@ -88,58 +88,58 @@ a{color:inherit}
   color:var(--ps-yellow);
   font-weight:900;
   text-shadow:0 0 14px var(--ps-cyan);
-  box-shadow:0 0 24px rgba(56,189,248,.30),inset 0 0 20px rgba(0,120,212,.22);
+  box-shadow:0 1px 3px rgba(16, 32, 56, 0.08);
 }
 .logo:before{content:"PS";font-size:22px;letter-spacing:1px}
 .logo{font-size:0}
-.brand h1{font-size:15px;margin:0;line-height:1.25;color:var(--ps-cyan);text-transform:uppercase;text-shadow:0 0 8px rgba(56,189,248,.6)}
+.brand h1{font-size:15px;margin:0;line-height:1.25;color:var(--ps-cyan);text-transform:uppercase;text-shadow:none}
 .brand p{font-size:12px;color:var(--muted);margin:5px 0 0}
 .search{
   width:100%;
   padding:13px 14px;
   border-radius:10px;
-  border:1px solid rgba(56,189,248,.45);
-  background:rgba(1,18,48,.65);
+  border:1px solid rgba(11, 110, 128, 0.22);
+  background:#f3f6fa;
   color:var(--text);
   outline:none;
   margin:10px 0 18px;
-  box-shadow:inset 0 0 18px rgba(56,189,248,.08);
+  box-shadow:0 1px 3px rgba(16, 32, 56, 0.08);
 }
-.search::placeholder{color:rgba(147,180,212,.65)}
-.search:focus{border-color:var(--ps-cyan);box-shadow:0 0 18px rgba(56,189,248,.32),inset 0 0 18px rgba(0,120,212,.15)}
+.search::placeholder{color:rgba(91, 103, 118, 0.85)}
+.search:focus{border-color:var(--ps-cyan);box-shadow:0 1px 3px rgba(16, 32, 56, 0.08)}
 .toc-title{
   font-size:11px;
   text-transform:uppercase;
   letter-spacing:.18em;
   color:var(--ps-cyan);
   margin:20px 0 10px;
-  text-shadow:0 0 10px rgba(56,189,248,.5);
+  text-shadow:none;
 }
 .toc a{
   display:flex;justify-content:space-between;gap:8px;
   text-decoration:none;
   padding:10px 11px;margin:3px 0;
   border-radius:8px;
-  color:#dbeafe;
+  color:#1d2733;
   font-size:13px;
   border:1px solid transparent;
 }
 .toc a:hover,.toc a.active{
-  background:linear-gradient(90deg,rgba(0,120,212,.35),rgba(56,189,248,.06));
-  border-color:rgba(56,189,248,.55);
-  box-shadow:0 0 18px rgba(0,120,212,.22);
-  color:#ffffff;
+  background:linear-gradient(90deg,rgba(11, 110, 128, 0.10),rgba(11, 110, 128, 0.04));
+  border-color:rgba(11, 110, 128, 0.22);
+  box-shadow:0 1px 3px rgba(16, 32, 56, 0.08);
+  color:#1d2733;
 }
 .toc em{font-style:normal;color:var(--ps-yellow)}
 .main{padding:34px;max-width:1380px}
 .hero{
   position:relative;overflow:hidden;
-  border:1px solid rgba(56,189,248,.52);
+  border:1px solid rgba(11, 110, 128, 0.22);
   border-radius:20px;
   padding:38px;
   background:
-    linear-gradient(135deg,rgba(1,28,70,.88),rgba(1,10,24,.95)),
-    radial-gradient(circle at 75% 20%,rgba(0,120,212,.20),transparent 40%);
+    linear-gradient(135deg,#f3f6fa,#f3f6fa),
+    radial-gradient(circle at 75% 20%,rgba(11, 110, 128, 0.10),transparent 40%);
   box-shadow:var(--shadow);
 }
 .hero:before{
@@ -152,7 +152,7 @@ a{color:inherit}
   border-radius:10px;
   color:var(--ps-yellow);
   background:var(--ps-navy);
-  text-shadow:0 0 10px rgba(255,209,102,.6);
+  text-shadow:none;
   font-weight:700;
   letter-spacing:1px;
 }
@@ -163,20 +163,20 @@ a{color:inherit}
   max-width:420px;
   font-size:20px;
   line-height:1.5;
-  color:rgba(56,189,248,.10);
+  color:rgba(11, 110, 128, 0.10);
   text-align:right;
 }
 .eyebrow{
   display:inline-flex;
-  border:1px solid rgba(56,189,248,.55);
-  background:rgba(0,120,212,.18);
+  border:1px solid rgba(11, 110, 128, 0.22);
+  background:rgba(11, 110, 128, 0.10);
   color:var(--ps-cyan);
   padding:8px 12px;
   border-radius:999px;
   font-size:12px;
   text-transform:uppercase;
   letter-spacing:.12em;
-  text-shadow:0 0 8px rgba(56,189,248,.6);
+  text-shadow:none;
 }
 h1{
   font-size:clamp(36px,5vw,68px);
@@ -184,92 +184,92 @@ h1{
   margin:18px 0 8px;
   color:var(--ps-cyan);
   text-transform:uppercase;
-  text-shadow:0 0 12px rgba(56,189,248,.7),0 0 32px rgba(0,120,212,.35);
+  text-shadow:none;
 }
 .hero p{max-width:950px;color:var(--muted);font-size:17px;line-height:1.6}
 .note{
   margin:22px 0 0;
   padding:16px 18px;
   border-radius:12px;
-  border:1px solid rgba(255,209,102,.40);
-  background:rgba(255,209,102,.08);
-  color:#fef9c3;
+  border:1px solid rgba(168, 80, 10, 0.22);
+  background:rgba(168, 80, 10, 0.05);
+  color:#1d2733;
   line-height:1.5;
 }
-.note b, .note strong{color:var(--ps-yellow);text-shadow:0 0 8px rgba(255,209,102,.5)}
+.note b, .note strong{color:var(--ps-yellow);text-shadow:none}
 .section{margin-top:40px;scroll-margin-top:24px}
 .section-title{display:flex;align-items:end;justify-content:space-between;gap:18px;margin-bottom:16px}
-.section-kicker{font-size:12px;color:var(--ps-yellow);text-transform:uppercase;letter-spacing:.12em;text-shadow:0 0 8px rgba(255,209,102,.5)}
-.section h2{font-size:30px;margin:8px 0;color:var(--ps-cyan);text-transform:uppercase;text-shadow:0 0 12px rgba(56,189,248,.5)}
-.section p{color:#cbd5e1;margin:0;line-height:1.55}
+.section-kicker{font-size:12px;color:var(--ps-yellow);text-transform:uppercase;letter-spacing:.12em;text-shadow:none}
+.section h2{font-size:30px;margin:8px 0;color:var(--ps-cyan);text-transform:uppercase;text-shadow:none}
+.section p{color:#1d2733;margin:0;line-height:1.55}
 .copy-section{
   white-space:nowrap;
-  border:1px solid rgba(56,189,248,.52);
-  background:rgba(0,120,212,.20);
+  border:1px solid rgba(11, 110, 128, 0.22);
+  background:rgba(11, 110, 128, 0.10);
   color:var(--ps-cyan);
   border-radius:10px;
   padding:10px 13px;
   cursor:pointer;
   font-family:inherit;
-  text-shadow:0 0 8px rgba(56,189,248,.52);
+  text-shadow:none;
   transition:all .2s ease;
 }
-.copy-section:hover{box-shadow:0 0 18px rgba(56,189,248,.35);background:rgba(0,120,212,.35)}
+.copy-section:hover{box-shadow:0 1px 3px rgba(16, 32, 56, 0.08);background:rgba(11, 110, 128, 0.10)}
 .terminal{
-  border:1px solid rgba(56,189,248,.38);
+  border:1px solid rgba(11, 110, 128, 0.22);
   border-radius:16px;
   overflow:hidden;
-  background:#011638;
-  box-shadow:0 0 28px rgba(0,120,212,.18),0 16px 45px rgba(0,0,0,.6);
+  background:#f3f6fa;
+  box-shadow:0 1px 3px rgba(16, 32, 56, 0.08);
 }
 .bar{
   height:44px;display:flex;align-items:center;gap:8px;
   padding:0 15px;
-  border-bottom:1px solid rgba(56,189,248,.26);
-  background:linear-gradient(90deg,var(--ps-navy),#011638);
+  border-bottom:1px solid rgba(11, 110, 128, 0.22);
+  background:linear-gradient(90deg,var(--ps-navy),#f3f6fa);
 }
-.bar span{width:11px;height:11px;border-radius:50%;background:#03478c;border:1px solid rgba(56,189,248,.5)}
-.bar span:nth-child(2){background:#0284c7}
+.bar span{width:11px;height:11px;border-radius:50%;background:#0b6e80;border:1px solid rgba(11, 110, 128, 0.22)}
+.bar span:nth-child(2){background:#0b6e80}
 .bar span:nth-child(3){background:var(--ps-cyan);box-shadow:0 0 12px var(--ps-cyan)}
 .bar b{margin-left:8px;color:var(--ps-cyan);font-size:12px;letter-spacing:.04em}
-pre{margin:0;padding:18px 20px;overflow:auto;color:#f0f6fc;font-size:13px;line-height:1.62;max-height:540px}
+pre{margin:0;padding:18px 20px;overflow:auto;color:#1d2733;font-size:13px;line-height:1.62;max-height:540px}
 code{font-family:"JetBrains Mono","Cascadia Code",Consolas,"Courier New",monospace}
 
 /* PowerShell Syntax Highlighting */
-.ps-comment{color:#34d399;font-style:italic}
-.ps-cmd{color:#ffd166;font-weight:700;text-shadow:0 0 6px rgba(255,209,102,.35)}
-.ps-param{color:#38bdf8}
-.ps-var{color:#fb923c}
-.ps-str{color:#2dd4bf}
-.ps-pipe{color:#c084fc;font-weight:bold}
+.ps-comment{color:#006633;font-style:italic}
+.ps-cmd{color:#a8500a;font-weight:700;text-shadow:none}
+.ps-param{color:#0b6e80}
+.ps-var{color:#a8500a}
+.ps-str{color:#0b6e80}
+.ps-pipe{color:#6a3da8;font-weight:bold}
 
 .details-card{
   margin-top:16px;
-  background:rgba(1,20,50,.82);
-  border:1px solid rgba(56,189,248,.32);
+  background:#f3f6fa;
+  border:1px solid rgba(11, 110, 128, 0.22);
   border-radius:16px;
   padding:18px;
   overflow:auto;
-  box-shadow:0 0 24px rgba(0,120,212,.12);
+  box-shadow:0 1px 3px rgba(16, 32, 56, 0.08);
 }
-.details-card h3{margin:0 0 14px;font-size:18px;color:var(--ps-cyan);text-transform:uppercase;text-shadow:0 0 8px rgba(56,189,248,.5)}
+.details-card h3{margin:0 0 14px;font-size:18px;color:var(--ps-cyan);text-transform:uppercase;text-shadow:none}
 table{width:100%;border-collapse:collapse;min-width:880px}
 th{
   font-size:11px;text-transform:uppercase;letter-spacing:.08em;
   color:var(--ps-cyan);text-align:left;padding:11px;
-  border-bottom:1px solid rgba(56,189,248,.34);
+  border-bottom:1px solid rgba(11, 110, 128, 0.22);
 }
 td{
   vertical-align:top;
   padding:12px 11px;
-  border-bottom:1px solid rgba(56,189,248,.16);
-  color:#f0f6fc;
+  border-bottom:1px solid rgba(11, 110, 128, 0.22);
+  color:#1d2733;
   font-size:13px;line-height:1.45;
 }
-tr:hover td{background:rgba(56,189,248,.07)}
-td.num{color:var(--ps-yellow);font-weight:900;width:48px;text-shadow:0 0 8px rgba(255,209,102,.5)}
+tr:hover td{background:rgba(11, 110, 128, 0.04)}
+td.num{color:var(--ps-yellow);font-weight:900;width:48px;text-shadow:none}
 td b{display:block;color:var(--ps-cyan);margin-bottom:4px}
-td span{color:#93c5fd;font-size:12px}
+td span{color:#0b6e80;font-size:12px}
 .hidden{display:none!important}
 .footer{margin:42px 0 10px;color:var(--muted);font-size:13px;text-align:center}
 @media(max-width:960px){
@@ -288,6 +288,27 @@ td span{color:#93c5fd;font-size:12px}
   <meta property="og:description" content="Guia em estilo PowerShell com comandos Windows para administração de redes de computadores, cmd, PowerShell e troubleshooting.">
   <meta property="og:url" content="https://peotta.github.io/guias/windows-redes.html">
   <meta property="og:image" content="https://peotta.github.io/assets/img/foto-perfil-og.jpg">
+
+<style id="tema-unb">
+/* Tema institucional UnB: mesma paleta das páginas das disciplinas */
+body { background: #ffffff !important; color: #1d2733; font-family: Inter, "Segoe UI", system-ui, -apple-system, sans-serif !important; }
+pre, code, kbd, samp, .mono, [class*="code"], [class*="terminal"], [class*="cmd"] { font-family: "JetBrains Mono", Consolas, "Courier New", monospace; }
+body::before, body::after { background-image: none !important; opacity: 0 !important; }
+canvas[id*="atrix"], canvas[id*="rain"] { display: none !important; }
+h1, h2 { color: #003366; text-shadow: none !important; }
+::selection { background: #cfe3d6; color: #1d2733; }
+a { text-shadow: none !important; }
+/* Links clicáveis no meio do texto: cor, peso e sublinhado visíveis */
+:where(p, td, dd, li, blockquote, figcaption, small, label, .callout, .note, .notice, .alert) a:not([class*="btn"]):not([class*="button"]):not([class*="pill"]):not([class*="chip"]):not([class*="tag"]):not([class*="cta"]):not(nav a):not(header a):not(aside a) {
+  color: #0b5cad !important; font-weight: 600; text-decoration: underline !important;
+  text-decoration-thickness: 1.5px !important; text-underline-offset: 3px; text-decoration-color: rgba(11, 92, 173, 0.45) !important;
+  border: 0 !important; background: transparent !important; padding: 0 !important; box-shadow: none !important; border-radius: 0 !important; transition: color .15s, text-decoration-color .15s;
+}
+:where(p, td, dd, li, blockquote, figcaption, small, label, .callout, .note, .notice, .alert) a:not([class*="btn"]):not([class*="button"]):not([class*="pill"]):not([class*="chip"]):not([class*="tag"]):not([class*="cta"]):not(nav a):not(header a):not(aside a):hover {
+  color: #006633 !important; text-decoration-color: currentColor !important; background: rgba(0, 102, 51, 0.07) !important;
+}
+a:focus-visible { outline: 2px solid #0b5cad; outline-offset: 2px; border-radius: 2px; }
+</style>
 </head>
 <body>
 <div class="layout">

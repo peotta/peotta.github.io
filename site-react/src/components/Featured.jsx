@@ -3,7 +3,7 @@
 export const CRYPTONET = {
   url: 'https://peotta.github.io/CryptoNet/#/',
   repo: 'https://github.com/peotta/CryptoNet',
-  image: '/assets/img/cryptonet-lab.svg',
+  image: '/assets/img/cryptonet-lab-unb.svg',
 };
 
 export default function Featured({ t }) {
