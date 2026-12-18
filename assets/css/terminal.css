@@ -1,0 +1,92 @@
+/* Padrão de terminal dos laboratórios, materiais, cursos e certificações.
+   Mesmo visual do visualizador de laboratórios das disciplinas (lab-viewer). */
+.pt-term {
+  --t-bg: #1b4a7f;
+  --t-bar: #133a66;
+  --t-label: #9fc6e8;
+  --t-fg: #e8eef7;
+  --t-out: #dbe5f2;
+  --t-cmd: #f9f1a5;
+  --t-ip: #61d6d6;
+  --t-iface: #c6a8ff;
+  --t-num: #f6b26b;
+  --t-flag: #9cdcfe;
+  --t-str: #a8e6a1;
+  --t-op: #ff9e64;
+  --t-neg: #ffadad;
+  --t-priv: #ffa6dc;
+  --t-prompt: #7fd1a6;
+  --t-comment: #b3c6de;
+  margin: 1rem 0 1.25rem;
+  border-radius: 12px;
+  overflow: hidden;
+  background: var(--t-bg);
+  box-shadow: 0 4px 14px rgba(1, 36, 86, 0.18);
+  border: 0;
+}
+.pt-term-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 6px 12px;
+  background: var(--t-bar);
+}
+.pt-term-label {
+  font: 700 0.85rem/1.4 "JetBrains Mono", Consolas, "Courier New", monospace;
+  color: var(--t-label);
+}
+.pt-term-copy {
+  min-height: 30px;
+  padding: 0 12px;
+  border-radius: 6px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+  font: 600 0.85rem/1 system-ui, sans-serif;
+  cursor: pointer;
+}
+.pt-term-copy:hover { background: rgba(255, 255, 255, 0.2); }
+.pt-term pre,
+pre.pt-term-pre {
+  position: static !important;
+  margin: 0 !important;
+  padding: 16px 18px !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  background: var(--t-bg) !important;
+  color: var(--t-fg) !important;
+  max-height: none !important;
+  overflow-x: auto;
+  font: 0.92rem/1.65 "JetBrains Mono", Consolas, "Courier New", monospace !important;
+}
+.pt-term pre::before,
+.pt-term pre::after { content: none !important; display: none !important; }
+.pt-term pre code {
+  background: transparent !important;
+  color: inherit !important;
+  padding: 0 !important;
+  border: 0 !important;
+  font: inherit !important;
+}
+.pt-term pre code a[aria-hidden="true"] { display: none; }
+/* termos */
+.pt-term .t-cmd { color: var(--t-cmd) !important; font-weight: 600; }
+.pt-term .t-ip { color: var(--t-ip) !important; }
+.pt-term .t-iface { color: var(--t-iface) !important; }
+.pt-term .t-num { color: var(--t-num) !important; }
+.pt-term .t-flag { color: var(--t-flag) !important; }
+.pt-term .t-str { color: var(--t-str) !important; }
+.pt-term .t-op { color: var(--t-op) !important; }
+.pt-term .t-neg { color: var(--t-neg) !important; }
+.pt-term .t-priv { color: var(--t-priv) !important; }
+.pt-term .t-prompt { color: var(--t-prompt) !important; font-weight: 600; }
+.pt-term .t-comment { color: var(--t-comment) !important; font-style: italic; }
+.pt-term .t-out { color: var(--t-out) !important; font-weight: 400; }
+/* blocos que já vinham dentro de uma moldura de terminal da página */
+.pt-term-host > .bar span { display: none !important; }
+@media print {
+  .pt-term { box-shadow: none; }
+  .pt-term-copy { display: none; }
+}
