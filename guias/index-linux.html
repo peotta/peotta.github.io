@@ -34,8 +34,11 @@ a { text-shadow: none !important; }
 }
 a:focus-visible { outline: 2px solid #0b5cad; outline-offset: 2px; border-radius: 2px; }
 </style>
-  <link rel="stylesheet" href="/assets/css/terminal.css">
-  <script defer src="/assets/js/terminal.js"></script>
+  <link rel="stylesheet" href="../assets/css/terminal.css">
+  <script defer src="../assets/js/terminal.js"></script>
+  <meta name="theme-color" content="#003366">
+  <link rel="icon" type="image/svg+xml" href="../assets/img/favicon.svg">
+  <link rel="stylesheet" href="../assets/css/padrao.css">
 </head>
 <body>
 <div class="wrap">
@@ -1005,7 +1008,10 @@ Nunca execute <code>apt upgrade</code> diretamente em servidor de produção sem
 </div>
 </section>
 <!-- MÓDULOS 3, 4 E SEÇÕES NOVAS CONTINUAM NO SCRIPT ABAIXO -->
-<footer class="footer-note">Conteúdo elaborado com apoio de IA generativa, sob revisão do autor.</footer>
+<footer class="pt-rodape">
+  <p><strong>Prof. Dr. Laerte Peotta de Melo</strong> · Universidade de Brasília (UnB) · <a href="../index.html">peotta.github.io</a></p>
+  <p class="pt-rodape-ia">Conteúdo elaborado com apoio de IA generativa, sob revisão do autor.</p>
+</footer>
 </main></div></div>
 
 <script>
@@ -1063,5 +1069,6 @@ const QUIZZES={
 <!-- Módulos 3 e 4 carregados do arquivo de continuação -->
 <script src="../assets/m3m4.js"></script>
 <script src="../assets/app.js"></script>
+<script>/* Os módulos 3 e 4 e as seções de referência entram depois do HTML: o rodapé padrão volta para o fim do conteúdo. */(function(){var f=document.querySelector("footer.pt-rodape");if(f&&f.parentElement)f.parentElement.appendChild(f);})();</script>
 </body>
 </html>

@@ -634,16 +634,18 @@ a { text-shadow: none !important; }
 }
 a:focus-visible { outline: 2px solid #0b5cad; outline-offset: 2px; border-radius: 2px; }
 </style>
+  <meta name="theme-color" content="#003366">
+  <link rel="icon" type="image/svg+xml" href="../assets/img/favicon.svg">
+  <link rel="stylesheet" href="../assets/css/padrao.css">
 </head>
 <body>
   <canvas id="matrix-canvas" aria-hidden="true"></canvas>
 
   <div class="overlay"></div>
 
-  <nav>
-<a href="../index.html" class="nav-back">← Início</a>
 <nav aria-label="Navegação principal">
     <div class="nav-inner">
+      <a href="../index.html" class="nav-back">← Início</a>
       <a href="#visao-geral">Visão geral</a>
       <a href="#niveis">Níveis</a>
       <a href="#trilha">Trilha</a>
@@ -1123,12 +1125,10 @@ a:focus-visible { outline: 2px solid #0b5cad; outline-offset: 2px; border-radius
       </div>
     </section>
 
-    <footer>
-      <p><strong>Prof. Dr. Laerte Peotta de Melo</strong><br />Professor • Pesquisador • Segurança Cibernética • Redes</p>
-      <p>Guia elaborado para apoiar estudos iniciais na trilha Fortinet, com foco em FCF, FCA e nos conteúdos tradicionalmente associados aos níveis NSE 1, NSE 2 e NSE 3.</p>
-      <p>Fontes oficiais recomendadas: Fortinet Training Institute, Fortinet NSE Training Brasil e páginas oficiais das certificações FCF e FCA.</p>
-      <p>Conteúdo elaborado com apoio de IA generativa, sob revisão do autor.</p>
-    </footer>
+    <footer class="pt-rodape">
+  <p><strong>Prof. Dr. Laerte Peotta de Melo</strong> · Universidade de Brasília (UnB) · <a href="../index.html">peotta.github.io</a></p>
+  <p class="pt-rodape-ia">Conteúdo elaborado com apoio de IA generativa, sob revisão do autor.</p>
+</footer>
   </main>
 
   <script>

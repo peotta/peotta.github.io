@@ -26,7 +26,7 @@
   nav a{font-size:.78rem;font-weight:800;color:var(--muted);padding:.45rem .72rem;border-radius:999px;border:1px solid transparent;letter-spacing:.05em;text-transform:uppercase;}
   nav a:hover{color:#ffffff;background:linear-gradient(135deg,var(--green),var(--green2));border-color:rgba(217, 222, 229, 0.60);text-shadow:none;}
   .hero{width:min(calc(100% - 2rem),var(--max));margin:1.4rem auto 0;padding:2.25rem;background:linear-gradient(180deg,#f3f6fa,#f3f6fa);border:1px solid var(--line);border-radius:28px;box-shadow:var(--shadow);position:relative;overflow:hidden;}
-  .hero::before,.container::before{content:"● ● ●";position:absolute;top:.75rem;left:1.1rem;color:var(--green);font-size:.78rem;letter-spacing:.45rem;opacity:.85;}
+  .hero::before,.container::before{content:none;position:absolute;top:.75rem;left:1.1rem;color:var(--green);font-size:.78rem;letter-spacing:.45rem;opacity:.85;}
   .hero::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(0, 51, 102, 0.01) 0 1px,transparent 1px 4px),linear-gradient(90deg,rgba(0, 51, 102, 0.04),transparent 45%,rgba(0, 51, 102, 0.02));pointer-events:none;}
   .hero>*{position:relative;z-index:1;}
   .hero-meta{display:inline-flex;align-items:center;gap:.5rem;margin:.2rem 0 1rem;padding:.45rem .75rem;border-radius:999px;border:1px solid rgba(0, 51, 102, 0.22);background:rgba(0, 51, 102, 0.05);color:#1d2733;font-size:.78rem;font-weight:800;text-transform:uppercase;letter-spacing:.08em;}
@@ -68,7 +68,7 @@
   tr:hover td{background:rgba(0, 51, 102, 0.03);}
   pre{position:relative;overflow-x:auto;margin:.85rem 0 1.1rem;padding:2.3rem 1rem 1rem;border-radius:18px;background:#f3f6fa;border:1px solid rgba(0, 51, 102, 0.22);box-shadow:0 1px 3px rgba(16, 32, 56, 0.08);}
   pre::before{content:"terminal";position:absolute;top:.75rem;left:1rem;color:var(--green);font-size:.72rem;font-weight:900;letter-spacing:.12em;text-transform:uppercase;}
-  pre::after{content:"● ● ●";position:absolute;top:.72rem;right:1rem;color:#006633;font-size:.72rem;letter-spacing:.28rem;}
+  pre::after{content:none;position:absolute;top:.72rem;right:1rem;color:#006633;font-size:.72rem;letter-spacing:.28rem;}
   code{font-family:'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace;font-size:.84rem;color:#1d2733;line-height:1.65;}
   .cm{color:#5b6776;}.ck{color:#b3261e;}.cv{color:#0b6e80;}.cs{color:#006633;}.cw{color:#a8500a;}
   p code,li code,td code{display:inline-block;padding:.08rem .38rem;border-radius:7px;border:1px solid rgba(0, 51, 102, 0.22);background:#f3f6fa;color:#1d2733;font-size:.82rem;}
@@ -119,8 +119,11 @@ a { text-shadow: none !important; }
 }
 a:focus-visible { outline: 2px solid #0b5cad; outline-offset: 2px; border-radius: 2px; }
 </style>
-  <link rel="stylesheet" href="/assets/css/terminal.css">
-  <script defer src="/assets/js/terminal.js"></script>
+  <link rel="stylesheet" href="../assets/css/terminal.css">
+  <script defer src="../assets/js/terminal.js"></script>
+  <meta name="theme-color" content="#003366">
+  <link rel="icon" type="image/svg+xml" href="../assets/img/favicon.svg">
+  <link rel="stylesheet" href="../assets/css/padrao.css">
 </head>
 <body>
 <canvas id="matrix-rain" aria-hidden="true"></canvas>
@@ -366,6 +369,10 @@ hashcat -m 22000 hash.hc22000 /usr/share/wordlists/rockyou.txt
     </div>
   </section>
 </div>
-<footer>Laboratório 03 · Prof. Dr. Laerte Peotta de Melo • <a href="../index.html">peotta.github.io</a> • <a href="https://github.com/peotta/lab-wifi" target="_blank">github.com/peotta/lab-wifi ↗</a><br>Conteúdo elaborado com apoio de IA generativa, sob revisão do autor.</footer>
+<footer class="pt-rodape">
+  <p><strong>Prof. Dr. Laerte Peotta de Melo</strong> · Universidade de Brasília (UnB) · <a href="../index.html">peotta.github.io</a></p>
+  <p>Veja também: <a href="https://github.com/peotta/lab-wifi" target="_blank" rel="noopener">github.com/peotta/lab-wifi ↗</a></p>
+  <p class="pt-rodape-ia">Conteúdo elaborado com apoio de IA generativa, sob revisão do autor.</p>
+</footer>
 <script>(function(){const canvas=document.getElementById("matrix-rain");if(!canvas)return;const ctx=canvas.getContext("2d");const chars="01アイウエオカキクケコABCDEFGHIJKLMNOPQRSTUVWXYZ#$%&*+-/<>{}[]";let width,height,columns,drops,fontSize;function resize(){width=canvas.width=window.innerWidth;height=canvas.height=window.innerHeight;fontSize=Math.max(13,Math.floor(width/105));columns=Math.floor(width/fontSize);drops=Array.from({length:columns},()=>Math.floor(Math.random()*height/fontSize));ctx.font=fontSize+"px Consolas,monospace";}function draw(){ctx.fillStyle="rgba(1,5,3,0.105)";ctx.fillRect(0,0,width,height);ctx.font=fontSize+"px Consolas,monospace";for(let i=0;i<drops.length;i++){const text=chars.charAt(Math.floor(Math.random()*chars.length));const x=i*fontSize;const y=drops[i]*fontSize;ctx.fillStyle=Math.random()>.985?"rgba(220,255,232,.62)":"rgba(57,255,122,.32)";ctx.shadowColor="rgba(57,255,122,.22)";ctx.shadowBlur=7;ctx.fillText(text,x,y);ctx.shadowBlur=0;if(y>height&&Math.random()>.972)drops[i]=0;drops[i]+=1;}requestAnimationFrame(draw);}window.addEventListener("resize",resize);resize();draw();})();</script>
 </body></html>

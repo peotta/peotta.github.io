@@ -1,0 +1,18 @@
+/* Rodapé padrão das páginas estáticas (laboratórios, guias, cursos e certificações). */
+footer.pt-rodape {
+  max-width: 1100px;
+  margin: 2.5rem auto 1.5rem !important;
+  padding: 1.25rem 1.5rem !important;
+  border: 0 !important;
+  border-top: 2px solid #006633 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  color: #4a5d78 !important;
+  font: 0.92rem/1.6 Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif !important;
+  text-align: center !important;
+}
+footer.pt-rodape p { margin: 0.25rem 0 !important; color: inherit !important; }
+footer.pt-rodape strong { color: #003366 !important; }
+/* Links seguem o padrão de links no texto do tema UnB (azul sublinhado). */
+footer.pt-rodape .pt-rodape-ia { font-size: 0.82rem; font-style: italic; }

@@ -142,7 +142,7 @@
     overflow:hidden;
   }
   .hero::before, .container::before{
-    content:"● ● ●";
+    content:none;
     position:absolute;
     top:.75rem;
     left:1.1rem;
@@ -408,7 +408,7 @@
     text-transform:uppercase;
   }
   pre::after{
-    content:"● ● ●";
+    content:none;
     position:absolute;
     top:.72rem;
     right:1rem;
@@ -592,8 +592,11 @@ a { text-shadow: none !important; }
 }
 a:focus-visible { outline: 2px solid #0b5cad; outline-offset: 2px; border-radius: 2px; }
 </style>
-  <link rel="stylesheet" href="/assets/css/terminal.css">
-  <script defer src="/assets/js/terminal.js"></script>
+  <link rel="stylesheet" href="../assets/css/terminal.css">
+  <script defer src="../assets/js/terminal.js"></script>
+  <meta name="theme-color" content="#003366">
+  <link rel="icon" type="image/svg+xml" href="../assets/img/favicon.svg">
+  <link rel="stylesheet" href="../assets/css/padrao.css">
 </head>
 <body>
 <canvas id="matrix-rain" aria-hidden="true"></canvas>
@@ -1127,11 +1130,10 @@ echo -n "SuaSenha123" | sha1sum | cut -c1-5
 
 </div><!-- /container -->
 
-<footer>
-  Laboratório 05 · Prof. Dr. Laerte Peotta de Melo • Segurança em Redes Wi-Fi •
-  <a href="../index.html">peotta.github.io</a><br>
-  Distribuições citadas: <a href="https://www.kali.org/" target="_blank" rel="noreferrer">Kali Linux</a> • <a href="https://parrotsec.org/" target="_blank" rel="noreferrer">Parrot OS Security</a><br>
-  Conteúdo elaborado com apoio de IA generativa, sob revisão do autor.
+<footer class="pt-rodape">
+  <p><strong>Prof. Dr. Laerte Peotta de Melo</strong> · Universidade de Brasília (UnB) · <a href="../index.html">peotta.github.io</a></p>
+  <p>Veja também: <a href="https://www.kali.org/" target="_blank" rel="noopener">Kali Linux</a> · <a href="https://parrotsec.org/" target="_blank" rel="noopener">Parrot OS Security</a></p>
+  <p class="pt-rodape-ia">Conteúdo elaborado com apoio de IA generativa, sob revisão do autor.</p>
 </footer>
 
 

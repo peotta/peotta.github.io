@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>RAVENS - Research Group on Advanced Vulnerability Exploration and Network Security</title>
+  <title>RAVENS - Research Group on Advanced Vulnerability Exploration and Network Security | Prof. Dr. Laerte Peotta de Melo</title>
   <meta name="description" content="Página do Ravens Research Group on Advanced Vulnerability Exploration and Network Security, com laboratórios de redes, segurança, criptografia, DNS e SMTP." />
   <link rel="canonical" href="https://peotta.github.io/guias/ravens.html" />
   <meta property="og:title" content="RAVENS - Research Group on Advanced Vulnerability Exploration and Network Security" />
@@ -463,6 +463,9 @@ a { text-shadow: none !important; }
 }
 a:focus-visible { outline: 2px solid #0b5cad; outline-offset: 2px; border-radius: 2px; }
 </style>
+  <meta name="theme-color" content="#003366">
+  <link rel="icon" type="image/svg+xml" href="../assets/img/favicon.svg">
+  <link rel="stylesheet" href="../assets/css/padrao.css">
 </head>
 <body>
   <div class="matrix-rain" aria-hidden="true">
@@ -706,13 +709,10 @@ cd ravens</div>
     </section>
   </main>
 
-  <footer>
-    <div class="container">
-      <p>Prof. Dr. Laerte Peotta de Melo - Ravens Research Group on Advanced Vulnerability Exploration and Network Security.</p>
-      <p class="footer-note">Universidade de Brasília (UnB)</p>
-      <p class="footer-note">Conteúdo elaborado com apoio de IA generativa, sob revisão do autor.</p>
-    </div>
-  </footer>
+  <footer class="pt-rodape">
+  <p><strong>Prof. Dr. Laerte Peotta de Melo</strong> · Universidade de Brasília (UnB) · <a href="../index.html">peotta.github.io</a></p>
+  <p class="pt-rodape-ia">Conteúdo elaborado com apoio de IA generativa, sob revisão do autor.</p>
+</footer>
 
   <script>
     function copyCommand(el, text) {
@@ -722,7 +722,7 @@ cd ravens</div>
           if (tip && tip.classList.contains('code-box-tip')) {
             const original = tip.textContent;
             tip.textContent = 'Comando copiado para a área de transferência!';
-            tip.style.color = '#48ff8b';
+            tip.style.color = '#006633';
             setTimeout(() => {
               tip.textContent = original;
               tip.style.color = '';
