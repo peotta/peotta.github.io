@@ -1,4 +1,4 @@
-import{S as e,h as t,x as n}from"./theme-unb-04FydKKL.js";import{s as r,u as i}from"./theme-unb-guia-PJ3o8kyM.js";var a=e(),o=n(),s={ccna:{arquivo:`certificacoes/ccna.html`,nome:`CCNA`,brandSub:`certificações / CCNA`,eyebrow:`Cisco CCNA 200-301 v1.1 • Plano de estudos`,titulo:`Preparação CCNA em 60 minutos por dia`,lead:[`Roteiro progressivo de 16 semanas com teoria, laboratórios, revisão, questões, comandos Cisco IOS e simulado final, alinhado à rotina de estudo diária.`],tags:[`16 semanas`,`112 horas`,`Laboratórios semanais`,`Subnetting recorrente`],stats:[{rotulo:`Certificação`,valor:`CCNA 200-301`},{rotulo:`Carga diária`,valor:`60 min`},{rotulo:`Duração`,valor:`16 semanas`},{rotulo:`Foco`,valor:`Teoria + prática`}],grupos:[{label:`Plano`,ids:[`plano-de-estudos-ccna-cisco-200-301`,`objetivo-do-plano`,`domínios-do-exame-ccna-200-301`,`estratégia-geral-de-estudo`,`organização-de-cada-sessão-de-60-minutos`,`ferramentas-recomendadas`]},{label:`16 semanas`,id:`plano-semanal-completo-16-semanas`,semanas:!0},{label:`Reta final`,ids:[`checklist-de-comandos-essenciais`,`temas-prioritários-para-aprovação`,`regra-de-estudo-para-subnetting`,`critério-para-marcar-a-prova`,`cronograma-resumido`,`observações-finais`]}],rotulos:{"plano-de-estudos-ccna-cisco-200-301":`Ficha do plano`,"domínios-do-exame-ccna-200-301":`Domínios do exame`,"organização-de-cada-sessão-de-60-minutos":`Sessão de 60 minutos`}},"ccna-cybersecurity":{arquivo:`certificacoes/ccna-cybersecurity.html`,nome:`CCNA Cybersecurity`,brandSub:`certificações / CCNA Cybersecurity`,eyebrow:`Cisco CCNA Cybersecurity 200-201 CCNACBR • Plano de estudos`,titulo:`Preparação para CCNA Cybersecurity com foco em SOC`,lead:[`Roteiro progressivo de 8 semanas para estudar fundamentos, monitoramento, análise em host, análise de intrusão em rede e procedimentos de resposta.`,`A proposta combina teoria curta, revisão, laboratórios defensivos, análise de logs, leitura de PCAP e simulados.`],tags:[`8 semanas`,`SOC`,`Wireshark`,`Logs`,`200-201 CCNACBR`],stats:[{rotulo:`Exame CCNACBR v1.2`,valor:`200-201`},{rotulo:`Duração oficial do exame`,valor:`120 min`},{rotulo:`Preço informado pela Cisco`,valor:`US$ 300`},{rotulo:`Idioma informado pela Cisco`,valor:`Inglês`}],grupos:[{label:`Plano`,ids:[`netacad`,`objetivo`,`dominios`,`estrategia`,`rotina`,`ferramentas`,`semanas`]},{label:`Prática e prova`,ids:[`labs`,`labs-wireshark`,`checklist`,`exame`,`referencias`]}],rotulos:{netacad:`Turma na NetAcad`,objetivo:`Objetivo do plano`,semanas:`Plano de 8 semanas`,exame:`Exame e agendamento`,referencias:`Referências`}},ccst:{arquivo:`certificacoes/ccst.html`,nome:`CCST Cybersecurity`,brandSub:`certificações / CCST Cybersecurity`,eyebrow:`Cisco CCST Cybersecurity 100-160 • Plano de estudos`,titulo:`Preparação CCST Cybersecurity em 60 minutos por dia`,lead:[`Roteiro progressivo de 6 semanas com teoria, revisão, laboratórios defensivos, vocabulário essencial, questões e simulado final para a certificação Cisco Certified Support Technician Cybersecurity.`],tags:[`6 semanas`,`42 horas`,`Labs defensivos`,`SOC nível 1`],stats:[{rotulo:`Exame CCST Cybersecurity`,valor:`100-160`},{rotulo:`Duração oficial do exame`,valor:`50 min`},{rotulo:`Questões aproximadas, podendo variar`,valor:`40-50`},{rotulo:`Preço informado pela Cisco`,valor:`US$ 125`}],grupos:[{label:`Plano`,ids:[`objetivo`,`dominios`,`estrategia`,`rotina`,`ferramentas`,`semanas`]},{label:`Prova`,ids:[`checklist`,`prontidao`,`exame`,`cronograma`,`referencias`]}],rotulos:{objetivo:`Objetivo do plano`,dominios:`Domínios do exame`,rotina:`Sessão de 60 minutos`,semanas:`Plano de 6 semanas`,checklist:`Checklist essencial`,exame:`Exame e agendamento`,referencias:`Referências`}},fortinet:{arquivo:`certificacoes/fortinet.html`,nome:`Fortinet NSE`,brandSub:`certificações / Fortinet NSE`,eyebrow:`Redes • Cibersegurança • Fortinet`,titulo:`Guia de Estudos Fortinet NSE 1 a NSE 3`,lead:[`Roteiro detalhado para iniciar a trilha Fortinet, entender a relação entre os antigos níveis NSE 1, NSE 2 e NSE 3 e as certificações atuais FCF e FCA, além de acessar cursos, certificações e cadastro de novo usuário.`],tags:[],stats:[{rotulo:`Fundamentos de cibersegurança`,valor:`FCF`},{rotulo:`Operação básica com FortiGate`,valor:`FCA`},{rotulo:`Da base ao especialista`,valor:`5 níveis`},{rotulo:`Certificações NSE atuais`,valor:`11 cert.`}],grupos:[{label:`Trilha`,ids:[`visao-geral`,`niveis`,`trilha`,`cadastro`,`badges`]},{label:`Estudo`,ids:[`topicos`,`custos`,`cronograma`,`links`,`checklist`]}],rotulos:{niveis:`Níveis da certificação`,trilha:`Trilha NSE 1 a NSE 3`,cadastro:`Cadastro no portal`,badges:`Badges`,topicos:`Tópicos cobrados`,custos:`Custos e acesso`,cronograma:`Plano de estudo`}}},c={ccna:`<section id="plano-de-estudos-ccna-cisco-200-301">
+import{S as e,h as t,x as n}from"./theme-unb-04FydKKL.js";import{s as r,u as i}from"./theme-unb-guia-PJ3o8kyM.js";var a=e(),o=n(),s={ccna:{arquivo:`certificacoes/ccna.html`,nome:`CCNA`,brandSub:`certificações / CCNA`,eyebrow:`Cisco CCNA 200-301 v1.1 • Plano de estudos`,titulo:`Preparação CCNA em 60 minutos por dia`,lead:[`Roteiro progressivo de 16 semanas com teoria, laboratórios, revisão, questões, comandos Cisco IOS e simulado final, alinhado à rotina de estudo diária.`],tags:[`16 semanas`,`112 horas`,`Laboratórios semanais`,`Subnetting recorrente`],stats:[{rotulo:`Exame`,valor:`200-301 CCNA v1.1`},{rotulo:`Duração da prova`,valor:`120 min`},{rotulo:`Preço informado pela Cisco`,valor:`US$ 300`},{rotulo:`Plano de estudo`,valor:`16 semanas`}],rotulos:{"plano-de-estudos-ccna-cisco-200-301":`Ficha do plano`,"objetivo-do-plano":`Objetivo do plano`,"estratégia-geral-de-estudo":`Estratégia geral`,"organização-de-cada-sessão-de-60-minutos":`Sessão de 60 minutos`,"regra-de-estudo-para-subnetting":`Regra para subnetting`,"ferramentas-recomendadas":`Ferramentas e materiais`,"plano-semanal-completo-16-semanas":`Visão das 16 semanas`,"checklist-de-comandos-essenciais":`Checklist de comandos`,"temas-prioritários-para-aprovação":`Temas prioritários`,"critério-para-marcar-a-prova":`Critério para marcar a prova`,"observações-finais":`Observações finais`,exame:`Exame e agendamento`,referencias:`Referências`}},"ccna-cybersecurity":{arquivo:`certificacoes/ccna-cybersecurity.html`,nome:`CCNA Cybersecurity`,brandSub:`certificações / CCNA Cybersecurity`,eyebrow:`Cisco CCNA Cybersecurity 200-201 CCNACBR • Plano de estudos`,titulo:`Preparação para CCNA Cybersecurity com foco em SOC`,lead:[`Roteiro progressivo de 8 semanas para estudar fundamentos, monitoramento, análise em host, análise de intrusão em rede e procedimentos de resposta.`,`A proposta combina teoria curta, revisão, laboratórios defensivos, análise de logs, leitura de PCAP e simulados.`],tags:[`8 semanas`,`SOC`,`Wireshark`,`Logs`,`200-201 CCNACBR`],stats:[{rotulo:`Exame`,valor:`200-201 CCNACBR v1.2`},{rotulo:`Duração da prova`,valor:`120 min`},{rotulo:`Preço informado pela Cisco`,valor:`US$ 300`},{rotulo:`Plano de estudo`,valor:`8 semanas`}],rotulos:{objetivo:`Objetivo do plano`,netacad:`Turma na NetAcad`,estrategia:`Estratégia geral`,rotina:`Rotina semanal`,ferramentas:`Ferramentas e materiais`,semanas:`Visão das 8 semanas`,labs:`Laboratórios recomendados`,"labs-wireshark":`Laboratórios Wireshark`,checklist:`Checklist antes da prova`,prontidao:`Critério para marcar a prova`,exame:`Exame e agendamento`,referencias:`Referências`}},ccst:{arquivo:`certificacoes/ccst.html`,nome:`CCST Cybersecurity`,brandSub:`certificações / CCST Cybersecurity`,eyebrow:`Cisco CCST Cybersecurity 100-160 • Plano de estudos`,titulo:`Preparação CCST Cybersecurity em 60 minutos por dia`,lead:[`Roteiro progressivo de 6 semanas com teoria, revisão, laboratórios defensivos, vocabulário essencial, questões e simulado final para a certificação Cisco Certified Support Technician Cybersecurity.`],tags:[`6 semanas`,`42 horas`,`Labs defensivos`,`SOC nível 1`],stats:[{rotulo:`Exame`,valor:`100-160 CCST Cybersecurity`},{rotulo:`Duração da prova`,valor:`50 min`},{rotulo:`Preço informado pela Cisco`,valor:`US$ 125`},{rotulo:`Plano de estudo`,valor:`6 semanas`}],rotulos:{objetivo:`Objetivo do plano`,estrategia:`Estratégia geral`,rotina:`Sessão de 60 minutos`,ferramentas:`Ferramentas e materiais`,semanas:`Visão das 6 semanas`,checklist:`Checklist essencial`,prontidao:`Critério para marcar a prova`,exame:`Exame e agendamento`,referencias:`Referências`}},fortinet:{arquivo:`certificacoes/fortinet.html`,nome:`Fortinet NSE`,brandSub:`certificações / Fortinet NSE`,eyebrow:`Redes • Cibersegurança • Fortinet`,titulo:`Guia de Estudos Fortinet NSE 1 a NSE 3`,lead:[`Roteiro detalhado para iniciar a trilha Fortinet, entender a relação entre os antigos níveis NSE 1, NSE 2 e NSE 3 e as certificações atuais FCF e FCA, além de acessar cursos, certificações e cadastro de novo usuário.`],tags:[],stats:[{rotulo:`Fundamentos de cibersegurança`,valor:`FCF`},{rotulo:`Operação básica com FortiGate`,valor:`FCA`},{rotulo:`Da base ao especialista`,valor:`5 níveis`},{rotulo:`Certificações NSE atuais`,valor:`11 cert.`}],grupos:[{label:`Trilha`,ids:[`visao-geral`,`niveis`,`trilha`,`cadastro`,`badges`]},{label:`Estudo`,ids:[`topicos`,`custos`,`cronograma`,`links`,`checklist`]}],rotulos:{niveis:`Níveis da certificação`,trilha:`Trilha NSE 1 a NSE 3`,cadastro:`Cadastro no portal`,badges:`Badges`,topicos:`Tópicos cobrados`,custos:`Custos e acesso`,cronograma:`Plano de estudo`}}},c=`20/12/2026`,l=[`A certificação`,`O que cai na prova`,`Como estudar`,`Plano semanal`,`Prática`,`Reta final`,`Exame e agendamento`],u={ccna:{partes:[[`plano-de-estudos-ccna-cisco-200-301`,`objetivo-do-plano`,`@ficha`],[`@dominios`],[`estratégia-geral-de-estudo`,`organização-de-cada-sessão-de-60-minutos`,`regra-de-estudo-para-subnetting`,`ferramentas-recomendadas`],[`plano-semanal-completo-16-semanas`,`@semanas`],[`@praticas`,`checklist-de-comandos-essenciais`],[`temas-prioritários-para-aprovação`,`critério-para-marcar-a-prova`,`@cronograma`,`observações-finais`],[`exame`,`referencias`]],secaoDominios:`domínios-do-exame-ccna-200-301`,secaoCronograma:`cronograma-resumido`,ficha:[[`Exame`,`200-301 CCNA v1.1`],[`Nome oficial`,`Implementing and Administering Cisco Solutions`],[`Duração`,`120 minutos`],[`Preço`,`US$ 300 ou Cisco Learning Credits`],[`Idioma`,`Inglês`],[`Número de questões`,`Não informado pela Cisco`],[`Resultado`,`Aprovado ou reprovado, disponível online em até 48 horas`],[`Pré-requisitos`,`Nenhum`],[`Validade`,`3 anos`],[`Agendamento`,`Pearson VUE, parceira da Cisco que aplica o exame`]],avisoFicha:`<strong>Mudança de versão.</strong> Segundo a Cisco, a versão 1.1 do exame pode ser feita até <strong>2 de fevereiro de 2027</strong>. A partir de <strong>3 de fevereiro de 2027</strong> passa a valer a versão 2.0, com tópicos revistos. Este plano segue a versão 1.1.`,fontes:[[`Página do exame 200-301 CCNA`,`https://www.cisco.com/site/us/en/learn/training-certifications/exams/ccna.html`],[`Página da certificação CCNA`,`https://www.cisco.com/site/us/en/learn/training-certifications/certifications/enterprise/ccna/index.html`]],fonteDominios:[`Tópicos oficiais do exame 200-301 CCNA v1.1`,`https://learningnetwork.cisco.com/s/ccna-v1-1-exam-topics`],dominios:[{nome:`Network Fundamentals`,peso:`20%`,foco:`Fundamentos de redes, IPv4, subnetting e IPv6`,prioridade:`Alta`,semanas:[1,2,3]},{nome:`Network Access`,peso:`20%`,foco:`Switching, VLANs e trunk, inter-VLAN routing, EtherChannel, STP, wireless, CDP e LLDP`,prioridade:`Alta`,semanas:[4,5,6,7,13]},{nome:`IP Connectivity`,peso:`25%`,foco:`Roteamento estático e OSPFv2 single-area`,prioridade:`Muito alta`,semanas:[9,10]},{nome:`IP Services`,peso:`10%`,foco:`DHCP, DNS, NAT/PAT, NTP, Syslog, SNMP, QoS, backup de configuração e SSH`,prioridade:`Média`,semanas:[11,12,13]},{nome:`Security Fundamentals`,peso:`15%`,foco:`Segurança de camada 2, senhas, SSH, ACLs e VPNs`,prioridade:`Alta`,semanas:[8,14]},{nome:`Automation and Programmability`,peso:`10%`,foco:`SDN, APIs REST, JSON, Ansible e Terraform`,prioridade:`Média`,semanas:[15]}],revisao:`A semana 16 revisa todos os domínios.`,fases:[{nome:`Fundamentos de redes`,semanas:[1,2,3]},{nome:`Switching e camada 2`,semanas:[4,5,6,7,8]},{nome:`Roteamento`,semanas:[9,10]},{nome:`Serviços IP, wireless e gerenciamento`,semanas:[11,12,13]},{nome:`Segurança e automação`,semanas:[14,15]},{nome:`Revisão final`,semanas:[16]}]},"ccna-cybersecurity":{partes:[[`objetivo`,`netacad`,`@ficha`],[`@dominios`],[`estrategia`,`rotina`,`ferramentas`],[`semanas`,`@semanas`],[`@praticas`,`labs`,`labs-wireshark`],[`checklist`,`prontidao`,`@cronograma`],[`exame`,`referencias`]],secaoDominios:`dominios`,secaoCronograma:`cronograma`,ficha:[[`Exame`,`200-201 CCNACBR v1.2`],[`Nome oficial`,`Understanding Cisco Cybersecurity Operations Fundamentals`],[`Duração`,`120 minutos`],[`Preço`,`US$ 300 ou Cisco Learning Credits`],[`Idioma`,`Inglês`],[`Número de questões`,`Não informado pela Cisco`],[`Resultado`,`Aprovado ou reprovado, disponível online em até 48 horas`],[`Certificação obtida`,`CCNA Cybersecurity (o exame também vale para recertificação)`]],fontes:[[`Página do exame 200-201 CCNACBR`,`https://www.cisco.com/site/us/en/learn/training-certifications/exams/ccnacbr.html`],[`CCNA Cybersecurity: exames e treinamento`,`https://www.cisco.com/site/us/en/learn/training-certifications/certifications/cybersecurity/ccna-cybersecurity/exams-and-training.html`]],fonteDominios:[`Tópicos oficiais do exame 200-201 CCNACBR`,`https://learningnetwork.cisco.com/s/ccnacbr-exam-topics`],dominios:[{nome:`Security Concepts`,foco:`CIA, risco, ameaças, vulnerabilidades, malware, criptografia, identidade e controles.`,peso:`20%`,prioridade:`Alta`,semanas:[1,2]},{nome:`Security Monitoring`,foco:`Logs, SIEM, alertas, eventos, incidentes, IoC, falso positivo e falso negativo.`,peso:`25%`,prioridade:`Muito alta`,semanas:[3]},{nome:`Host-Based Analysis`,foco:`Processos, serviços, autenticação, arquivos suspeitos, persistência e evidências em endpoint.`,peso:`20%`,prioridade:`Muito alta`,semanas:[4]},{nome:`Network Intrusion Analysis`,foco:`PCAP, NetFlow, TCP/IP, portas, protocolos, IDS, assinaturas e padrões de ataque.`,peso:`20%`,prioridade:`Muito alta`,semanas:[5]},{nome:`Security Policies and Procedures`,foco:`Resposta a incidentes, escalonamento, severidade, cadeia de custódia, relatórios e conformidade.`,peso:`15%`,prioridade:`Alta`,semanas:[6]}],revisao:`As semanas 7 e 8 revisam todos os domínios.`,fases:[{nome:`Fundamentos`,semanas:[1,2]},{nome:`Monitoramento e análise`,semanas:[3,4,5]},{nome:`Políticas e resposta`,semanas:[6]},{nome:`Revisão e simulados`,semanas:[7,8]}]},ccst:{partes:[[`objetivo`,`@ficha`],[`@dominios`],[`estrategia`,`rotina`,`ferramentas`],[`semanas`,`@semanas`],[`@praticas`],[`checklist`,`prontidao`,`@cronograma`],[`exame`,`referencias`]],secaoDominios:`dominios`,secaoCronograma:`cronograma`,ficha:[[`Exame`,`100-160 CCST Cybersecurity`],[`Nome oficial`,`Cisco Certified Support Technician Cybersecurity`],[`Duração`,`50 minutos`],[`Preço`,`US$ 125`],[`Idiomas`,`Inglês, árabe, chinês, espanhol, francês, japonês e português`],[`Número de questões`,`Não informado pela Cisco`]],fontes:[[`Página do exame 100-160 CCST Cybersecurity`,`https://www.cisco.com/site/us/en/learn/training-certifications/exams/ccst-cybersecurity.html`]],fonteDominios:[`Tópicos oficiais do exame 100-160 CCST Cybersecurity`,`https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics`],semPeso:`A Cisco lista os cinco domínios do exame, mas não divulga o peso de cada um.`,dominios:[{nome:`Essential Security Principles`,foco:`CIA, ameaças, vulnerabilidades, risco, controles e conceitos básicos`,prioridade:`Alta`,semanas:[1]},{nome:`Basic Network Security Concepts`,foco:`Firewall, IDS/IPS, VPN, segmentação, portas, protocolos e tráfego`,prioridade:`Muito alta`,semanas:[2]},{nome:`Endpoint Security Concepts`,foco:`Antivírus, EDR, hardening, patching, backup e proteção de dispositivos`,prioridade:`Alta`,semanas:[3]},{nome:`Vulnerability Assessment and Risk Management`,foco:`CVE, CVSS, scanner, exposição, probabilidade, impacto e tratamento de risco`,prioridade:`Alta`,semanas:[4]},{nome:`Incident Handling`,foco:`Eventos, incidentes, logs, escalonamento, contenção, erradicação e recuperação`,prioridade:`Muito alta`,semanas:[5]}],revisao:`A semana 6 revisa todos os domínios.`,fases:[{nome:`Princípios e redes`,semanas:[1,2]},{nome:`Endpoints e risco`,semanas:[3,4]},{nome:`Incidentes`,semanas:[5]},{nome:`Revisão final`,semanas:[6]}]}},d={ccna:`<section id="plano-de-estudos-ccna-cisco-200-301">
 <h2>Plano de Estudos CCNA Cisco 200-301</h2>
 <p><strong>Prof:</strong> Dr.\xA0Laerte Peotta de Melo<br />
         <strong>Certificação:</strong> Cisco Certified Network Associate
@@ -247,7 +247,8 @@ import{S as e,h as t,x as n}from"./theme-unb-04FydKKL.js";import{s as r,u as i}f
 <h2>Semana 1 - Fundamentos de redes</h2>
 <p><strong>Objetivo:</strong> compreender os fundamentos de
         comunicação em redes, dispositivos e modelos de referência.</p>
-        <table>
+        <h3>Conteúdos</h3>
+<table>
         <colgroup>
         <col style="width: 42%" />
         <col style="width: 57%" />
@@ -296,7 +297,7 @@ import{S as e,h as t,x as n}from"./theme-unb-04FydKKL.js";import{s as r,u as i}f
         </tr>
         </tbody>
         </table>
-        <h3 id="laboratório-da-semana">Laboratório da semana</h3>
+        <h3 id="laboratório-da-semana">Prática da semana</h3>
         <p>Montar uma topologia simples com:</p>
         <ul>
         <li>2 PCs;</li>
@@ -305,7 +306,7 @@ import{S as e,h as t,x as n}from"./theme-unb-04FydKKL.js";import{s as r,u as i}f
         <li>testes com <code>ping</code>;</li>
         <li>verificação da tabela MAC.</li>
         </ul>
-        <h3 id="comandos-principais">Comandos principais</h3>
+        <h3 id="comandos-principais">Comandos e ferramentas</h3>
         <div class="sourceCode" id="cb1"><pre
         class="sourceCode bash"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="ex">show</span> mac address-table</span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="ex">show</span> interfaces status</span>
@@ -317,7 +318,8 @@ import{S as e,h as t,x as n}from"./theme-unb-04FydKKL.js";import{s as r,u as i}f
 <h2>Semana 2 - IPv4 e subnetting básico</h2>
 <p><strong>Objetivo:</strong> dominar os fundamentos de
         endereçamento IPv4 e iniciar a prática de subnetting.</p>
-        <table>
+        <h3>Conteúdos</h3>
+<table>
         <thead>
         <tr class="header">
         <th>Assunto</th>
@@ -355,7 +357,7 @@ import{S as e,h as t,x as n}from"./theme-unb-04FydKKL.js";import{s as r,u as i}f
         </tr>
         </tbody>
         </table>
-        <h3 id="laboratório-da-semana-1">Laboratório da semana</h3>
+        <h3 id="laboratório-da-semana-1">Prática da semana</h3>
         <p>Montar duas redes IPv4 separadas e testar:</p>
         <ul>
         <li>endereçamento manual nos PCs;</li>
@@ -363,7 +365,7 @@ import{S as e,h as t,x as n}from"./theme-unb-04FydKKL.js";import{s as r,u as i}f
         <li>comunicação dentro da mesma sub-rede;</li>
         <li>ausência de comunicação entre sub-redes sem roteamento.</li>
         </ul>
-        <h3 id="comandos-principais-1">Comandos principais</h3>
+        <h3 id="comandos-principais-1">Comandos e ferramentas</h3>
         <div class="sourceCode" id="cb2"><pre
         class="sourceCode bash"><code class="sourceCode bash"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="ex">ipconfig</span></span>
 <span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a><span class="fu">ping</span></span>
@@ -375,7 +377,8 @@ import{S as e,h as t,x as n}from"./theme-unb-04FydKKL.js";import{s as r,u as i}f
 <h2>Semana 3 - Subnetting avançado e IPv6</h2>
 <p><strong>Objetivo:</strong> consolidar subnetting e introduzir
         os principais conceitos de IPv6 cobrados no exame.</p>
-        <table>
+        <h3>Conteúdos</h3>
+<table>
         <thead>
         <tr class="header">
         <th>Assunto</th>
@@ -413,7 +416,7 @@ import{S as e,h as t,x as n}from"./theme-unb-04FydKKL.js";import{s as r,u as i}f
         </tr>
         </tbody>
         </table>
-        <h3 id="laboratório-da-semana-2">Laboratório da semana</h3>
+        <h3 id="laboratório-da-semana-2">Prática da semana</h3>
         <p>Montar uma pequena rede com IPv4 e IPv6:</p>
         <ul>
         <li>configurar endereços IPv4;</li>
@@ -422,7 +425,7 @@ import{S as e,h as t,x as n}from"./theme-unb-04FydKKL.js";import{s as r,u as i}f
         <code>ping ipv6</code>;</li>
         <li>verificar interfaces.</li>
         </ul>
-        <h3 id="comandos-principais-2">Comandos principais</h3>
+        <h3 id="comandos-principais-2">Comandos e ferramentas</h3>
         <div class="sourceCode" id="cb3"><pre
         class="sourceCode bash"><code class="sourceCode bash"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="ex">show</span> ip interface brief</span>
 <span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a><span class="ex">show</span> ipv6 interface brief</span>
@@ -434,7 +437,8 @@ import{S as e,h as t,x as n}from"./theme-unb-04FydKKL.js";import{s as r,u as i}f
 <h2>Semana 4 - Switching básico</h2>
 <p><strong>Objetivo:</strong> compreender o funcionamento de
         switches e a lógica de VLANs em ambiente local.</p>
-        <table>
+        <h3>Conteúdos</h3>
+<table>
         <thead>
         <tr class="header">
         <th>Assunto</th>
@@ -476,7 +480,7 @@ import{S as e,h as t,x as n}from"./theme-unb-04FydKKL.js";import{s as r,u as i}f
         </tr>
         </tbody>
         </table>
-        <h3 id="laboratório-da-semana-3">Laboratório da semana</h3>
+        <h3 id="laboratório-da-semana-3">Prática da semana</h3>
         <p>Criar VLANs em um switch:</p>
         <ul>
         <li>VLAN 10 - ALUNOS;</li>
@@ -484,7 +488,7 @@ import{S as e,h as t,x as n}from"./theme-unb-04FydKKL.js";import{s as r,u as i}f
         <li>associar portas às VLANs;</li>
         <li>testar isolamento entre VLANs.</li>
         </ul>
-        <h3 id="comandos-principais-3">Comandos principais</h3>
+        <h3 id="comandos-principais-3">Comandos e ferramentas</h3>
         <div class="sourceCode" id="cb4"><pre
         class="sourceCode bash"><code class="sourceCode bash"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="ex">vlan</span> 10</span>
 <span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a><span class="ex">name</span> ALUNOS</span>
@@ -500,7 +504,8 @@ import{S as e,h as t,x as n}from"./theme-unb-04FydKKL.js";import{s as r,u as i}f
 <h2>Semana 5 - VLANs e trunk</h2>
 <p><strong>Objetivo:</strong> configurar VLANs em múltiplos
         switches e compreender o funcionamento de trunks 802.1Q.</p>
-        <table>
+        <h3>Conteúdos</h3>
+<table>
         <thead>
         <tr class="header">
         <th>Assunto</th>
@@ -538,7 +543,7 @@ import{S as e,h as t,x as n}from"./theme-unb-04FydKKL.js";import{s as r,u as i}f
         </tr>
         </tbody>
         </table>
-        <h3 id="laboratório-da-semana-4">Laboratório da semana</h3>
+        <h3 id="laboratório-da-semana-4">Prática da semana</h3>
         <p>Montar:</p>
         <ul>
         <li>2 switches;</li>
@@ -546,7 +551,7 @@ import{S as e,h as t,x as n}from"./theme-unb-04FydKKL.js";import{s as r,u as i}f
         <li>trunk entre switches;</li>
         <li>PCs da mesma VLAN em switches diferentes.</li>
         </ul>
-        <h3 id="comandos-principais-4">Comandos principais</h3>
+        <h3 id="comandos-principais-4">Comandos e ferramentas</h3>
         <div class="sourceCode" id="cb5"><pre
         class="sourceCode bash"><code class="sourceCode bash"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="ex">interface</span> fa0/24</span>
 <span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a><span class="ex">switchport</span> mode trunk</span>
@@ -559,7 +564,8 @@ import{S as e,h as t,x as n}from"./theme-unb-04FydKKL.js";import{s as r,u as i}f
 <h2>Semana 6 - Inter-VLAN routing e EtherChannel</h2>
 <p><strong>Objetivo:</strong> permitir comunicação entre VLANs e
         configurar agregação de links com EtherChannel.</p>
-        <table>
+        <h3>Conteúdos</h3>
+<table>
         <thead>
         <tr class="header">
         <th>Assunto</th>
@@ -601,7 +607,7 @@ import{S as e,h as t,x as n}from"./theme-unb-04FydKKL.js";import{s as r,u as i}f
         </tr>
         </tbody>
         </table>
-        <h3 id="laboratório-da-semana-5">Laboratório da semana</h3>
+        <h3 id="laboratório-da-semana-5">Prática da semana</h3>
         <p>Montar:</p>
         <ul>
         <li>VLAN 10 e VLAN 20;</li>
@@ -609,7 +615,7 @@ import{S as e,h as t,x as n}from"./theme-unb-04FydKKL.js";import{s as r,u as i}f
         <li>trunk entre switch e roteador;</li>
         <li>EtherChannel entre dois switches.</li>
         </ul>
-        <h3 id="comandos-principais-5">Comandos principais</h3>
+        <h3 id="comandos-principais-5">Comandos e ferramentas</h3>
         <div class="sourceCode" id="cb6"><pre
         class="sourceCode bash"><code class="sourceCode bash"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="ex">interface</span> g0/0.10</span>
 <span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a><span class="ex">encapsulation</span> dot1Q 10</span>
@@ -628,7 +634,8 @@ import{S as e,h as t,x as n}from"./theme-unb-04FydKKL.js";import{s as r,u as i}f
 <h2>Semana 7 - STP e Rapid PVST+</h2>
 <p><strong>Objetivo:</strong> compreender prevenção de loops em
         camada 2 e funcionamento do STP.</p>
-        <table>
+        <h3>Conteúdos</h3>
+<table>
         <thead>
         <tr class="header">
         <th>Assunto</th>
@@ -666,7 +673,7 @@ import{S as e,h as t,x as n}from"./theme-unb-04FydKKL.js";import{s as r,u as i}f
         </tr>
         </tbody>
         </table>
-        <h3 id="laboratório-da-semana-6">Laboratório da semana</h3>
+        <h3 id="laboratório-da-semana-6">Prática da semana</h3>
         <p>Montar topologia triangular com 3 switches:</p>
         <ul>
         <li>observar eleição do root bridge;</li>
@@ -674,7 +681,7 @@ import{S as e,h as t,x as n}from"./theme-unb-04FydKKL.js";import{s as r,u as i}f
         <li>verificar portas bloqueadas;</li>
         <li>testar convergência.</li>
         </ul>
-        <h3 id="comandos-principais-6">Comandos principais</h3>
+        <h3 id="comandos-principais-6">Comandos e ferramentas</h3>
         <div class="sourceCode" id="cb7"><pre
         class="sourceCode bash"><code class="sourceCode bash"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a><span class="ex">show</span> spanning-tree</span>
 <span id="cb7-2"><a href="#cb7-2" aria-hidden="true" tabindex="-1"></a><span class="ex">spanning-tree</span> vlan 1 root primary</span>
@@ -685,7 +692,8 @@ import{S as e,h as t,x as n}from"./theme-unb-04FydKKL.js";import{s as r,u as i}f
 <h2>Semana 8 - Segurança de camada 2</h2>
 <p><strong>Objetivo:</strong> aplicar mecanismos de proteção em
         switches de acesso.</p>
-        <table>
+        <h3>Conteúdos</h3>
+<table>
         <thead>
         <tr class="header">
         <th>Assunto</th>
@@ -727,7 +735,7 @@ import{S as e,h as t,x as n}from"./theme-unb-04FydKKL.js";import{s as r,u as i}f
         </tr>
         </tbody>
         </table>
-        <h3 id="laboratório-da-semana-7">Laboratório da semana</h3>
+        <h3 id="laboratório-da-semana-7">Prática da semana</h3>
         <p>Configurar:</p>
         <ul>
         <li>PortFast;</li>
@@ -736,7 +744,7 @@ import{S as e,h as t,x as n}from"./theme-unb-04FydKKL.js";import{s as r,u as i}f
         <li>limite de MAC por porta;</li>
         <li>violação de segurança.</li>
         </ul>
-        <h3 id="comandos-principais-7">Comandos principais</h3>
+        <h3 id="comandos-principais-7">Comandos e ferramentas</h3>
         <div class="sourceCode" id="cb8"><pre
         class="sourceCode bash"><code class="sourceCode bash"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a><span class="ex">interface</span> fa0/1</span>
 <span id="cb8-2"><a href="#cb8-2" aria-hidden="true" tabindex="-1"></a><span class="ex">spanning-tree</span> portfast</span>
@@ -752,7 +760,8 @@ import{S as e,h as t,x as n}from"./theme-unb-04FydKKL.js";import{s as r,u as i}f
 <h2>Semana 9 - Roteamento estático</h2>
 <p><strong>Objetivo:</strong> compreender a tabela de roteamento
         e configurar rotas estáticas, default e flutuantes.</p>
-        <table>
+        <h3>Conteúdos</h3>
+<table>
         <thead>
         <tr class="header">
         <th>Assunto</th>
@@ -794,7 +803,7 @@ import{S as e,h as t,x as n}from"./theme-unb-04FydKKL.js";import{s as r,u as i}f
         </tr>
         </tbody>
         </table>
-        <h3 id="laboratório-da-semana-8">Laboratório da semana</h3>
+        <h3 id="laboratório-da-semana-8">Prática da semana</h3>
         <p>Montar:</p>
         <ul>
         <li>3 roteadores em linha;</li>
@@ -803,7 +812,7 @@ import{S as e,h as t,x as n}from"./theme-unb-04FydKKL.js";import{s as r,u as i}f
         <li>rota default;</li>
         <li>rota flutuante.</li>
         </ul>
-        <h3 id="comandos-principais-8">Comandos principais</h3>
+        <h3 id="comandos-principais-8">Comandos e ferramentas</h3>
         <div class="sourceCode" id="cb9"><pre
         class="sourceCode bash"><code class="sourceCode bash"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a><span class="ex">ip</span> route 192.168.20.0 255.255.255.0 10.0.0.2</span>
 <span id="cb9-2"><a href="#cb9-2" aria-hidden="true" tabindex="-1"></a><span class="ex">ip</span> route 0.0.0.0 0.0.0.0 10.0.0.1</span>
@@ -815,7 +824,8 @@ import{S as e,h as t,x as n}from"./theme-unb-04FydKKL.js";import{s as r,u as i}f
 <h2>Semana 10 - OSPFv2 single-area</h2>
 <p><strong>Objetivo:</strong> configurar e diagnosticar OSPFv2
         em área única.</p>
-        <table>
+        <h3>Conteúdos</h3>
+<table>
         <thead>
         <tr class="header">
         <th>Assunto</th>
@@ -857,7 +867,7 @@ import{S as e,h as t,x as n}from"./theme-unb-04FydKKL.js";import{s as r,u as i}f
         </tr>
         </tbody>
         </table>
-        <h3 id="laboratório-da-semana-9">Laboratório da semana</h3>
+        <h3 id="laboratório-da-semana-9">Prática da semana</h3>
         <p>Montar:</p>
         <ul>
         <li>3 roteadores;</li>
@@ -866,7 +876,7 @@ import{S as e,h as t,x as n}from"./theme-unb-04FydKKL.js";import{s as r,u as i}f
         <li>passive-interface nas LANs;</li>
         <li>teste de falha de link.</li>
         </ul>
-        <h3 id="comandos-principais-9">Comandos principais</h3>
+        <h3 id="comandos-principais-9">Comandos e ferramentas</h3>
         <div class="sourceCode" id="cb10"><pre
         class="sourceCode bash"><code class="sourceCode bash"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a><span class="ex">router</span> ospf 1</span>
 <span id="cb10-2"><a href="#cb10-2" aria-hidden="true" tabindex="-1"></a><span class="ex">router-id</span> 1.1.1.1</span>
@@ -882,7 +892,8 @@ import{S as e,h as t,x as n}from"./theme-unb-04FydKKL.js";import{s as r,u as i}f
 <h2>Semana 11 - Serviços IP I</h2>
 <p><strong>Objetivo:</strong> configurar serviços essenciais de
         rede como DHCP, DNS e NAT.</p>
-        <table>
+        <h3>Conteúdos</h3>
+<table>
         <thead>
         <tr class="header">
         <th>Assunto</th>
@@ -924,7 +935,7 @@ import{S as e,h as t,x as n}from"./theme-unb-04FydKKL.js";import{s as r,u as i}f
         </tr>
         </tbody>
         </table>
-        <h3 id="laboratório-da-semana-10">Laboratório da semana</h3>
+        <h3 id="laboratório-da-semana-10">Prática da semana</h3>
         <p>Configurar:</p>
         <ul>
         <li>DHCP em roteador;</li>
@@ -932,7 +943,7 @@ import{S as e,h as t,x as n}from"./theme-unb-04FydKKL.js";import{s as r,u as i}f
         <li>rede interna e externa;</li>
         <li>teste de conectividade simulando acesso à Internet.</li>
         </ul>
-        <h3 id="comandos-principais-10">Comandos principais</h3>
+        <h3 id="comandos-principais-10">Comandos e ferramentas</h3>
         <div class="sourceCode" id="cb11"><pre
         class="sourceCode bash"><code class="sourceCode bash"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a><span class="ex">ip</span> dhcp pool LAN10</span>
 <span id="cb11-2"><a href="#cb11-2" aria-hidden="true" tabindex="-1"></a><span class="ex">network</span> 192.168.10.0 255.255.255.0</span>
@@ -949,7 +960,8 @@ import{S as e,h as t,x as n}from"./theme-unb-04FydKKL.js";import{s as r,u as i}f
 <h2>Semana 12 - Serviços IP II</h2>
 <p><strong>Objetivo:</strong> estudar serviços auxiliares de
         operação e gerenciamento de redes.</p>
-        <table>
+        <h3>Conteúdos</h3>
+<table>
         <thead>
         <tr class="header">
         <th>Assunto</th>
@@ -991,7 +1003,7 @@ import{S as e,h as t,x as n}from"./theme-unb-04FydKKL.js";import{s as r,u as i}f
         </tr>
         </tbody>
         </table>
-        <h3 id="laboratório-da-semana-11">Laboratório da semana</h3>
+        <h3 id="laboratório-da-semana-11">Prática da semana</h3>
         <p>Configurar:</p>
         <ul>
         <li>horário em roteador ou switch;</li>
@@ -999,7 +1011,7 @@ import{S as e,h as t,x as n}from"./theme-unb-04FydKKL.js";import{s as r,u as i}f
         <li>backup de configuração;</li>
         <li>verificação de logs.</li>
         </ul>
-        <h3 id="comandos-principais-11">Comandos principais</h3>
+        <h3 id="comandos-principais-11">Comandos e ferramentas</h3>
         <div class="sourceCode" id="cb12"><pre
         class="sourceCode bash"><code class="sourceCode bash"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a><span class="ex">show</span> clock</span>
 <span id="cb12-2"><a href="#cb12-2" aria-hidden="true" tabindex="-1"></a><span class="ex">clock</span> set 10:00:00 25 APR 2026</span>
@@ -1013,7 +1025,8 @@ import{S as e,h as t,x as n}from"./theme-unb-04FydKKL.js";import{s as r,u as i}f
 <h2>Semana 13 - Wireless e gerenciamento</h2>
 <p><strong>Objetivo:</strong> compreender conceitos de redes sem
         fio e acesso administrativo seguro.</p>
-        <table>
+        <h3>Conteúdos</h3>
+<table>
         <thead>
         <tr class="header">
         <th>Assunto</th>
@@ -1055,7 +1068,7 @@ import{S as e,h as t,x as n}from"./theme-unb-04FydKKL.js";import{s as r,u as i}f
         </tr>
         </tbody>
         </table>
-        <h3 id="laboratório-da-semana-12">Laboratório da semana</h3>
+        <h3 id="laboratório-da-semana-12">Prática da semana</h3>
         <p>Configurar:</p>
         <ul>
         <li>hostname;</li>
@@ -1065,7 +1078,7 @@ import{S as e,h as t,x as n}from"./theme-unb-04FydKKL.js";import{s as r,u as i}f
         <li>acesso SSH;</li>
         <li>descoberta de vizinhos com CDP/LLDP.</li>
         </ul>
-        <h3 id="comandos-principais-12">Comandos principais</h3>
+        <h3 id="comandos-principais-12">Comandos e ferramentas</h3>
         <div class="sourceCode" id="cb13"><pre
         class="sourceCode bash"><code class="sourceCode bash"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a><span class="fu">hostname</span> SW1</span>
 <span id="cb13-2"><a href="#cb13-2" aria-hidden="true" tabindex="-1"></a><span class="ex">ip</span> domain-name lab.local</span>
@@ -1083,7 +1096,8 @@ import{S as e,h as t,x as n}from"./theme-unb-04FydKKL.js";import{s as r,u as i}f
 <h2>Semana 14 - Segurança</h2>
 <p><strong>Objetivo:</strong> aplicar controles básicos de
         segurança em dispositivos e tráfego de rede.</p>
-        <table>
+        <h3>Conteúdos</h3>
+<table>
         <thead>
         <tr class="header">
         <th>Assunto</th>
@@ -1125,7 +1139,7 @@ import{S as e,h as t,x as n}from"./theme-unb-04FydKKL.js";import{s as r,u as i}f
         </tr>
         </tbody>
         </table>
-        <h3 id="laboratório-da-semana-13">Laboratório da semana</h3>
+        <h3 id="laboratório-da-semana-13">Prática da semana</h3>
         <p>Configurar:</p>
         <ul>
         <li>ACL standard;</li>
@@ -1134,7 +1148,7 @@ import{S as e,h as t,x as n}from"./theme-unb-04FydKKL.js";import{s as r,u as i}f
         <li>teste de bloqueio e permissão;</li>
         <li>acesso administrativo seguro.</li>
         </ul>
-        <h3 id="comandos-principais-13">Comandos principais</h3>
+        <h3 id="comandos-principais-13">Comandos e ferramentas</h3>
         <div class="sourceCode" id="cb14"><pre
         class="sourceCode bash"><code class="sourceCode bash"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a><span class="ex">access-list</span> 10 permit 192.168.10.0 0.0.0.255</span>
 <span id="cb14-2"><a href="#cb14-2" aria-hidden="true" tabindex="-1"></a><span class="ex">access-list</span> 10 deny any</span>
@@ -1153,7 +1167,8 @@ import{S as e,h as t,x as n}from"./theme-unb-04FydKKL.js";import{s as r,u as i}f
 <h2>Semana 15 - Automação, SDN e programabilidade</h2>
 <p><strong>Objetivo:</strong> compreender conceitos modernos de
         automação, APIs e redes baseadas em controladora.</p>
-        <table>
+        <h3>Conteúdos</h3>
+<table>
         <thead>
         <tr class="header">
         <th>Assunto</th>
@@ -1195,7 +1210,7 @@ import{S as e,h as t,x as n}from"./theme-unb-04FydKKL.js";import{s as r,u as i}f
         </tr>
         </tbody>
         </table>
-        <h3 id="exercício-da-semana">Exercício da semana</h3>
+        <h3 id="exercício-da-semana">Prática da semana</h3>
         <p>Interpretar um exemplo simples de JSON:</p>
         <div class="sourceCode" id="cb15"><pre
         class="sourceCode json"><code class="sourceCode json"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a><span class="fu">{</span></span>
@@ -1221,7 +1236,8 @@ import{S as e,h as t,x as n}from"./theme-unb-04FydKKL.js";import{s as r,u as i}f
 <h2>Semana 16 - Revisão final e simulado</h2>
 <p><strong>Objetivo:</strong> consolidar o conteúdo e avaliar
         prontidão para a prova.</p>
-        <table>
+        <h3>Conteúdos</h3>
+<table>
         <thead>
         <tr class="header">
         <th>Atividade</th>
@@ -1263,8 +1279,8 @@ import{S as e,h as t,x as n}from"./theme-unb-04FydKKL.js";import{s as r,u as i}f
         </tr>
         </tbody>
         </table>
-        <h3 id="laboratório-integrador-recomendado">Laboratório
-        integrador recomendado</h3>
+        <h3>Prática da semana</h3>
+<h4 id="laboratório-integrador-recomendado">Laboratório integrador recomendado</h4>
         <p>Montar uma rede com:</p>
         <ul>
         <li>3 roteadores;</li>
@@ -1548,6 +1564,40 @@ import{S as e,h as t,x as n}from"./theme-unb-04FydKKL.js";import{s as r,u as i}f
         80%.</p>
         <div class="callout"><strong>Observação:</strong> mantenha a prática de subnetting e laboratórios como rotina fixa. A consistência diária é o principal fator de aprovação.</div>
 </section>
+
+<section id="exame">
+<h2>Informações do exame e agendamento</h2>
+<p>A Cisco aplica o exame <strong>200-301 CCNA</strong> em parceria com a <strong>Pearson VUE</strong>, em ambiente seguro e supervisionado. O registro pode ser feito online pelo portal <strong>Cisco Certification Tracker</strong>, por telefone com a Pearson VUE ou em um centro de testes Pearson VUE, onde houver.</p>
+<p>Para refazer a prova, é preciso aguardar <strong>cinco dias corridos</strong> após a tentativa anterior.</p>
+
+      <div class="grid-3">
+        <div class="mini-card">
+          <h3>Onde fazer</h3>
+          <p>Centros de testes e agendamento da Pearson VUE.</p>
+          <p><a class="exam-link" href="https://www.pearsonvue.com/us/en/cisco.html" target="_blank" rel="noreferrer">Agendar pela Pearson VUE</a></p>
+        </div>
+        <div class="mini-card">
+          <h3>Link oficial Cisco</h3>
+          <p>Página oficial do exame 200-301 CCNA.</p>
+          <p><a class="exam-link" href="https://www.cisco.com/site/us/en/learn/training-certifications/exams/ccna.html" target="_blank" rel="noreferrer">Ver exame na Cisco</a></p>
+        </div>
+        <div class="mini-card">
+          <h3>Tópicos oficiais</h3>
+          <p>Lista oficial de tópicos do exame v1.1 no Cisco Learning Network.</p>
+          <p><a class="exam-link" href="https://learningnetwork.cisco.com/s/ccna-v1-1-exam-topics" target="_blank" rel="noreferrer">Ver tópicos do exame</a></p>
+        </div>
+      </div>
+</section>
+
+<section id="referencias">
+<h2>Referências e links úteis</h2>
+<ul>
+        <li><a href="https://www.cisco.com/site/us/en/learn/training-certifications/exams/ccna.html" target="_blank" rel="noreferrer">Página oficial Cisco - 200-301 CCNA</a></li>
+        <li><a href="https://www.cisco.com/site/us/en/learn/training-certifications/certifications/enterprise/ccna/index.html" target="_blank" rel="noreferrer">Cisco - certificação CCNA</a></li>
+        <li><a href="https://learningnetwork.cisco.com/s/ccna-v1-1-exam-topics" target="_blank" rel="noreferrer">Cisco Learning Network - tópicos do exame v1.1</a></li>
+        <li><a href="https://www.pearsonvue.com/us/en/cisco.html" target="_blank" rel="noreferrer">Pearson VUE - Cisco certification exams</a></li>
+</ul>
+</section>
 `,"ccna-cybersecurity":`<section id="netacad">
 <h2>Turma específica na NetAcad</h2>
 <p>O professor abrirá uma turma específica na <strong>Cisco Networking Academy</strong>.</p>
@@ -1685,138 +1735,148 @@ import{S as e,h as t,x as n}from"./theme-unb-04FydKKL.js";import{s as r,u as i}f
 
 <section id="semanas">
 <h2>Plano semanal completo - 8 semanas</h2>
-<div class="weeks">
-        <article class="week-card" data-week="01">
-          <h3>Semana 1 - Fundamentos de segurança</h3>
-          <p><strong>Objetivo:</strong> revisar os conceitos essenciais de cibersegurança.</p>
-          <table>
-            <tr><th>Tema</th><th>Estudo</th></tr>
-            <tr><td>Tríade CIA</td><td>Confidencialidade, integridade e disponibilidade.</td></tr>
-            <tr><td>Ameaças</td><td>Malware, phishing, engenharia social, brute force, DoS e DDoS.</td></tr>
-            <tr><td>Risco</td><td>Diferença entre ameaça, vulnerabilidade, impacto e probabilidade.</td></tr>
-            <tr><td>Controles</td><td>Preventivos, detectivos e corretivos.</td></tr>
-            <tr><td>Threat intelligence</td><td>IoC, TTP, adversário, campanha e indicador.</td></tr>
-          </table>
-          <h4>Atividade</h4>
-          <p>Monte uma tabela com ameaça, vulnerabilidade, risco, controle e impacto.</p>
-        </article>
 
-        <article class="week-card" data-week="02">
-          <h3>Semana 2 - Segurança de redes e infraestrutura</h3>
-          <p><strong>Objetivo:</strong> conectar fundamentos de redes com operações defensivas.</p>
-          <table>
-            <tr><th>Tema</th><th>Estudo</th></tr>
-            <tr><td>TCP/IP</td><td>IP, TCP, UDP, ICMP, DNS, HTTP e HTTPS.</td></tr>
-            <tr><td>Portas</td><td>Serviços comuns usados em análise de tráfego.</td></tr>
-            <tr><td>Firewall</td><td>ACL, inspeção e regras de entrada e saída.</td></tr>
-            <tr><td>IDS e IPS</td><td>Diferença entre detecção e prevenção.</td></tr>
-            <tr><td>Segmentação</td><td>VLAN, DMZ, redes internas e externas.</td></tr>
-          </table>
-          <h4>Laboratório</h4>
-          <p>Capture tráfego ICMP, DNS e TCP no Wireshark.</p>
-        </article>
+</section>
 
-        <article class="week-card" data-week="03">
-          <h3>Semana 3 - Monitoramento de segurança</h3>
-          <p><strong>Objetivo:</strong> entender como eventos viram alertas e incidentes.</p>
-          <table>
-            <tr><th>Tema</th><th>Estudo</th></tr>
-            <tr><td>Logs</td><td>Firewall, proxy, sistema operacional, IDS e endpoint.</td></tr>
-            <tr><td>SIEM</td><td>Coleta, normalização, correlação e alerta.</td></tr>
-            <tr><td>Eventos</td><td>Diferença entre registro, alerta e incidente.</td></tr>
-            <tr><td>IoC</td><td>IP, domínio, URL, hash e artefatos.</td></tr>
-            <tr><td>Triagem</td><td>Severidade, prioridade e falso positivo.</td></tr>
-          </table>
-          <h4>Mini-playbook</h4>
-          <pre data-sem-terminal><code>Alerta: conexão com domínio suspeito.
+<section id="semana-1">
+<h2>Semana 1 - Fundamentos de segurança</h2>
+<p><strong>Objetivo:</strong> revisar os conceitos essenciais de cibersegurança.</p>
+<h3>Conteúdos</h3>
+<table>
+<tr><th>Tema</th><th>Estudo</th></tr>
+<tr><td>Tríade CIA</td><td>Confidencialidade, integridade e disponibilidade.</td></tr>
+<tr><td>Ameaças</td><td>Malware, phishing, engenharia social, brute force, DoS e DDoS.</td></tr>
+<tr><td>Risco</td><td>Diferença entre ameaça, vulnerabilidade, impacto e probabilidade.</td></tr>
+<tr><td>Controles</td><td>Preventivos, detectivos e corretivos.</td></tr>
+<tr><td>Threat intelligence</td><td>IoC, TTP, adversário, campanha e indicador.</td></tr>
+</table>
+<h3>Prática da semana</h3>
+<p>Monte uma tabela com ameaça, vulnerabilidade, risco, controle e impacto.</p>
+</section>
+
+<section id="semana-2">
+<h2>Semana 2 - Segurança de redes e infraestrutura</h2>
+<p><strong>Objetivo:</strong> conectar fundamentos de redes com operações defensivas.</p>
+<h3>Conteúdos</h3>
+<table>
+<tr><th>Tema</th><th>Estudo</th></tr>
+<tr><td>TCP/IP</td><td>IP, TCP, UDP, ICMP, DNS, HTTP e HTTPS.</td></tr>
+<tr><td>Portas</td><td>Serviços comuns usados em análise de tráfego.</td></tr>
+<tr><td>Firewall</td><td>ACL, inspeção e regras de entrada e saída.</td></tr>
+<tr><td>IDS e IPS</td><td>Diferença entre detecção e prevenção.</td></tr>
+<tr><td>Segmentação</td><td>VLAN, DMZ, redes internas e externas.</td></tr>
+</table>
+<h3>Prática da semana</h3>
+<p>Capture tráfego ICMP, DNS e TCP no Wireshark.</p>
+</section>
+
+<section id="semana-3">
+<h2>Semana 3 - Monitoramento de segurança</h2>
+<p><strong>Objetivo:</strong> entender como eventos viram alertas e incidentes.</p>
+<h3>Conteúdos</h3>
+<table>
+<tr><th>Tema</th><th>Estudo</th></tr>
+<tr><td>Logs</td><td>Firewall, proxy, sistema operacional, IDS e endpoint.</td></tr>
+<tr><td>SIEM</td><td>Coleta, normalização, correlação e alerta.</td></tr>
+<tr><td>Eventos</td><td>Diferença entre registro, alerta e incidente.</td></tr>
+<tr><td>IoC</td><td>IP, domínio, URL, hash e artefatos.</td></tr>
+<tr><td>Triagem</td><td>Severidade, prioridade e falso positivo.</td></tr>
+</table>
+<h3>Prática da semana</h3>
+<h4>Mini-playbook</h4>
+<pre data-sem-terminal><code>Alerta: conexão com domínio suspeito.
 1. Validar origem do alerta
 2. Identificar host afetado
 3. Consultar usuário logado
 4. Verificar processo responsável
 5. Coletar logs
 6. Escalar, se necessário</code></pre>
-        </article>
+</section>
 
-        <article class="week-card" data-week="04">
-          <h3>Semana 4 - Análise baseada em host</h3>
-          <p><strong>Objetivo:</strong> identificar evidências em endpoints Windows e Linux.</p>
-          <table>
-            <tr><th>Tema</th><th>Estudo</th></tr>
-            <tr><td>Processos</td><td>Nome, caminho, hash e comportamento.</td></tr>
-            <tr><td>Persistência</td><td>Serviços, tarefas agendadas e inicialização.</td></tr>
-            <tr><td>Arquivos suspeitos</td><td>Extensão, localização, assinatura e hash.</td></tr>
-            <tr><td>Autenticação</td><td>Falhas, logins incomuns e usuários privilegiados.</td></tr>
-            <tr><td>Endpoint security</td><td>Antivírus, EDR, hardening e patching.</td></tr>
-          </table>
-          <h4>Comandos úteis</h4>
-          <pre data-sem-terminal><code>Windows: tasklist, netstat, PowerShell, Event Viewer
+<section id="semana-4">
+<h2>Semana 4 - Análise baseada em host</h2>
+<p><strong>Objetivo:</strong> identificar evidências em endpoints Windows e Linux.</p>
+<h3>Conteúdos</h3>
+<table>
+<tr><th>Tema</th><th>Estudo</th></tr>
+<tr><td>Processos</td><td>Nome, caminho, hash e comportamento.</td></tr>
+<tr><td>Persistência</td><td>Serviços, tarefas agendadas e inicialização.</td></tr>
+<tr><td>Arquivos suspeitos</td><td>Extensão, localização, assinatura e hash.</td></tr>
+<tr><td>Autenticação</td><td>Falhas, logins incomuns e usuários privilegiados.</td></tr>
+<tr><td>Endpoint security</td><td>Antivírus, EDR, hardening e patching.</td></tr>
+</table>
+<h3>Comandos e ferramentas</h3>
+<pre data-sem-terminal><code>Windows: tasklist, netstat, PowerShell, Event Viewer
 Linux: ps aux, ss -tunap, journalctl, last, who</code></pre>
-        </article>
+</section>
 
-        <article class="week-card" data-week="05">
-          <h3>Semana 5 - Análise de intrusão em rede</h3>
-          <p><strong>Objetivo:</strong> interpretar pacotes, fluxos e alertas de rede.</p>
-          <table>
-            <tr><th>Tema</th><th>Estudo</th></tr>
-            <tr><td>PCAP</td><td>Cabeçalhos, payload, fluxo e sessão.</td></tr>
-            <tr><td>TCP handshake</td><td>SYN, SYN/ACK, ACK e encerramento.</td></tr>
-            <tr><td>Reconhecimento</td><td>Varredura, enumeração e padrões anormais.</td></tr>
-            <tr><td>NetFlow</td><td>Fluxos, origem, destino, portas e volume.</td></tr>
-            <tr><td>IDS signatures</td><td>Leitura de alertas e correlação com tráfego.</td></tr>
-          </table>
-          <h4>Perguntas para o PCAP</h4>
-          <pre data-sem-terminal><code>Quem iniciou a comunicação?
+<section id="semana-5">
+<h2>Semana 5 - Análise de intrusão em rede</h2>
+<p><strong>Objetivo:</strong> interpretar pacotes, fluxos e alertas de rede.</p>
+<h3>Conteúdos</h3>
+<table>
+<tr><th>Tema</th><th>Estudo</th></tr>
+<tr><td>PCAP</td><td>Cabeçalhos, payload, fluxo e sessão.</td></tr>
+<tr><td>TCP handshake</td><td>SYN, SYN/ACK, ACK e encerramento.</td></tr>
+<tr><td>Reconhecimento</td><td>Varredura, enumeração e padrões anormais.</td></tr>
+<tr><td>NetFlow</td><td>Fluxos, origem, destino, portas e volume.</td></tr>
+<tr><td>IDS signatures</td><td>Leitura de alertas e correlação com tráfego.</td></tr>
+</table>
+<h3>Prática da semana</h3>
+<h4>Perguntas para o PCAP</h4>
+<pre data-sem-terminal><code>Quem iniciou a comunicação?
 Qual protocolo foi usado?
 Qual porta foi acessada?
 Há tráfego DNS incomum?
 Existe padrão de varredura?
 O alerta parece verdadeiro ou falso positivo?</code></pre>
-        </article>
+</section>
 
-        <article class="week-card" data-week="06">
-          <h3>Semana 6 - Políticas e resposta a incidentes</h3>
-          <p><strong>Objetivo:</strong> organizar a resposta operacional a eventos de segurança.</p>
-          <table>
-            <tr><th>Tema</th><th>Estudo</th></tr>
-            <tr><td>Fases</td><td>Preparação, identificação, contenção, erradicação, recuperação e lições aprendidas.</td></tr>
-            <tr><td>Escalonamento</td><td>Quando acionar SOC nível 2, CSIRT ou gestão.</td></tr>
-            <tr><td>Severidade</td><td>Impacto, urgência e criticidade do ativo.</td></tr>
-            <tr><td>Evidência</td><td>Preservação, registro e cadeia de custódia.</td></tr>
-            <tr><td>Comunicação</td><td>Relatório técnico, registro de ticket e stakeholders.</td></tr>
-          </table>
-          <h4>Atividade</h4>
-          <p>Crie uma matriz com tipo de evento, severidade e ação inicial.</p>
-        </article>
+<section id="semana-6">
+<h2>Semana 6 - Políticas e resposta a incidentes</h2>
+<p><strong>Objetivo:</strong> organizar a resposta operacional a eventos de segurança.</p>
+<h3>Conteúdos</h3>
+<table>
+<tr><th>Tema</th><th>Estudo</th></tr>
+<tr><td>Fases</td><td>Preparação, identificação, contenção, erradicação, recuperação e lições aprendidas.</td></tr>
+<tr><td>Escalonamento</td><td>Quando acionar SOC nível 2, CSIRT ou gestão.</td></tr>
+<tr><td>Severidade</td><td>Impacto, urgência e criticidade do ativo.</td></tr>
+<tr><td>Evidência</td><td>Preservação, registro e cadeia de custódia.</td></tr>
+<tr><td>Comunicação</td><td>Relatório técnico, registro de ticket e stakeholders.</td></tr>
+</table>
+<h3>Prática da semana</h3>
+<p>Crie uma matriz com tipo de evento, severidade e ação inicial.</p>
+</section>
 
-        <article class="week-card" data-week="07">
-          <h3>Semana 7 - Revisão por domínio</h3>
-          <p><strong>Objetivo:</strong> revisar os cinco domínios do exame.</p>
-          <table>
-            <tr><th>Dia</th><th>Revisão</th></tr>
-            <tr><td>Dia 1</td><td>Security Concepts.</td></tr>
-            <tr><td>Dia 2</td><td>Security Monitoring.</td></tr>
-            <tr><td>Dia 3</td><td>Host-Based Analysis.</td></tr>
-            <tr><td>Dia 4</td><td>Network Intrusion Analysis.</td></tr>
-            <tr><td>Dia 5</td><td>Security Policies and Procedures.</td></tr>
-            <tr><td>Dia 6</td><td>Simulado parcial.</td></tr>
-            <tr><td>Dia 7</td><td>Correção dos erros.</td></tr>
-          </table>
-        </article>
+<section id="semana-7">
+<h2>Semana 7 - Revisão por domínio</h2>
+<p><strong>Objetivo:</strong> revisar os cinco domínios do exame.</p>
+<h3>Conteúdos</h3>
+<table>
+<tr><th>Dia</th><th>Revisão</th></tr>
+<tr><td>Dia 1</td><td>Security Concepts.</td></tr>
+<tr><td>Dia 2</td><td>Security Monitoring.</td></tr>
+<tr><td>Dia 3</td><td>Host-Based Analysis.</td></tr>
+<tr><td>Dia 4</td><td>Network Intrusion Analysis.</td></tr>
+<tr><td>Dia 5</td><td>Security Policies and Procedures.</td></tr>
+<tr><td>Dia 6</td><td>Simulado parcial.</td></tr>
+<tr><td>Dia 7</td><td>Correção dos erros.</td></tr>
+</table>
+</section>
 
-        <article class="week-card" data-week="08">
-          <h3>Semana 8 - Simulados e preparação final</h3>
-          <p><strong>Objetivo:</strong> consolidar conhecimento e treinar tomada de decisão.</p>
-          <table>
-            <tr><th>Atividade</th><th>Meta</th></tr>
-            <tr><td>Simulado 1</td><td>Fazer sem consulta.</td></tr>
-            <tr><td>Correção</td><td>Classificar erros por domínio.</td></tr>
-            <tr><td>Revisão focada</td><td>Estudar somente pontos fracos.</td></tr>
-            <tr><td>Simulado 2</td><td>Refazer com tempo controlado.</td></tr>
-            <tr><td>Revisão final</td><td>Conceitos, portas, logs, PCAP e procedimentos.</td></tr>
-            <tr><td>Agendamento</td><td>Conferir documento, horário e requisitos.</td></tr>
-          </table>
-        </article>
-      </div>
+<section id="semana-8">
+<h2>Semana 8 - Simulados e preparação final</h2>
+<p><strong>Objetivo:</strong> consolidar conhecimento e treinar tomada de decisão.</p>
+<h3>Conteúdos</h3>
+<table>
+<tr><th>Atividade</th><th>Meta</th></tr>
+<tr><td>Simulado 1</td><td>Fazer sem consulta.</td></tr>
+<tr><td>Correção</td><td>Classificar erros por domínio.</td></tr>
+<tr><td>Revisão focada</td><td>Estudar somente pontos fracos.</td></tr>
+<tr><td>Simulado 2</td><td>Refazer com tempo controlado.</td></tr>
+<tr><td>Revisão final</td><td>Conceitos, portas, logs, PCAP e procedimentos.</td></tr>
+<tr><td>Agendamento</td><td>Conferir documento, horário e requisitos.</td></tr>
+</table>
 </section>
 
 <section id="labs">
@@ -1929,9 +1989,11 @@ O alerta parece verdadeiro ou falso positivo?</code></pre>
           </ul>
         </div>
       </div>
-      <div class="callout warning">
-        <strong>Critério de prontidão.</strong> Recomenda-se marcar a prova quando o aluno atingir 80% ou mais em simulados e conseguir justificar os erros corrigidos.
-      </div>
+</section>
+
+<section id="prontidao">
+<h2>Critério para marcar a prova</h2>
+<p>Recomenda-se marcar a prova quando o aluno atingir 80% ou mais em simulados e conseguir justificar os erros corrigidos.</p>
 </section>
 
 <section id="exame">
@@ -1942,18 +2004,6 @@ O alerta parece verdadeiro ou falso positivo?</code></pre>
       <p>O agendamento é realizado pela <strong>Pearson VUE</strong>, parceira autorizada da Cisco.</p>
 
       <div class="grid-3">
-        <div class="mini-card">
-          <h3>Exame</h3>
-          <p><strong>Código:</strong> 200-201</p>
-          <p><strong>Nome:</strong> CCNACBR v1.2</p>
-          <p><strong>Certificação:</strong> CCNA Cybersecurity</p>
-        </div>
-        <div class="mini-card">
-          <h3>Formato</h3>
-          <p><strong>Duração:</strong> 120 minutos</p>
-          <p><strong>Idioma:</strong> inglês</p>
-          <p><strong>Resultado:</strong> pass/fail, conforme página Cisco de exame e treinamento.</p>
-        </div>
         <div class="mini-card">
           <h3>Onde fazer</h3>
           <p>Centros autorizados Pearson VUE.</p>
@@ -2103,125 +2153,135 @@ O alerta parece verdadeiro ou falso positivo?</code></pre>
 
 <section id="semanas">
 <h2>Plano semanal completo - 6 semanas</h2>
-<div class="weeks">
-        <article class="week-card" id="semana-1" data-week="01">
-          <h3>Semana 1 - Princípios essenciais de segurança</h3>
-          <p><strong>Objetivo:</strong> compreender a base conceitual de cibersegurança e diferenciar ameaça, vulnerabilidade, risco, controle, evento e incidente.</p>
-          <table>
-            <tr><th>Assunto</th><th>Tempo</th></tr>
-            <tr><td>Tríade CIA: confidencialidade, integridade e disponibilidade</td><td>1h</td></tr>
-            <tr><td>Ameaças comuns: phishing, malware, engenharia social, brute force e DoS</td><td>1h</td></tr>
-            <tr><td>Vulnerabilidade, risco, impacto e probabilidade</td><td>1h</td></tr>
-            <tr><td>Controles preventivos, detectivos e corretivos</td><td>1h</td></tr>
-            <tr><td>Autenticação, autorização, MFA, privilégio mínimo e RBAC</td><td>1h</td></tr>
-            <tr><td>Questões e flashcards</td><td>1h</td></tr>
-            <tr><td>Revisão semanal</td><td>1h</td></tr>
-          </table>
-          <h4>Exercício da semana</h4>
-          <p>Criar uma tabela classificando situações como ameaça, vulnerabilidade, risco, controle, evento ou incidente.</p>
-        </article>
 
-        <article class="week-card" id="semana-2" data-week="02">
-          <h3>Semana 2 - Segurança de redes</h3>
-          <p><strong>Objetivo:</strong> relacionar fundamentos de redes com mecanismos básicos de proteção, filtragem, segmentação e monitoramento.</p>
-          <table>
-            <tr><th>Assunto</th><th>Tempo</th></tr>
-            <tr><td>Revisão de TCP/IP, portas, protocolos e tráfego</td><td>1h</td></tr>
-            <tr><td>Firewall, regras, filtragem por IP, porta e protocolo</td><td>1h</td></tr>
-            <tr><td>IDS, IPS, alertas e detecção de comportamento suspeito</td><td>1h</td></tr>
-            <tr><td>VPN, acesso remoto seguro e criptografia em trânsito</td><td>1h</td></tr>
-            <tr><td>Segmentação, VLAN, DMZ e separação de redes</td><td>1h</td></tr>
-            <tr><td>Laboratório conceitual no Packet Tracer ou desenho de topologia</td><td>1h</td></tr>
-            <tr><td>Questões e revisão</td><td>1h</td></tr>
-          </table>
-          <h4>Topologia conceitual</h4>
-          <pre data-sem-terminal><code>Internet -> Firewall -> DMZ -> Servidor Web
-                  |
-                  +-> Rede Interna -> Estações de trabalho
-                  |
-                  +-> VPN -> Usuário remoto</code></pre>
-        </article>
+</section>
 
-        <article class="week-card" id="semana-3" data-week="03">
-          <h3>Semana 3 - Segurança de endpoints</h3>
-          <p><strong>Objetivo:</strong> compreender como proteger computadores, servidores, notebooks, dispositivos móveis e sistemas operacionais.</p>
-          <table>
-            <tr><th>Assunto</th><th>Tempo</th></tr>
-            <tr><td>Antivírus, EDR, detecção por assinatura e comportamento</td><td>1h</td></tr>
-            <tr><td>Patching, atualização e correção de vulnerabilidades</td><td>1h</td></tr>
-            <tr><td>Hardening, redução de superfície de ataque e serviços desnecessários</td><td>1h</td></tr>
-            <tr><td>Backup, restauração e resiliência operacional</td><td>1h</td></tr>
-            <tr><td>Controle de aplicações, privilégios e dispositivos móveis</td><td>1h</td></tr>
-            <tr><td>Checklist de proteção de endpoint</td><td>1h</td></tr>
-            <tr><td>Questões e revisão</td><td>1h</td></tr>
-          </table>
-          <h4>Checklist mínimo</h4>
-          <pre data-sem-terminal><code>- Sistema operacional atualizado
+<section id="semana-1">
+<h2>Semana 1 - Princípios essenciais de segurança</h2>
+<p><strong>Objetivo:</strong> compreender a base conceitual de cibersegurança e diferenciar ameaça, vulnerabilidade, risco, controle, evento e incidente.</p>
+<h3>Conteúdos</h3>
+<table>
+<tr><th>Assunto</th><th>Tempo</th></tr>
+<tr><td>Tríade CIA: confidencialidade, integridade e disponibilidade</td><td>1h</td></tr>
+<tr><td>Ameaças comuns: phishing, malware, engenharia social, brute force e DoS</td><td>1h</td></tr>
+<tr><td>Vulnerabilidade, risco, impacto e probabilidade</td><td>1h</td></tr>
+<tr><td>Controles preventivos, detectivos e corretivos</td><td>1h</td></tr>
+<tr><td>Autenticação, autorização, MFA, privilégio mínimo e RBAC</td><td>1h</td></tr>
+<tr><td>Questões e flashcards</td><td>1h</td></tr>
+<tr><td>Revisão semanal</td><td>1h</td></tr>
+</table>
+<h3>Prática da semana</h3>
+<p>Criar uma tabela classificando situações como ameaça, vulnerabilidade, risco, controle, evento ou incidente.</p>
+</section>
+
+<section id="semana-2">
+<h2>Semana 2 - Segurança de redes</h2>
+<p><strong>Objetivo:</strong> relacionar fundamentos de redes com mecanismos básicos de proteção, filtragem, segmentação e monitoramento.</p>
+<h3>Conteúdos</h3>
+<table>
+<tr><th>Assunto</th><th>Tempo</th></tr>
+<tr><td>Revisão de TCP/IP, portas, protocolos e tráfego</td><td>1h</td></tr>
+<tr><td>Firewall, regras, filtragem por IP, porta e protocolo</td><td>1h</td></tr>
+<tr><td>IDS, IPS, alertas e detecção de comportamento suspeito</td><td>1h</td></tr>
+<tr><td>VPN, acesso remoto seguro e criptografia em trânsito</td><td>1h</td></tr>
+<tr><td>Segmentação, VLAN, DMZ e separação de redes</td><td>1h</td></tr>
+<tr><td>Laboratório conceitual no Packet Tracer ou desenho de topologia</td><td>1h</td></tr>
+<tr><td>Questões e revisão</td><td>1h</td></tr>
+</table>
+<h3>Prática da semana</h3>
+<h4>Topologia conceitual</h4>
+<pre data-sem-terminal><code>Internet -> Firewall -> DMZ -> Servidor Web
+|
++-> Rede Interna -> Estações de trabalho
+|
++-> VPN -> Usuário remoto</code></pre>
+</section>
+
+<section id="semana-3">
+<h2>Semana 3 - Segurança de endpoints</h2>
+<p><strong>Objetivo:</strong> compreender como proteger computadores, servidores, notebooks, dispositivos móveis e sistemas operacionais.</p>
+<h3>Conteúdos</h3>
+<table>
+<tr><th>Assunto</th><th>Tempo</th></tr>
+<tr><td>Antivírus, EDR, detecção por assinatura e comportamento</td><td>1h</td></tr>
+<tr><td>Patching, atualização e correção de vulnerabilidades</td><td>1h</td></tr>
+<tr><td>Hardening, redução de superfície de ataque e serviços desnecessários</td><td>1h</td></tr>
+<tr><td>Backup, restauração e resiliência operacional</td><td>1h</td></tr>
+<tr><td>Controle de aplicações, privilégios e dispositivos móveis</td><td>1h</td></tr>
+<tr><td>Checklist de proteção de endpoint</td><td>1h</td></tr>
+<tr><td>Questões e revisão</td><td>1h</td></tr>
+</table>
+<h3>Prática da semana</h3>
+<h4>Checklist mínimo</h4>
+<pre data-sem-terminal><code>- Sistema operacional atualizado
 - Antivírus ou EDR ativo
 - Firewall local habilitado
 - Usuário sem privilégio administrativo
 - Backup configurado
 - MFA nas contas críticas
 - Criptografia de disco habilitada</code></pre>
-        </article>
+</section>
 
-        <article class="week-card" id="semana-4" data-week="04">
-          <h3>Semana 4 - Vulnerabilidades e gestão de risco</h3>
-          <p><strong>Objetivo:</strong> entender como vulnerabilidades são identificadas, classificadas, priorizadas e tratadas.</p>
-          <table>
-            <tr><th>Assunto</th><th>Tempo</th></tr>
-            <tr><td>Vulnerabilidade, exploit, exposição e superfície de ataque</td><td>1h</td></tr>
-            <tr><td>CVE, CVSS e severidade</td><td>1h</td></tr>
-            <tr><td>Varredura de vulnerabilidades em nível conceitual</td><td>1h</td></tr>
-            <tr><td>Risco: probabilidade, impacto e priorização</td><td>1h</td></tr>
-            <tr><td>Tratamento de risco: mitigar, aceitar, transferir ou evitar</td><td>1h</td></tr>
-            <tr><td>Estudo de caso com priorização de correções</td><td>1h</td></tr>
-            <tr><td>Questões e revisão</td><td>1h</td></tr>
-          </table>
-          <h4>Exercício da semana</h4>
-          <p>Receber uma lista fictícia de vulnerabilidades e ordenar por severidade, impacto no negócio e facilidade de correção.</p>
-        </article>
+<section id="semana-4">
+<h2>Semana 4 - Vulnerabilidades e gestão de risco</h2>
+<p><strong>Objetivo:</strong> entender como vulnerabilidades são identificadas, classificadas, priorizadas e tratadas.</p>
+<h3>Conteúdos</h3>
+<table>
+<tr><th>Assunto</th><th>Tempo</th></tr>
+<tr><td>Vulnerabilidade, exploit, exposição e superfície de ataque</td><td>1h</td></tr>
+<tr><td>CVE, CVSS e severidade</td><td>1h</td></tr>
+<tr><td>Varredura de vulnerabilidades em nível conceitual</td><td>1h</td></tr>
+<tr><td>Risco: probabilidade, impacto e priorização</td><td>1h</td></tr>
+<tr><td>Tratamento de risco: mitigar, aceitar, transferir ou evitar</td><td>1h</td></tr>
+<tr><td>Estudo de caso com priorização de correções</td><td>1h</td></tr>
+<tr><td>Questões e revisão</td><td>1h</td></tr>
+</table>
+<h3>Prática da semana</h3>
+<p>Receber uma lista fictícia de vulnerabilidades e ordenar por severidade, impacto no negócio e facilidade de correção.</p>
+</section>
 
-        <article class="week-card" id="semana-5" data-week="05">
-          <h3>Semana 5 - Tratamento de incidentes</h3>
-          <p><strong>Objetivo:</strong> compreender o ciclo básico de resposta a incidentes, leitura de alertas, escalonamento e preservação de evidências.</p>
-          <table>
-            <tr><th>Assunto</th><th>Tempo</th></tr>
-            <tr><td>Evento, alerta, incidente e severidade</td><td>1h</td></tr>
-            <tr><td>Preparação, identificação, contenção, erradicação e recuperação</td><td>1h</td></tr>
-            <tr><td>Logs de endpoint, rede e autenticação</td><td>1h</td></tr>
-            <tr><td>Escalonamento, comunicação e registro de evidências</td><td>1h</td></tr>
-            <tr><td>Noções de forense digital e cadeia de custódia em nível introdutório</td><td>1h</td></tr>
-            <tr><td>Estudo de caso de host comprometido</td><td>1h</td></tr>
-            <tr><td>Questões e revisão</td><td>1h</td></tr>
-          </table>
-          <h4>Cenário de estudo</h4>
-          <pre data-sem-terminal><code>Um computador interno começou a enviar tráfego suspeito para a Internet.
+<section id="semana-5">
+<h2>Semana 5 - Tratamento de incidentes</h2>
+<p><strong>Objetivo:</strong> compreender o ciclo básico de resposta a incidentes, leitura de alertas, escalonamento e preservação de evidências.</p>
+<h3>Conteúdos</h3>
+<table>
+<tr><th>Assunto</th><th>Tempo</th></tr>
+<tr><td>Evento, alerta, incidente e severidade</td><td>1h</td></tr>
+<tr><td>Preparação, identificação, contenção, erradicação e recuperação</td><td>1h</td></tr>
+<tr><td>Logs de endpoint, rede e autenticação</td><td>1h</td></tr>
+<tr><td>Escalonamento, comunicação e registro de evidências</td><td>1h</td></tr>
+<tr><td>Noções de forense digital e cadeia de custódia em nível introdutório</td><td>1h</td></tr>
+<tr><td>Estudo de caso de host comprometido</td><td>1h</td></tr>
+<tr><td>Questões e revisão</td><td>1h</td></tr>
+</table>
+<h3>Prática da semana</h3>
+<h4>Cenário de estudo</h4>
+<pre data-sem-terminal><code>Um computador interno começou a enviar tráfego suspeito para a Internet.
 1. Identificar o evento
 2. Classificar a severidade
 3. Isolar o host, se necessário
 4. Coletar logs relevantes
 5. Escalonar para o responsável
 6. Registrar lições aprendidas</code></pre>
-        </article>
+</section>
 
-        <article class="week-card" id="semana-6" data-week="06">
-          <h3>Semana 6 - Revisão final e simulado</h3>
-          <p><strong>Objetivo:</strong> consolidar o conteúdo, corrigir pontos fracos e avaliar prontidão para a prova.</p>
-          <table>
-            <tr><th>Atividade</th><th>Tempo</th></tr>
-            <tr><td>Revisão de princípios de segurança</td><td>1h</td></tr>
-            <tr><td>Revisão de segurança de redes</td><td>1h</td></tr>
-            <tr><td>Revisão de endpoints</td><td>1h</td></tr>
-            <tr><td>Revisão de vulnerabilidades e risco</td><td>1h</td></tr>
-            <tr><td>Revisão de tratamento de incidentes</td><td>1h</td></tr>
-            <tr><td>Simulado parcial ou completo</td><td>1h</td></tr>
-            <tr><td>Correção do simulado e plano de reforço</td><td>1h</td></tr>
-          </table>
-          <h4>Revisão final</h4>
-          <p>Antes da prova, o aluno deve explicar os principais termos sem consulta e acertar simulados de forma consistente.</p>
-        </article>
-      </div>
+<section id="semana-6">
+<h2>Semana 6 - Revisão final e simulado</h2>
+<p><strong>Objetivo:</strong> consolidar o conteúdo, corrigir pontos fracos e avaliar prontidão para a prova.</p>
+<h3>Conteúdos</h3>
+<table>
+<tr><th>Atividade</th><th>Tempo</th></tr>
+<tr><td>Revisão de princípios de segurança</td><td>1h</td></tr>
+<tr><td>Revisão de segurança de redes</td><td>1h</td></tr>
+<tr><td>Revisão de endpoints</td><td>1h</td></tr>
+<tr><td>Revisão de vulnerabilidades e risco</td><td>1h</td></tr>
+<tr><td>Revisão de tratamento de incidentes</td><td>1h</td></tr>
+<tr><td>Simulado parcial ou completo</td><td>1h</td></tr>
+<tr><td>Correção do simulado e plano de reforço</td><td>1h</td></tr>
+</table>
+<h3>Prática da semana</h3>
+<h4>Revisão final</h4>
+<p>Antes da prova, o aluno deve explicar os principais termos sem consulta e acertar simulados de forma consistente.</p>
 </section>
 
 <section id="checklist">
@@ -2278,17 +2338,6 @@ O alerta parece verdadeiro ou falso positivo?</code></pre>
 <p>O exame <strong>100-160 CCST Cybersecurity</strong> possui duração oficial de <strong>50 minutos</strong>. A Cisco não informa publicamente um número fixo de questões na página do exame; por isso, para fins de planejamento, recomenda-se considerar aproximadamente <strong>40 a 50 questões</strong>, com possibilidade de variação conforme a versão aplicada.</p>
 
       <div class="grid-3">
-        <div class="mini-card">
-          <h3>Exame</h3>
-          <p><strong>Código:</strong> 100-160</p>
-          <p><strong>Certificação:</strong> CCST Cybersecurity</p>
-          <p><strong>Duração:</strong> 50 minutos</p>
-        </div>
-        <div class="mini-card">
-          <h3>Questões</h3>
-          <p><strong>Estimativa:</strong> 40 a 50 questões</p>
-          <p><strong>Observação:</strong> a quantidade pode variar conforme a versão do exame.</p>
-        </div>
         <div class="mini-card">
           <h3>Onde fazer</h3>
           <p><strong>Pearson VUE:</strong> agendamento para exames Cisco em centro autorizado de testes ou, quando disponível, por OnVUE online supervisionado.</p>
@@ -2765,4 +2814,6 @@ O alerta parece verdadeiro ou falso positivo?</code></pre>
         </div>
       </div>
 </section>
-`},l={"&amp;":`&`,"&lt;":`<`,"&gt;":`>`,"&quot;":`"`,"&#39;":`'`},u=e=>e.replace(/<[^>]+>/g,``).replace(/&(amp|lt|gt|quot|#39);/g,e=>l[e]).trim();function d(e){let t=c[e],n=[],r=/<section id="([^"]+)">\s*<h2>([\s\S]*?)<\/h2>([\s\S]*?)<\/section>/g,i;for(;i=r.exec(t);)n.push({id:i[1],titulo:i[2],rotulo:u(i[2]),html:i[3].trim()});return n}var f=t();function p({cert:e}){let t=s[e],n=d(e),o=e=>t.rotulos[e.id]||e.rotulo,c=Object.fromEntries(n.map(e=>[e.id,e])),l=t.grupos.map(e=>{let t=e.semanas?n.filter(e=>e.id.startsWith(`semana-`)).map(e=>({id:e.id,label:e.rotulo.replace(/ - .*/,``)})):e.ids.map(e=>({id:e,label:o(c[e])}));return{id:e.id||t[0].id,label:e.label,secoes:t}}),u=Object.entries(s).filter(([t])=>t!==e);(0,a.useEffect)(()=>{window.ptTerminal?.()},[]);let p=(0,f.jsx)(`section`,{className:`hero guide-hero`,id:`topo`,"aria-labelledby":`cert-title`,children:(0,f.jsxs)(`div`,{className:`container hero-grid`,children:[(0,f.jsxs)(`div`,{className:`hero-copy`,children:[(0,f.jsx)(`p`,{className:`eyebrow`,children:t.eyebrow}),(0,f.jsx)(`h1`,{id:`cert-title`,children:t.titulo}),t.lead.map(e=>(0,f.jsx)(`p`,{className:`hero-text`,children:e},e)),t.tags.length>0&&(0,f.jsx)(`ul`,{className:`tag-cloud tag-cloud-sm cert-tags`,"aria-label":`Características do plano`,children:t.tags.map(e=>(0,f.jsx)(`li`,{children:e},e))}),(0,f.jsxs)(`div`,{className:`hero-actions`,children:[(0,f.jsxs)(`a`,{className:`button button-primary`,href:`#${n[0].id}`,children:[`Começar o plano `,(0,f.jsx)(`span`,{"aria-hidden":`true`,children:`↓`})]}),(0,f.jsxs)(`a`,{className:`button button-ghost`,href:`/#conteudos`,children:[`Outros materiais `,(0,f.jsx)(`span`,{"aria-hidden":`true`,children:`→`})]})]})]}),(0,f.jsx)(`dl`,{className:`card hero-summary`,children:t.stats.map(e=>(0,f.jsxs)(`div`,{children:[(0,f.jsx)(`dt`,{children:e.rotulo}),(0,f.jsx)(`dd`,{children:e.valor})]},e.rotulo))})]})});return(0,f.jsxs)(i,{toc:l,brandSub:t.brandSub,menuLabel:`Seções do plano`,hero:p,children:[n.map(e=>(0,f.jsx)(r,{id:e.id,title:(0,f.jsx)(`span`,{dangerouslySetInnerHTML:{__html:e.titulo}}),children:e.html&&(0,f.jsx)(`div`,{className:`cert-conteudo`,dangerouslySetInnerHTML:{__html:e.html}})},e.id)),(0,f.jsxs)(`p`,{className:`callout cert-outras`,children:[`Outros planos de certificação:`,` `,u.map(([e,t],n)=>(0,f.jsxs)(`span`,{children:[n>0&&` · `,(0,f.jsx)(`a`,{href:`/${t.arquivo}`,children:t.nome})]},e)),`.`]})]})}var m=document.getElementById(`root`),h=(0,f.jsx)(a.StrictMode,{children:(0,f.jsx)(p,{cert:m.dataset.pagina})});m.hasChildNodes()?(0,o.hydrateRoot)(m,h):(0,o.createRoot)(m).render(h);
+`},f={"&amp;":`&`,"&lt;":`<`,"&gt;":`>`,"&quot;":`"`,"&#39;":`'`},p=e=>e.replace(/<[^>]+>/g,``).replace(/&(amp|lt|gt|quot|#39);/g,e=>f[e]).trim();function m(e){let t=d[e],n=[],r=/<section id="([^"]+)">\s*<h2>([\s\S]*?)<\/h2>([\s\S]*?)<\/section>/g,i;for(;i=r.exec(t);)n.push({id:i[1],titulo:i[2],rotulo:p(i[2]),html:i[3].trim()});return n}var h=t(),g=e=>e.replace(/<[^>]+>/g,` `).replace(/&nbsp;/g,` `).replace(/&amp;/g,`&`).replace(/\s+/g,` `).trim();function _(e){let t=Number(e.rotulo.match(/^Semana (\d+)/)[1]),n=e.rotulo.replace(/^Semana \d+ - /,``),r=(e.html.match(/<table[\s\S]*?<\/table>/)?.[0]||``).match(/<tr[\s\S]*?<\/tr>/g)||[],i=r.find(e=>/Total semanal/.test(e)),a=null;if(i)a=Number(g(i).match(/(\d+)h/)?.[1])||null;else{let e=r.map(e=>g(e).match(/(\d+)h$/)).filter(Boolean);e.length&&(a=e.reduce((e,t)=>e+Number(t[1]),0))}let o=e.html.indexOf(`Prática da semana</h3>`),s=null;if(o>=0){let t=e.html.slice(o+22).split(/<h3[\s>]/)[0],n=t.match(/^\s*<h4[^>]*>([\s\S]*?)<\/h4>/)?.[1],r=t.match(/<(p|pre)[^>]*>([\s\S]*?)<\/\1>\s*(<[uo]l[\s\S]*?<\/[uo]l>)?/),i=r?r[1]===`pre`?g(r[2].split(`
+`)[0]):g(r[2]):``;if(r?.[1]===`pre`&&r[2].includes(`
+`)&&(i+=` (...)`),r?.[3]&&i.endsWith(`:`)){let e=(r[3].match(/<li[^>]*>([\s\S]*?)<\/li>/g)||[]).map(e=>g(e).replace(/[;.]$/,``));i=`${i} ${e.join(`; `)}.`}s={nome:n?g(n):null,resumo:i}}return{id:e.id,numero:t,tema:n,carga:a,pratica:s}}var v=({numeros:e,semanas:t})=>e.map((e,n)=>{let r=t.find(t=>t.numero===e);return(0,h.jsxs)(`span`,{children:[n>0&&`, `,(0,h.jsx)(`a`,{href:`#${r.id}`,children:e})]},e)});function y({fontes:e}){return(0,h.jsxs)(`p`,{className:`cert-fonte`,children:[`Fonte: `,e.map(([e,t],n)=>(0,h.jsxs)(`span`,{children:[n>0&&`; `,(0,h.jsx)(`a`,{href:t,target:`_blank`,rel:`noreferrer`,children:e})]},t)),` `,`(consulta em `,c,`).`]})}function b({cisco:e,kicker:t}){return(0,h.jsx)(r,{id:`ficha-do-exame`,title:`Ficha do exame`,kicker:t,children:(0,h.jsxs)(`div`,{className:`cert-conteudo`,children:[(0,h.jsx)(`dl`,{className:`cert-ficha`,children:e.ficha.map(([e,t])=>(0,h.jsxs)(`div`,{children:[(0,h.jsx)(`dt`,{children:e}),(0,h.jsx)(`dd`,{children:t})]},e))}),e.avisoFicha&&(0,h.jsx)(`p`,{className:`callout warning`,dangerouslySetInnerHTML:{__html:e.avisoFicha}}),(0,h.jsx)(y,{fontes:e.fontes})]})})}function x({cisco:e,secao:t,semanas:n,kicker:i}){let a=e.dominios.some(e=>e.peso),o=t.html.replace(/<table[\s\S]*?<\/table>/g,``).trim();return(0,h.jsx)(r,{id:t.id,title:(0,h.jsx)(`span`,{dangerouslySetInnerHTML:{__html:t.titulo}}),kicker:i,children:(0,h.jsxs)(`div`,{className:`cert-conteudo`,children:[o&&(0,h.jsx)(`div`,{dangerouslySetInnerHTML:{__html:o}}),(0,h.jsxs)(`table`,{children:[(0,h.jsx)(`thead`,{children:(0,h.jsxs)(`tr`,{children:[(0,h.jsx)(`th`,{children:`Domínio`}),a&&(0,h.jsx)(`th`,{children:`Peso no exame`}),(0,h.jsx)(`th`,{children:`Foco de estudo`}),(0,h.jsx)(`th`,{children:`Prioridade`}),(0,h.jsx)(`th`,{children:`Semanas do plano`})]})}),(0,h.jsx)(`tbody`,{children:e.dominios.map(e=>(0,h.jsxs)(`tr`,{children:[(0,h.jsx)(`td`,{children:(0,h.jsx)(`strong`,{children:e.nome})}),a&&(0,h.jsx)(`td`,{children:e.peso}),(0,h.jsx)(`td`,{children:e.foco}),(0,h.jsx)(`td`,{children:e.prioridade}),(0,h.jsx)(`td`,{children:(0,h.jsx)(v,{numeros:e.semanas,semanas:n})})]},e.nome))})]}),(0,h.jsx)(`p`,{children:e.revisao}),e.semPeso&&(0,h.jsx)(`p`,{className:`callout`,children:e.semPeso}),(0,h.jsx)(y,{fontes:[e.fonteDominios]})]})})}function S({semanas:e,kicker:t}){let n=e.filter(e=>e.pratica);return(0,h.jsx)(r,{id:`praticas`,title:`Práticas semana a semana`,kicker:t,children:(0,h.jsxs)(`div`,{className:`cert-conteudo`,children:[(0,h.jsx)(`p`,{children:`Resumo das atividades práticas do plano. O número da semana leva ao roteiro completo.`}),(0,h.jsxs)(`table`,{children:[(0,h.jsx)(`thead`,{children:(0,h.jsxs)(`tr`,{children:[(0,h.jsx)(`th`,{children:`Semana`}),(0,h.jsx)(`th`,{children:`Prática`})]})}),(0,h.jsx)(`tbody`,{children:n.map(e=>(0,h.jsxs)(`tr`,{children:[(0,h.jsx)(`td`,{children:(0,h.jsx)(`a`,{href:`#${e.id}`,children:e.numero})}),(0,h.jsxs)(`td`,{children:[e.pratica.nome&&(0,h.jsxs)(`strong`,{children:[e.pratica.nome,`: `]}),e.pratica.resumo]})]},e.id))})]})]})})}function C({id:e,titulo:t,semanas:n,fases:i,kicker:a}){let o=n.every(e=>e.carga),s=o?n.reduce((e,t)=>e+t.carga,0):0,c=e=>i.find(t=>t.semanas.includes(e))?.nome;return(0,h.jsx)(r,{id:e,title:t,kicker:a,children:(0,h.jsx)(`div`,{className:`cert-conteudo`,children:(0,h.jsxs)(`table`,{children:[(0,h.jsx)(`thead`,{children:(0,h.jsxs)(`tr`,{children:[(0,h.jsx)(`th`,{children:`Semana`}),(0,h.jsx)(`th`,{children:`Tema principal`}),(0,h.jsx)(`th`,{children:`Fase`}),o&&(0,h.jsx)(`th`,{children:`Carga`})]})}),(0,h.jsxs)(`tbody`,{children:[n.map(e=>(0,h.jsxs)(`tr`,{children:[(0,h.jsx)(`td`,{children:(0,h.jsx)(`a`,{href:`#${e.id}`,children:e.numero})}),(0,h.jsx)(`td`,{children:e.tema}),(0,h.jsx)(`td`,{children:c(e.numero)}),o&&(0,h.jsx)(`td`,{children:`${e.carga}h`})]},e.id)),o&&(0,h.jsxs)(`tr`,{children:[(0,h.jsx)(`td`,{children:(0,h.jsx)(`strong`,{children:`Total`})}),(0,h.jsx)(`td`,{colSpan:2,children:`Plano completo`}),(0,h.jsx)(`td`,{children:(0,h.jsx)(`strong`,{children:`${s}h`})})]})]})]})})})}var w=({s:e,kicker:t})=>(0,h.jsx)(r,{id:e.id,title:(0,h.jsx)(`span`,{dangerouslySetInnerHTML:{__html:e.titulo}}),kicker:t,children:e.html&&(0,h.jsx)(`div`,{className:`cert-conteudo`,dangerouslySetInnerHTML:{__html:e.html}})});function T(e,t,n){let r=Object.fromEntries(n.map(e=>[e.id,e])),i=n.filter(e=>e.id.startsWith(`semana-`)),a=i.map(_),o=e=>t.fases.find(t=>t.semanas.includes(e))?.nome,s=t=>e.rotulos[t]||r[t]?.rotulo,c=[],u=[];return t.partes.forEach((e,n)=>{let d=`Parte ${n+1} · ${l[n]}`,f=[];for(let n of e)if(n===`@ficha`)f.push({id:`ficha-do-exame`,label:`Ficha do exame`}),u.push((0,h.jsx)(b,{cisco:t,kicker:d},n));else if(n===`@dominios`){let e=r[t.secaoDominios];f.push({id:e.id,label:`Domínios do exame`}),u.push((0,h.jsx)(x,{cisco:t,secao:e,semanas:a,kicker:d},n))}else if(n===`@semanas`)i.forEach((e,t)=>{f.push({id:e.id,label:`Semana ${a[t].numero}`}),u.push((0,h.jsx)(w,{s:e,kicker:`Parte 4 · Fase: ${o(a[t].numero)}`},e.id))});else if(n===`@praticas`)f.push({id:`praticas`,label:`Práticas da semana`}),u.push((0,h.jsx)(S,{semanas:a,kicker:d},n));else if(n===`@cronograma`){let e=t.secaoCronograma;f.push({id:e,label:`Cronograma resumido`}),u.push((0,h.jsx)(C,{id:e,titulo:r[e]?.rotulo||`Cronograma resumido`,semanas:a,fases:t.fases,kicker:d},n))}else f.push({id:n,label:s(n)}),u.push((0,h.jsx)(w,{s:r[n],kicker:d},n));c.push({id:f[0].id,label:`${n+1}. ${l[n]}`,secoes:f})}),{toc:c,corpo:u}}function E(e,t){let n=Object.fromEntries(t.map(e=>[e.id,e]));return{toc:e.grupos.map(t=>{let r=t.ids.map(t=>({id:t,label:e.rotulos[t]||n[t].rotulo}));return{id:t.id||r[0].id,label:t.label,secoes:r}}),corpo:t.map(e=>(0,h.jsx)(w,{s:e},e.id))}}function D({cert:e}){let t=s[e],n=m(e),{toc:r,corpo:o}=u[e]?T(t,u[e],n):E(t,n),c=Object.entries(s).filter(([t])=>t!==e);(0,a.useEffect)(()=>{window.ptTerminal?.()},[]);let l=(0,h.jsx)(`section`,{className:`hero guide-hero`,id:`topo`,"aria-labelledby":`cert-title`,children:(0,h.jsxs)(`div`,{className:`container hero-grid`,children:[(0,h.jsxs)(`div`,{className:`hero-copy`,children:[(0,h.jsx)(`p`,{className:`eyebrow`,children:t.eyebrow}),(0,h.jsx)(`h1`,{id:`cert-title`,children:t.titulo}),t.lead.map(e=>(0,h.jsx)(`p`,{className:`hero-text`,children:e},e)),t.tags.length>0&&(0,h.jsx)(`ul`,{className:`tag-cloud tag-cloud-sm cert-tags`,"aria-label":`Características do plano`,children:t.tags.map(e=>(0,h.jsx)(`li`,{children:e},e))}),(0,h.jsxs)(`div`,{className:`hero-actions`,children:[(0,h.jsxs)(`a`,{className:`button button-primary`,href:`#${r[0].secoes[0].id}`,children:[`Começar o plano `,(0,h.jsx)(`span`,{"aria-hidden":`true`,children:`↓`})]}),(0,h.jsxs)(`a`,{className:`button button-ghost`,href:`/#conteudos`,children:[`Outros materiais `,(0,h.jsx)(`span`,{"aria-hidden":`true`,children:`→`})]})]})]}),(0,h.jsx)(`dl`,{className:`card hero-summary`,children:t.stats.map(e=>(0,h.jsxs)(`div`,{children:[(0,h.jsx)(`dt`,{children:e.rotulo}),(0,h.jsx)(`dd`,{children:e.valor})]},e.rotulo))})]})});return(0,h.jsxs)(i,{toc:r,brandSub:t.brandSub,menuLabel:`Seções do plano`,hero:l,children:[o,(0,h.jsxs)(`p`,{className:`callout cert-outras`,children:[`Outros planos de certificação:`,` `,c.map(([e,t],n)=>(0,h.jsxs)(`span`,{children:[n>0&&` · `,(0,h.jsx)(`a`,{href:`/${t.arquivo}`,children:t.nome})]},e)),`.`]})]})}var O=document.getElementById(`root`),k=(0,h.jsx)(a.StrictMode,{children:(0,h.jsx)(D,{cert:O.dataset.pagina})});O.hasChildNodes()?(0,o.hydrateRoot)(O,k):(0,o.createRoot)(O).render(k);

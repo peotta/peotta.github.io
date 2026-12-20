@@ -135,138 +135,148 @@
 
 <section id="semanas">
 <h2>Plano semanal completo - 8 semanas</h2>
-<div class="weeks">
-        <article class="week-card" data-week="01">
-          <h3>Semana 1 - Fundamentos de segurança</h3>
-          <p><strong>Objetivo:</strong> revisar os conceitos essenciais de cibersegurança.</p>
-          <table>
-            <tr><th>Tema</th><th>Estudo</th></tr>
-            <tr><td>Tríade CIA</td><td>Confidencialidade, integridade e disponibilidade.</td></tr>
-            <tr><td>Ameaças</td><td>Malware, phishing, engenharia social, brute force, DoS e DDoS.</td></tr>
-            <tr><td>Risco</td><td>Diferença entre ameaça, vulnerabilidade, impacto e probabilidade.</td></tr>
-            <tr><td>Controles</td><td>Preventivos, detectivos e corretivos.</td></tr>
-            <tr><td>Threat intelligence</td><td>IoC, TTP, adversário, campanha e indicador.</td></tr>
-          </table>
-          <h4>Atividade</h4>
-          <p>Monte uma tabela com ameaça, vulnerabilidade, risco, controle e impacto.</p>
-        </article>
 
-        <article class="week-card" data-week="02">
-          <h3>Semana 2 - Segurança de redes e infraestrutura</h3>
-          <p><strong>Objetivo:</strong> conectar fundamentos de redes com operações defensivas.</p>
-          <table>
-            <tr><th>Tema</th><th>Estudo</th></tr>
-            <tr><td>TCP/IP</td><td>IP, TCP, UDP, ICMP, DNS, HTTP e HTTPS.</td></tr>
-            <tr><td>Portas</td><td>Serviços comuns usados em análise de tráfego.</td></tr>
-            <tr><td>Firewall</td><td>ACL, inspeção e regras de entrada e saída.</td></tr>
-            <tr><td>IDS e IPS</td><td>Diferença entre detecção e prevenção.</td></tr>
-            <tr><td>Segmentação</td><td>VLAN, DMZ, redes internas e externas.</td></tr>
-          </table>
-          <h4>Laboratório</h4>
-          <p>Capture tráfego ICMP, DNS e TCP no Wireshark.</p>
-        </article>
+</section>
 
-        <article class="week-card" data-week="03">
-          <h3>Semana 3 - Monitoramento de segurança</h3>
-          <p><strong>Objetivo:</strong> entender como eventos viram alertas e incidentes.</p>
-          <table>
-            <tr><th>Tema</th><th>Estudo</th></tr>
-            <tr><td>Logs</td><td>Firewall, proxy, sistema operacional, IDS e endpoint.</td></tr>
-            <tr><td>SIEM</td><td>Coleta, normalização, correlação e alerta.</td></tr>
-            <tr><td>Eventos</td><td>Diferença entre registro, alerta e incidente.</td></tr>
-            <tr><td>IoC</td><td>IP, domínio, URL, hash e artefatos.</td></tr>
-            <tr><td>Triagem</td><td>Severidade, prioridade e falso positivo.</td></tr>
-          </table>
-          <h4>Mini-playbook</h4>
-          <pre data-sem-terminal><code>Alerta: conexão com domínio suspeito.
+<section id="semana-1">
+<h2>Semana 1 - Fundamentos de segurança</h2>
+<p><strong>Objetivo:</strong> revisar os conceitos essenciais de cibersegurança.</p>
+<h3>Conteúdos</h3>
+<table>
+<tr><th>Tema</th><th>Estudo</th></tr>
+<tr><td>Tríade CIA</td><td>Confidencialidade, integridade e disponibilidade.</td></tr>
+<tr><td>Ameaças</td><td>Malware, phishing, engenharia social, brute force, DoS e DDoS.</td></tr>
+<tr><td>Risco</td><td>Diferença entre ameaça, vulnerabilidade, impacto e probabilidade.</td></tr>
+<tr><td>Controles</td><td>Preventivos, detectivos e corretivos.</td></tr>
+<tr><td>Threat intelligence</td><td>IoC, TTP, adversário, campanha e indicador.</td></tr>
+</table>
+<h3>Prática da semana</h3>
+<p>Monte uma tabela com ameaça, vulnerabilidade, risco, controle e impacto.</p>
+</section>
+
+<section id="semana-2">
+<h2>Semana 2 - Segurança de redes e infraestrutura</h2>
+<p><strong>Objetivo:</strong> conectar fundamentos de redes com operações defensivas.</p>
+<h3>Conteúdos</h3>
+<table>
+<tr><th>Tema</th><th>Estudo</th></tr>
+<tr><td>TCP/IP</td><td>IP, TCP, UDP, ICMP, DNS, HTTP e HTTPS.</td></tr>
+<tr><td>Portas</td><td>Serviços comuns usados em análise de tráfego.</td></tr>
+<tr><td>Firewall</td><td>ACL, inspeção e regras de entrada e saída.</td></tr>
+<tr><td>IDS e IPS</td><td>Diferença entre detecção e prevenção.</td></tr>
+<tr><td>Segmentação</td><td>VLAN, DMZ, redes internas e externas.</td></tr>
+</table>
+<h3>Prática da semana</h3>
+<p>Capture tráfego ICMP, DNS e TCP no Wireshark.</p>
+</section>
+
+<section id="semana-3">
+<h2>Semana 3 - Monitoramento de segurança</h2>
+<p><strong>Objetivo:</strong> entender como eventos viram alertas e incidentes.</p>
+<h3>Conteúdos</h3>
+<table>
+<tr><th>Tema</th><th>Estudo</th></tr>
+<tr><td>Logs</td><td>Firewall, proxy, sistema operacional, IDS e endpoint.</td></tr>
+<tr><td>SIEM</td><td>Coleta, normalização, correlação e alerta.</td></tr>
+<tr><td>Eventos</td><td>Diferença entre registro, alerta e incidente.</td></tr>
+<tr><td>IoC</td><td>IP, domínio, URL, hash e artefatos.</td></tr>
+<tr><td>Triagem</td><td>Severidade, prioridade e falso positivo.</td></tr>
+</table>
+<h3>Prática da semana</h3>
+<h4>Mini-playbook</h4>
+<pre data-sem-terminal><code>Alerta: conexão com domínio suspeito.
 1. Validar origem do alerta
 2. Identificar host afetado
 3. Consultar usuário logado
 4. Verificar processo responsável
 5. Coletar logs
 6. Escalar, se necessário</code></pre>
-        </article>
+</section>
 
-        <article class="week-card" data-week="04">
-          <h3>Semana 4 - Análise baseada em host</h3>
-          <p><strong>Objetivo:</strong> identificar evidências em endpoints Windows e Linux.</p>
-          <table>
-            <tr><th>Tema</th><th>Estudo</th></tr>
-            <tr><td>Processos</td><td>Nome, caminho, hash e comportamento.</td></tr>
-            <tr><td>Persistência</td><td>Serviços, tarefas agendadas e inicialização.</td></tr>
-            <tr><td>Arquivos suspeitos</td><td>Extensão, localização, assinatura e hash.</td></tr>
-            <tr><td>Autenticação</td><td>Falhas, logins incomuns e usuários privilegiados.</td></tr>
-            <tr><td>Endpoint security</td><td>Antivírus, EDR, hardening e patching.</td></tr>
-          </table>
-          <h4>Comandos úteis</h4>
-          <pre data-sem-terminal><code>Windows: tasklist, netstat, PowerShell, Event Viewer
+<section id="semana-4">
+<h2>Semana 4 - Análise baseada em host</h2>
+<p><strong>Objetivo:</strong> identificar evidências em endpoints Windows e Linux.</p>
+<h3>Conteúdos</h3>
+<table>
+<tr><th>Tema</th><th>Estudo</th></tr>
+<tr><td>Processos</td><td>Nome, caminho, hash e comportamento.</td></tr>
+<tr><td>Persistência</td><td>Serviços, tarefas agendadas e inicialização.</td></tr>
+<tr><td>Arquivos suspeitos</td><td>Extensão, localização, assinatura e hash.</td></tr>
+<tr><td>Autenticação</td><td>Falhas, logins incomuns e usuários privilegiados.</td></tr>
+<tr><td>Endpoint security</td><td>Antivírus, EDR, hardening e patching.</td></tr>
+</table>
+<h3>Comandos e ferramentas</h3>
+<pre data-sem-terminal><code>Windows: tasklist, netstat, PowerShell, Event Viewer
 Linux: ps aux, ss -tunap, journalctl, last, who</code></pre>
-        </article>
+</section>
 
-        <article class="week-card" data-week="05">
-          <h3>Semana 5 - Análise de intrusão em rede</h3>
-          <p><strong>Objetivo:</strong> interpretar pacotes, fluxos e alertas de rede.</p>
-          <table>
-            <tr><th>Tema</th><th>Estudo</th></tr>
-            <tr><td>PCAP</td><td>Cabeçalhos, payload, fluxo e sessão.</td></tr>
-            <tr><td>TCP handshake</td><td>SYN, SYN/ACK, ACK e encerramento.</td></tr>
-            <tr><td>Reconhecimento</td><td>Varredura, enumeração e padrões anormais.</td></tr>
-            <tr><td>NetFlow</td><td>Fluxos, origem, destino, portas e volume.</td></tr>
-            <tr><td>IDS signatures</td><td>Leitura de alertas e correlação com tráfego.</td></tr>
-          </table>
-          <h4>Perguntas para o PCAP</h4>
-          <pre data-sem-terminal><code>Quem iniciou a comunicação?
+<section id="semana-5">
+<h2>Semana 5 - Análise de intrusão em rede</h2>
+<p><strong>Objetivo:</strong> interpretar pacotes, fluxos e alertas de rede.</p>
+<h3>Conteúdos</h3>
+<table>
+<tr><th>Tema</th><th>Estudo</th></tr>
+<tr><td>PCAP</td><td>Cabeçalhos, payload, fluxo e sessão.</td></tr>
+<tr><td>TCP handshake</td><td>SYN, SYN/ACK, ACK e encerramento.</td></tr>
+<tr><td>Reconhecimento</td><td>Varredura, enumeração e padrões anormais.</td></tr>
+<tr><td>NetFlow</td><td>Fluxos, origem, destino, portas e volume.</td></tr>
+<tr><td>IDS signatures</td><td>Leitura de alertas e correlação com tráfego.</td></tr>
+</table>
+<h3>Prática da semana</h3>
+<h4>Perguntas para o PCAP</h4>
+<pre data-sem-terminal><code>Quem iniciou a comunicação?
 Qual protocolo foi usado?
 Qual porta foi acessada?
 Há tráfego DNS incomum?
 Existe padrão de varredura?
 O alerta parece verdadeiro ou falso positivo?</code></pre>
-        </article>
+</section>
 
-        <article class="week-card" data-week="06">
-          <h3>Semana 6 - Políticas e resposta a incidentes</h3>
-          <p><strong>Objetivo:</strong> organizar a resposta operacional a eventos de segurança.</p>
-          <table>
-            <tr><th>Tema</th><th>Estudo</th></tr>
-            <tr><td>Fases</td><td>Preparação, identificação, contenção, erradicação, recuperação e lições aprendidas.</td></tr>
-            <tr><td>Escalonamento</td><td>Quando acionar SOC nível 2, CSIRT ou gestão.</td></tr>
-            <tr><td>Severidade</td><td>Impacto, urgência e criticidade do ativo.</td></tr>
-            <tr><td>Evidência</td><td>Preservação, registro e cadeia de custódia.</td></tr>
-            <tr><td>Comunicação</td><td>Relatório técnico, registro de ticket e stakeholders.</td></tr>
-          </table>
-          <h4>Atividade</h4>
-          <p>Crie uma matriz com tipo de evento, severidade e ação inicial.</p>
-        </article>
+<section id="semana-6">
+<h2>Semana 6 - Políticas e resposta a incidentes</h2>
+<p><strong>Objetivo:</strong> organizar a resposta operacional a eventos de segurança.</p>
+<h3>Conteúdos</h3>
+<table>
+<tr><th>Tema</th><th>Estudo</th></tr>
+<tr><td>Fases</td><td>Preparação, identificação, contenção, erradicação, recuperação e lições aprendidas.</td></tr>
+<tr><td>Escalonamento</td><td>Quando acionar SOC nível 2, CSIRT ou gestão.</td></tr>
+<tr><td>Severidade</td><td>Impacto, urgência e criticidade do ativo.</td></tr>
+<tr><td>Evidência</td><td>Preservação, registro e cadeia de custódia.</td></tr>
+<tr><td>Comunicação</td><td>Relatório técnico, registro de ticket e stakeholders.</td></tr>
+</table>
+<h3>Prática da semana</h3>
+<p>Crie uma matriz com tipo de evento, severidade e ação inicial.</p>
+</section>
 
-        <article class="week-card" data-week="07">
-          <h3>Semana 7 - Revisão por domínio</h3>
-          <p><strong>Objetivo:</strong> revisar os cinco domínios do exame.</p>
-          <table>
-            <tr><th>Dia</th><th>Revisão</th></tr>
-            <tr><td>Dia 1</td><td>Security Concepts.</td></tr>
-            <tr><td>Dia 2</td><td>Security Monitoring.</td></tr>
-            <tr><td>Dia 3</td><td>Host-Based Analysis.</td></tr>
-            <tr><td>Dia 4</td><td>Network Intrusion Analysis.</td></tr>
-            <tr><td>Dia 5</td><td>Security Policies and Procedures.</td></tr>
-            <tr><td>Dia 6</td><td>Simulado parcial.</td></tr>
-            <tr><td>Dia 7</td><td>Correção dos erros.</td></tr>
-          </table>
-        </article>
+<section id="semana-7">
+<h2>Semana 7 - Revisão por domínio</h2>
+<p><strong>Objetivo:</strong> revisar os cinco domínios do exame.</p>
+<h3>Conteúdos</h3>
+<table>
+<tr><th>Dia</th><th>Revisão</th></tr>
+<tr><td>Dia 1</td><td>Security Concepts.</td></tr>
+<tr><td>Dia 2</td><td>Security Monitoring.</td></tr>
+<tr><td>Dia 3</td><td>Host-Based Analysis.</td></tr>
+<tr><td>Dia 4</td><td>Network Intrusion Analysis.</td></tr>
+<tr><td>Dia 5</td><td>Security Policies and Procedures.</td></tr>
+<tr><td>Dia 6</td><td>Simulado parcial.</td></tr>
+<tr><td>Dia 7</td><td>Correção dos erros.</td></tr>
+</table>
+</section>
 
-        <article class="week-card" data-week="08">
-          <h3>Semana 8 - Simulados e preparação final</h3>
-          <p><strong>Objetivo:</strong> consolidar conhecimento e treinar tomada de decisão.</p>
-          <table>
-            <tr><th>Atividade</th><th>Meta</th></tr>
-            <tr><td>Simulado 1</td><td>Fazer sem consulta.</td></tr>
-            <tr><td>Correção</td><td>Classificar erros por domínio.</td></tr>
-            <tr><td>Revisão focada</td><td>Estudar somente pontos fracos.</td></tr>
-            <tr><td>Simulado 2</td><td>Refazer com tempo controlado.</td></tr>
-            <tr><td>Revisão final</td><td>Conceitos, portas, logs, PCAP e procedimentos.</td></tr>
-            <tr><td>Agendamento</td><td>Conferir documento, horário e requisitos.</td></tr>
-          </table>
-        </article>
-      </div>
+<section id="semana-8">
+<h2>Semana 8 - Simulados e preparação final</h2>
+<p><strong>Objetivo:</strong> consolidar conhecimento e treinar tomada de decisão.</p>
+<h3>Conteúdos</h3>
+<table>
+<tr><th>Atividade</th><th>Meta</th></tr>
+<tr><td>Simulado 1</td><td>Fazer sem consulta.</td></tr>
+<tr><td>Correção</td><td>Classificar erros por domínio.</td></tr>
+<tr><td>Revisão focada</td><td>Estudar somente pontos fracos.</td></tr>
+<tr><td>Simulado 2</td><td>Refazer com tempo controlado.</td></tr>
+<tr><td>Revisão final</td><td>Conceitos, portas, logs, PCAP e procedimentos.</td></tr>
+<tr><td>Agendamento</td><td>Conferir documento, horário e requisitos.</td></tr>
+</table>
 </section>
 
 <section id="labs">
@@ -379,9 +389,11 @@ O alerta parece verdadeiro ou falso positivo?</code></pre>
           </ul>
         </div>
       </div>
-      <div class="callout warning">
-        <strong>Critério de prontidão.</strong> Recomenda-se marcar a prova quando o aluno atingir 80% ou mais em simulados e conseguir justificar os erros corrigidos.
-      </div>
+</section>
+
+<section id="prontidao">
+<h2>Critério para marcar a prova</h2>
+<p>Recomenda-se marcar a prova quando o aluno atingir 80% ou mais em simulados e conseguir justificar os erros corrigidos.</p>
 </section>
 
 <section id="exame">
@@ -392,18 +404,6 @@ O alerta parece verdadeiro ou falso positivo?</code></pre>
       <p>O agendamento é realizado pela <strong>Pearson VUE</strong>, parceira autorizada da Cisco.</p>
 
       <div class="grid-3">
-        <div class="mini-card">
-          <h3>Exame</h3>
-          <p><strong>Código:</strong> 200-201</p>
-          <p><strong>Nome:</strong> CCNACBR v1.2</p>
-          <p><strong>Certificação:</strong> CCNA Cybersecurity</p>
-        </div>
-        <div class="mini-card">
-          <h3>Formato</h3>
-          <p><strong>Duração:</strong> 120 minutos</p>
-          <p><strong>Idioma:</strong> inglês</p>
-          <p><strong>Resultado:</strong> pass/fail, conforme página Cisco de exame e treinamento.</p>
-        </div>
         <div class="mini-card">
           <h3>Onde fazer</h3>
           <p>Centros autorizados Pearson VUE.</p>
