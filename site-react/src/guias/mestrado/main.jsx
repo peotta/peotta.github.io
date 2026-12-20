@@ -5,6 +5,7 @@ import '../../styles.css';
 import '../shared/guia.css';
 import '../../theme-unb.css';
 import '../shared/theme-unb-guia.css';
+import './mestrado.css';
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
