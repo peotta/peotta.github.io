@@ -17,7 +17,6 @@
   body{min-height:100vh;font-family:Inter,ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono",monospace;font-size:16px;line-height:1.75;color:var(--text);background:radial-gradient(circle at 18% 0%,rgba(0, 51, 102, 0.10),transparent 27%),radial-gradient(circle at 90% 12%,rgba(0, 51, 102, 0.07),transparent 24%),linear-gradient(180deg,#ffffff 0%,#ffffff 45%,#f3f6fa 100%);overflow-x:hidden;}
   body::before{content:"";position:fixed;inset:0;background-image:linear-gradient(rgba(0, 51, 102, 0.03) 1px,transparent 1px),linear-gradient(90deg,rgba(0, 51, 102, 0.03) 1px,transparent 1px);background-size:32px 32px;pointer-events:none;z-index:-2;}
   body::after{content:"";position:fixed;inset:0;background:linear-gradient(180deg,rgba(0, 51, 102, 0.04),#f3f6fa);pointer-events:none;z-index:-1;}
-  #matrix-rain{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:-3;opacity:.62;}
   a{color:var(--green);text-decoration:none;}
   a:hover{color:#1d2733;text-shadow:none;}
   nav{position:sticky;top:0;z-index:100;width:min(calc(100% - 2rem),var(--max));margin:1rem auto 0;padding:.75rem .9rem;display:flex;align-items:center;gap:.8rem;flex-wrap:wrap;background:#f3f6fa;border:1px solid var(--line);border-radius:999px;box-shadow:0 1px 3px rgba(16, 32, 56, 0.08);backdrop-filter:blur(16px);}
@@ -104,7 +103,6 @@
 body { background: #ffffff !important; color: #1d2733; font-family: Inter, "Segoe UI", system-ui, -apple-system, sans-serif !important; }
 pre, code, kbd, samp, .mono, [class*="code"], [class*="terminal"], [class*="cmd"] { font-family: "JetBrains Mono", Consolas, "Courier New", monospace; }
 body::before, body::after { background-image: none !important; opacity: 0 !important; }
-canvas[id*="atrix"], canvas[id*="rain"] { display: none !important; }
 h1, h2 { color: #003366; text-shadow: none !important; }
 ::selection { background: #cfe3d6; color: #1d2733; }
 a { text-shadow: none !important; }
@@ -126,7 +124,6 @@ a:focus-visible { outline: 2px solid #0b5cad; outline-offset: 2px; border-radius
   <link rel="stylesheet" href="../assets/css/padrao.css">
 </head>
 <body>
-<canvas id="matrix-rain" aria-hidden="true"></canvas>
 <nav>
   <div class="nav-brand">Prof. Dr. Laerte Peotta de Melo <span>Professor • Pesquisador • Segurança Cibernética • Redes</span></div>
   <a href="index.html">← Todos os Labs</a>
@@ -344,7 +341,5 @@ aircrack-ng captura-01.cap
 <footer class="pt-rodape">
   <p><strong>Prof. Dr. Laerte Peotta de Melo</strong> · Universidade de Brasília (UnB) · <a href="../index.html">peotta.github.io</a></p>
   <p>Veja também: <a href="https://github.com/peotta/lab-wifi" target="_blank" rel="noopener">github.com/peotta/lab-wifi ↗</a></p>
-  <p class="pt-rodape-ia">Conteúdo elaborado com apoio de IA generativa, sob revisão do autor.</p>
 </footer>
-<script>(function(){const canvas=document.getElementById("matrix-rain");if(!canvas)return;const ctx=canvas.getContext("2d");const chars="01アイウエオカキクケコサシスセソタチツテトABCDEFGHIJKLMNOPQRSTUVWXYZ#$%&*+-/<>{}[]";let width,height,columns,drops,fontSize;function resize(){width=canvas.width=window.innerWidth;height=canvas.height=window.innerHeight;fontSize=Math.max(13,Math.floor(width/105));columns=Math.floor(width/fontSize);drops=Array.from({length:columns},()=>Math.floor(Math.random()*height/fontSize));ctx.font=fontSize+"px Consolas,monospace";}function draw(){ctx.fillStyle="rgba(1,5,3,0.105)";ctx.fillRect(0,0,width,height);ctx.font=fontSize+"px Consolas,monospace";for(let i=0;i<drops.length;i++){const text=chars.charAt(Math.floor(Math.random()*chars.length));const x=i*fontSize;const y=drops[i]*fontSize;ctx.fillStyle=Math.random()>.985?"rgba(220,255,232,.62)":"rgba(57,255,122,.32)";ctx.shadowColor="rgba(57,255,122,.22)";ctx.shadowBlur=7;ctx.fillText(text,x,y);ctx.shadowBlur=0;if(y>height&&Math.random()>.972)drops[i]=0;drops[i]+=1;}requestAnimationFrame(draw);}window.addEventListener("resize",resize);resize();draw();})();</script>
 </body></html>

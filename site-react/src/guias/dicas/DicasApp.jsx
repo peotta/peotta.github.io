@@ -89,7 +89,6 @@ export default function DicasApp() {
       brandSub="disciplinas / projeto final"
       menuLabel="Seções da disciplina"
       hero={<Hero />}
-      footerText="Prof. Dr. Laerte Peotta de Melo - Projeto Final de Graduação 1 e 2."
     >
       <VisaoGeral />
 

@@ -10,7 +10,7 @@ const dist = path.resolve(here, '..', 'dist');
 const root = path.resolve(here, '..', '..');
 
 // Paginas geradas pelo Vite (mesmas entradas de rollupOptions.input em vite.config.js).
-const PAGES = ['index.html', 'guias/dicas.html', 'orientacao/mestrado-ppee.html'];
+const PAGES = ['index.html', 'guias/dicas.html', 'orientacao/mestrado-ppee.html', 'guias/wifi.html'];
 
 const bundleSrc = path.join(dist, 'assets', 'react');
 const bundleDst = path.join(root, 'assets', 'react');

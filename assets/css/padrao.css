@@ -15,4 +15,3 @@ footer.pt-rodape {
 footer.pt-rodape p { margin: 0.25rem 0 !important; color: inherit !important; }
 footer.pt-rodape strong { color: #003366 !important; }
 /* Links seguem o padrão de links no texto do tema UnB (azul sublinhado). */
-footer.pt-rodape .pt-rodape-ia { font-size: 0.82rem; font-style: italic; }

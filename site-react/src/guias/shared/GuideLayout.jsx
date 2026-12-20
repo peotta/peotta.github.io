@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
-import { readStorage, writeStorage, useActiveSection, useScrollProgress } from '../../hooks.js';
-import MatrixRain from '../../components/MatrixRain.jsx';
+import { useActiveSection, useScrollProgress } from '../../hooks.js';
+import { FOOTER_TEXT } from '../../components/Sections.jsx';
 
 // Estrutura comum das páginas de guia: cabeçalho, sumário lateral agrupado, conteúdo e rodapé.
 // toc: [{ id, label?, secoes: [{ id, label }] }]
@@ -84,16 +84,10 @@ function Header({ toc, active, progress, brandSub, menuLabel }) {
   );
 }
 
-export default function GuideLayout({ toc, brandSub, menuLabel, hero, footerText, children }) {
-  const [motion, setMotion] = useState(() => readStorage('site-motion', 'on') === 'on');
+export default function GuideLayout({ toc, brandSub, menuLabel, hero, children }) {
   const sectionIds = useRef(toc.flatMap((g) => g.secoes.map((s) => s.id))).current;
   const active = useActiveSection(sectionIds);
   const progress = useScrollProgress();
-
-  const changeMotion = (on) => {
-    setMotion(on);
-    writeStorage('site-motion', on ? 'on' : 'off');
-  };
 
   // Mantem o item ativo visivel no sumario lateral, que tem rolagem propria.
   const tocRef = useRef(null);
@@ -118,7 +112,6 @@ export default function GuideLayout({ toc, brandSub, menuLabel, hero, footerText
       <a className="skip-link" href="#conteudo-guia">
         Pular para o conteúdo
       </a>
-      <MatrixRain enabled={motion} />
       <Header toc={toc} active={active} progress={progress} brandSub={brandSub} menuLabel={menuLabel} />
       <main id="conteudo-guia">
         {hero}
@@ -135,15 +128,10 @@ export default function GuideLayout({ toc, brandSub, menuLabel, hero, footerText
       <footer className="site-footer">
         <div className="container footer-inner">
           <p>
-            <span className="prompt">©</span> {new Date().getFullYear()} {footerText} Conteúdo elaborado com apoio de IA generativa, sob revisão do autor.
+            <span className="prompt">©</span> <span suppressHydrationWarning>{new Date().getFullYear()}</span> {FOOTER_TEXT}
           </p>
           <div className="footer-links">
-            <label className="switch">
-              <input type="checkbox" checked={motion} onChange={(e) => changeMotion(e.target.checked)} />
-              <span className="switch-track" aria-hidden="true" />
-              Animação de fundo
-            </label>
-            <a href="#topo">Topo ↑</a>
+            <a href="#topo">Voltar ao topo ↑</a>
           </div>
         </div>
       </footer>

@@ -1,215 +1,29 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="pt-BR">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="author" content="Prof. Dr. Laerte Peotta de Melo">
-<meta name="description" content="Laboratórios práticos de segurança em redes Wi-Fi IEEE 802.11 - Prof. Dr. Laerte Peotta de Melo.">
-<title>Laboratórios de Segurança Wi-Fi | Prof. Dr. Laerte Peotta de Melo</title>
-<style>
-  :root{
-    --bg:#ffffff;--bg2:#f3f6fa;--panel:#f3f6fa;--panel2:#f3f6fa;
-    --line:rgba(0, 51, 102, 0.22);--line2:rgba(0, 51, 102, 0.22);--text:#1d2733;
-    --muted:#5b6776;--green:#006633;--green2:#006633;--amber:#a8500a;
-    --red:#b3261e;--blue:#0b6e80;
-    --shadow:0 1px 3px rgba(16, 32, 56, 0.08);
-    --radius:22px;--max:1180px;
-  }
-  *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
-  html{scroll-behavior:smooth;}
-  body{min-height:100vh;font-family:Inter,ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono",monospace;font-size:16px;line-height:1.75;color:var(--text);background:radial-gradient(circle at 18% 0%,rgba(0, 51, 102, 0.10),transparent 27%),radial-gradient(circle at 90% 12%,rgba(0, 51, 102, 0.07),transparent 24%),linear-gradient(180deg,#ffffff 0%,#ffffff 45%,#f3f6fa 100%);overflow-x:hidden;}
-  body::before{content:"";position:fixed;inset:0;background-image:linear-gradient(rgba(0, 51, 102, 0.03) 1px,transparent 1px),linear-gradient(90deg,rgba(0, 51, 102, 0.03) 1px,transparent 1px);background-size:32px 32px;pointer-events:none;z-index:-2;}
-  body::after{content:"";position:fixed;inset:0;background:linear-gradient(180deg,rgba(0, 51, 102, 0.04),#f3f6fa);pointer-events:none;z-index:-1;}
-  #matrix-rain{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:-3;opacity:.62;}
-  a{color:var(--green);text-decoration:none;}
-  a:hover{color:#1d2733;text-shadow:none;}
-  nav{position:sticky;top:0;z-index:100;width:min(calc(100% - 2rem),var(--max));margin:1rem auto 0;padding:.75rem .9rem;display:flex;align-items:center;gap:.8rem;flex-wrap:wrap;background:#f3f6fa;border:1px solid var(--line);border-radius:999px;box-shadow:0 1px 3px rgba(16, 32, 56, 0.08);backdrop-filter:blur(16px);}
-  .nav-brand{margin-right:auto;white-space:nowrap;font-size:.82rem;font-weight:900;letter-spacing:.07em;text-transform:uppercase;color:#1d2733;text-shadow:none;}
-  .nav-brand span{display:inline;margin-left:.5rem;color:var(--muted);font-weight:600;}
-  nav a{font-size:.78rem;font-weight:800;color:var(--muted);padding:.45rem .72rem;border-radius:999px;border:1px solid transparent;letter-spacing:.05em;text-transform:uppercase;}
-  nav a:hover{color:#ffffff;background:linear-gradient(135deg,var(--green),var(--green2));border-color:rgba(217, 222, 229, 0.60);text-shadow:none;}
-  .hero{width:min(calc(100% - 2rem),var(--max));margin:1.4rem auto 0;padding:2.25rem;background:linear-gradient(180deg,#f3f6fa,#f3f6fa);border:1px solid var(--line);border-radius:28px;box-shadow:var(--shadow);position:relative;overflow:hidden;}
-  .hero::before{content:none;position:absolute;top:.75rem;left:1.1rem;color:var(--green);font-size:.78rem;letter-spacing:.45rem;opacity:.85;}
-  .hero::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(0, 51, 102, 0.01) 0 1px,transparent 1px 4px),linear-gradient(90deg,rgba(0, 51, 102, 0.04),transparent 45%,rgba(0, 51, 102, 0.02));pointer-events:none;}
-  .hero>*{position:relative;z-index:1;}
-  .hero-meta{display:inline-flex;align-items:center;gap:.5rem;margin:.2rem 0 1rem;padding:.45rem .75rem;border-radius:999px;border:1px solid rgba(0, 51, 102, 0.22);background:rgba(0, 51, 102, 0.05);color:#1d2733;font-size:.78rem;font-weight:800;text-transform:uppercase;letter-spacing:.08em;}
-  .hero h1{max-width:980px;margin:0 0 1rem;font-size:clamp(2rem,5vw,4.4rem);line-height:1.05;letter-spacing:-.04em;color:#1d2733;text-shadow:none;}
-  .hero p{max-width:920px;margin:0 0 1.2rem;color:var(--muted);font-size:1rem;}
-  .hero strong{color:#1d2733;}
-  .badge-row{display:flex;gap:.55rem;flex-wrap:wrap;align-items:center;}
-  .badge{display:inline-flex;align-items:center;gap:.4rem;padding:.38rem .75rem;border-radius:999px;font-size:.75rem;font-weight:900;letter-spacing:.045em;text-transform:uppercase;border:1px solid var(--line);background:rgba(0, 51, 102, 0.05);color:#1d2733;}
-  .badge::before{content:"▸";color:var(--green);}
-  .badge-blue{color:#1d2733;border-color:rgba(11, 110, 128, 0.22);background:rgba(11, 110, 128, 0.05);}
-  .badge-green{color:#1d2733;border-color:rgba(0, 51, 102, 0.22);background:rgba(0, 51, 102, 0.06);}
-  .badge-red{color:#1d2733;border-color:rgba(179, 38, 30, 0.22);background:rgba(179, 38, 30, 0.06);}
-  .stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem;margin:1.65rem 0 0;}
-  .stat{min-height:110px;padding:1rem;border-radius:18px;background:#f3f6fa;border:1px solid var(--line2);box-shadow:0 1px 3px rgba(16, 32, 56, 0.08);}
-  .stat-val{font-size:clamp(1.35rem,3vw,2rem);line-height:1.1;color:#1d2733;font-weight:950;text-shadow:none;}
-  .stat-lbl{margin-top:.38rem;color:var(--muted);font-size:.78rem;font-weight:700;}
-  .container{width:min(calc(100% - 2rem),var(--max));max-width:var(--max);margin:1.25rem auto 4rem;padding:2.1rem;background:#f3f6fa;border:1px solid rgba(0, 51, 102, 0.22);border-radius:28px;box-shadow:var(--shadow);position:relative;backdrop-filter:blur(7px);overflow:hidden;}
-  .container::before{content:none;position:absolute;top:.75rem;left:1.1rem;color:var(--green);font-size:.78rem;letter-spacing:.45rem;opacity:.85;}
-  .aviso{margin:1rem 0 1.4rem;padding:1rem 1.15rem;border-radius:18px;background:rgba(168, 80, 10, 0.06);border:1px solid rgba(168, 80, 10, 0.22);border-left:4px solid var(--amber);color:#1d2733;font-size:.92rem;}
-
-  /* GRADE DE LABORATÓRIOS */
-  .labs-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.5rem;margin:2rem 0;}
-  .lab-card{position:relative;display:flex;flex-direction:column;gap:.65rem;padding:1.5rem;border-radius:22px;background:#f3f6fa;border:1px solid rgba(0, 51, 102, 0.22);box-shadow:0 1px 3px rgba(16, 32, 56, 0.08);transition:transform .22s ease,border-color .22s ease,box-shadow .22s ease;overflow:hidden;}
-  .lab-card::after{content:"";position:absolute;inset:0;background:linear-gradient(135deg,rgba(0, 51, 102, 0.02),transparent 55%);pointer-events:none;}
-  .lab-card:hover{transform:translateY(-5px);border-color:rgba(0, 51, 102, 0.22);box-shadow:0 1px 3px rgba(16, 32, 56, 0.08);}
-  .lab-num{font-size:.72rem;font-weight:900;color:var(--green);letter-spacing:.14em;text-transform:uppercase;}
-  .lab-card h2{font-size:1.15rem;font-weight:900;color:#1d2733;letter-spacing:-.01em;line-height:1.2;}
-  .lab-card p{font-size:.88rem;color:var(--muted);flex:1;line-height:1.6;}
-  .lab-topics{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.4rem;}
-  .topic{font-size:.7rem;font-weight:800;padding:.28rem .55rem;border-radius:999px;background:rgba(0, 51, 102, 0.05);border:1px solid rgba(0, 51, 102, 0.22);color:#1d2733;letter-spacing:.04em;text-transform:uppercase;}
-  .lab-link{margin-top:.75rem;display:inline-flex;align-items:center;gap:.4rem;font-size:.82rem;font-weight:900;color:#ffffff;background:linear-gradient(135deg,var(--green),var(--green2));padding:.6rem 1.1rem;border-radius:999px;align-self:flex-start;transition:opacity .15s;}
-  .lab-link:hover{opacity:.88;color:#ffffff;text-shadow:none;}
-  .lab-card.featured{grid-column:1/-1;flex-direction:row;align-items:center;gap:2rem;background:linear-gradient(135deg,#f3f6fa,#f3f6fa);border-color:rgba(0, 51, 102, 0.22);}
-  .lab-card.featured .lab-body{flex:1;}
-  .lab-card.featured h2{font-size:1.45rem;}
-
-  footer{width:min(calc(100% - 2rem),var(--max));margin:0 auto 2rem;padding:1.2rem;border:1px solid rgba(0, 51, 102, 0.22);border-radius:20px;background:#f3f6fa;color:var(--muted);text-align:center;font-size:.84rem;}
-  @media(max-width:980px){nav{border-radius:24px;}.nav-brand{width:100%;}.stats{grid-template-columns:repeat(2,minmax(0,1fr));}.labs-grid{grid-template-columns:repeat(2,minmax(0,1fr));}.lab-card.featured{flex-direction:column;grid-column:auto;}}
-  @media(max-width:640px){.labs-grid{grid-template-columns:1fr;}.stats{grid-template-columns:1fr 1fr;}.lab-card.featured{grid-column:auto;}}
-</style>
-  <link rel="canonical" href="https://peotta.github.io/guias/wifi.html">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="Lab Wi-Fi | Prof. Dr. Laerte Peotta de Melo">
-  <meta property="og:description" content="Laboratórios práticos de segurança em redes Wi-Fi IEEE 802.11 - Prof. Dr. Laerte Peotta de Melo.">
-  <meta property="og:url" content="https://peotta.github.io/guias/wifi.html">
-  <meta property="og:image" content="https://peotta.github.io/assets/img/foto-perfil-og.jpg">
-
-<style id="tema-unb">
-/* Tema institucional UnB: mesma paleta das páginas das disciplinas */
-body { background: #ffffff !important; color: #1d2733; font-family: Inter, "Segoe UI", system-ui, -apple-system, sans-serif !important; }
-pre, code, kbd, samp, .mono, [class*="code"], [class*="terminal"], [class*="cmd"] { font-family: "JetBrains Mono", Consolas, "Courier New", monospace; }
-body::before, body::after { background-image: none !important; opacity: 0 !important; }
-canvas[id*="atrix"], canvas[id*="rain"] { display: none !important; }
-h1, h2 { color: #003366; text-shadow: none !important; }
-::selection { background: #cfe3d6; color: #1d2733; }
-a { text-shadow: none !important; }
-/* Links clicáveis no meio do texto: cor, peso e sublinhado visíveis */
-:where(p, td, dd, li, blockquote, figcaption, small, label, .callout, .note, .notice, .alert) a:not([class*="btn"]):not([class*="button"]):not([class*="pill"]):not([class*="chip"]):not([class*="tag"]):not([class*="cta"]):not(nav a):not(header a):not(aside a) {
-  color: #0b5cad !important; font-weight: 600; text-decoration: underline !important;
-  text-decoration-thickness: 1.5px !important; text-underline-offset: 3px; text-decoration-color: rgba(11, 92, 173, 0.45) !important;
-  border: 0 !important; background: transparent !important; padding: 0 !important; box-shadow: none !important; border-radius: 0 !important; transition: color .15s, text-decoration-color .15s;
-}
-:where(p, td, dd, li, blockquote, figcaption, small, label, .callout, .note, .notice, .alert) a:not([class*="btn"]):not([class*="button"]):not([class*="pill"]):not([class*="chip"]):not([class*="tag"]):not([class*="cta"]):not(nav a):not(header a):not(aside a):hover {
-  color: #006633 !important; text-decoration-color: currentColor !important; background: rgba(0, 102, 51, 0.07) !important;
-}
-a:focus-visible { outline: 2px solid #0b5cad; outline-offset: 2px; border-radius: 2px; }
-</style>
-  <meta name="theme-color" content="#003366">
-  <link rel="icon" type="image/svg+xml" href="../assets/img/favicon.svg">
-  <link rel="stylesheet" href="../assets/css/padrao.css">
-</head>
-<body>
-<canvas id="matrix-rain" aria-hidden="true"></canvas>
-<nav>
-  <div class="nav-brand">Prof. Dr. Laerte Peotta de Melo <span>Professor • Pesquisador • Segurança Cibernética • Redes</span></div>
-  <a href="../index.html">← Página principal</a>
-  <a href="#laboratorios">Laboratórios</a>
-  <a href="https://github.com/peotta/lab-wifi" target="_blank">GitHub ↗</a>
-</nav>
-
-<div class="hero">
-  <div class="hero-meta">📡 Segurança em Redes Sem Fio · IEEE 802.11</div>
-  <h1>Laboratórios de<br>Segurança Wi-Fi</h1>
-  <p>Série de laboratórios práticos sobre análise, auditoria e defesa de redes IEEE 802.11. Material desenvolvido para disciplinas de segurança cibernética, pentests autorizados e preparação para certificações CEH, eJPT e OSCP.</p>
-  <p>Material completo e toda a teoria você encontra neste <a href="https://github.com/peotta/lab-wifi" target="_blank">GitHub ↗</a></p>
-  
-  <div class="badge-row">
-    <span class="badge badge-blue">Kali Linux · Parrot OS</span>
-    <span class="badge badge-blue">IEEE 802.11 a/b/g/n/ac</span>
-    <span class="badge badge-green">WPA2 · WPA3</span>
-    <span class="badge badge-green">CEH · eJPT · OSCP</span>
-    <span class="badge badge-red">Somente uso autorizado</span>
-  </div>
-  <div class="stats">
-    <div class="stat"><div class="stat-val">5</div><div class="stat-lbl">Laboratórios práticos</div></div>
-    <div class="stat"><div class="stat-val">802.11</div><div class="stat-lbl">Padrão IEEE alvo</div></div>
-    <div class="stat"><div class="stat-val">WPA2/3</div><div class="stat-lbl">Protocolos abordados</div></div>
-    <div class="stat"><div class="stat-val">Kali/Parrot</div><div class="stat-lbl">Ambiente de laboratório</div></div>
-  </div>
-</div>
-
-<div class="container" id="laboratorios">
-  <div class="aviso">
-    ⚠️ <strong>Aviso legal.</strong> Execute as atividades destes laboratórios <strong>somente em redes próprias</strong> ou com <strong>autorização explícita e por escrito</strong> do responsável. No Brasil, acesso não autorizado é crime tipificado na <strong>Lei 12.737/2012</strong> e no <strong>Marco Civil da Internet (Lei 12.965/2014)</strong>. Todo o material é exclusivamente educacional.
-  </div>
-
-  <div class="labs-grid">
-
-    <div class="lab-card">
-      <div class="lab-num">Laboratório 01</div>
-      <h2>Reconhecimento Passivo com Kismet</h2>
-      <p>Mapeamento de redes IEEE 802.11 sem enviar pacotes. Identificação de APs, clientes, protocolos e probe requests. Uso do Kismet como IDS na própria rede.</p>
-      <div class="lab-topics">
-        <span class="topic">Monitor Mode</span><span class="topic">Kismet</span><span class="topic">Probe Request</span><span class="topic">IDS</span>
-      </div>
-      <a class="lab-link" href="../labs/lab01-reconhecimento.html">Acessar laboratório →</a>
-    </div>
-
-    <div class="lab-card">
-      <div class="lab-num">Laboratório 02</div>
-      <h2>Captura de Tráfego com Wireshark e tcpdump</h2>
-      <p>Captura e análise de frames 802.11 em modo monitor. Filtragem de handshakes EAPOL, beacons e probe responses. Análise forense de capturas PCAP.</p>
-      <div class="lab-topics">
-        <span class="topic">Wireshark</span><span class="topic">tcpdump</span><span class="topic">PCAP</span><span class="topic">EAPOL</span>
-      </div>
-      <a class="lab-link" href="../labs/lab02-captura.html">Acessar laboratório →</a>
-    </div>
-
-    <div class="lab-card">
-      <div class="lab-num">Laboratório 03</div>
-      <h2>Análise de Protocolos e Criptografia WPA2/WPA3</h2>
-      <p>Estudo dos mecanismos de autenticação 4-Way Handshake, SAE/Dragonfly (WPA3), PMF e PMKID. Comparação entre WEP, WPA, WPA2 e WPA3.</p>
-      <div class="lab-topics">
-        <span class="topic">WPA2</span><span class="topic">WPA3</span><span class="topic">4-Way Handshake</span><span class="topic">SAE</span>
-      </div>
-      <a class="lab-link" href="../labs/lab03-protocolos.html">Acessar laboratório →</a>
-    </div>
-
-    <div class="lab-card">
-      <div class="lab-num">Laboratório 04</div>
-      <h2>Ataques a Redes Wi-Fi e Contramedidas</h2>
-      <p>Demonstração de ataques em ambiente isolado: desautenticação, Evil Twin, PMKID attack e WPS PIN. Análise de impacto e contramedidas para cada vetor.</p>
-      <div class="lab-topics">
-        <span class="topic">DeAuth</span><span class="topic">Evil Twin</span><span class="topic">PMKID</span><span class="topic">WPS</span>
-      </div>
-      <a class="lab-link" href="../labs/lab04-ataques.html">Acessar laboratório →</a>
-    </div>
-
-    <div class="lab-card featured">
-      <div class="lab-body">
-        <div class="lab-num">Laboratório 05 · Referência de Ferramentas</div>
-        <h2>Ferramentas de Auditoria Wi-Fi - Kismet · Aircrack-ng · Reaver · Wifite</h2>
-        <p>Roteiro completo de auditoria com as principais ferramentas da suite Aircrack-ng, Kismet, Reaver e Wifite. Inclui setup do ambiente, adaptadores recomendados, acesso point de laboratório, fluxo de auditoria e hardening.</p>
-        <div class="lab-topics">
-          <span class="topic">Kismet</span><span class="topic">Aircrack-ng</span><span class="topic">Reaver</span><span class="topic">Wifite</span><span class="topic">Hashcat</span><span class="topic">Hardening</span>
-        </div>
-      </div>
-      <a class="lab-link" href="../labs/lab05-ferramentas.html">Acessar laboratório →</a>
-    </div>
-
-  </div>
-</div>
-
-<footer class="pt-rodape">
-  <p><strong>Prof. Dr. Laerte Peotta de Melo</strong> · Universidade de Brasília (UnB) · <a href="../index.html">peotta.github.io</a></p>
-  <p>Veja também: <a href="https://github.com/peotta/lab-wifi" target="_blank" rel="noopener">github.com/peotta/lab-wifi ↗</a></p>
-  <p class="pt-rodape-ia">Conteúdo elaborado com apoio de IA generativa, sob revisão do autor.</p>
-</footer>
-
-<script>
-(function(){
-  const canvas=document.getElementById('matrix-rain');
-  if(!canvas)return;
-  const ctx=canvas.getContext('2d');
-  const chars='01アイウエオカキクケコサシスセソタチツテトABCDEFGHIJKLMNOPQRSTUVWXYZ#$%&*+-/<>{}[]';
-  let width,height,columns,drops,fontSize;
-  function resize(){width=canvas.width=window.innerWidth;height=canvas.height=window.innerHeight;fontSize=Math.max(13,Math.floor(width/105));columns=Math.floor(width/fontSize);drops=Array.from({length:columns},()=>Math.floor(Math.random()*height/fontSize));ctx.font=fontSize+'px Consolas,monospace';}
-  function draw(){ctx.fillStyle='rgba(1,5,3,0.105)';ctx.fillRect(0,0,width,height);ctx.font=fontSize+'px Consolas,monospace';for(let i=0;i<drops.length;i++){const text=chars.charAt(Math.floor(Math.random()*chars.length));const x=i*fontSize;const y=drops[i]*fontSize;ctx.fillStyle=Math.random()>.985?'rgba(220,255,232,.62)':'rgba(57,255,122,.32)';ctx.shadowColor='rgba(57,255,122,.22)';ctx.shadowBlur=7;ctx.fillText(text,x,y);ctx.shadowBlur=0;if(y>height&&Math.random()>.972)drops[i]=0;drops[i]+=1;}requestAnimationFrame(draw);}
-  window.addEventListener('resize',resize);resize();draw();
-})();
-</script>
-</body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="author" content="Prof. Dr. Laerte Peotta de Melo" />
+    <title>Laboratórios de Segurança Wi-Fi | Prof. Dr. Laerte Peotta de Melo</title>
+    <meta name="description" content="Laboratórios práticos de segurança em redes Wi-Fi IEEE 802.11 - Prof. Dr. Laerte Peotta de Melo." />
+    <meta name="theme-color" content="#003366" />
+    <link rel="canonical" href="https://peotta.github.io/guias/wifi.html" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Lab Wi-Fi | Prof. Dr. Laerte Peotta de Melo" />
+    <meta property="og:description" content="Laboratórios práticos de segurança em redes Wi-Fi IEEE 802.11 - Prof. Dr. Laerte Peotta de Melo." />
+    <meta property="og:url" content="https://peotta.github.io/guias/wifi.html" />
+    <meta property="og:image" content="https://peotta.github.io/assets/img/foto-perfil-og.jpg" />
+    <link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet" />
+    <script type="module" crossorigin src="/assets/react/wifi-CWtRBXKx.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/react/theme-unb-04FydKKL.js">
+    <link rel="modulepreload" crossorigin href="/assets/react/theme-unb-guia-B3_N0nvR.js">
+    <link rel="stylesheet" crossorigin href="/assets/react/theme-unb-CIBiq1CC.css">
+    <link rel="stylesheet" crossorigin href="/assets/react/theme-unb-guia-0IA39SZx.css">
+  </head>
+  <body>
+    <div id="root"><a class="skip-link" href="#conteudo-guia">Pular para o conteúdo</a><header class="site-header guide-header"><div class="container nav-inner"><a class="brand" href="/"><span class="brand-mark" aria-hidden="true">LP</span><span class="brand-text"><span class="brand-name">Laerte Peotta</span><span class="brand-sub">laboratórios / segurança Wi-Fi</span></span></a><nav id="menu-guia" class="menu" aria-label="Seções da página"><div class="toc-group"><a class="toc-group-label" href="#topo">Visão geral</a><a href="#aviso">Aviso legal</a><a href="#laboratorios">Laboratórios</a></div></nav><div class="nav-tools"><a class="button button-ghost button-sm back-link" href="/"><span aria-hidden="true">←</span> Site principal</a><button type="button" class="menu-toggle" aria-expanded="false" aria-controls="menu-guia" aria-label="Abrir seções"><span></span><span></span><span></span></button></div></div><div class="scroll-progress" style="transform:scaleX(0)" aria-hidden="true"></div></header><main id="conteudo-guia"><section class="hero guide-hero" id="topo" aria-labelledby="wifi-title"><div class="container hero-grid"><div class="hero-copy"><p class="eyebrow">Segurança em redes sem fio / IEEE 802.11</p><h1 id="wifi-title">Laboratórios de Segurança Wi-Fi</h1><p class="hero-text">Série de laboratórios práticos sobre análise, auditoria e defesa de redes IEEE 802.11. Material desenvolvido para disciplinas de segurança cibernética, pentests autorizados e preparação para certificações CEH, eJPT e OSCP.</p><div class="hero-actions"><a class="button button-primary" href="#laboratorios">Ver laboratórios</a><a class="button button-ghost" href="https://github.com/peotta/lab-wifi" target="_blank" rel="noreferrer">Material completo no GitHub <span aria-hidden="true">↗</span></a></div></div><dl class="card hero-summary"><div><dt>Laboratórios</dt><dd>5 roteiros práticos</dd></div><div><dt>Padrão</dt><dd>IEEE 802.11 a/b/g/n/ac</dd></div><div><dt>Protocolos</dt><dd>WPA2 e WPA3</dd></div><div><dt>Ambiente</dt><dd>Kali Linux e Parrot OS</dd></div><div><dt>Certificações</dt><dd>CEH, eJPT e OSCP</dd></div></dl></div></section><div class="container guide-layout"><aside class="guide-toc" aria-label="Nesta página"><p class="toc-title">Nesta página</p><nav><div class="toc-group"><a class="toc-group-label" href="#topo">Visão geral</a><a href="#aviso">Aviso legal</a><a href="#laboratorios">Laboratórios</a></div></nav></aside><div class="guide-body"><section id="aviso" class="guide-section" aria-labelledby="aviso-title"><div class="section-head"><h2 id="aviso-title">Aviso legal</h2></div><p class="callout">Execute as atividades destes laboratórios <strong>somente em redes próprias</strong> ou com<!-- --> <strong>autorização explícita e por escrito</strong> do responsável. No Brasil, acesso não autorizado é crime tipificado na<!-- --> <strong>Lei 12.737/2012</strong> e no <strong>Marco Civil da Internet (Lei 12.965/2014)</strong>. Todo o material é exclusivamente educacional.</p></section><section id="laboratorios" class="guide-section" aria-labelledby="laboratorios-title"><div class="section-head"><h2 id="laboratorios-title">Laboratórios</h2><p class="lead">Os quatro primeiros roteiros seguem a ordem do reconhecimento à defesa. O quinto reúne as ferramentas usadas ao longo da série.</p></div><div class="g2"><article id="lab01" class="card disc-card"><p class="disc-foco">Laboratório 01</p><h3>Reconhecimento Passivo com Kismet</h3><p class="muted">Mapeamento de redes IEEE 802.11 sem enviar pacotes. Identificação de APs, clientes, protocolos e probe requests. Uso do Kismet como IDS na própria rede.</p><span class="disc-codes"><code>Monitor Mode</code><code>Kismet</code><code>Probe Request</code><code>IDS</code></span><p><a class="button button-primary button-sm" href="/labs/lab01-reconhecimento.html">Acessar laboratório <span aria-hidden="true">→</span></a></p></article><article id="lab02" class="card disc-card"><p class="disc-foco">Laboratório 02</p><h3>Captura de Tráfego com Wireshark e tcpdump</h3><p class="muted">Captura e análise de frames 802.11 em modo monitor. Filtragem de handshakes EAPOL, beacons e probe responses. Análise forense de capturas PCAP.</p><span class="disc-codes"><code>Wireshark</code><code>tcpdump</code><code>PCAP</code><code>EAPOL</code></span><p><a class="button button-primary button-sm" href="/labs/lab02-captura.html">Acessar laboratório <span aria-hidden="true">→</span></a></p></article><article id="lab03" class="card disc-card"><p class="disc-foco">Laboratório 03</p><h3>Análise de Protocolos e Criptografia WPA2/WPA3</h3><p class="muted">Estudo dos mecanismos de autenticação 4-Way Handshake, SAE/Dragonfly (WPA3), PMF e PMKID. Comparação entre WEP, WPA, WPA2 e WPA3.</p><span class="disc-codes"><code>WPA2</code><code>WPA3</code><code>4-Way Handshake</code><code>SAE</code></span><p><a class="button button-primary button-sm" href="/labs/lab03-protocolos.html">Acessar laboratório <span aria-hidden="true">→</span></a></p></article><article id="lab04" class="card disc-card"><p class="disc-foco">Laboratório 04</p><h3>Ataques a Redes Wi-Fi e Contramedidas</h3><p class="muted">Demonstração de ataques em ambiente isolado: desautenticação, Evil Twin, PMKID attack e WPS PIN. Análise de impacto e contramedidas para cada vetor.</p><span class="disc-codes"><code>DeAuth</code><code>Evil Twin</code><code>PMKID</code><code>WPS</code></span><p><a class="button button-primary button-sm" href="/labs/lab04-ataques.html">Acessar laboratório <span aria-hidden="true">→</span></a></p></article><article id="lab05" class="card disc-card"><p class="disc-foco">Laboratório 05 · Referência de Ferramentas</p><h3>Ferramentas de Auditoria Wi-Fi - Kismet · Aircrack-ng · Reaver · Wifite</h3><p class="muted">Roteiro completo de auditoria com as principais ferramentas da suite Aircrack-ng, Kismet, Reaver e Wifite. Inclui setup do ambiente, adaptadores recomendados, acesso point de laboratório, fluxo de auditoria e hardening.</p><span class="disc-codes"><code>Kismet</code><code>Aircrack-ng</code><code>Reaver</code><code>Wifite</code><code>Hashcat</code><code>Hardening</code></span><p><a class="button button-primary button-sm" href="/labs/lab05-ferramentas.html">Acessar laboratório <span aria-hidden="true">→</span></a></p></article></div><p class="note">A teoria de cada laboratório, os arquivos de apoio e as atualizações estão no repositório<!-- --> <a href="https://github.com/peotta/lab-wifi" target="_blank" rel="noreferrer">github.com/peotta/lab-wifi</a>.</p></section></div></div></main><footer class="site-footer"><div class="container footer-inner"><p><span class="prompt">©</span> <span>2026</span> <!-- -->Prof. Dr. Laerte Peotta de Melo - Universidade de Brasília (UnB) - Departamento de Engenharia Elétrica.</p><div class="footer-links"><a href="#topo">Voltar ao topo ↑</a></div></div></footer></div>
+  </body>
 </html>

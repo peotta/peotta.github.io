@@ -53,6 +53,7 @@ export default defineConfig({
         main: path.resolve(here, 'index.html'),
         dicas: path.resolve(here, 'guias/dicas.html'),
         mestrado: path.resolve(here, 'orientacao/mestrado-ppee.html'),
+        wifi: path.resolve(here, 'guias/wifi.html'),
       },
     },
   },

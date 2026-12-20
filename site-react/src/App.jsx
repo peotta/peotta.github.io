@@ -1,7 +1,6 @@
 import { useCallback, useEffect, useState } from 'react';
 import { LANGS, strings } from './i18n.js';
 import { readStorage, writeStorage, useActiveSection, useScrollProgress } from './hooks.js';
-import MatrixRain from './components/MatrixRain.jsx';
 import Nav, { SPY_IDS } from './components/Nav.jsx';
 import Hero from './components/Hero.jsx';
 import Featured from './components/Featured.jsx';
@@ -31,7 +30,6 @@ function initialLang() {
 
 export default function App() {
   const [lang, setLang] = useState(initialLang);
-  const [motion, setMotion] = useState(() => readStorage('site-motion', 'on') === 'on');
   const [filter, setFilter] = useState('disciplines');
   const [query, setQuery] = useState('');
   const [paletteOpen, setPaletteOpen] = useState(false);
@@ -45,11 +43,6 @@ export default function App() {
     document.querySelector('meta[name="description"]')?.setAttribute('content', t.description);
     writeStorage('site-lang', lang);
   }, [lang, t]);
-
-  const changeMotion = (on) => {
-    setMotion(on);
-    writeStorage('site-motion', on ? 'on' : 'off');
-  };
 
   // Suporte aos links antigos (#labs, #cursos...) e atalho de teclado da paleta.
   useEffect(() => {
@@ -93,7 +86,6 @@ export default function App() {
   return (
     <>
       <a className="skip-link" href="#conteudo-principal">{t.skip}</a>
-      <MatrixRain enabled={motion} />
       <Nav t={t} lang={lang} onLang={setLang} active={active} filter={filter} progress={progress} onSearch={openPalette} />
       <main id="conteudo-principal">
         <Hero t={t} />
@@ -106,7 +98,7 @@ export default function App() {
         <Interviews t={t} />
         <Contact t={t} />
       </main>
-      <Footer t={t} motion={motion} onMotion={changeMotion} />
+      <Footer t={t} />
       <CommandPalette open={paletteOpen} onClose={() => setPaletteOpen(false)} t={t} lang={lang} />
     </>
   );

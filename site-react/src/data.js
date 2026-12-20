@@ -359,9 +359,9 @@ const allItems = [
     id: 'sim-router',
     featured: true,
     categories: ['simulators'],
-    href: '/Simul-Net/#/sim/roteamento',
+    href: '/Simul-Net/',
     cta: cta.sim,
-    title: { pt: 'Simulador de Roteamento (OSPF e RIPv2)', en: 'Routing Simulator (OSPF and RIPv2)', es: 'Simulador de Enrutamiento (OSPF y RIPv2)' },
+    title: { pt: 'SimulNet', en: 'SimulNet', es: 'SimulNet' },
     text: {
       pt: 'Roteamento dinâmico passo a passo: OSPF em área única e multiárea (Hello, adjacências, LSAs e SPF) e RIPv2 com Bellman-Ford e split horizon, com falhas de enlace e custos editáveis.',
       en: 'Step-by-step dynamic routing: single-area and multi-area OSPF (Hello, adjacencies, LSAs, and SPF) and RIPv2 with Bellman-Ford and split horizon, with link failures and editable costs.',
@@ -424,9 +424,9 @@ const allItems = [
   {
     id: 'sim-tcp-udp',
     categories: ['simulators'],
-    href: '/Simul-Net/#/sim/tcp-udp',
+    href: '/Simul-Net/',
     cta: cta.sim,
-    title: { pt: 'Simulador de TCP e UDP', en: 'TCP and UDP Simulator', es: 'Simulador de TCP y UDP' },
+    title: { pt: 'SimulNet', en: 'SimulNet', es: 'SimulNet' },
     text: {
       pt: 'Camada de transporte em diagrama de sequência: handshake e estados do TCP, ACKs, RTO, fast retransmit, slow start e gráfico da cwnd, UDP com perdas e DNS, comparação TCP x UDP, download de arquivo por TCP e vídeo em streaming por UDP (quadros I e P, jitter e buffer).',
       en: 'Transport layer in a sequence diagram: TCP handshake and states, ACKs, RTO, fast retransmit, slow start and a cwnd chart, UDP with losses and DNS, a TCP vs UDP comparison, TCP file download and UDP video streaming (I and P frames, jitter, and buffer).',

@@ -13,13 +13,11 @@ Este site reúne materiais acadêmicos, tutoriais práticos, guias para certific
 ### Principais Seções e Conteúdos
 
 - **⚡ Simuladores Interativos de Redes:**
-  - [Simul-Net](https://peotta.github.io/Simul-Net/): projeto com os simuladores visuais de redes e protocolos seguros
-  - [Roteamento (OSPF e RIPv2)](https://peotta.github.io/Simul-Net/#/sim/roteamento)
+  - [SimulNet](https://peotta.github.io/Simul-Net/): projeto com os simuladores visuais de redes e protocolos seguros
   - [DHCP (DORA)](https://peotta.github.io/Simul-Net/#/sim/dhcp)
   - [ICMP (ping, traceroute e PMTUD)](https://peotta.github.io/Simul-Net/#/sim/icmp)
   - [BGP (sessões, seleção de caminho e defesas)](https://peotta.github.io/Simul-Net/#/sim/bgp)
   - [MPLS (LDP e L3VPN)](https://peotta.github.io/Simul-Net/#/sim/mpls)
-  - [TCP e UDP](https://peotta.github.io/Simul-Net/#/sim/tcp-udp)
   - [Ataques e Defesas TCP/UDP](https://peotta.github.io/Simul-Net/#/sim/ataques-tcp-udp)
   - [SSH](https://peotta.github.io/Simul-Net/#/sim/ssh)
   - [HTTPS e TLS](https://peotta.github.io/Simul-Net/#/sim/https)

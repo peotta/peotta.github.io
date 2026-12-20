@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Comandos Linux para Administração de Redes | Prof. Dr. Laerte Peotta de Melo</title>
-<meta name="description" content="Página HTML estilo Matrix com comandos Linux para administração de redes de computadores, organizada por tema.">
+<meta name="description" content="Página com comandos Linux para administração de redes de computadores, organizada por tema.">
 <style>
 :root{
   --bg:#ffffff;
@@ -46,23 +46,6 @@ body:before{
   mask-image:linear-gradient(to bottom,#ffffff,transparent 92%);
   z-index:-2;
 }
-body:after{
-  content:"010010 001101 111000 010101 101010 000111 110011 001010 010010 101001";
-  position:fixed;
-  inset:-20% 0 auto 0;
-  height:160%;
-  pointer-events:none;
-  white-space:pre-wrap;
-  word-spacing:34px;
-  line-height:34px;
-  letter-spacing:8px;
-  color:rgba(0, 102, 51, 0.10);
-  font-size:20px;
-  transform:rotate(0deg);
-  animation:matrixRain 28s linear infinite;
-  z-index:-1;
-}
-@keyframes matrixRain{from{transform:translateY(-18%)}to{transform:translateY(8%)}}
 a{color:inherit}
 .layout{display:grid;grid-template-columns:330px 1fr;min-height:100vh}
 .sidebar{
@@ -236,7 +219,7 @@ h1{
 pre{margin:0;padding:18px 20px;overflow:auto;color:#1d2733;font-size:13px;line-height:1.62;max-height:540px}
 code{font-family:"JetBrains Mono","Fira Code",Consolas,"Courier New",monospace}
 
-/* Terminal Command Syntax Highlighting (Matrix Green Palette) */
+/* Terminal Command Syntax Highlighting  */
 .sh-sudo{color:#b3261e;font-weight:700;text-shadow:none}
 .sh-cmd{color:#006633;font-weight:700;text-shadow:none}
 .sh-sub{color:#006633}
@@ -288,7 +271,7 @@ td span{color:#006633;font-size:12px}
   <link rel="canonical" href="https://peotta.github.io/guias/linux.html">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Comandos Linux para Administração de Redes | Prof. Dr. Laerte Peotta de Melo">
-  <meta property="og:description" content="Página HTML estilo Matrix com comandos Linux para administração de redes de computadores, organizada por tema.">
+  <meta property="og:description" content="Página com comandos Linux para administração de redes de computadores, organizada por tema.">
   <meta property="og:url" content="https://peotta.github.io/guias/linux.html">
   <meta property="og:image" content="https://peotta.github.io/assets/img/foto-perfil-og.jpg">
 
@@ -297,7 +280,6 @@ td span{color:#006633;font-size:12px}
 body { background: #ffffff !important; color: #1d2733; font-family: Inter, "Segoe UI", system-ui, -apple-system, sans-serif !important; }
 pre, code, kbd, samp, .mono, [class*="code"], [class*="terminal"], [class*="cmd"] { font-family: "JetBrains Mono", Consolas, "Courier New", monospace; }
 body::before, body::after { background-image: none !important; opacity: 0 !important; }
-canvas[id*="atrix"], canvas[id*="rain"] { display: none !important; }
 h1, h2 { color: #003366; text-shadow: none !important; }
 ::selection { background: #cfe3d6; color: #1d2733; }
 a { text-shadow: none !important; }
@@ -323,7 +305,7 @@ a:focus-visible { outline: 2px solid #0b5cad; outline-offset: 2px; border-radius
   <aside class="sidebar">
     <div class="brand"><div class="logo">SH</div><div><h1>Prof. Dr. Laerte Peotta de Melo</h1><p>peotta.github.io • Administração de Redes</p></div></div>
     <input id="search" class="search" placeholder="Buscar comando, tema ou aplicação...">
-    <div class="toc-title">Navegação Matrix</div>
+    <div class="toc-title">Navegação</div>
     <nav class="toc">
       <a href="../index.html" class="nav-brand" style="margin-right:15px;text-decoration:none;">← Início</a>
       <a href="#inventario"><span>🧭 Inventário e Identificação da Rede</span><em>08</em></a>
@@ -836,7 +818,6 @@ last <span class="sh-flag">-F</span><span class="sh-pipe"> | </span>head <span c
     <footer class="pt-rodape">
   <p><strong>Prof. Dr. Laerte Peotta de Melo</strong> · Universidade de Brasília (UnB) · <a href="../index.html">peotta.github.io</a></p>
   <p>Veja também: <a href="windows-redes.html">Guia Windows</a></p>
-  <p class="pt-rodape-ia">Conteúdo elaborado com apoio de IA generativa, sob revisão do autor.</p>
 </footer>
   </main>
 </div>

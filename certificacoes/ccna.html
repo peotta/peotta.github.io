@@ -49,7 +49,6 @@ body::after{
   mix-blend-mode:overlay;
   opacity:.34;
 }
-#matrixRain{position:fixed; inset:0; z-index:-1; opacity:.26; pointer-events:none;}
 a{color:var(--green);text-decoration:none;text-shadow:none}
 a:hover{text-decoration:none;color:#1d2733;text-shadow:none}
 .site-header{
@@ -103,7 +102,7 @@ p code,li code{background:rgba(0, 51, 102, 0.06);border:1px solid rgba(0, 51, 10
 .callout{border:1px solid rgba(0, 51, 102, 0.22);background:rgba(0, 51, 102, 0.05);border-radius:18px;padding:16px;margin:18px 0;color:#1d2733;box-shadow:0 1px 3px rgba(16, 32, 56, 0.08)}
 .callout::before{content:"[ALERTA] ";color:var(--green);font-weight:900}.footer{max-width:1180px;margin:36px auto 0;padding:30px 22px 46px;color:#5b6776;border-top:1px solid var(--line);text-align:center;text-shadow:none}
 @media(max-width:900px){.hero{grid-template-columns:1fr;padding-top:46px}.wrap{grid-template-columns:1fr}.toc{position:relative;top:0}.content{padding:20px}.nav{align-items:flex-start;flex-direction:column}.content table{display:block;overflow-x:auto}.content td:last-child,.content th:last-child{text-align:left}}
-@media print{#matrixRain,.site-header,.toc,body::before,body::after{display:none}body{background:white;color:#ffffff}.hero,.wrap{display:block;max-width:none}.hero-card,.content{box-shadow:none;border:1px solid #d9dee5;background:white;color:#ffffff}.content p,.content li,.hero p{color:#ffffff}.content h2,.content h3{color:#ffffff;text-shadow:none}a{color:#0b6e80;text-shadow:none}pre{white-space:pre-wrap;background:#f6f8fa;color:#ffffff}}
+@media print{.site-header,.toc,body::before,body::after{display:none}body{background:white;color:#ffffff}.hero,.wrap{display:block;max-width:none}.hero-card,.content{box-shadow:none;border:1px solid #d9dee5;background:white;color:#ffffff}.content p,.content li,.hero p{color:#ffffff}.content h2,.content h3{color:#ffffff;text-shadow:none}a{color:#0b6e80;text-shadow:none}pre{white-space:pre-wrap;background:#f6f8fa;color:#ffffff}}
 </style>
   <link rel="canonical" href="https://peotta.github.io/certificacoes/ccna.html">
   <meta property="og:type" content="website">
@@ -117,7 +116,6 @@ p code,li code{background:rgba(0, 51, 102, 0.06);border:1px solid rgba(0, 51, 10
 body { background: #ffffff !important; color: #1d2733; font-family: Inter, "Segoe UI", system-ui, -apple-system, sans-serif !important; }
 pre, code, kbd, samp, .mono, [class*="code"], [class*="terminal"], [class*="cmd"] { font-family: "JetBrains Mono", Consolas, "Courier New", monospace; }
 body::before, body::after { background-image: none !important; opacity: 0 !important; }
-canvas[id*="atrix"], canvas[id*="rain"] { display: none !important; }
 h1, h2 { color: #003366; text-shadow: none !important; }
 ::selection { background: #cfe3d6; color: #1d2733; }
 a { text-shadow: none !important; }
@@ -139,7 +137,6 @@ a:focus-visible { outline: 2px solid #0b5cad; outline-offset: 2px; border-radius
   <link rel="stylesheet" href="../assets/css/padrao.css">
 </head>
 <body>
-  <canvas id="matrixRain" aria-hidden="true"></canvas>
   <header class="site-header">
     <nav class="nav" aria-label="Navegação principal">
       <div class="brand">Prof. Dr. Laerte Peotta de Melo<span>Professor • Pesquisador • Segurança Cibernética • Redes</span></div>
@@ -1785,37 +1782,8 @@ a:focus-visible { outline: 2px solid #0b5cad; outline-offset: 2px; border-radius
 
   <footer class="pt-rodape">
   <p><strong>Prof. Dr. Laerte Peotta de Melo</strong> · Universidade de Brasília (UnB) · <a href="../index.html">peotta.github.io</a></p>
-  <p class="pt-rodape-ia">Conteúdo elaborado com apoio de IA generativa, sob revisão do autor.</p>
 </footer>
 
-  <script>
-    const canvas = document.getElementById('matrixRain');
-    const ctx = canvas.getContext('2d');
-    const chars = '01 TCP/IP VLAN OSPF NAT ACL STP SSH CCNA 200-301'.split('');
-    let width, height, columns, drops;
-    function resize(){
-      width = canvas.width = window.innerWidth;
-      height = canvas.height = window.innerHeight;
-      columns = Math.floor(width / 18);
-      drops = Array.from({length: columns}, () => Math.random() * height / 18);
-    }
-    function draw(){
-      ctx.fillStyle = 'rgba(0, 0, 0, 0.08)';
-      ctx.fillRect(0, 0, width, height);
-      ctx.font = '16px Courier New, monospace';
-      for(let i=0; i<drops.length; i++){
-        const text = chars[Math.floor(Math.random() * chars.length)];
-        ctx.fillStyle = Math.random() > 0.985 ? '#d9ffe7' : '#00ff66';
-        ctx.fillText(text, i * 18, drops[i] * 18);
-        if(drops[i] * 18 > height && Math.random() > 0.975) drops[i] = 0;
-        drops[i]++;
-      }
-      requestAnimationFrame(draw);
-    }
-    window.addEventListener('resize', resize);
-    resize();
-    draw();
-  </script>
 
 </body>
 </html>

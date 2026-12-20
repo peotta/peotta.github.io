@@ -48,22 +48,6 @@ body:before{
   mask-image:linear-gradient(to bottom,#ffffff,transparent 92%);
   z-index:-2;
 }
-body:after{
-  content:"Get-NetIPAddress | Test-Connection | Get-Service | New-NetFirewallRule | Resolve-DnsName | Start-Process";
-  position:fixed;
-  inset:-20% 0 auto 0;
-  height:160%;
-  pointer-events:none;
-  white-space:pre-wrap;
-  word-spacing:34px;
-  line-height:34px;
-  letter-spacing:6px;
-  color:rgba(11, 110, 128, 0.07);
-  font-size:18px;
-  animation:matrixRain 32s linear infinite;
-  z-index:-1;
-}
-@keyframes matrixRain{from{transform:translateY(-18%)}to{transform:translateY(8%)}}
 a{color:inherit}
 .layout{display:grid;grid-template-columns:330px 1fr;min-height:100vh}
 .sidebar{
@@ -294,7 +278,6 @@ td span{color:#0b6e80;font-size:12px}
 body { background: #ffffff !important; color: #1d2733; font-family: Inter, "Segoe UI", system-ui, -apple-system, sans-serif !important; }
 pre, code, kbd, samp, .mono, [class*="code"], [class*="terminal"], [class*="cmd"] { font-family: "JetBrains Mono", Consolas, "Courier New", monospace; }
 body::before, body::after { background-image: none !important; opacity: 0 !important; }
-canvas[id*="atrix"], canvas[id*="rain"] { display: none !important; }
 h1, h2 { color: #003366; text-shadow: none !important; }
 ::selection { background: #cfe3d6; color: #1d2733; }
 a { text-shadow: none !important; }
@@ -928,7 +911,6 @@ wevtutil cl System<span class="ps-comment">   # limpar log do sistema</span></co
     <footer class="pt-rodape">
   <p><strong>Prof. Dr. Laerte Peotta de Melo</strong> · Universidade de Brasília (UnB) · <a href="../index.html">peotta.github.io</a></p>
   <p>Veja também: <a href="linux.html">Guia Linux</a></p>
-  <p class="pt-rodape-ia">Conteúdo elaborado com apoio de IA generativa, sob revisão do autor.</p>
 </footer>
   </main>
 </div>

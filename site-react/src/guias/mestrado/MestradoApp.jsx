@@ -135,7 +135,6 @@ export default function MestradoApp() {
       brandSub="orientação / mestrado PPEE"
       menuLabel="Seções do guia"
       hero={<Hero />}
-      footerText="Prof. Dr. Laerte Peotta de Melo - orientação de Mestrado Profissional (PPEE/UnB)."
     >
       <OPrograma />
       <LinhaDoTempo />

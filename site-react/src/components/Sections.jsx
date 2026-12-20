@@ -178,19 +178,17 @@ export function Contact({ t }) {
   );
 }
 
-export function Footer({ t, motion, onMotion }) {
+// Linha do rodapé de todas as páginas React (a mesma em pt, en e es).
+export const FOOTER_TEXT = 'Prof. Dr. Laerte Peotta de Melo - Universidade de Brasília (UnB) - Departamento de Engenharia Elétrica.';
+
+export function Footer({ t }) {
   return (
     <footer className="site-footer">
       <div className="container footer-inner">
         <p>
-          <span className="prompt">©</span> {new Date().getFullYear()} {t.footer.text} - {t.footer.ai}
+          <span className="prompt">©</span> {new Date().getFullYear()} {FOOTER_TEXT}
         </p>
         <div className="footer-links">
-          <label className="switch">
-            <input type="checkbox" checked={motion} onChange={(e) => onMotion(e.target.checked)} />
-            <span className="switch-track" aria-hidden="true" />
-            {t.footer.motion}
-          </label>
           <a href="#topo">{t.footer.top} ↑</a>
         </div>
       </div>

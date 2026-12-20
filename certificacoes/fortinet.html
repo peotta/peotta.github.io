@@ -38,16 +38,6 @@
       position: relative;
     }
 
-    #matrix-canvas {
-      position: fixed;
-      inset: 0;
-      width: 100vw;
-      height: 100vh;
-      pointer-events: none;
-      z-index: -3;
-      opacity: 1;
-      background: transparent;
-    }
 
     .overlay {
       position: fixed;
@@ -619,7 +609,6 @@
 body { background: #ffffff !important; color: #1d2733; font-family: Inter, "Segoe UI", system-ui, -apple-system, sans-serif !important; }
 pre, code, kbd, samp, .mono, [class*="code"], [class*="terminal"], [class*="cmd"] { font-family: "JetBrains Mono", Consolas, "Courier New", monospace; }
 body::before, body::after { background-image: none !important; opacity: 0 !important; }
-canvas[id*="atrix"], canvas[id*="rain"] { display: none !important; }
 h1, h2 { color: #003366; text-shadow: none !important; }
 ::selection { background: #cfe3d6; color: #1d2733; }
 a { text-shadow: none !important; }
@@ -639,7 +628,6 @@ a:focus-visible { outline: 2px solid #0b5cad; outline-offset: 2px; border-radius
   <link rel="stylesheet" href="../assets/css/padrao.css">
 </head>
 <body>
-  <canvas id="matrix-canvas" aria-hidden="true"></canvas>
 
   <div class="overlay"></div>
 
@@ -1127,52 +1115,8 @@ a:focus-visible { outline: 2px solid #0b5cad; outline-offset: 2px; border-radius
 
     <footer class="pt-rodape">
   <p><strong>Prof. Dr. Laerte Peotta de Melo</strong> · Universidade de Brasília (UnB) · <a href="../index.html">peotta.github.io</a></p>
-  <p class="pt-rodape-ia">Conteúdo elaborado com apoio de IA generativa, sob revisão do autor.</p>
 </footer>
   </main>
 
-  <script>
-    (function() {
-      const canvas = document.getElementById('matrix-canvas');
-      const ctx = canvas.getContext('2d');
-      const chars = '01FORTINETNSEFCFFCAIPSWEBVPNSECURITY';
-      let fontSize = 16;
-      let drops = [];
-
-      function resize() {
-        canvas.width = window.innerWidth;
-        canvas.height = window.innerHeight;
-        fontSize = window.innerWidth < 700 ? 14 : 16;
-        const count = Math.floor(canvas.width / fontSize);
-        drops = new Array(count).fill(0).map(() => Math.random() * -100);
-        ctx.font = fontSize + 'px monospace';
-      }
-
-      function draw() {
-        ctx.fillStyle = 'rgba(0, 0, 0, 0.12)';
-        ctx.fillRect(0, 0, canvas.width, canvas.height);
-        ctx.font = fontSize + 'px monospace';
-
-        for (let i = 0; i < drops.length; i++) {
-          const ch = chars.charAt(Math.floor(Math.random() * chars.length));
-          const x = i * fontSize;
-          const y = drops[i] * fontSize;
-          const bright = Math.random() > 0.985;
-          ctx.fillStyle = bright ? 'rgba(185, 255, 210, 0.72)' : 'rgba(45, 255, 124, 0.22)';
-          ctx.fillText(ch, x, y);
-          if (y > canvas.height && Math.random() > 0.975) {
-            drops[i] = 0;
-          }
-          drops[i]++;
-        }
-      }
-
-      resize();
-      ctx.fillStyle = 'rgba(0, 0, 0, 1)';
-      ctx.fillRect(0, 0, canvas.width, canvas.height);
-      setInterval(draw, 50);
-      window.addEventListener('resize', resize);
-    })();
-  </script>
 </body>
 </html>

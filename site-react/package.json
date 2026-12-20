@@ -6,7 +6,7 @@
   "description": "Versao React do portal academico do Prof. Dr. Laerte Peotta de Melo",
   "scripts": {
     "dev": "vite",
-    "build": "vite build && node scripts/publish.mjs",
+    "build": "vite build && vite build --ssr src/prerender.jsx --outDir dist-ssr && node scripts/prerender.mjs && node scripts/publish.mjs",
     "preview": "vite preview"
   },
   "dependencies": {

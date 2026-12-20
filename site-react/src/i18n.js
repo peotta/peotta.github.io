@@ -77,12 +77,12 @@ export const strings = {
       goal: 'mostrar, passo a passo, como cada protocolo funciona, como falha e como se defende. Cada simulador reúne diagrama de sequência ou topologia, captura de pacotes, campos das mensagens e explicação do experimento, sem instalar nada.',
       labsLabel: 'Simuladores',
       ready: [
-        ['Roteamento (OSPF e RIPv2)', 'roteamento'],
+        ['Roteamento (OSPF e RIPv2)', 'ospf'],
         ['DHCP', 'dhcp'],
         ['ICMP', 'icmp'],
         ['BGP', 'bgp'],
         ['MPLS', 'mpls'],
-        ['TCP e UDP', 'tcp-udp'],
+        ['TCP e UDP', 'tcp'],
         ['Ataques TCP/UDP', 'ataques-tcp-udp'],
         ['SSH', 'ssh'],
         ['HTTPS e TLS', 'https'],
@@ -159,7 +159,7 @@ export const strings = {
       profiles: { lattes: 'Produção acadêmica e trajetória', dblp: 'Publicações acadêmicas', linkedin: 'Rede profissional', github: 'Repositórios e materiais', orcid: 'Identificador de pesquisador' },
     },
     palette: { placeholder: 'Ir para seção ou conteúdo...', hint: 'para navegar', sections: 'Seções', results: 'Conteúdos', none: 'Nada encontrado' },
-    footer: { text: 'Prof. Dr. Laerte Peotta de Melo', ai: 'Conteúdo elaborado com apoio de IA generativa, sob revisão do autor.', top: 'Voltar ao topo', motion: 'Efeito Matrix' },
+    footer: { top: 'Voltar ao topo' },
   },
 
   en: {
@@ -233,12 +233,12 @@ export const strings = {
       goal: 'show, step by step, how each protocol works, how it fails and how to defend it. Each simulator brings a sequence diagram or topology, packet capture, message fields and an explanation of the experiment, with nothing to install.',
       labsLabel: 'Simulators',
       ready: [
-        ['Routing (OSPF and RIPv2)', 'roteamento'],
+        ['Routing (OSPF and RIPv2)', 'ospf'],
         ['DHCP', 'dhcp'],
         ['ICMP', 'icmp'],
         ['BGP', 'bgp'],
         ['MPLS', 'mpls'],
-        ['TCP and UDP', 'tcp-udp'],
+        ['TCP and UDP', 'tcp'],
         ['TCP/UDP attacks', 'ataques-tcp-udp'],
         ['SSH', 'ssh'],
         ['HTTPS and TLS', 'https'],
@@ -315,7 +315,7 @@ export const strings = {
       profiles: { lattes: 'Academic production and trajectory', dblp: 'Academic publications', linkedin: 'Professional network', github: 'Repositories and materials', orcid: 'Researcher identifier' },
     },
     palette: { placeholder: 'Jump to a section or content...', hint: 'to navigate', sections: 'Sections', results: 'Content', none: 'Nothing found' },
-    footer: { text: 'Prof. Dr. Laerte Peotta de Melo', ai: 'Content created with the support of generative AI, reviewed by the author.', top: 'Back to top', motion: 'Matrix effect' },
+    footer: { top: 'Back to top' },
   },
 
   es: {
@@ -389,12 +389,12 @@ export const strings = {
       goal: 'mostrar, paso a paso, cómo funciona cada protocolo, cómo falla y cómo se defiende. Cada simulador reúne diagrama de secuencia o topología, captura de paquetes, campos de los mensajes y explicación del experimento, sin instalar nada.',
       labsLabel: 'Simuladores',
       ready: [
-        ['Enrutamiento (OSPF y RIPv2)', 'roteamento'],
+        ['Enrutamiento (OSPF y RIPv2)', 'ospf'],
         ['DHCP', 'dhcp'],
         ['ICMP', 'icmp'],
         ['BGP', 'bgp'],
         ['MPLS', 'mpls'],
-        ['TCP y UDP', 'tcp-udp'],
+        ['TCP y UDP', 'tcp'],
         ['Ataques TCP/UDP', 'ataques-tcp-udp'],
         ['SSH', 'ssh'],
         ['HTTPS y TLS', 'https'],
@@ -471,6 +471,6 @@ export const strings = {
       profiles: { lattes: 'Producción académica y trayectoria', dblp: 'Publicaciones académicas', linkedin: 'Red profesional', github: 'Repositorios y materiales', orcid: 'Identificador de investigador' },
     },
     palette: { placeholder: 'Ir a una sección o contenido...', hint: 'para navegar', sections: 'Secciones', results: 'Contenidos', none: 'Nada encontrado' },
-    footer: { text: 'Prof. Dr. Laerte Peotta de Melo', ai: 'Contenido elaborado con apoyo de IA generativa, bajo revisión del autor.', top: 'Volver arriba', motion: 'Efecto Matrix' },
+    footer: { top: 'Volver arriba' },
   },
 };

@@ -74,35 +74,8 @@
 
     a { color: inherit; text-decoration: none; }
 
-    .matrix-rain {
-      position: fixed;
-      inset: 0;
-      pointer-events: none;
-      overflow: hidden;
-      z-index: -3;
-    }
 
-    #matrixRainCanvas {
-      position: fixed;
-      inset: 0;
-      width: 100vw;
-      height: 100vh;
-      display: block;
-      opacity: 0.45;
-      filter: none;
-    }
 
-    .matrix-rain::before {
-      content: "";
-      position: fixed;
-      inset: 0;
-      background:
-        linear-gradient(90deg, rgba(0, 51, 102, 0.04), transparent 18%, transparent 82%, rgba(0, 51, 102, 0.04)),
-        radial-gradient(circle at 50% 22%, rgba(0, 51, 102, 0.03), transparent 28%),
-        linear-gradient(180deg, rgba(0, 51, 102, 0.04), transparent 36%, #f3f6fa);
-      pointer-events: none;
-      z-index: 1;
-    }
 
     .container {
       width: min(calc(100% - 2rem), var(--max));
@@ -438,7 +411,6 @@
     }
 
     @media (prefers-reduced-motion: reduce) {
-      #matrixRainCanvas { opacity: 0.12; }
       html { scroll-behavior: auto; }
     }
   </style>
@@ -448,7 +420,6 @@
 body { background: #ffffff !important; color: #1d2733; font-family: Inter, "Segoe UI", system-ui, -apple-system, sans-serif !important; }
 pre, code, kbd, samp, .mono, [class*="code"], [class*="terminal"], [class*="cmd"] { font-family: "JetBrains Mono", Consolas, "Courier New", monospace; }
 body::before, body::after { background-image: none !important; opacity: 0 !important; }
-canvas[id*="atrix"], canvas[id*="rain"] { display: none !important; }
 h1, h2 { color: #003366; text-shadow: none !important; }
 ::selection { background: #cfe3d6; color: #1d2733; }
 a { text-shadow: none !important; }
@@ -468,9 +439,6 @@ a:focus-visible { outline: 2px solid #0b5cad; outline-offset: 2px; border-radius
   <link rel="stylesheet" href="../assets/css/padrao.css">
 </head>
 <body>
-  <div class="matrix-rain" aria-hidden="true">
-    <canvas id="matrixRainCanvas"></canvas>
-  </div>
 
   <nav class="nav">
     <div class="container nav-inner">
@@ -711,7 +679,6 @@ cd ravens</div>
 
   <footer class="pt-rodape">
   <p><strong>Prof. Dr. Laerte Peotta de Melo</strong> · Universidade de Brasília (UnB) · <a href="../index.html">peotta.github.io</a></p>
-  <p class="pt-rodape-ia">Conteúdo elaborado com apoio de IA generativa, sob revisão do autor.</p>
 </footer>
 
   <script>
@@ -731,49 +698,6 @@ cd ravens</div>
         });
       }
     }
-
-    const matrixCanvas = document.getElementById('matrixRainCanvas');
-    const matrixCtx = matrixCanvas.getContext('2d');
-    const matrixAlphabet = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789RAVENSCYBERSECURITYNETWORKSVULNERABILITYEXPLORATIONDNSAESRSAOPENSSLTLSCTITHREATHUNTINGSMTP';
-    let matrixDrops = [];
-    let matrixFontSize = 15;
-    let matrixColumns = 0;
-
-    function resizeMatrixRain() {
-      const dpr = Math.max(1, Math.min(window.devicePixelRatio || 1, 2));
-      matrixCanvas.width = Math.floor(window.innerWidth * dpr);
-      matrixCanvas.height = Math.floor(window.innerHeight * dpr);
-      matrixCanvas.style.width = window.innerWidth + 'px';
-      matrixCanvas.style.height = window.innerHeight + 'px';
-      matrixCtx.setTransform(dpr, 0, 0, dpr, 0, 0);
-      matrixFontSize = window.innerWidth < 700 ? 13 : 15;
-      matrixColumns = Math.ceil(window.innerWidth / matrixFontSize);
-      matrixDrops = Array.from({ length: matrixColumns }, () => Math.random() * -window.innerHeight / matrixFontSize);
-    }
-
-    function drawMatrixRain() {
-      matrixCtx.fillStyle = 'rgba(1, 3, 1, 0.155)';
-      matrixCtx.fillRect(0, 0, window.innerWidth, window.innerHeight);
-      matrixCtx.font = matrixFontSize + 'px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace';
-      matrixCtx.textAlign = 'center';
-
-      for (let i = 0; i < matrixDrops.length; i++) {
-        const text = matrixAlphabet.charAt(Math.floor(Math.random() * matrixAlphabet.length));
-        const x = i * matrixFontSize + matrixFontSize / 2;
-        const y = matrixDrops[i] * matrixFontSize;
-        matrixCtx.shadowBlur = 7;
-        matrixCtx.shadowColor = 'rgba(72,255,139,0.55)';
-        matrixCtx.fillStyle = Math.random() > 0.985 ? '#d8ffe7' : (Math.random() > 0.80 ? '#58d684' : '#1fae58');
-        matrixCtx.fillText(text, x, y);
-        if (y > window.innerHeight && Math.random() > 0.972) matrixDrops[i] = Math.random() * -18;
-        matrixDrops[i] += 0.82 + Math.random() * 0.52;
-      }
-    }
-
-    resizeMatrixRain();
-    window.addEventListener('resize', resizeMatrixRain);
-    const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    if (!prefersReducedMotion) setInterval(drawMatrixRain, 34); else drawMatrixRain();
   </script>
 </body>
 </html>
