@@ -1,0 +1,238 @@
+/* Conteúdo dos roteiros de laboratório (labs/lab01 a lab05), no tema UnB.
+   Os blocos <pre> usam o terminal compartilhado (/assets/css/terminal.css). */
+.lab-conteudo {
+  --red: #b3261e;
+  --amber: #a8500a;
+  --green: #006633;
+  --blue: #0b6e80;
+  color: var(--text);
+}
+
+.lab-conteudo > * + * {
+  margin-top: 0.85rem;
+}
+
+.lab-conteudo h3 {
+  margin-top: 1.6rem;
+  color: var(--text-strong);
+  font-size: 1.08rem;
+}
+
+.lab-conteudo p,
+.lab-conteudo li {
+  line-height: 1.65;
+}
+
+.lab-conteudo :not(pre) > code {
+  padding: 0.08rem 0.38rem;
+  border: 1px solid var(--card-border);
+  border-radius: 6px;
+  background: var(--panel);
+  font-size: 0.86em;
+}
+
+/* Tabelas */
+.lab-conteudo .table-wrap {
+  overflow-x: auto;
+  border: 1px solid var(--card-border);
+  border-radius: 12px;
+  background: #fff;
+}
+
+.lab-conteudo table {
+  min-width: 560px;
+  color: var(--text);
+}
+
+.lab-conteudo th {
+  background: var(--panel);
+  color: var(--text-strong);
+  font-weight: 700;
+  border-bottom: 1px solid var(--card-border);
+}
+
+.lab-conteudo td {
+  vertical-align: top;
+  border-bottom: 1px solid var(--card-border-soft);
+}
+
+.lab-conteudo tr:last-child td {
+  border-bottom: 0;
+}
+
+/* Listas */
+.lab-conteudo ul.lista,
+.lab-conteudo ol.lista {
+  padding-left: 1.25rem;
+}
+
+.lab-conteudo ul.lista li + li,
+.lab-conteudo ol.lista li + li {
+  margin-top: 0.25rem;
+}
+
+.lab-conteudo ul.check {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  gap: 0.6rem;
+}
+
+.lab-conteudo ul.check li {
+  display: flex;
+  gap: 0.65rem;
+  align-items: flex-start;
+  padding: 0.75rem 0.9rem;
+  border: 1px solid var(--card-border);
+  border-radius: 12px;
+  background: var(--card);
+}
+
+.lab-conteudo ul.check .ok {
+  color: var(--green);
+  font-weight: 800;
+}
+
+.lab-conteudo ul.check .nao {
+  color: var(--red);
+  font-weight: 800;
+}
+
+/* Aviso dentro das seções */
+.lab-conteudo .aviso {
+  padding: 0.85rem 1rem;
+  border: 1px solid rgba(168, 80, 10, 0.25);
+  border-left: 4px solid var(--amber);
+  border-radius: 12px;
+  background: rgba(168, 80, 10, 0.05);
+  font-size: 0.95rem;
+}
+
+/* Etiquetas usadas dentro das seções */
+.lab-conteudo .badge-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.lab-conteudo .badge {
+  padding: 0.25rem 0.65rem;
+  border: 1px solid var(--card-border);
+  border-radius: 999px;
+  background: var(--card);
+  color: var(--text);
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.lab-conteudo .badge-blue { border-color: rgba(11, 110, 128, 0.3); }
+.lab-conteudo .badge-green { border-color: rgba(0, 102, 51, 0.3); }
+.lab-conteudo .badge-red { border-color: rgba(179, 38, 30, 0.3); color: var(--red); }
+.lab-conteudo .badge-orange { border-color: rgba(168, 80, 10, 0.3); color: var(--amber); }
+.lab-conteudo .badge-gray { color: var(--muted); }
+
+/* Fluxo (etapas em sequência) */
+.lab-conteudo .flow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.9rem;
+  border: 1px solid var(--card-border);
+  border-radius: 12px;
+  background: var(--card);
+}
+
+.lab-conteudo .flow-step {
+  padding: 0.4rem 0.75rem;
+  border: 1px solid var(--card-border);
+  border-radius: 999px;
+  background: #fff;
+  font-family: var(--mono);
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--text-strong);
+}
+
+.lab-conteudo .flow-arr {
+  color: var(--green);
+}
+
+/* Cartões de links no fim do roteiro */
+.lab-conteudo .link-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 0.85rem;
+}
+
+.lab-conteudo .link-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  padding: 1rem;
+  border: 1px solid var(--card-border);
+  border-radius: 12px;
+  background: var(--card);
+}
+
+.lab-conteudo .lc-label {
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--green);
+}
+
+.lab-conteudo .lc-title {
+  font-weight: 700;
+  color: var(--text-strong);
+}
+
+.lab-conteudo .lc-desc {
+  flex: 1;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.lab-conteudo a.lc-link {
+  align-self: flex-start;
+  margin-top: 0.35rem;
+  padding: 0.4rem 0.8rem;
+  border-radius: 999px;
+  background: var(--secondary);
+  color: #fff;
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.lab-conteudo a.lc-link:hover {
+  background: var(--verde-esc, #004d26);
+}
+
+/* Etiquetas do cabeçalho do roteiro */
+.lab-badges {
+  margin-top: 1rem;
+}
+
+/* Blocos <pre> que o terminal compartilhado não converte (saídas que começam com "[" ou "{"):
+   mesmo visual azul do terminal, sem barra nem botão Copiar. */
+.lab-conteudo pre:not(.pt-term-pre) {
+  overflow-x: auto;
+  margin: 1rem 0 1.25rem;
+  padding: 0.9rem 1rem;
+  border-radius: 12px;
+  background: #1b4a7f;
+  box-shadow: 0 4px 14px rgba(1, 36, 86, 0.18);
+  color: #dbe5f2;
+  font: 0.86rem/1.6 "JetBrains Mono", Consolas, "Courier New", monospace;
+}
+
+.lab-conteudo pre:not(.pt-term-pre) code {
+  color: inherit;
+  font: inherit;
+}
+
+.lab-conteudo pre:not(.pt-term-pre) .cm { color: #b3c6de; font-style: italic; }
+.lab-conteudo pre:not(.pt-term-pre) .cw { color: #ffadad; }
+.lab-conteudo pre:not(.pt-term-pre) .cv { color: #a8e6a1; }

@@ -1,5 +1,6 @@
 import GuideLayout from '../shared/GuideLayout.jsx';
-import { Codes, GuideSection } from '../shared/ui.jsx';
+import { GuideSection } from '../shared/ui.jsx';
+import LabCard from '../../labs/LabCard.jsx';
 
 // Página dos laboratórios de segurança Wi-Fi (piloto da migração das páginas estáticas para o React).
 const REPO = 'https://github.com/peotta/lab-wifi';
@@ -127,17 +128,7 @@ function Laboratorios() {
     >
       <div className="g2">
         {LABS.map((lab) => (
-          <article key={lab.id} id={lab.id} className="card disc-card">
-            <p className="disc-foco">{lab.num}</p>
-            <h3>{lab.titulo}</h3>
-            <p className="muted">{lab.texto}</p>
-            <Codes items={lab.topicos} />
-            <p>
-              <a className="button button-primary button-sm" href={lab.href}>
-                Acessar laboratório <span aria-hidden="true">→</span>
-              </a>
-            </p>
-          </article>
+          <LabCard key={lab.id} {...lab} />
         ))}
       </div>
       <p className="note">

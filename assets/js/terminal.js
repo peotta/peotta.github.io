@@ -212,6 +212,8 @@
     });
   }
 
+  // Páginas React chamam de novo depois de montar o conteúdo (aplica ignora blocos já convertidos).
+  window.ptTerminal = aplica;
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', aplica);
   else aplica();
 })();

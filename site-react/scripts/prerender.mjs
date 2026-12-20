@@ -9,16 +9,18 @@ const dist = path.resolve(here, '..', 'dist');
 const ssr = path.resolve(here, '..', 'dist-ssr', 'prerender.js');
 
 const { render, pages } = await import(pathToFileURL(ssr).href);
-const MARK = '<div id="root"></div>';
+// <div id="root"></div>, com ou sem atributos (ex.: data-pagina).
+const MARK = /<div id="root"([^>]*)><\/div>/;
 
 for (const page of pages) {
   const file = path.join(dist, page);
   const html = fs.readFileSync(file, 'utf8');
-  if (!html.includes(MARK)) {
-    console.error(`${page}: marcador ${MARK} não encontrado.`);
+  if (!MARK.test(html)) {
+    console.error(`${page}: <div id="root"> vazio não encontrado.`);
     process.exit(1);
   }
-  fs.writeFileSync(file, html.replace(MARK, `<div id="root">${render(page)}</div>`));
+  const conteudo = render(page);
+  fs.writeFileSync(file, html.replace(MARK, (_, attrs) => `<div id="root"${attrs}>${conteudo}</div>`));
 }
 
 fs.rmSync(path.dirname(ssr), { recursive: true, force: true });

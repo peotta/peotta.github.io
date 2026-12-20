@@ -1,0 +1,166 @@
+<section id="objetivo">
+<h2>1. Objetivo do laboratório</h2>
+<p>Neste laboratório você aprenderá a capturar frames IEEE 802.11 em modo monitor e a analisar o tráfego usando o Wireshark e o tshark. O foco é compreender a estrutura dos frames, o processo de associação e o handshake de autenticação WPA2.</p>
+    <h3>Tipos de frames IEEE 802.11</h3>
+    <div class="table-wrap"><table>
+      <tr><th>Tipo</th><th>Subtipo</th><th>Função</th></tr>
+      <tr><td>Management (0)</td><td>Beacon (8)</td><td>AP anuncia sua presença a cada ~100 ms</td></tr>
+      <tr><td>Management (0)</td><td>Probe Request (4)</td><td>Cliente busca redes conhecidas ativamente</td></tr>
+      <tr><td>Management (0)</td><td>Probe Response (5)</td><td>AP responde ao probe request do cliente</td></tr>
+      <tr><td>Management (0)</td><td>Authentication (11)</td><td>Troca de frames de autenticação 802.11</td></tr>
+      <tr><td>Management (0)</td><td>Association Request (0)</td><td>Cliente solicita associação ao AP</td></tr>
+      <tr><td>Management (0)</td><td>Deauthentication (12)</td><td>Encerra autenticação - usado em ataques DeAuth</td></tr>
+      <tr><td>Data (2)</td><td>Data (0)</td><td>Frames de dados encriptados (CCMP/TKIP)</td></tr>
+    </table></div>
+</section>
+
+<section id="monitor">
+<h2>2. Ativar monitor mode</h2>
+<pre><code><span class="cm"># Método 1: airmon-ng (recomendado)</span>
+airmon-ng check kill
+airmon-ng start wlan0
+<span class="cs">✓ Interface criada: wlan0mon</span>
+
+<span class="cm"># Método 2: iw (manual)</span>
+ip link set wlan0 down
+iw wlan0 set monitor none
+ip link set wlan0 up
+<span class="cs">✓ wlan0 em monitor mode</span>
+
+<span class="cm"># Verificar modo atual</span>
+iwconfig wlan0mon
+<span class="cs">wlan0mon  IEEE 802.11  Mode:Monitor  Frequency:2.412 GHz</span>
+
+<span class="cm"># Fixar em canal específico (opcional)</span>
+iwconfig wlan0mon channel 6</code></pre>
+</section>
+
+<section id="airodump">
+<h2>3. Captura com airodump-ng</h2>
+<pre><code><span class="cm"># Captura geral em todos os canais - salva PCAP</span>
+airodump-ng wlan0mon --band abg -w captura --output-format pcap
+
+<span class="cm"># Captura focada: canal 6, BSSID específico</span>
+airodump-ng -c 6 --bssid AA:BB:CC:11:22:33 -w foco wlan0mon
+
+<span class="cm"># Saída esperada</span>
+<span class="cs"> BSSID              PWR  Beacons  #Data  CH  ENC    CIPHER  AUTH  ESSID
+ AA:BB:CC:11:22:33  -55      412    103   6  WPA2   CCMP    PSK   LabNet
+ AA:BB:CC:44:55:66  -72       88     12  11  WPA3   CCMP    SAE   LabNet5G
+
+ STATION            PWR  Rate  Lost  Frames  Probe
+ DD:EE:FF:00:11:22  -48   54e     0     231  LabNet</span></code></pre>
+</section>
+
+<section id="wireshark">
+<h2>4. Análise no Wireshark</h2>
+<h3>Abrir captura e aplicar filtros</h3>
+    <pre><code><span class="cm"># Abrir arquivo PCAP no Wireshark</span>
+wireshark captura-01.cap &
+
+<span class="cm">── Filtros essenciais para 802.11 ──────────────────────────────</span>
+<span class="cv">wlan.fc.type_subtype == 8</span>     <span class="cm"># Beacon frames</span>
+<span class="cv">wlan.fc.type_subtype == 4</span>     <span class="cm"># Probe requests</span>
+<span class="cv">wlan.fc.type_subtype == 12</span>    <span class="cm"># Deauthentication</span>
+<span class="cv">wlan.bssid == aa:bb:cc:11:22:33</span>  <span class="cm"># Filtrar por AP</span>
+<span class="cv">eapol</span>                          <span class="cm"># Handshake WPA2 (4-way)</span>
+<span class="cv">wlan.fc.protected == 1</span>        <span class="cm"># Frames criptografados</span>
+
+<span class="cm">── Inspecionar campo RSN em Beacon ─────────────────────────────</span>
+<span class="cm"># Expanda: IEEE 802.11 → Tagged parameters → RSN Information
+# Verifique: Group Cipher Suite, Pairwise Cipher Suites, AKM</span></code></pre>
+
+    <h3>Estatísticas úteis</h3>
+    <pre><code><span class="cm"># Menu Wireshark: Statistics → Protocol Hierarchy</span>
+<span class="cm"># Visualiza proporção de cada protocolo na captura</span>
+
+<span class="cm"># Menu: Statistics → WLAN → WLAN Traffic</span>
+<span class="cm"># Lista APs, clientes, frames por tipo</span>
+
+<span class="cm"># Menu: Wireless → WLAN Traffic</span>
+<span class="cm"># Heatmap de APs e intensidade de sinal</span></code></pre>
+</section>
+
+<section id="tshark">
+<h2>5. Análise via tshark (CLI)</h2>
+<p>O <code>tshark</code> é a versão de linha de comando do Wireshark - ideal para automação e scripts.</p>
+    <pre><code><span class="cm"># Capturar direto com tshark em modo monitor</span>
+tshark -i wlan0mon -w captura.pcap
+
+<span class="cm"># Listar todos os SSIDs de beacon frames</span>
+tshark -r captura.pcap -Y "wlan.fc.type_subtype==8"   -T fields -e wlan.ssid -e wlan.bssid -e wlan.channel | sort -u
+
+<span class="cs">LabNet          AA:BB:CC:11:22:33  6
+LabNet5G        AA:BB:CC:44:55:66  36
+HomeRouter      DD:EE:FF:77:88:99  1</span>
+
+<span class="cm"># Extrair probe requests com timestamp</span>
+tshark -r captura.pcap -Y "wlan.fc.type_subtype==4"   -T fields -e frame.time -e wlan.sa -e wlan.ssid
+
+<span class="cm"># Contar frames por tipo</span>
+tshark -r captura.pcap -q -z wlan,stat,wlan0mon</code></pre>
+</section>
+
+<section id="eapol">
+<h2>6. Identificar handshakes EAPOL (WPA2 4-Way)</h2>
+<p>O handshake EAPOL é a sequência de 4 mensagens que estabelece a chave de sessão (PTK) entre cliente e AP após a autenticação WPA2-PSK. Capturá-lo é o primeiro passo para tentativa de recuperação offline da senha.</p>
+    <h3>Estrutura do 4-Way Handshake</h3>
+    <div class="table-wrap"><table>
+      <tr><th>Mensagem</th><th>Direção</th><th>Conteúdo</th></tr>
+      <tr><td>EAPOL M1</td><td>AP → Cliente</td><td>ANonce (nonce do AP)</td></tr>
+      <tr><td>EAPOL M2</td><td>Cliente → AP</td><td>SNonce + MIC (prova que o cliente conhece a PSK)</td></tr>
+      <tr><td>EAPOL M3</td><td>AP → Cliente</td><td>GTK encriptada + MIC de confirmação</td></tr>
+      <tr><td>EAPOL M4</td><td>Cliente → AP</td><td>ACK - handshake completo</td></tr>
+    </table></div>
+    <pre><code><span class="cm"># Filtrar EAPOL e verificar se handshake está completo</span>
+tshark -r captura.pcap -Y "eapol"   -T fields -e frame.number -e wlan.sa -e wlan.da -e eapol.keydes.key_info
+
+<span class="cs">Frame 1042  AA:BB:CC:11:22:33 → DD:EE:FF:00:11:22  0x008a  ← M1 (ANonce)
+Frame 1043  DD:EE:FF:00:11:22 → AA:BB:CC:11:22:33  0x010a  ← M2 (SNonce+MIC)
+Frame 1044  AA:BB:CC:11:22:33 → DD:EE:FF:00:11:22  0x13ca  ← M3 (GTK)
+Frame 1045  DD:EE:FF:00:11:22 → AA:BB:CC:11:22:33  0x030a  ← M4 (ACK)</span>
+
+<span class="cs">✓ Handshake completo capturado (4 mensagens EAPOL)</span>
+
+<span class="cm"># Verificar via aircrack-ng</span>
+aircrack-ng captura-01.cap
+<span class="cs">  #  BSSID              ESSID        Encryption  Handshake
+  1  AA:BB:CC:11:22:33  LabNet       WPA (1 handshake)</span></code></pre>
+</section>
+
+<section id="atividades">
+<h2>7. Atividades avaliativas</h2>
+<ul class="check">
+      <li><span class="ok">①</span><span>Ative o monitor mode com airmon-ng e inicie uma captura de 5 minutos com airodump-ng. Identifique quantos APs e clientes foram detectados.</span></li>
+      <li><span class="ok">②</span><span>Abra o PCAP no Wireshark. Aplique o filtro de beacon frames e analise o campo RSN de dois APs distintos. Compare as cipher suites anunciadas.</span></li>
+      <li><span class="ok">③</span><span>Use tshark para extrair a lista de SSIDs únicos e seus BSSIDs. Gere um arquivo CSV com os resultados.</span></li>
+      <li><span class="ok">④</span><span>Aguarde ou provoque (no AP de laboratório) uma reconexão de cliente. Verifique se o handshake EAPOL de 4 mensagens foi capturado e identifique cada frame.</span></li>
+      <li><span class="ok">⑤</span><span>Analise os probe requests capturados. Descreva o risco de privacidade e proponha uma contramedida técnica para mitigá-lo nos dispositivos clientes.</span></li>
+    </ul>
+    <div class="link-grid">
+      <div class="link-card">
+        <div class="lc-label">Lab Anterior</div>
+        <div class="lc-title">Lab 01 - Reconhecimento</div>
+        <div class="lc-desc">Mapeamento passivo com Kismet sem transmitir pacotes.</div>
+        <a class="lc-link" href="lab01-reconhecimento.html">← Voltar</a>
+      </div>
+      <div class="link-card">
+        <div class="lc-label">Próximo Lab</div>
+        <div class="lc-title">Lab 03 - Protocolos WPA2/3</div>
+        <div class="lc-desc">Análise do 4-Way Handshake, SAE e PMKID em profundidade.</div>
+        <a class="lc-link" href="lab03-protocolos.html">Avançar →</a>
+      </div>
+      <div class="link-card">
+        <div class="lc-label">Ferramenta</div>
+        <div class="lc-title">Wireshark</div>
+        <div class="lc-desc">Documentação oficial e filtros de display para 802.11.</div>
+        <a class="lc-link" href="https://www.wireshark.org/docs/" target="_blank">wireshark.org ↗</a>
+      </div>
+      <div class="link-card">
+        <div class="lc-label">Índice</div>
+        <div class="lc-title">Todos os laboratórios</div>
+        <div class="lc-desc">Retornar à página inicial da série de laboratórios.</div>
+        <a class="lc-link" href="index.html">← Índice</a>
+      </div>
+    </div>
+</section>

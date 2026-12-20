@@ -1,20 +1,17 @@
 import { StrictMode } from 'react';
 import { renderToString } from 'react-dom/server';
 import WifiApp from './guias/wifi/WifiApp.jsx';
+import { PAGINAS_LABS, paginaLab } from './labs/paginas.jsx';
 
 // Páginas cujo HTML completo é gerado no build, para busca e prévias de links verem o conteúdo.
 // Chave: caminho da página em dist/ (o mesmo de rollupOptions.input em vite.config.js).
 const PAGES = {
-  'guias/wifi.html': WifiApp,
+  'guias/wifi.html': () => <WifiApp />,
+  ...Object.fromEntries(Object.entries(PAGINAS_LABS).map(([chave, arquivo]) => [arquivo, () => paginaLab(chave)])),
 };
 
 export function render(page) {
-  const App = PAGES[page];
-  return renderToString(
-    <StrictMode>
-      <App />
-    </StrictMode>,
-  );
+  return renderToString(<StrictMode>{PAGES[page]()}</StrictMode>);
 }
 
 export const pages = Object.keys(PAGES);

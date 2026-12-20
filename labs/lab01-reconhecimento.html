@@ -1,179 +1,34 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="pt-BR">
-<head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="author" content="Prof. Dr. Laerte Peotta de Melo">
-<title>Lab 01 - Reconhecimento Passivo | Prof. Dr. Laerte Peotta de Melo</title>
-<style>
-  :root{
-    --bg:#ffffff;--bg2:#f3f6fa;--panel:#f3f6fa;--panel2:#f3f6fa;
-    --line:rgba(0, 51, 102, 0.22);--line2:rgba(0, 51, 102, 0.22);--text:#1d2733;
-    --muted:#5b6776;--green:#006633;--green2:#006633;--amber:#a8500a;
-    --red:#b3261e;--blue:#0b6e80;
-    --shadow:0 1px 3px rgba(16, 32, 56, 0.08);
-    --radius:22px;--max:1180px;
-  }
-  *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
-  html{scroll-behavior:smooth;}
-  body{min-height:100vh;font-family:Inter,ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono",monospace;font-size:16px;line-height:1.75;color:var(--text);background:radial-gradient(circle at 18% 0%,rgba(0, 51, 102, 0.10),transparent 27%),radial-gradient(circle at 90% 12%,rgba(0, 51, 102, 0.07),transparent 24%),linear-gradient(180deg,#ffffff 0%,#ffffff 45%,#f3f6fa 100%);overflow-x:hidden;}
-  body::before{content:"";position:fixed;inset:0;background-image:linear-gradient(rgba(0, 51, 102, 0.03) 1px,transparent 1px),linear-gradient(90deg,rgba(0, 51, 102, 0.03) 1px,transparent 1px);background-size:32px 32px;pointer-events:none;z-index:-2;}
-  body::after{content:"";position:fixed;inset:0;background:linear-gradient(180deg,rgba(0, 51, 102, 0.04),#f3f6fa);pointer-events:none;z-index:-1;}
-  a{color:var(--green);text-decoration:none;}
-  a:hover{color:#1d2733;text-shadow:none;}
-  nav{position:sticky;top:0;z-index:100;width:min(calc(100% - 2rem),var(--max));margin:1rem auto 0;padding:.75rem .9rem;display:flex;align-items:center;gap:.8rem;flex-wrap:wrap;background:#f3f6fa;border:1px solid var(--line);border-radius:999px;box-shadow:0 1px 3px rgba(16, 32, 56, 0.08);backdrop-filter:blur(16px);}
-  .nav-brand{margin-right:auto;white-space:nowrap;font-size:.82rem;font-weight:900;letter-spacing:.07em;text-transform:uppercase;color:#1d2733;text-shadow:none;}
-  .nav-brand span{display:inline;margin-left:.5rem;color:var(--muted);font-weight:600;}
-  nav a{font-size:.78rem;font-weight:800;color:var(--muted);padding:.45rem .72rem;border-radius:999px;border:1px solid transparent;letter-spacing:.05em;text-transform:uppercase;}
-  nav a:hover{color:#ffffff;background:linear-gradient(135deg,var(--green),var(--green2));border-color:rgba(217, 222, 229, 0.60);text-shadow:none;}
-  .hero{width:min(calc(100% - 2rem),var(--max));margin:1.4rem auto 0;padding:2.25rem;background:linear-gradient(180deg,#f3f6fa,#f3f6fa);border:1px solid var(--line);border-radius:28px;box-shadow:var(--shadow);position:relative;overflow:hidden;}
-  .hero::before,.container::before{content:none;position:absolute;top:.75rem;left:1.1rem;color:var(--green);font-size:.78rem;letter-spacing:.45rem;opacity:.85;}
-  .hero::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(0, 51, 102, 0.01) 0 1px,transparent 1px 4px),linear-gradient(90deg,rgba(0, 51, 102, 0.04),transparent 45%,rgba(0, 51, 102, 0.02));pointer-events:none;}
-  .hero>*{position:relative;z-index:1;}
-  .hero-meta{display:inline-flex;align-items:center;gap:.5rem;margin:.2rem 0 1rem;padding:.45rem .75rem;border-radius:999px;border:1px solid rgba(0, 51, 102, 0.22);background:rgba(0, 51, 102, 0.05);color:#1d2733;font-size:.78rem;font-weight:800;text-transform:uppercase;letter-spacing:.08em;}
-  .hero h1{max-width:980px;margin:0 0 1rem;font-size:clamp(2rem,5vw,4.4rem);line-height:1.05;letter-spacing:-.04em;color:#1d2733;text-shadow:none;}
-  .hero p{max-width:920px;margin:0 0 1.2rem;color:var(--muted);font-size:1rem;}
-  .hero strong{color:#1d2733;}
-  .badge-row{display:flex;gap:.55rem;flex-wrap:wrap;align-items:center;}
-  .badge{display:inline-flex;align-items:center;gap:.4rem;padding:.38rem .75rem;border-radius:999px;font-size:.75rem;font-weight:900;letter-spacing:.045em;text-transform:uppercase;border:1px solid var(--line);background:rgba(0, 51, 102, 0.05);color:#1d2733;}
-  .badge::before{content:"▸";color:var(--green);}
-  .badge-blue{color:#1d2733;border-color:rgba(11, 110, 128, 0.22);background:rgba(11, 110, 128, 0.05);}
-  .badge-green{color:#1d2733;border-color:rgba(0, 51, 102, 0.22);background:rgba(0, 51, 102, 0.06);}
-  .badge-gray{color:var(--muted);border-color:rgba(217, 222, 229, 0.60);background:rgba(243, 246, 250, 0.04);}
-  .badge-red{color:#1d2733;border-color:rgba(179, 38, 30, 0.22);background:rgba(179, 38, 30, 0.06);}
-  .badge-orange{color:#1d2733;border-color:rgba(168, 80, 10, 0.22);background:rgba(168, 80, 10, 0.06);}
-  .stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem;margin:1.65rem 0 0;}
-  .stat{min-height:110px;padding:1rem;border-radius:18px;background:#f3f6fa;border:1px solid var(--line2);box-shadow:0 1px 3px rgba(16, 32, 56, 0.08);}
-  .stat-val{font-size:clamp(1.35rem,3vw,2rem);line-height:1.1;color:#1d2733;font-weight:950;text-shadow:none;}
-  .stat-lbl{margin-top:.38rem;color:var(--muted);font-size:.78rem;font-weight:700;}
-  .container{width:min(calc(100% - 2rem),var(--max));max-width:var(--max);margin:1.25rem auto 4rem;padding:2.1rem;background:#f3f6fa;border:1px solid rgba(0, 51, 102, 0.22);border-radius:28px;box-shadow:var(--shadow);position:relative;backdrop-filter:blur(7px);overflow:hidden;}
-  .aviso{margin:1rem 0 1.4rem;padding:1rem 1.15rem;border-radius:18px;background:rgba(168, 80, 10, 0.06);border:1px solid rgba(168, 80, 10, 0.22);border-left:4px solid var(--amber);color:#1d2733;font-size:.92rem;}
-  .sumario{margin:1.4rem 0 2.5rem;padding:1.25rem;border-radius:22px;background:#f3f6fa;border:1px solid var(--line);}
-  .sumario h2{margin:0 0 .9rem;color:#1d2733;font-size:1rem;letter-spacing:.08em;text-transform:uppercase;}
-  .sumario ol{list-style:none;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.75rem;}
-  .sumario li{line-height:1.35;}
-  .sumario a{display:block;min-height:54px;padding:.75rem .85rem;border-radius:16px;border:1px solid rgba(0, 51, 102, 0.22);background:rgba(243, 246, 250, 0.04);color:var(--muted);font-weight:800;font-size:.84rem;}
-  .sumario a:hover{color:#ffffff;background:linear-gradient(135deg,var(--green),var(--green2));text-shadow:none;}
-  section{margin-top:2.3rem;padding:1.3rem;border:1px solid rgba(0, 51, 102, 0.22);border-radius:24px;background:#f3f6fa;box-shadow:0 1px 3px rgba(16, 32, 56, 0.08);}
-  section h2{display:flex;align-items:center;gap:.65rem;margin:0 0 1rem;padding-bottom:.75rem;border-bottom:1px solid rgba(0, 51, 102, 0.22);color:#1d2733;font-size:clamp(1.35rem,2.6vw,2rem);letter-spacing:-.02em;text-transform:uppercase;}
-  section h2::before{content:"▣";color:var(--green);text-shadow:none;}
-  section h3{margin:1.4rem 0 .55rem;color:#1d2733;font-size:1.06rem;letter-spacing:.02em;}
-  section h3::before{content:"$ ";color:var(--green);}
-  section h4{margin:1rem 0 .4rem;color:#1d2733;font-size:.96rem;}
-  section p{margin:0 0 .75rem;color:#1d2733;font-size:.96rem;}
-  .table-wrap{overflow-x:auto;margin:1rem 0;border:1px solid rgba(0, 51, 102, 0.22);border-radius:16px;}
-  table{width:100%;border-collapse:collapse;font-size:.88rem;min-width:640px;}
-  th{background:rgba(0, 51, 102, 0.06);color:#1d2733;text-align:left;padding:.8rem .9rem;border-bottom:1px solid rgba(0, 51, 102, 0.22);font-weight:900;text-transform:uppercase;letter-spacing:.04em;}
-  td{padding:.78rem .9rem;color:#1d2733;vertical-align:top;border-bottom:1px solid rgba(0, 51, 102, 0.22);}
-  tr:nth-child(even) td{background:rgba(243, 246, 250, 0.03);}
-  tr:hover td{background:rgba(0, 51, 102, 0.03);}
-  pre{position:relative;overflow-x:auto;margin:.85rem 0 1.1rem;padding:2.3rem 1rem 1rem;border-radius:18px;background:#f3f6fa;border:1px solid rgba(0, 51, 102, 0.22);box-shadow:0 1px 3px rgba(16, 32, 56, 0.08);}
-  pre::before{content:"terminal";position:absolute;top:.75rem;left:1rem;color:var(--green);font-size:.72rem;font-weight:900;letter-spacing:.12em;text-transform:uppercase;}
-  pre::after{content:none;position:absolute;top:.72rem;right:1rem;color:#006633;font-size:.72rem;letter-spacing:.28rem;}
-  code{font-family:'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace;font-size:.84rem;color:#1d2733;line-height:1.65;}
-  .cm{color:#5b6776;}.ck{color:#b3261e;}.cv{color:#0b6e80;}.cs{color:#006633;}.cw{color:#a8500a;}
-  p code,li code,td code{display:inline-block;padding:.08rem .38rem;border-radius:7px;border:1px solid rgba(0, 51, 102, 0.22);background:#f3f6fa;color:#1d2733;font-size:.82rem;}
-  ul.lista,ol.lista{padding-left:1.25rem;margin:.5rem 0 1rem;}
-  ul.lista li,ol.lista li{color:#1d2733;margin:.25rem 0;}
-  ul.check{list-style:none;padding:0;margin:.85rem 0 1rem;display:grid;gap:.6rem;}
-  ul.check li{display:flex;gap:.65rem;align-items:flex-start;padding:.75rem .85rem;border-radius:15px;background:rgba(243, 246, 250, 0.04);border:1px solid rgba(0, 51, 102, 0.22);color:#1d2733;font-size:.92rem;}
-  ul.check li .ok{color:var(--green);font-weight:900;}
-  ul.check li .nao{color:var(--red);font-weight:900;}
-  .link-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem;margin:1rem 0;}
-  .link-card{min-height:170px;padding:1rem;display:flex;flex-direction:column;gap:.4rem;border-radius:20px;background:#f3f6fa;border:1px solid rgba(0, 51, 102, 0.22);transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease;}
-  .link-card:hover{transform:translateY(-3px);border-color:rgba(0, 51, 102, 0.22);box-shadow:0 1px 3px rgba(16, 32, 56, 0.08);}
-  .link-card .lc-label{font-size:.7rem;font-weight:900;color:var(--green);letter-spacing:.1em;text-transform:uppercase;}
-  .link-card .lc-title{color:#1d2733;font-size:.96rem;font-weight:900;}
-  .link-card .lc-desc{flex:1;color:var(--muted);font-size:.84rem;}
-  .link-card a.lc-link{margin-top:.4rem;font-size:.82rem;font-weight:900;color:#ffffff;background:linear-gradient(135deg,var(--green),var(--green2));padding:.55rem .7rem;border-radius:999px;text-align:center;}
-  .flow{display:flex;align-items:center;gap:.55rem;flex-wrap:wrap;margin:1rem 0;padding:1rem;border-radius:18px;background:#f3f6fa;border:1px solid rgba(0, 51, 102, 0.22);}
-  .flow-step{padding:.55rem .85rem;border-radius:999px;background:rgba(0, 51, 102, 0.05);border:1px solid rgba(0, 51, 102, 0.22);color:#1d2733;font-size:.84rem;font-family:'SFMono-Regular',Consolas,monospace;font-weight:900;}
-  .flow-arr{color:var(--green);font-size:1.1rem;}
-  footer{width:min(calc(100% - 2rem),var(--max));margin:0 auto 2rem;padding:1.2rem;border:1px solid rgba(0, 51, 102, 0.22);border-radius:20px;background:#f3f6fa;color:var(--muted);text-align:center;font-size:.84rem;}
-  @media(max-width:980px){nav{border-radius:24px;}.nav-brand{width:100%;white-space:normal;}.nav-brand span{display:block;margin:.2rem 0 0;}.stats{grid-template-columns:repeat(2,minmax(0,1fr));}.sumario ol{grid-template-columns:repeat(2,minmax(0,1fr));}.link-grid{grid-template-columns:repeat(2,minmax(0,1fr));}}
-  @media(max-width:640px){body{font-size:15px;}nav,.hero,.container,footer{width:min(calc(100% - 1rem),var(--max));}.hero,.container{padding:1.25rem;border-radius:22px;}.hero h1{font-size:2rem;}.stats,.sumario ol,.link-grid{grid-template-columns:1fr;}nav a{flex:1 1 auto;text-align:center;}}
-</style>
-  <meta name="description" content="Lab 01: reconhecimento passivo de redes Wi-Fi com Kismet, para estudo e pentests autorizados.">
-  <link rel="canonical" href="https://peotta.github.io/labs/lab01-reconhecimento.html">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="Lab 01 - Reconhecimento Passivo | Prof. Dr. Laerte Peotta de Melo">
-  <meta property="og:description" content="Lab 01: reconhecimento passivo de redes Wi-Fi com Kismet, para estudo e pentests autorizados.">
-  <meta property="og:url" content="https://peotta.github.io/labs/lab01-reconhecimento.html">
-  <meta property="og:image" content="https://peotta.github.io/assets/img/foto-perfil-og.jpg">
-
-<style id="tema-unb">
-/* Tema institucional UnB: mesma paleta das páginas das disciplinas */
-body { background: #ffffff !important; color: #1d2733; font-family: Inter, "Segoe UI", system-ui, -apple-system, sans-serif !important; }
-pre, code, kbd, samp, .mono, [class*="code"], [class*="terminal"], [class*="cmd"] { font-family: "JetBrains Mono", Consolas, "Courier New", monospace; }
-body::before, body::after { background-image: none !important; opacity: 0 !important; }
-h1, h2 { color: #003366; text-shadow: none !important; }
-::selection { background: #cfe3d6; color: #1d2733; }
-a { text-shadow: none !important; }
-/* Links clicáveis no meio do texto: cor, peso e sublinhado visíveis */
-:where(p, td, dd, li, blockquote, figcaption, small, label, .callout, .note, .notice, .alert) a:not([class*="btn"]):not([class*="button"]):not([class*="pill"]):not([class*="chip"]):not([class*="tag"]):not([class*="cta"]):not(nav a):not(header a):not(aside a) {
-  color: #0b5cad !important; font-weight: 600; text-decoration: underline !important;
-  text-decoration-thickness: 1.5px !important; text-underline-offset: 3px; text-decoration-color: rgba(11, 92, 173, 0.45) !important;
-  border: 0 !important; background: transparent !important; padding: 0 !important; box-shadow: none !important; border-radius: 0 !important; transition: color .15s, text-decoration-color .15s;
-}
-:where(p, td, dd, li, blockquote, figcaption, small, label, .callout, .note, .notice, .alert) a:not([class*="btn"]):not([class*="button"]):not([class*="pill"]):not([class*="chip"]):not([class*="tag"]):not([class*="cta"]):not(nav a):not(header a):not(aside a):hover {
-  color: #006633 !important; text-decoration-color: currentColor !important; background: rgba(0, 102, 51, 0.07) !important;
-}
-a:focus-visible { outline: 2px solid #0b5cad; outline-offset: 2px; border-radius: 2px; }
-</style>
-  <link rel="stylesheet" href="../assets/css/terminal.css">
-  <script defer src="../assets/js/terminal.js"></script>
-  <meta name="theme-color" content="#003366">
-  <link rel="icon" type="image/svg+xml" href="../assets/img/favicon.svg">
-  <link rel="stylesheet" href="../assets/css/padrao.css">
-</head>
-<body>
-<nav>
-  <div class="nav-brand">Prof. Dr. Laerte Peotta de Melo <span>Professor • Pesquisador • Segurança Cibernética • Redes</span></div>
-  <a href="index.html">← Todos os Labs</a>
-  <a href="#objetivo">Objetivo</a>
-  <a href="#ambiente">Ambiente</a>
-  <a href="#kismet">Kismet</a>
-  <a href="#analise">Análise</a>
-  <a href="#ids">IDS</a>
-  <a href="#atividades">Atividades</a>
-</nav>
-
-<div class="hero">
-  <div class="hero-meta">📡 Laboratório 01 · Reconhecimento Passivo</div>
-  <h1>Reconhecimento Passivo com Kismet</h1>
-  <p>Mapeamento de redes IEEE 802.11 sem transmitir nenhum pacote. Identificação de access points, clientes, protocolos, probe requests e uso do Kismet como sistema de detecção de intrusão (IDS) na própria rede.</p>
-  <div class="badge-row">
-    <span class="badge badge-blue">Kismet 2024</span>
-    <span class="badge badge-blue">Monitor Mode</span>
-    <span class="badge badge-green">Passivo - sem injeção</span>
-    <span class="badge badge-green">WPA2 · WPA3 · WEP</span>
-    <span class="badge badge-red">Somente rede própria/autorizada</span>
-  </div>
-  <div class="stats">
-    <div class="stat"><div class="stat-val">Passivo</div><div class="stat-lbl">Modo de operação</div></div>
-    <div class="stat"><div class="stat-val">0</div><div class="stat-lbl">Pacotes transmitidos</div></div>
-    <div class="stat"><div class="stat-val">2501</div><div class="stat-lbl">Porta Web UI</div></div>
-    <div class="stat"><div class="stat-val">IDS</div><div class="stat-lbl">Função adicional</div></div>
-  </div>
-</div>
-
-<div class="container">
-  <div class="aviso">⚠️ <strong>Aviso legal.</strong> Execute estas atividades <strong>somente em redes próprias</strong> ou com autorização explícita. Acesso não autorizado é crime - <strong>Lei 12.737/2012</strong> e <strong>Lei 12.965/2014</strong>.</div>
-
-  <div class="sumario">
-    <h2>Sumário</h2>
-    <ol>
-      <li><a href="#objetivo">Objetivo do laboratório</a></li>
-      <li><a href="#ambiente">Configuração do ambiente</a></li>
-      <li><a href="#kismet">Iniciar e operar o Kismet</a></li>
-      <li><a href="#analise">Análise de resultados</a></li>
-      <li><a href="#ids">Kismet como IDS</a></li>
-      <li><a href="#atividades">Atividades avaliativas</a></li>
-    </ol>
-  </div>
-
-  <section id="objetivo">
-    <h2>1. Objetivo do laboratório</h2>
-    <p>Este laboratório demonstra como realizar <strong>reconhecimento passivo</strong> de redes IEEE 802.11 sem enviar qualquer pacote ao meio. A abordagem passiva é fundamental em auditorias onde a discreta observação do ambiente é necessária antes de qualquer ação ativa.</p>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="author" content="Prof. Dr. Laerte Peotta de Melo" />
+    <title>Lab 01 - Reconhecimento Passivo | Prof. Dr. Laerte Peotta de Melo</title>
+    <meta name="description" content="Lab 01: reconhecimento passivo de redes Wi-Fi com Kismet, para estudo e pentests autorizados." />
+    <meta name="theme-color" content="#003366" />
+    <link rel="canonical" href="https://peotta.github.io/labs/lab01-reconhecimento.html" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Lab 01 - Reconhecimento Passivo | Prof. Dr. Laerte Peotta de Melo" />
+    <meta property="og:description" content="Lab 01: reconhecimento passivo de redes Wi-Fi com Kismet, para estudo e pentests autorizados." />
+    <meta property="og:url" content="https://peotta.github.io/labs/lab01-reconhecimento.html" />
+    <meta property="og:image" content="https://peotta.github.io/assets/img/foto-perfil-og.jpg" />
+    <link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/assets/css/terminal.css" />
+    <script defer src="/assets/js/terminal.js"></script>
+    <script type="module" crossorigin src="/assets/react/theme-unb-04FydKKL.js"></script>
+    <script type="module" crossorigin src="/assets/react/theme-unb-guia-B3_N0nvR.js"></script>
+    <script type="module" crossorigin src="/assets/react/LabCard-D1jTMoIC.js"></script>
+    <script type="module" crossorigin src="/assets/react/main-CujjN-GQ.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/react/theme-unb-CIBiq1CC.css">
+    <link rel="stylesheet" crossorigin href="/assets/react/theme-unb-guia-0IA39SZx.css">
+    <link rel="stylesheet" crossorigin href="/assets/react/main-BAXhxQXV.css">
+  </head>
+  <body>
+    <div id="root" data-pagina="lab01"><a class="skip-link" href="#conteudo-guia">Pular para o conteúdo</a><header class="site-header guide-header"><div class="container nav-inner"><a class="brand" href="/"><span class="brand-mark" aria-hidden="true">LP</span><span class="brand-text"><span class="brand-name">Laerte Peotta</span><span class="brand-sub">laboratórios / segurança Wi-Fi</span></span></a><nav id="menu-guia" class="menu" aria-label="Seções do roteiro"><div class="toc-group"><a class="toc-group-label" href="#topo">Roteiro</a><a href="#aviso">Aviso legal</a><a href="#objetivo">Objetivo do laboratório</a><a href="#ambiente">Configuração do ambiente</a><a href="#kismet">Iniciar e operar o Kismet</a><a href="#analise">Análise de resultados</a><a href="#ids">Kismet como IDS</a><a href="#atividades">Atividades avaliativas</a></div></nav><div class="nav-tools"><a class="button button-ghost button-sm back-link" href="/"><span aria-hidden="true">←</span> Site principal</a><button type="button" class="menu-toggle" aria-expanded="false" aria-controls="menu-guia" aria-label="Abrir seções"><span></span><span></span><span></span></button></div></div><div class="scroll-progress" style="transform:scaleX(0)" aria-hidden="true"></div></header><main id="conteudo-guia"><section class="hero guide-hero" id="topo" aria-labelledby="lab-title"><div class="container hero-grid"><div class="hero-copy"><p class="eyebrow">Laboratório 01 · Reconhecimento Passivo</p><h1 id="lab-title">Reconhecimento Passivo com Kismet</h1><p class="hero-text">Mapeamento de redes IEEE 802.11 sem transmitir nenhum pacote. Identificação de access points, clientes, protocolos, probe requests e uso do Kismet como sistema de detecção de intrusão (IDS) na própria rede.</p><ul class="tag-cloud tag-cloud-sm lab-badges" aria-label="Características do laboratório"><li>Kismet 2024</li><li>Monitor Mode</li><li>Passivo - sem injeção</li><li>WPA2 · WPA3 · WEP</li><li>Somente rede própria/autorizada</li></ul><div class="hero-actions"><a class="button button-primary" href="/labs/index.html"><span aria-hidden="true">←</span> Todos os laboratórios</a><a class="button button-ghost" href="https://github.com/peotta/lab-wifi" target="_blank" rel="noreferrer">Material no GitHub <span aria-hidden="true">↗</span></a></div></div><dl class="card hero-summary"><div><dt>Modo de operação</dt><dd>Passivo</dd></div><div><dt>Pacotes transmitidos</dt><dd>0</dd></div><div><dt>Porta Web UI</dt><dd>2501</dd></div><div><dt>Função adicional</dt><dd>IDS</dd></div></dl></div></section><div class="container guide-layout"><aside class="guide-toc" aria-label="Nesta página"><p class="toc-title">Nesta página</p><nav><div class="toc-group"><a class="toc-group-label" href="#topo">Roteiro</a><a href="#aviso">Aviso legal</a><a href="#objetivo">Objetivo do laboratório</a><a href="#ambiente">Configuração do ambiente</a><a href="#kismet">Iniciar e operar o Kismet</a><a href="#analise">Análise de resultados</a><a href="#ids">Kismet como IDS</a><a href="#atividades">Atividades avaliativas</a></div></nav></aside><div class="guide-body"><section id="aviso" class="guide-section" aria-labelledby="aviso-title"><div class="section-head"><h2 id="aviso-title">Aviso legal</h2></div><p class="callout">Execute estas atividades <strong>somente em redes próprias</strong> ou com autorização explícita. Acesso não autorizado é crime - <strong>Lei 12.737/2012</strong> e <strong>Lei 12.965/2014</strong>.</p></section><section id="objetivo" class="guide-section" aria-labelledby="objetivo-title"><div class="section-head"><h2 id="objetivo-title"><span>1. Objetivo do laboratório</span></h2></div><div class="lab-conteudo"><p>Este laboratório demonstra como realizar <strong>reconhecimento passivo</strong> de redes IEEE 802.11 sem enviar qualquer pacote ao meio. A abordagem passiva é fundamental em auditorias onde a discreta observação do ambiente é necessária antes de qualquer ação ativa.</p>
     <h3>O que você aprenderá</h3>
     <ul class="lista">
       <li>Configurar o adaptador Wi-Fi em modo monitor sem transmitir pacotes</li>
@@ -190,12 +45,7 @@ a:focus-visible { outline: 2px solid #0b5cad; outline-offset: 2px; border-radius
       <tr><td>Beacon Frame</td><td>Frame de anúncio enviado pelo AP a cada 100 ms com SSID, capacidades e parâmetros de segurança</td></tr>
       <tr><td>BSSID</td><td>Endereço MAC do rádio do AP - identifica univocamente cada rádio wireless</td></tr>
       <tr><td>Passive Scan</td><td>Escuta em cada canal aguardando beacons, sem enviar probe requests ativos</td></tr>
-    </table></div>
-  </section>
-
-  <section id="ambiente">
-    <h2>2. Configuração do ambiente</h2>
-    <p>O Kismet requer um adaptador com suporte a monitor mode. Nenhuma transmissão é feita - o adaptador apenas escuta.</p>
+    </table></div></div></section><section id="ambiente" class="guide-section" aria-labelledby="ambiente-title"><div class="section-head"><h2 id="ambiente-title"><span>2. Configuração do ambiente</span></h2></div><div class="lab-conteudo"><p>O Kismet requer um adaptador com suporte a monitor mode. Nenhuma transmissão é feita - o adaptador apenas escuta.</p>
     <h3>Instalar o Kismet</h3>
     <pre><code><span class="cm"># Kali Linux / Parrot OS - Kismet disponível nos repositórios</span>
 apt update && apt install -y kismet
@@ -227,12 +77,7 @@ ip link show | grep wlan
       <tr><td>RTL8812AU</td><td>Alfa AWUS036ACH</td><td>Dual-band, excelente para passivo</td></tr>
       <tr><td>MT7612U</td><td>Alfa AWUS036ACM</td><td>Boa compatibilidade nativa Linux</td></tr>
       <tr><td>AR9271</td><td>TP-Link TL-WN722N v1</td><td>Clássico 2.4 GHz, plug-and-play</td></tr>
-    </table></div>
-  </section>
-
-  <section id="kismet">
-    <h2>3. Iniciar e operar o Kismet</h2>
-    <h3>Iniciar captura passiva</h3>
+    </table></div></div></section><section id="kismet" class="guide-section" aria-labelledby="kismet-title"><div class="section-head"><h2 id="kismet-title"><span>3. Iniciar e operar o Kismet</span></h2></div><div class="lab-conteudo"><h3>Iniciar captura passiva</h3>
     <pre><code><span class="cm"># Iniciar Kismet - ele ativa monitor mode automaticamente</span>
 kismet -c wlan0
 
@@ -259,12 +104,7 @@ kismet -c wlan0:channel=6</code></pre>
 [FOUND] AP  SSID:"LabRouter"   BSSID:AA:BB:CC:44:55:66  Ch:36  ENC:WPA3  Sig:-55dBm</span>
 <span class="cw">[WARN]  AP  SSID:"OLD_ROUTER"  BSSID:AA:BB:CC:77:88:99  Ch:1   ENC:WEP   Sig:-78dBm ← VULNERÁVEL</span>
 <span class="cs">[CLIENT] Device DD:EE:FF:00:11:22 → associado a AA:BB:CC:11:22:33
-[PROBE]  Device DD:EE:FF:00:11:22 → buscando "CasaAntiga_WiFi"</span></code></pre>
-  </section>
-
-  <section id="analise">
-    <h2>4. Análise de resultados</h2>
-    <h3>Exportar para Wireshark (PCAP)</h3>
+[PROBE]  Device DD:EE:FF:00:11:22 → buscando "CasaAntiga_WiFi"</span></code></pre></div></section><section id="analise" class="guide-section" aria-labelledby="analise-title"><div class="section-head"><h2 id="analise-title"><span>4. Análise de resultados</span></h2></div><div class="lab-conteudo"><h3>Exportar para Wireshark (PCAP)</h3>
     <pre><code><span class="cm"># Converter banco de dados Kismet para PCAP</span>
 kismetdb_to_wireshark --in kismet.kismet --out captura.pcap
 
@@ -313,12 +153,7 @@ Device CC:12:34:56:78:90  →  "Empresa_Corp_WiFi"</span>
       <tr><td>WPA-TKIP</td><td style="color:var(--red)">Alto - TKIP vulnerável a ataques</td><td>Migrar para WPA2-AES ou WPA3</td></tr>
       <tr><td>WPA2-CCMP</td><td style="color:var(--amber)">Médio - depende da senha e PMF</td><td>Habilitar PMF, usar senha forte ≥ 16 chars</td></tr>
       <tr><td>WPA3-SAE</td><td style="color:var(--green)">Baixo - SAE protege contra offline crack</td><td>Manter atualizado, habilitar PMF obrigatório</td></tr>
-    </table></div>
-  </section>
-
-  <section id="ids">
-    <h2>5. Kismet como IDS</h2>
-    <p>O Kismet pode monitorar a <strong>própria rede</strong> e alertar sobre comportamentos anômalos como flood de desautenticação, rogue APs com SSID idêntico e clientes não autorizados.</p>
+    </table></div></div></section><section id="ids" class="guide-section" aria-labelledby="ids-title"><div class="section-head"><h2 id="ids-title"><span>5. Kismet como IDS</span></h2></div><div class="lab-conteudo"><p>O Kismet pode monitorar a <strong>própria rede</strong> e alertar sobre comportamentos anômalos como flood de desautenticação, rogue APs com SSID idêntico e clientes não autorizados.</p>
     <h3>Configurar alertas de segurança</h3>
     <pre><code><span class="cm"># Alertar sobre flood de desautenticação (ataque DeAuth)</span>
 kismet -c wlan0 --alert DEAUTHFLOOD,5,1
@@ -343,12 +178,7 @@ kismet -c wlan0   --alert DEAUTHFLOOD,5,1   --alert APSPOOF,10,60   --alert BSST
 kismet -c wlan0 --log-types alert --log-prefix /var/log/kismet/
 
 <span class="cm"># Monitorar em tempo real</span>
-tail -f /var/log/kismet/Kismet-*.alert.log</code></pre>
-  </section>
-
-  <section id="atividades">
-    <h2>6. Atividades avaliativas</h2>
-    <ul class="check">
+tail -f /var/log/kismet/Kismet-*.alert.log</code></pre></div></section><section id="atividades" class="guide-section" aria-labelledby="atividades-title"><div class="section-head"><h2 id="atividades-title"><span>6. Atividades avaliativas</span></h2></div><div class="lab-conteudo"><ul class="check">
       <li><span class="ok">①</span><span>Inicie o Kismet na rede de laboratório e documente todos os APs detectados: SSID, BSSID, canal, criptografia e intensidade de sinal.</span></li>
       <li><span class="ok">②</span><span>Identifique todos os clientes conectados e liste os probe requests capturados. Analise os riscos de privacidade observados.</span></li>
       <li><span class="ok">③</span><span>Exporte a captura em PCAP e filtre no Wireshark apenas os beacon frames do AP de laboratório. Identifique o campo RSN (Robust Security Network) e descreva os parâmetros de segurança anunciados.</span></li>
@@ -380,13 +210,6 @@ tail -f /var/log/kismet/Kismet-*.alert.log</code></pre>
         <div class="lc-desc">Retornar à página inicial com todos os 5 laboratórios da série.</div>
         <a class="lc-link" href="index.html">← Índice</a>
       </div>
-    </div>
-  </section>
-</div>
-
-<footer class="pt-rodape">
-  <p><strong>Prof. Dr. Laerte Peotta de Melo</strong> · Universidade de Brasília (UnB) · <a href="../index.html">peotta.github.io</a></p>
-  <p>Veja também: <a href="https://github.com/peotta/lab-wifi" target="_blank" rel="noopener">github.com/peotta/lab-wifi ↗</a></p>
-</footer>
-</body>
+    </div></div></section></div></div></main><footer class="site-footer"><div class="container footer-inner"><p><span class="prompt">©</span> <span>2026</span> <!-- -->Prof. Dr. Laerte Peotta de Melo - Universidade de Brasília (UnB) - Departamento de Engenharia Elétrica.</p><div class="footer-links"><a href="#topo">Voltar ao topo ↑</a></div></div></footer></div>
+  </body>
 </html>

@@ -1,0 +1,211 @@
+<section id="objetivo">
+<h2>1. Objetivo do laboratório</h2>
+<p>Este laboratório demonstra como realizar <strong>reconhecimento passivo</strong> de redes IEEE 802.11 sem enviar qualquer pacote ao meio. A abordagem passiva é fundamental em auditorias onde a discreta observação do ambiente é necessária antes de qualquer ação ativa.</p>
+    <h3>O que você aprenderá</h3>
+    <ul class="lista">
+      <li>Configurar o adaptador Wi-Fi em modo monitor sem transmitir pacotes</li>
+      <li>Usar o Kismet para mapear APs, clientes e protocolos em tempo real</li>
+      <li>Interpretar probe requests e identificar riscos de privacidade</li>
+      <li>Exportar capturas para análise posterior no Wireshark</li>
+      <li>Configurar o Kismet como IDS para detectar ataques na própria rede</li>
+    </ul>
+    <h3>Conceitos-chave</h3>
+    <div class="table-wrap"><table>
+      <tr><th>Conceito</th><th>Descrição</th></tr>
+      <tr><td>Monitor Mode</td><td>Interface captura todos os frames 802.11 sem se associar a nenhum AP - modo exclusivamente de escuta</td></tr>
+      <tr><td>Probe Request</td><td>Frame enviado por dispositivos buscando redes salvas anteriormente - revela histórico de conexões</td></tr>
+      <tr><td>Beacon Frame</td><td>Frame de anúncio enviado pelo AP a cada 100 ms com SSID, capacidades e parâmetros de segurança</td></tr>
+      <tr><td>BSSID</td><td>Endereço MAC do rádio do AP - identifica univocamente cada rádio wireless</td></tr>
+      <tr><td>Passive Scan</td><td>Escuta em cada canal aguardando beacons, sem enviar probe requests ativos</td></tr>
+    </table></div>
+</section>
+
+<section id="ambiente">
+<h2>2. Configuração do ambiente</h2>
+<p>O Kismet requer um adaptador com suporte a monitor mode. Nenhuma transmissão é feita - o adaptador apenas escuta.</p>
+    <h3>Instalar o Kismet</h3>
+    <pre><code><span class="cm"># Kali Linux / Parrot OS - Kismet disponível nos repositórios</span>
+apt update && apt install -y kismet
+
+<span class="cm"># Verificar versão instalada</span>
+kismet --version
+<span class="cs">Kismet 2023-07-R1</span>
+
+<span class="cm"># Adicionar usuário ao grupo kismet (evita root)</span>
+usermod -aG kismet </code></pre>
+
+    <h3>Verificar suporte a monitor mode</h3>
+    <pre><code><span class="cm"># Listar modos suportados pelo adaptador</span>
+iw list | grep -A 10 "Supported interface modes"
+
+<span class="cs">Supported interface modes:
+ * managed
+ * AP
+ * monitor          ← obrigatório
+ * P2P-client</span>
+
+<span class="cm"># Identificar interface</span>
+ip link show | grep wlan
+<span class="cs">3: wlan0: &lt;BROADCAST,MULTICAST&gt; mtu 1500 state DOWN</span></code></pre>
+
+    <h3>Adaptadores recomendados para este laboratório</h3>
+    <div class="table-wrap"><table>
+      <tr><th>Chipset</th><th>Modelo</th><th>Observação</th></tr>
+      <tr><td>RTL8812AU</td><td>Alfa AWUS036ACH</td><td>Dual-band, excelente para passivo</td></tr>
+      <tr><td>MT7612U</td><td>Alfa AWUS036ACM</td><td>Boa compatibilidade nativa Linux</td></tr>
+      <tr><td>AR9271</td><td>TP-Link TL-WN722N v1</td><td>Clássico 2.4 GHz, plug-and-play</td></tr>
+    </table></div>
+</section>
+
+<section id="kismet">
+<h2>3. Iniciar e operar o Kismet</h2>
+<h3>Iniciar captura passiva</h3>
+    <pre><code><span class="cm"># Iniciar Kismet - ele ativa monitor mode automaticamente</span>
+kismet -c wlan0
+
+<span class="cs">[INFO] Launched kismet server in background
+[INFO] Web UI disponível → http://localhost:2501
+[INFO] Iniciando captura passiva em wlan0
+[INFO] Modo monitor ativado automaticamente</span>
+
+<span class="cm"># Alternativa: modo terminal (sem web UI)</span>
+kismet -c wlan0 --no-ncurses</code></pre>
+
+    <h3>Acessar a interface web</h3>
+    <p>Abra o navegador em <code>http://localhost:2501</code>. Na primeira execução, o Kismet solicitará criação de usuário e senha. A interface exibe mapa de APs, lista de clientes e alertas em tempo real.</p>
+
+    <h3>Captura em múltiplas interfaces simultaneamente</h3>
+    <pre><code><span class="cm"># Capturar em 2.4 GHz e 5 GHz ao mesmo tempo</span>
+kismet -c wlan0 -c wlan1
+
+<span class="cm"># Fixar em um canal específico (sem channel hopping)</span>
+kismet -c wlan0:channel=6</code></pre>
+
+    <h3>Saída em tempo real - exemplos de detecções</h3>
+    <pre><code><span class="cs">[FOUND] AP  SSID:"HomeNet_5G"  BSSID:AA:BB:CC:11:22:33  Ch:6   ENC:WPA2  Sig:-62dBm
+[FOUND] AP  SSID:"LabRouter"   BSSID:AA:BB:CC:44:55:66  Ch:36  ENC:WPA3  Sig:-55dBm</span>
+<span class="cw">[WARN]  AP  SSID:"OLD_ROUTER"  BSSID:AA:BB:CC:77:88:99  Ch:1   ENC:WEP   Sig:-78dBm ← VULNERÁVEL</span>
+<span class="cs">[CLIENT] Device DD:EE:FF:00:11:22 → associado a AA:BB:CC:11:22:33
+[PROBE]  Device DD:EE:FF:00:11:22 → buscando "CasaAntiga_WiFi"</span></code></pre>
+</section>
+
+<section id="analise">
+<h2>4. Análise de resultados</h2>
+<h3>Exportar para Wireshark (PCAP)</h3>
+    <pre><code><span class="cm"># Converter banco de dados Kismet para PCAP</span>
+kismetdb_to_wireshark --in kismet.kismet --out captura.pcap
+
+<span class="cs">✓ captura.pcap exportado (1.2 MB, 4832 frames)</span>
+
+<span class="cm"># Abrir diretamente no Wireshark</span>
+wireshark captura.pcap &
+
+<span class="cm"># Filtros úteis no Wireshark para 802.11</span>
+wlan.fc.type_subtype == 8       <span class="cm"># Beacon frames</span>
+wlan.fc.type_subtype == 4       <span class="cm"># Probe requests</span>
+wlan.fc.type_subtype == 5       <span class="cm"># Probe responses</span>
+eapol                            <span class="cm"># Handshakes WPA (4-way)</span></code></pre>
+
+    <h3>Exportar lista de redes para CSV</h3>
+    <pre><code><span class="cm"># Exportar redes detectadas</span>
+kismetdb_to_json --in kismet.kismet --out redes.json
+
+<span class="cm"># Via Python: processar JSON e gerar CSV</span>
+python3 -c "
+import json,csv
+data=json.load(open('redes.json'))
+with open('redes.csv','w') as f:
+    w=csv.writer(f)
+    w.writerow(['SSID','BSSID','Canal','Criptografia','Sinal'])
+    for ap in data:
+        w.writerow([ap.get('ssid'),ap.get('bssid'),ap.get('channel'),ap.get('crypt'),ap.get('signal')])
+print('redes.csv gerado')
+"</code></pre>
+
+    <h3>Identificar probe requests - riscos de privacidade</h3>
+    <pre><code><span class="cm"># Listar dispositivos e redes que estão procurando</span>
+grep "probe" kismet.log | awk '{print , }'
+
+<span class="cs">Device AA:11:22:33:44:55  →  "CasaAntiga_WiFi"
+Device BB:66:77:88:99:00  →  "HotelABC_Guest"
+Device CC:12:34:56:78:90  →  "Empresa_Corp_WiFi"</span>
+
+<span class="cm"># Risco: dispositivos revelam redes visitadas anteriormente
+# Um rogue AP pode responder a esses probes e capturar o cliente</span></code></pre>
+
+    <h3>Classificação de riscos detectados</h3>
+    <div class="table-wrap"><table>
+      <tr><th>Protocolo</th><th>Risco</th><th>Ação recomendada</th></tr>
+      <tr><td>WEP</td><td style="color:var(--red)">Crítico - chave quebrável em minutos</td><td>Substituir imediatamente por WPA2-AES ou WPA3</td></tr>
+      <tr><td>WPA-TKIP</td><td style="color:var(--red)">Alto - TKIP vulnerável a ataques</td><td>Migrar para WPA2-AES ou WPA3</td></tr>
+      <tr><td>WPA2-CCMP</td><td style="color:var(--amber)">Médio - depende da senha e PMF</td><td>Habilitar PMF, usar senha forte ≥ 16 chars</td></tr>
+      <tr><td>WPA3-SAE</td><td style="color:var(--green)">Baixo - SAE protege contra offline crack</td><td>Manter atualizado, habilitar PMF obrigatório</td></tr>
+    </table></div>
+</section>
+
+<section id="ids">
+<h2>5. Kismet como IDS</h2>
+<p>O Kismet pode monitorar a <strong>própria rede</strong> e alertar sobre comportamentos anômalos como flood de desautenticação, rogue APs com SSID idêntico e clientes não autorizados.</p>
+    <h3>Configurar alertas de segurança</h3>
+    <pre><code><span class="cm"># Alertar sobre flood de desautenticação (ataque DeAuth)</span>
+kismet -c wlan0 --alert DEAUTHFLOOD,5,1
+
+<span class="cm"># Alertar sobre AP com SSID idêntico ao legítimo (Evil Twin)</span>
+kismet -c wlan0 --alert APSPOOF,10,60
+
+<span class="cm"># Combinar múltiplos alertas</span>
+kismet -c wlan0   --alert DEAUTHFLOOD,5,1   --alert APSPOOF,10,60   --alert BSSTIMESTAMP,5,60</code></pre>
+
+    <h3>Exemplos de alertas gerados</h3>
+    <pre><code><span class="cw">[ALERT] DEAUTHFLOOD: possível ataque de desautenticação detectado!
+        Origem: AA:BB:CC:11:22:33  Alvo: broadcast
+        5 frames em 1 segundo - possível aireplay-ng em execução</span>
+
+<span class="cw">[ALERT] APSPOOF: AP com SSID "LabRouter" detectado com BSSID diferente!
+        BSSID legítimo: AA:BB:CC:44:55:66
+        BSSID suspeito: FF:EE:DD:CC:BB:AA ← possível Evil Twin</span></code></pre>
+
+    <h3>Integrar alertas com syslog</h3>
+    <pre><code><span class="cm"># Redirecionar alertas para syslog</span>
+kismet -c wlan0 --log-types alert --log-prefix /var/log/kismet/
+
+<span class="cm"># Monitorar em tempo real</span>
+tail -f /var/log/kismet/Kismet-*.alert.log</code></pre>
+</section>
+
+<section id="atividades">
+<h2>6. Atividades avaliativas</h2>
+<ul class="check">
+      <li><span class="ok">①</span><span>Inicie o Kismet na rede de laboratório e documente todos os APs detectados: SSID, BSSID, canal, criptografia e intensidade de sinal.</span></li>
+      <li><span class="ok">②</span><span>Identifique todos os clientes conectados e liste os probe requests capturados. Analise os riscos de privacidade observados.</span></li>
+      <li><span class="ok">③</span><span>Exporte a captura em PCAP e filtre no Wireshark apenas os beacon frames do AP de laboratório. Identifique o campo RSN (Robust Security Network) e descreva os parâmetros de segurança anunciados.</span></li>
+      <li><span class="ok">④</span><span>Configure o Kismet como IDS com alerta para DEAUTHFLOOD. Solicite ao colega que execute um scan com airodump-ng e verifique se o alerta é gerado.</span></li>
+      <li><span class="ok">⑤</span><span>Elabore um relatório de auditoria passiva com: mapa de redes, classificação de riscos por protocolo e recomendações de hardening.</span></li>
+    </ul>
+    <div class="link-grid">
+      <div class="link-card">
+        <div class="lc-label">Documentação</div>
+        <div class="lc-title">Kismet Docs</div>
+        <div class="lc-desc">Referência oficial completa de configuração, alertas e integração.</div>
+        <a class="lc-link" href="https://www.kismetwireless.net/docs/readme/intro/kismet/" target="_blank">kismetwireless.net ↗</a>
+      </div>
+      <div class="link-card">
+        <div class="lc-label">Próximo Lab</div>
+        <div class="lc-title">Lab 02 - Captura com Wireshark</div>
+        <div class="lc-desc">Análise profunda de frames 802.11 e handshakes EAPOL.</div>
+        <a class="lc-link" href="lab02-captura.html">Acessar →</a>
+      </div>
+      <div class="link-card">
+        <div class="lc-label">RFC</div>
+        <div class="lc-title">IEEE 802.11-2020</div>
+        <div class="lc-desc">Especificação completa do padrão wireless IEEE 802.11.</div>
+        <a class="lc-link" href="https://standards.ieee.org/ieee/802.11/7028/" target="_blank">ieee.org ↗</a>
+      </div>
+      <div class="link-card">
+        <div class="lc-label">Índice</div>
+        <div class="lc-title">Todos os laboratórios</div>
+        <div class="lc-desc">Retornar à página inicial com todos os 5 laboratórios da série.</div>
+        <a class="lc-link" href="index.html">← Índice</a>
+      </div>
+    </div>
+</section>
