@@ -194,3 +194,12 @@ a:focus-visible { outline: 2px solid #0b5cad; outline-offset: 2px; border-radius
 
 a.inline-link { color: #0b5cad; font-weight: 600; text-decoration: underline; text-decoration-thickness: 1.5px; text-underline-offset: 3px; text-decoration-color: rgba(11, 92, 173, 0.45); }
 a.inline-link:hover { color: #006633; text-decoration-color: currentColor; background: rgba(0, 102, 51, 0.07); }
+
+/* Página inicial: texto de leitura em preto (introduções, descrições dos cartões, formação e contatos).
+   Ficam em cinza os metadados e controles: veículo e data na mídia, categorias, contador do catálogo, filtros e rótulos. */
+main section:not(.hero) .lead,
+.resource-card > p,
+#sobre dd,
+#contato .muted {
+  color: #000;
+}

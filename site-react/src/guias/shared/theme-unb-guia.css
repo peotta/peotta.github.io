@@ -52,3 +52,19 @@ table.tabela-ibge thead th { background: #fff; color: var(--azul); border-top: 2
 .doc-links a { background: #fff; border-color: var(--linha); color: var(--azul); }
 .doc-links a:hover { border-color: var(--azul); color: var(--azul); }
 .number-list li::before, .disc-steps li::before { padding: 0 0.3em; border-radius: 4px; }
+
+/* Texto de leitura em preto, para mais visibilidade (guias, laboratórios, certificações e orientação).
+   O prefixo "main" vence as regras próprias de cada página. Ficam em cinza, de propósito: a navegação (menu, marca e
+   sumário lateral), rótulos e metadados curtos (contadores, rótulos da ficha, subtítulos de nível) e notas de rodapé. */
+main .guide-body {
+  color: #000;
+}
+
+main .guide-body :is(
+  .lead, .muted, .callout, .note, .table-note, caption, table,
+  .x-list, .check-list, .number-list, .dash-list, .term-list dd, .step-list span, .timeline span,
+  .cmd-sub, .term dd, .cheat-desc, .svg-wrap figcaption, .lab-text, .curso-avaliacao p, .curso-ajuda, form label,
+  .lc-desc, .cert-fonte, .link-card small, ol, .card > dd, .mini-card > span
+) {
+  color: #000;
+}
