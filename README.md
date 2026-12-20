@@ -90,7 +90,7 @@ peotta.github.io/
 
 ## 🚀 Como Executar e Testar Localmente
 
-Por se tratar de um site estático publicado no GitHub Pages, não há dependência de servidor em produção. As páginas de certificações e `guias/dht22.html` são HTML puro; o portal (`index.html`), os guias (`guias/`, exceto `dht22.html`), `orientacao/mestrado-ppee.html` e os laboratórios (`labs/`) são gerados a partir de `site-react/` (React + Vite) e o resultado fica em `assets/react/`.
+Por se tratar de um site estático publicado no GitHub Pages, não há dependência de servidor em produção. Apenas `guias/dht22.html` é HTML puro; o portal (`index.html`), os guias (`guias/`, exceto `dht22.html`), os planos de certificação (`certificacoes/`), `orientacao/mestrado-ppee.html` e os laboratórios (`labs/`) são gerados a partir de `site-react/` (React + Vite) e o resultado fica em `assets/react/`.
 
 ### Alterar o portal React
 

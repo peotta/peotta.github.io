@@ -5,6 +5,8 @@ import { PAGINAS_LABS, paginaLab } from './labs/paginas.jsx';
 import ComandosPage from './guias/comandos/ComandosPage.jsx';
 import CursoLinuxApp from './guias/curso-linux/CursoLinuxApp.jsx';
 import RavensApp from './guias/ravens/RavensApp.jsx';
+import CertPage from './certificacoes/CertPage.jsx';
+import { CERTIFICACOES } from './certificacoes/certificacoes.js';
 
 // Páginas cujo HTML completo é gerado no build, para busca e prévias de links verem o conteúdo.
 // Chave: caminho da página em dist/ (o mesmo de rollupOptions.input em vite.config.js).
@@ -14,6 +16,7 @@ const PAGES = {
   'guias/windows-redes.html': () => <ComandosPage guia="windows-redes" />,
   'guias/index-linux.html': () => <CursoLinuxApp />,
   'guias/ravens.html': () => <RavensApp />,
+  ...Object.fromEntries(Object.entries(CERTIFICACOES).map(([chave, c]) => [c.arquivo, () => <CertPage cert={chave} />])),
   ...Object.fromEntries(Object.entries(PAGINAS_LABS).map(([chave, arquivo]) => [arquivo, () => paginaLab(chave)])),
 };
 

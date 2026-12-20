@@ -1,279 +1,39 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="pt-BR">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Plano de Estudos CCNA Cisco 200-301 | Prof. Dr. Laerte Peotta de Melo</title>
-  <meta name="description" content="Plano de estudos para a certificação Cisco CCNA 200-301, organizado em 16 semanas com 60 minutos por dia.">
-  <style>
-:root{
-  --bg:#ffffff;
-  --bg2:#f3f6fa;
-  --panel:#f3f6fa;
-  --panel2:#f3f6fa;
-  --text:#1d2733;
-  --muted:#5b6776;
-  --line:rgba(0, 51, 102, 0.22);
-  --green:#006633;
-  --green2:#006633;
-  --green3:#006633;
-  --shadow:0 1px 3px rgba(16, 32, 56, 0.08);
-  --radius:18px;
-}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{
-  margin:0;
-  font-family:"Courier New", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-  color:var(--text);
-  line-height:1.7;
-  background:
-    radial-gradient(circle at 18% 8%, rgba(0, 51, 102, 0.07), transparent 28%),
-    radial-gradient(circle at 78% 18%, rgba(0, 51, 102, 0.05), transparent 24%),
-    linear-gradient(180deg,#ffffff 0%,#ffffff 42%,#ffffff 100%);
-  overflow-x:hidden;
-}
-body::before{
-  content:"";
-  position:fixed; inset:0; pointer-events:none; z-index:-2;
-  background-image:
-    linear-gradient(rgba(0, 51, 102, 0.03) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(0, 51, 102, 0.03) 1px, transparent 1px);
-  background-size:42px 42px;
-  mask-image:linear-gradient(to bottom, rgba(255, 255, 255, 0.90), rgba(255, 255, 255, 0.45));
-}
-body::after{
-  content:"";
-  position:fixed; inset:0; pointer-events:none; z-index:60;
-  background:repeating-linear-gradient(to bottom, rgba(255, 255, 255, 0.04), rgba(255, 255, 255, 0.04) 1px, transparent 1px, transparent 4px);
-  mix-blend-mode:overlay;
-  opacity:.34;
-}
-a{color:var(--green);text-decoration:none;text-shadow:none}
-a:hover{text-decoration:none;color:#1d2733;text-shadow:none}
-.site-header{
-  position:sticky; top:0; z-index:30;
-  background:#f3f6fa; backdrop-filter:blur(14px);
-  border-bottom:1px solid var(--line);
-  box-shadow:0 1px 3px rgba(16, 32, 56, 0.08);
-}
-.nav{max-width:1180px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:18px;padding:14px 22px}
-.brand{font-weight:900;letter-spacing:.4px;color:#1d2733;text-transform:uppercase;text-shadow:none}
-.brand::before{content:"> ";color:var(--green)}
-.brand span{display:block;font-size:.74rem;color:var(--muted);font-weight:700;text-transform:none;text-shadow:none}
-.nav-links{display:flex;gap:12px;flex-wrap:wrap}
-.nav-links a{font-size:.88rem;color:var(--muted);padding:7px 10px;border:1px solid transparent;border-radius:999px}
-.nav-links a:hover{color:var(--green);border-color:var(--line);background:rgba(0, 51, 102, 0.05)}
-.hero{max-width:1180px;margin:0 auto;padding:72px 22px 30px;display:grid;grid-template-columns:1.45fr .8fr;gap:34px;align-items:center}
-.eyebrow{display:inline-flex;align-items:center;gap:8px;color:#ffffff;background:var(--green);padding:8px 12px;border-radius:999px;font-weight:900;font-size:.85rem;box-shadow:0 1px 3px rgba(16, 32, 56, 0.08)}
-.hero h1{font-size:clamp(2.05rem,5vw,4.4rem);line-height:1.03;margin:18px 0 14px;letter-spacing:-.055em;color:#1d2733;text-shadow:none}
-.hero p{color:#006633;font-size:1.05rem;max-width:760px}
-.hero-card,.content,.toc{
-  border:1px solid var(--line);
-  background:linear-gradient(180deg,var(--panel),#f3f6fa);
-  box-shadow:0 1px 3px rgba(16, 32, 56, 0.08);
-}
-.hero-card{border-radius:var(--radius);padding:24px;position:relative;overflow:hidden}
-.hero-card::before,.content::before,.toc::before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:linear-gradient(135deg,rgba(0, 51, 102, 0.07),transparent 28%,rgba(0, 51, 102, 0.03));}
-.stat{display:flex;justify-content:space-between;gap:14px;border-bottom:1px solid var(--line);padding:12px 0;position:relative}
-.stat:last-child{border-bottom:0}.stat b{color:#1d2733;text-shadow:none}.stat span{color:var(--muted)}
-.wrap{max-width:1180px;margin:0 auto;padding:22px;display:grid;grid-template-columns:290px minmax(0,1fr);gap:28px}
-.toc{position:sticky;top:78px;align-self:start;max-height:calc(100vh - 100px);overflow:auto;border-radius:18px;padding:18px;scrollbar-color:var(--green) #ffffff}
-.toc h2{font-size:1rem;margin:0 0 10px;color:#1d2733;text-shadow:none}
-.toc h2::before{content:"./";color:var(--green)}
-.toc ul{list-style:none;padding-left:0;margin:0}.toc li{margin:6px 0}.toc a{font-size:.84rem;color:#006633}.toc a:hover{color:#1d2733}
-main{min-width:0}.content{position:relative;border-radius:var(--radius);padding:30px;overflow:hidden}
-.content h1{display:none}
-.content h2,.content h1:not(:first-child){margin-top:34px;padding-top:10px;font-size:1.62rem;letter-spacing:-.02em;border-top:1px solid var(--line);color:#1d2733;text-shadow:none}
-.content h2::before,.content h1:not(:first-child)::before{content:"# ";color:var(--green)}
-.content h3{margin-top:24px;color:#1d2733;text-shadow:none}
-.content h3::before{content:"> ";color:var(--green)}
-.content h4{color:#1d2733}.content p,.content li{color:#1d2733}.content strong{color:#1d2733;text-shadow:none}
-.content hr{border:0;border-top:1px dashed var(--line);margin:30px 0}
-.content table{width:100%;border-collapse:separate;border-spacing:0;margin:18px 0;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:#f3f6fa;box-shadow:0 1px 3px rgba(16, 32, 56, 0.08)}
-.content th,.content td{padding:12px 14px;border-bottom:1px solid rgba(0, 51, 102, 0.22);vertical-align:top}
-.content th{background:linear-gradient(90deg,rgba(0, 51, 102, 0.10),rgba(0, 51, 102, 0.04));text-align:left;color:#1d2733;font-size:.92rem;text-transform:uppercase;letter-spacing:.04em}
-.content tr:hover td{background:rgba(0, 51, 102, 0.03)}.content tr:last-child td{border-bottom:0}.content td:last-child,.content th:last-child{text-align:right}.content ul{padding-left:1.35rem}.content li::marker{color:var(--green)}
-pre{position:relative;background:#ffffff;border:1px solid rgba(0, 51, 102, 0.22);border-radius:14px;padding:18px;overflow:auto;box-shadow:0 1px 3px rgba(16, 32, 56, 0.08)}
-pre::before{content:"terminal@ccna:~$";display:block;color:var(--green);font-size:.82rem;margin-bottom:10px;text-shadow:none}
-code{font-family:"Courier New",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.92em;color:#1d2733;text-shadow:none}
-p code,li code{background:rgba(0, 51, 102, 0.06);border:1px solid rgba(0, 51, 102, 0.22);padding:2px 6px;border-radius:7px;color:#1d2733}
-.badge-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}.badge{border:1px solid var(--line);background:rgba(0, 51, 102, 0.04);padding:8px 11px;border-radius:999px;color:#006633;font-size:.9rem;box-shadow:0 1px 3px rgba(16, 32, 56, 0.08)}
-.callout{border:1px solid rgba(0, 51, 102, 0.22);background:rgba(0, 51, 102, 0.05);border-radius:18px;padding:16px;margin:18px 0;color:#1d2733;box-shadow:0 1px 3px rgba(16, 32, 56, 0.08)}
-.callout::before{content:"[ALERTA] ";color:var(--green);font-weight:900}.footer{max-width:1180px;margin:36px auto 0;padding:30px 22px 46px;color:#5b6776;border-top:1px solid var(--line);text-align:center;text-shadow:none}
-@media(max-width:900px){.hero{grid-template-columns:1fr;padding-top:46px}.wrap{grid-template-columns:1fr}.toc{position:relative;top:0}.content{padding:20px}.nav{align-items:flex-start;flex-direction:column}.content table{display:block;overflow-x:auto}.content td:last-child,.content th:last-child{text-align:left}}
-@media print{.site-header,.toc,body::before,body::after{display:none}body{background:white;color:#ffffff}.hero,.wrap{display:block;max-width:none}.hero-card,.content{box-shadow:none;border:1px solid #d9dee5;background:white;color:#ffffff}.content p,.content li,.hero p{color:#ffffff}.content h2,.content h3{color:#ffffff;text-shadow:none}a{color:#0b6e80;text-shadow:none}pre{white-space:pre-wrap;background:#f6f8fa;color:#ffffff}}
-</style>
-  <link rel="canonical" href="https://peotta.github.io/certificacoes/ccna.html">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="Plano de Estudos CCNA Cisco 200-301 | Prof. Dr. Laerte Peotta de Melo">
-  <meta property="og:description" content="Plano de estudos para a certificação Cisco CCNA 200-301, organizado em 16 semanas com 60 minutos por dia.">
-  <meta property="og:url" content="https://peotta.github.io/certificacoes/ccna.html">
-  <meta property="og:image" content="https://peotta.github.io/assets/img/foto-perfil-og.jpg">
-
-<style id="tema-unb">
-/* Tema institucional UnB: mesma paleta das páginas das disciplinas */
-body { background: #ffffff !important; color: #1d2733; font-family: Inter, "Segoe UI", system-ui, -apple-system, sans-serif !important; }
-pre, code, kbd, samp, .mono, [class*="code"], [class*="terminal"], [class*="cmd"] { font-family: "JetBrains Mono", Consolas, "Courier New", monospace; }
-body::before, body::after { background-image: none !important; opacity: 0 !important; }
-h1, h2 { color: #003366; text-shadow: none !important; }
-::selection { background: #cfe3d6; color: #1d2733; }
-a { text-shadow: none !important; }
-/* Links clicáveis no meio do texto: cor, peso e sublinhado visíveis */
-:where(p, td, dd, li, blockquote, figcaption, small, label, .callout, .note, .notice, .alert) a:not([class*="btn"]):not([class*="button"]):not([class*="pill"]):not([class*="chip"]):not([class*="tag"]):not([class*="cta"]):not(nav a):not(header a):not(aside a) {
-  color: #0b5cad !important; font-weight: 600; text-decoration: underline !important;
-  text-decoration-thickness: 1.5px !important; text-underline-offset: 3px; text-decoration-color: rgba(11, 92, 173, 0.45) !important;
-  border: 0 !important; background: transparent !important; padding: 0 !important; box-shadow: none !important; border-radius: 0 !important; transition: color .15s, text-decoration-color .15s;
-}
-:where(p, td, dd, li, blockquote, figcaption, small, label, .callout, .note, .notice, .alert) a:not([class*="btn"]):not([class*="button"]):not([class*="pill"]):not([class*="chip"]):not([class*="tag"]):not([class*="cta"]):not(nav a):not(header a):not(aside a):hover {
-  color: #006633 !important; text-decoration-color: currentColor !important; background: rgba(0, 102, 51, 0.07) !important;
-}
-a:focus-visible { outline: 2px solid #0b5cad; outline-offset: 2px; border-radius: 2px; }
-</style>
-  <link rel="stylesheet" href="../assets/css/terminal.css">
-  <script defer src="../assets/js/terminal.js"></script>
-  <meta name="theme-color" content="#003366">
-  <link rel="icon" type="image/svg+xml" href="../assets/img/favicon.svg">
-  <link rel="stylesheet" href="../assets/css/padrao.css">
-</head>
-<body>
-  <header class="site-header">
-    <nav class="nav" aria-label="Navegação principal">
-      <div class="brand">Prof. Dr. Laerte Peotta de Melo<span>Professor • Pesquisador • Segurança Cibernética • Redes</span></div>
-      <div class="nav-links">
-        <a href="../index.html">← Início</a>
-        <a href="#objetivo-do-plano">Objetivo</a>
-        <a href="#plano-semanal-completo-16-semanas">16 semanas</a>
-        <a href="#checklist-de-comandos-essenciais">Comandos</a>
-        <a href="#critério-para-marcar-a-prova">Prontidão</a>
-      </div>
-    </nav>
-  </header>
-
-  <section class="hero">
-    <div>
-      <span class="eyebrow">Cisco CCNA 200-301 v1.1 • Plano de estudos</span>
-      <h1>Preparação CCNA em 60 minutos por dia</h1>
-      <p>Roteiro progressivo de 16 semanas com teoria, laboratórios, revisão, questões, comandos Cisco IOS e simulado final, alinhado à rotina de estudo diária.</p>
-      <div class="badge-row">
-        <span class="badge">16 semanas</span>
-        <span class="badge">112 horas</span>
-        <span class="badge">Laboratórios semanais</span>
-        <span class="badge">Subnetting recorrente</span>
-      </div>
-    </div>
-    <aside class="hero-card" aria-label="Resumo do plano">
-      <div class="stat"><span>Certificação</span><b>CCNA 200-301</b></div>
-      <div class="stat"><span>Carga diária</span><b>60 min</b></div>
-      <div class="stat"><span>Duração</span><b>16 semanas</b></div>
-      <div class="stat"><span>Foco</span><b>Teoria + prática</b></div>
-    </aside>
-  </section>
-
-  <div class="wrap">
-    <aside class="toc">
-      <h2>Sumário</h2>
-      <ul>
-      <li><a href="#plano-de-estudos-ccna-cisco-200-301"
-      id="toc-plano-de-estudos-ccna-cisco-200-301">Plano de Estudos CCNA
-      Cisco 200-301</a>
-      <ul>
-      <li><a href="#objetivo-do-plano" id="toc-objetivo-do-plano">Objetivo do plano</a></li>
-      <li><a href="#domínios-do-exame-ccna-200-301"
-      id="toc-domínios-do-exame-ccna-200-301">Domínios do exame CCNA
-      200-301</a></li>
-      <li><a href="#estratégia-geral-de-estudo"
-      id="toc-estratégia-geral-de-estudo">Estratégia geral de
-      estudo</a></li>
-      <li><a href="#organização-de-cada-sessão-de-60-minutos"
-      id="toc-organização-de-cada-sessão-de-60-minutos">Organização
-      de cada sessão de 60 minutos</a></li>
-      <li><a href="#ferramentas-recomendadas"
-      id="toc-ferramentas-recomendadas">Ferramentas
-      recomendadas</a></li>
-      </ul></li>
-      <li><a href="#plano-semanal-completo-16-semanas"
-      id="toc-plano-semanal-completo-16-semanas">Plano semanal
-      completo - 16 semanas</a>
-      <ul>
-      <li><a href="#semana-1-fundamentos-de-redes"
-      id="toc-semana-1-fundamentos-de-redes">Semana 1 - Fundamentos de
-      redes</a></li>
-      <li><a href="#semana-2-ipv4-e-subnetting-básico"
-      id="toc-semana-2-ipv4-e-subnetting-básico">Semana 2 - IPv4 e
-      subnetting básico</a></li>
-      <li><a href="#semana-3-subnetting-avançado-e-ipv6"
-      id="toc-semana-3-subnetting-avançado-e-ipv6">Semana 3 - Subnetting
-      avançado e IPv6</a></li>
-      <li><a href="#semana-4-switching-básico"
-      id="toc-semana-4-switching-básico">Semana 4 - Switching
-      básico</a></li>
-      <li><a href="#semana-5-vlans-e-trunk"
-      id="toc-semana-5-vlans-e-trunk">Semana 5 - VLANs e trunk</a></li>
-      <li><a href="#semana-6-inter-vlan-routing-e-etherchannel"
-      id="toc-semana-6-inter-vlan-routing-e-etherchannel">Semana 6 -
-      Inter-VLAN routing e EtherChannel</a></li>
-      <li><a href="#semana-7-stp-e-rapid-pvst"
-      id="toc-semana-7-stp-e-rapid-pvst">Semana 7 - STP e Rapid
-      PVST+</a></li>
-      <li><a href="#semana-8-segurança-de-camada-2"
-      id="toc-semana-8-segurança-de-camada-2">Semana 8 - Segurança de
-      camada 2</a></li>
-      <li><a href="#semana-9-roteamento-estático"
-      id="toc-semana-9-roteamento-estático">Semana 9 - Roteamento
-      estático</a></li>
-      <li><a href="#semana-10-ospfv2-single-area"
-      id="toc-semana-10-ospfv2-single-area">Semana 10 - OSPFv2
-      single-area</a></li>
-      <li><a href="#semana-11-serviços-ip-i"
-      id="toc-semana-11-serviços-ip-i">Semana 11 - Serviços IP
-      I</a></li>
-      <li><a href="#semana-12-serviços-ip-ii"
-      id="toc-semana-12-serviços-ip-ii">Semana 12 - Serviços IP
-      II</a></li>
-      <li><a href="#semana-13-wireless-e-gerenciamento"
-      id="toc-semana-13-wireless-e-gerenciamento">Semana 13 - Wireless e
-      gerenciamento</a></li>
-      <li><a href="#semana-14-segurança"
-      id="toc-semana-14-segurança">Semana 14 - Segurança</a></li>
-      <li><a href="#semana-15-automação-sdn-e-programabilidade"
-      id="toc-semana-15-automação-sdn-e-programabilidade">Semana 15 -
-      Automação, SDN e programabilidade</a></li>
-      <li><a href="#semana-16-revisão-final-e-simulado"
-      id="toc-semana-16-revisão-final-e-simulado">Semana 16 - Revisão
-      final e simulado</a></li>
-      </ul></li>
-      <li><a href="#checklist-de-comandos-essenciais"
-      id="toc-checklist-de-comandos-essenciais">Checklist de comandos
-      essenciais</a></li>
-      <li><a href="#temas-prioritários-para-aprovação"
-      id="toc-temas-prioritários-para-aprovação">Temas prioritários
-      para aprovação</a></li>
-      <li><a href="#regra-de-estudo-para-subnetting"
-      id="toc-regra-de-estudo-para-subnetting">Regra de estudo para
-      subnetting</a></li>
-      <li><a href="#critério-para-marcar-a-prova"
-      id="toc-critério-para-marcar-a-prova">Critério para marcar a
-      prova</a></li>
-      <li><a href="#cronograma-resumido"
-      id="toc-cronograma-resumido">Cronograma resumido</a></li>
-      <li><a href="#observações-finais" id="toc-observações-finais">Observações finais</a></li>
-      </ul>
-    </aside>
-    <main>
-      <article class="content">
-        <h1 id="plano-de-estudos-ccna-cisco-200-301">Plano de Estudos
-        CCNA Cisco 200-301</h1>
-        <p><strong>Prof:</strong> Dr. Laerte Peotta de Melo<br />
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="author" content="Prof. Dr. Laerte Peotta de Melo" />
+    <title>Plano de Estudos CCNA Cisco 200-301 | Prof. Dr. Laerte Peotta de Melo</title>
+    <meta name="description" content="Plano de estudos para a certificação Cisco CCNA 200-301, organizado em 16 semanas com 60 minutos por dia." />
+    <meta name="theme-color" content="#003366" />
+    <link rel="canonical" href="https://peotta.github.io/certificacoes/ccna.html" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Plano de Estudos CCNA Cisco 200-301 | Prof. Dr. Laerte Peotta de Melo" />
+    <meta property="og:description" content="Plano de estudos para a certificação Cisco CCNA 200-301, organizado em 16 semanas com 60 minutos por dia." />
+    <meta property="og:url" content="https://peotta.github.io/certificacoes/ccna.html" />
+    <meta property="og:image" content="https://peotta.github.io/assets/img/foto-perfil-og.jpg" />
+    <link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/assets/css/terminal.css" />
+    <script defer src="/assets/js/terminal.js"></script>
+    <script type="module" crossorigin src="/assets/react/theme-unb-04FydKKL.js"></script>
+    <script type="module" crossorigin src="/assets/react/theme-unb-guia-PJ3o8kyM.js"></script>
+    <script type="module" crossorigin src="/assets/react/main-mEwIlZD3.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/react/theme-unb-CIBiq1CC.css">
+    <link rel="stylesheet" crossorigin href="/assets/react/theme-unb-guia-DRSmJDUY.css">
+    <link rel="stylesheet" crossorigin href="/assets/react/main-Df1qyodn.css">
+  </head>
+  <body>
+    <div id="root" data-pagina="ccna"><a class="skip-link" href="#conteudo-guia">Pular para o conteúdo</a><header class="site-header guide-header"><div class="container nav-inner"><a class="brand" href="/"><span class="brand-mark" aria-hidden="true">LP</span><span class="brand-text"><span class="brand-name">Laerte Peotta</span><span class="brand-sub">certificações / CCNA</span></span></a><nav id="menu-guia" class="menu" aria-label="Seções do plano"><div class="toc-group"><a class="toc-group-label" href="#plano-de-estudos-ccna-cisco-200-301">Plano</a><a href="#plano-de-estudos-ccna-cisco-200-301">Ficha do plano</a><a href="#objetivo-do-plano">Objetivo do plano</a><a href="#domínios-do-exame-ccna-200-301">Domínios do exame</a><a href="#estratégia-geral-de-estudo">Estratégia geral de estudo</a><a href="#organização-de-cada-sessão-de-60-minutos">Sessão de 60 minutos</a><a href="#ferramentas-recomendadas">Ferramentas recomendadas</a></div><div class="toc-group"><a class="toc-group-label" href="#plano-semanal-completo-16-semanas">16 semanas</a><a href="#semana-1-fundamentos-de-redes">Semana 1</a><a href="#semana-2-ipv4-e-subnetting-básico">Semana 2</a><a href="#semana-3-subnetting-avançado-e-ipv6">Semana 3</a><a href="#semana-4-switching-básico">Semana 4</a><a href="#semana-5-vlans-e-trunk">Semana 5</a><a href="#semana-6-inter-vlan-routing-e-etherchannel">Semana 6</a><a href="#semana-7-stp-e-rapid-pvst">Semana 7</a><a href="#semana-8-segurança-de-camada-2">Semana 8</a><a href="#semana-9-roteamento-estático">Semana 9</a><a href="#semana-10-ospfv2-single-area">Semana 10</a><a href="#semana-11-serviços-ip-i">Semana 11</a><a href="#semana-12-serviços-ip-ii">Semana 12</a><a href="#semana-13-wireless-e-gerenciamento">Semana 13</a><a href="#semana-14-segurança">Semana 14</a><a href="#semana-15-automação-sdn-e-programabilidade">Semana 15</a><a href="#semana-16-revisão-final-e-simulado">Semana 16</a></div><div class="toc-group"><a class="toc-group-label" href="#checklist-de-comandos-essenciais">Reta final</a><a href="#checklist-de-comandos-essenciais">Checklist de comandos essenciais</a><a href="#temas-prioritários-para-aprovação">Temas prioritários para aprovação</a><a href="#regra-de-estudo-para-subnetting">Regra de estudo para subnetting</a><a href="#critério-para-marcar-a-prova">Critério para marcar a prova</a><a href="#cronograma-resumido">Cronograma resumido</a><a href="#observações-finais">Observações finais</a></div></nav><div class="nav-tools"><a class="button button-ghost button-sm back-link" href="/"><span aria-hidden="true">←</span> Site principal</a><button type="button" class="menu-toggle" aria-expanded="false" aria-controls="menu-guia" aria-label="Abrir seções"><span></span><span></span><span></span></button></div></div><div class="scroll-progress" style="transform:scaleX(0)" aria-hidden="true"></div></header><main id="conteudo-guia"><section class="hero guide-hero" id="topo" aria-labelledby="cert-title"><div class="container hero-grid"><div class="hero-copy"><p class="eyebrow">Cisco CCNA 200-301 v1.1 • Plano de estudos</p><h1 id="cert-title">Preparação CCNA em 60 minutos por dia</h1><p class="hero-text">Roteiro progressivo de 16 semanas com teoria, laboratórios, revisão, questões, comandos Cisco IOS e simulado final, alinhado à rotina de estudo diária.</p><ul class="tag-cloud tag-cloud-sm cert-tags" aria-label="Características do plano"><li>16 semanas</li><li>112 horas</li><li>Laboratórios semanais</li><li>Subnetting recorrente</li></ul><div class="hero-actions"><a class="button button-primary" href="#plano-de-estudos-ccna-cisco-200-301">Começar o plano <span aria-hidden="true">↓</span></a><a class="button button-ghost" href="/#conteudos">Outros materiais <span aria-hidden="true">→</span></a></div></div><dl class="card hero-summary"><div><dt>Certificação</dt><dd>CCNA 200-301</dd></div><div><dt>Carga diária</dt><dd>60 min</dd></div><div><dt>Duração</dt><dd>16 semanas</dd></div><div><dt>Foco</dt><dd>Teoria + prática</dd></div></dl></div></section><div class="container guide-layout"><aside class="guide-toc" aria-label="Nesta página"><p class="toc-title">Nesta página</p><nav><div class="toc-group"><a class="toc-group-label" href="#plano-de-estudos-ccna-cisco-200-301">Plano</a><a href="#plano-de-estudos-ccna-cisco-200-301">Ficha do plano</a><a href="#objetivo-do-plano">Objetivo do plano</a><a href="#domínios-do-exame-ccna-200-301">Domínios do exame</a><a href="#estratégia-geral-de-estudo">Estratégia geral de estudo</a><a href="#organização-de-cada-sessão-de-60-minutos">Sessão de 60 minutos</a><a href="#ferramentas-recomendadas">Ferramentas recomendadas</a></div><div class="toc-group"><a class="toc-group-label" href="#plano-semanal-completo-16-semanas">16 semanas</a><a href="#semana-1-fundamentos-de-redes">Semana 1</a><a href="#semana-2-ipv4-e-subnetting-básico">Semana 2</a><a href="#semana-3-subnetting-avançado-e-ipv6">Semana 3</a><a href="#semana-4-switching-básico">Semana 4</a><a href="#semana-5-vlans-e-trunk">Semana 5</a><a href="#semana-6-inter-vlan-routing-e-etherchannel">Semana 6</a><a href="#semana-7-stp-e-rapid-pvst">Semana 7</a><a href="#semana-8-segurança-de-camada-2">Semana 8</a><a href="#semana-9-roteamento-estático">Semana 9</a><a href="#semana-10-ospfv2-single-area">Semana 10</a><a href="#semana-11-serviços-ip-i">Semana 11</a><a href="#semana-12-serviços-ip-ii">Semana 12</a><a href="#semana-13-wireless-e-gerenciamento">Semana 13</a><a href="#semana-14-segurança">Semana 14</a><a href="#semana-15-automação-sdn-e-programabilidade">Semana 15</a><a href="#semana-16-revisão-final-e-simulado">Semana 16</a></div><div class="toc-group"><a class="toc-group-label" href="#checklist-de-comandos-essenciais">Reta final</a><a href="#checklist-de-comandos-essenciais">Checklist de comandos essenciais</a><a href="#temas-prioritários-para-aprovação">Temas prioritários para aprovação</a><a href="#regra-de-estudo-para-subnetting">Regra de estudo para subnetting</a><a href="#critério-para-marcar-a-prova">Critério para marcar a prova</a><a href="#cronograma-resumido">Cronograma resumido</a><a href="#observações-finais">Observações finais</a></div></nav></aside><div class="guide-body"><section id="plano-de-estudos-ccna-cisco-200-301" class="guide-section" aria-labelledby="plano-de-estudos-ccna-cisco-200-301-title"><div class="section-head"><h2 id="plano-de-estudos-ccna-cisco-200-301-title"><span>Plano de Estudos CCNA Cisco 200-301</span></h2></div><div class="cert-conteudo"><p><strong>Prof:</strong> Dr. Laerte Peotta de Melo<br />
         <strong>Certificação:</strong> Cisco Certified Network Associate
         - CCNA 200-301<br />
         <strong>Versão de referência:</strong> CCNA 200-301 v1.1<br />
         <strong>Carga disponível:</strong> 60 minutos por dia<br />
         <strong>Duração sugerida:</strong> 16 semanas<br />
-        <strong>Carga total aproximada:</strong> 112 horas</p>
-        <hr />
-        <h2 id="objetivo-do-plano">Objetivo do plano</h2>
-        <p>Este plano tem como objetivo organizar uma preparação
+        <strong>Carga total aproximada:</strong> 112 horas</p></div></section><section id="objetivo-do-plano" class="guide-section" aria-labelledby="objetivo-do-plano-title"><div class="section-head"><h2 id="objetivo-do-plano-title"><span>Objetivo do plano</span></h2></div><div class="cert-conteudo"><p>Este plano tem como objetivo organizar uma preparação
         objetiva, progressiva e prática para a certificação
         <strong>Cisco CCNA 200-301</strong>, considerando uma
         disponibilidade diária de <strong>60 minutos de
@@ -286,11 +46,7 @@ a:focus-visible { outline: 2px solid #0b5cad; outline-offset: 2px; border-radius
         <li>resolução de questões;</li>
         <li>simulados;</li>
         <li>consolidação dos principais comandos Cisco IOS.</li>
-        </ul>
-        <hr />
-        <h2 id="domínios-do-exame-ccna-200-301">Domínios do exame
-        CCNA 200-301</h2>
-        <p>O exame CCNA 200-301 está organizado em seis grandes
+        </ul></div></section><section id="domínios-do-exame-ccna-200-301" class="guide-section" aria-labelledby="domínios-do-exame-ccna-200-301-title"><div class="section-head"><h2 id="domínios-do-exame-ccna-200-301-title"><span>Domínios do exame CCNA 200-301</span></h2></div><div class="cert-conteudo"><p>O exame CCNA 200-301 está organizado em seis grandes
         domínios:</p>
         <table>
         <thead>
@@ -332,11 +88,7 @@ a:focus-visible { outline: 2px solid #0b5cad; outline-offset: 2px; border-radius
         <td>Média</td>
         </tr>
         </tbody>
-        </table>
-        <hr />
-        <h2 id="estratégia-geral-de-estudo">Estratégia geral de
-        estudo</h2>
-        <p>Com apenas <strong>60 minutos por dia</strong>, o estudo deve
+        </table></div></section><section id="estratégia-geral-de-estudo" class="guide-section" aria-labelledby="estratégia-geral-de-estudo-title"><div class="section-head"><h2 id="estratégia-geral-de-estudo-title"><span>Estratégia geral de estudo</span></h2></div><div class="cert-conteudo"><p>Com apenas <strong>60 minutos por dia</strong>, o estudo deve
         ser direto e bem distribuído.</p>
         <p>A recomendação é estudar <strong>7 dias por semana</strong>,
         com a seguinte estrutura:</p>
@@ -388,11 +140,7 @@ a:focus-visible { outline: 2px solid #0b5cad; outline-offset: 2px; border-radius
         </table>
         <p>Caso seja necessário descansar aos domingos, recomenda-se
         estender o plano para aproximadamente <strong>18
-        semanas</strong>.</p>
-        <hr />
-        <h2 id="organização-de-cada-sessão-de-60-minutos">Organização
-        de cada sessão de 60 minutos</h2>
-        <h3 id="dia-de-teoria">Dia de teoria</h3>
+        semanas</strong>.</p></div></section><section id="organização-de-cada-sessão-de-60-minutos" class="guide-section" aria-labelledby="organização-de-cada-sessão-de-60-minutos-title"><div class="section-head"><h2 id="organização-de-cada-sessão-de-60-minutos-title"><span>Organização de cada sessão de 60 minutos</span></h2></div><div class="cert-conteudo"><h3 id="dia-de-teoria">Dia de teoria</h3>
         <table>
         <thead>
         <tr class="header">
@@ -472,11 +220,7 @@ a:focus-visible { outline: 2px solid #0b5cad; outline-offset: 2px; border-radius
         <td style="text-align: right;">5 min</td>
         </tr>
         </tbody>
-        </table>
-        <hr />
-        <h2 id="ferramentas-recomendadas">Ferramentas
-        recomendadas</h2>
-        <h3 id="simulação-e-laboratório">Simulação e
+        </table></div></section><section id="ferramentas-recomendadas" class="guide-section" aria-labelledby="ferramentas-recomendadas-title"><div class="section-head"><h2 id="ferramentas-recomendadas-title"><span>Ferramentas recomendadas</span></h2></div><div class="cert-conteudo"><h3 id="simulação-e-laboratório">Simulação e
         laboratório</h3>
         <ul>
         <li>Cisco Packet Tracer;</li>
@@ -493,14 +237,7 @@ a:focus-visible { outline: 2px solid #0b5cad; outline-offset: 2px; border-radius
         volumes 1 e 2;</li>
         <li>Allan Johnson - <em>31 Days Before Your CCNA Exam</em>;</li>
         <li>Todd Lammle - <em>CCNA Certification Study Guide</em>.</li>
-        </ul>
-        <hr />
-        <h1 id="plano-semanal-completo-16-semanas">Plano semanal
-        completo - 16 semanas</h1>
-        <hr />
-        <h2 id="semana-1-fundamentos-de-redes">Semana 1 - Fundamentos de
-        redes</h2>
-        <p><strong>Objetivo:</strong> compreender os fundamentos de
+        </ul></div></section><section id="plano-semanal-completo-16-semanas" class="guide-section" aria-labelledby="plano-semanal-completo-16-semanas-title"><div class="section-head"><h2 id="plano-semanal-completo-16-semanas-title"><span>Plano semanal completo - 16 semanas</span></h2></div></section><section id="semana-1-fundamentos-de-redes" class="guide-section" aria-labelledby="semana-1-fundamentos-de-redes-title"><div class="section-head"><h2 id="semana-1-fundamentos-de-redes-title"><span>Semana 1 - Fundamentos de redes</span></h2></div><div class="cert-conteudo"><p><strong>Objetivo:</strong> compreender os fundamentos de
         comunicação em redes, dispositivos e modelos de referência.</p>
         <table>
         <colgroup>
@@ -565,11 +302,7 @@ a:focus-visible { outline: 2px solid #0b5cad; outline-offset: 2px; border-radius
         class="sourceCode bash"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="ex">show</span> mac address-table</span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="ex">show</span> interfaces status</span>
 <span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="ex">show</span> interfaces</span>
-<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a><span class="ex">show</span> running-config</span></code></pre></div>
-        <hr />
-        <h2 id="semana-2-ipv4-e-subnetting-básico">Semana 2 - IPv4 e
-        subnetting básico</h2>
-        <p><strong>Objetivo:</strong> dominar os fundamentos de
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a><span class="ex">show</span> running-config</span></code></pre></div></div></section><section id="semana-2-ipv4-e-subnetting-básico" class="guide-section" aria-labelledby="semana-2-ipv4-e-subnetting-básico-title"><div class="section-head"><h2 id="semana-2-ipv4-e-subnetting-básico-title"><span>Semana 2 - IPv4 e subnetting básico</span></h2></div><div class="cert-conteudo"><p><strong>Objetivo:</strong> dominar os fundamentos de
         endereçamento IPv4 e iniciar a prática de subnetting.</p>
         <table>
         <thead>
@@ -622,11 +355,7 @@ a:focus-visible { outline: 2px solid #0b5cad; outline-offset: 2px; border-radius
         class="sourceCode bash"><code class="sourceCode bash"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="ex">ipconfig</span></span>
 <span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a><span class="fu">ping</span></span>
 <span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a><span class="ex">tracert</span></span>
-<span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a><span class="ex">show</span> ip interface brief</span></code></pre></div>
-        <hr />
-        <h2 id="semana-3-subnetting-avançado-e-ipv6">Semana 3 -
-        Subnetting avançado e IPv6</h2>
-        <p><strong>Objetivo:</strong> consolidar subnetting e introduzir
+<span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a><span class="ex">show</span> ip interface brief</span></code></pre></div></div></section><section id="semana-3-subnetting-avançado-e-ipv6" class="guide-section" aria-labelledby="semana-3-subnetting-avançado-e-ipv6-title"><div class="section-head"><h2 id="semana-3-subnetting-avançado-e-ipv6-title"><span>Semana 3 - Subnetting avançado e IPv6</span></h2></div><div class="cert-conteudo"><p><strong>Objetivo:</strong> consolidar subnetting e introduzir
         os principais conceitos de IPv6 cobrados no exame.</p>
         <table>
         <thead>
@@ -680,11 +409,7 @@ a:focus-visible { outline: 2px solid #0b5cad; outline-offset: 2px; border-radius
         class="sourceCode bash"><code class="sourceCode bash"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="ex">show</span> ip interface brief</span>
 <span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a><span class="ex">show</span> ipv6 interface brief</span>
 <span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a><span class="ex">show</span> ipv6 route</span>
-<span id="cb3-4"><a href="#cb3-4" aria-hidden="true" tabindex="-1"></a><span class="fu">ping</span></span></code></pre></div>
-        <hr />
-        <h2 id="semana-4-switching-básico">Semana 4 - Switching
-        básico</h2>
-        <p><strong>Objetivo:</strong> compreender o funcionamento de
+<span id="cb3-4"><a href="#cb3-4" aria-hidden="true" tabindex="-1"></a><span class="fu">ping</span></span></code></pre></div></div></section><section id="semana-4-switching-básico" class="guide-section" aria-labelledby="semana-4-switching-básico-title"><div class="section-head"><h2 id="semana-4-switching-básico-title"><span>Semana 4 - Switching básico</span></h2></div><div class="cert-conteudo"><p><strong>Objetivo:</strong> compreender o funcionamento de
         switches e a lógica de VLANs em ambiente local.</p>
         <table>
         <thead>
@@ -745,10 +470,7 @@ a:focus-visible { outline: 2px solid #0b5cad; outline-offset: 2px; border-radius
 <span id="cb4-5"><a href="#cb4-5" aria-hidden="true" tabindex="-1"></a><span class="ex">interface</span> fa0/1</span>
 <span id="cb4-6"><a href="#cb4-6" aria-hidden="true" tabindex="-1"></a><span class="ex">switchport</span> mode access</span>
 <span id="cb4-7"><a href="#cb4-7" aria-hidden="true" tabindex="-1"></a><span class="ex">switchport</span> access vlan 10</span>
-<span id="cb4-8"><a href="#cb4-8" aria-hidden="true" tabindex="-1"></a><span class="ex">show</span> vlan brief</span></code></pre></div>
-        <hr />
-        <h2 id="semana-5-vlans-e-trunk">Semana 5 - VLANs e trunk</h2>
-        <p><strong>Objetivo:</strong> configurar VLANs em múltiplos
+<span id="cb4-8"><a href="#cb4-8" aria-hidden="true" tabindex="-1"></a><span class="ex">show</span> vlan brief</span></code></pre></div></div></section><section id="semana-5-vlans-e-trunk" class="guide-section" aria-labelledby="semana-5-vlans-e-trunk-title"><div class="section-head"><h2 id="semana-5-vlans-e-trunk-title"><span>Semana 5 - VLANs e trunk</span></h2></div><div class="cert-conteudo"><p><strong>Objetivo:</strong> configurar VLANs em múltiplos
         switches e compreender o funcionamento de trunks 802.1Q.</p>
         <table>
         <thead>
@@ -802,11 +524,7 @@ a:focus-visible { outline: 2px solid #0b5cad; outline-offset: 2px; border-radius
 <span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a><span class="ex">switchport</span> mode trunk</span>
 <span id="cb5-3"><a href="#cb5-3" aria-hidden="true" tabindex="-1"></a><span class="ex">switchport</span> trunk native vlan 99</span>
 <span id="cb5-4"><a href="#cb5-4" aria-hidden="true" tabindex="-1"></a><span class="ex">show</span> interfaces trunk</span>
-<span id="cb5-5"><a href="#cb5-5" aria-hidden="true" tabindex="-1"></a><span class="ex">show</span> vlan brief</span></code></pre></div>
-        <hr />
-        <h2 id="semana-6-inter-vlan-routing-e-etherchannel">Semana 6 -
-        Inter-VLAN routing e EtherChannel</h2>
-        <p><strong>Objetivo:</strong> permitir comunicação entre VLANs e
+<span id="cb5-5"><a href="#cb5-5" aria-hidden="true" tabindex="-1"></a><span class="ex">show</span> vlan brief</span></code></pre></div></div></section><section id="semana-6-inter-vlan-routing-e-etherchannel" class="guide-section" aria-labelledby="semana-6-inter-vlan-routing-e-etherchannel-title"><div class="section-head"><h2 id="semana-6-inter-vlan-routing-e-etherchannel-title"><span>Semana 6 - Inter-VLAN routing e EtherChannel</span></h2></div><div class="cert-conteudo"><p><strong>Objetivo:</strong> permitir comunicação entre VLANs e
         configurar agregação de links com EtherChannel.</p>
         <table>
         <thead>
@@ -870,11 +588,7 @@ a:focus-visible { outline: 2px solid #0b5cad; outline-offset: 2px; border-radius
 <span id="cb6-8"><a href="#cb6-8" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb6-9"><a href="#cb6-9" aria-hidden="true" tabindex="-1"></a><span class="ex">interface</span> range fa0/23 <span class="at">-</span> 24</span>
 <span id="cb6-10"><a href="#cb6-10" aria-hidden="true" tabindex="-1"></a><span class="ex">channel-group</span> 1 mode active</span>
-<span id="cb6-11"><a href="#cb6-11" aria-hidden="true" tabindex="-1"></a><span class="ex">show</span> etherchannel summary</span></code></pre></div>
-        <hr />
-        <h2 id="semana-7-stp-e-rapid-pvst">Semana 7 - STP e Rapid
-        PVST+</h2>
-        <p><strong>Objetivo:</strong> compreender prevenção de loops em
+<span id="cb6-11"><a href="#cb6-11" aria-hidden="true" tabindex="-1"></a><span class="ex">show</span> etherchannel summary</span></code></pre></div></div></section><section id="semana-7-stp-e-rapid-pvst" class="guide-section" aria-labelledby="semana-7-stp-e-rapid-pvst-title"><div class="section-head"><h2 id="semana-7-stp-e-rapid-pvst-title"><span>Semana 7 - STP e Rapid PVST+</span></h2></div><div class="cert-conteudo"><p><strong>Objetivo:</strong> compreender prevenção de loops em
         camada 2 e funcionamento do STP.</p>
         <table>
         <thead>
@@ -926,11 +640,7 @@ a:focus-visible { outline: 2px solid #0b5cad; outline-offset: 2px; border-radius
         <div class="sourceCode" id="cb7"><pre
         class="sourceCode bash"><code class="sourceCode bash"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a><span class="ex">show</span> spanning-tree</span>
 <span id="cb7-2"><a href="#cb7-2" aria-hidden="true" tabindex="-1"></a><span class="ex">spanning-tree</span> vlan 1 root primary</span>
-<span id="cb7-3"><a href="#cb7-3" aria-hidden="true" tabindex="-1"></a><span class="ex">spanning-tree</span> vlan 1 priority 4096</span></code></pre></div>
-        <hr />
-        <h2 id="semana-8-segurança-de-camada-2">Semana 8 - Segurança de
-        camada 2</h2>
-        <p><strong>Objetivo:</strong> aplicar mecanismos de proteção em
+<span id="cb7-3"><a href="#cb7-3" aria-hidden="true" tabindex="-1"></a><span class="ex">spanning-tree</span> vlan 1 priority 4096</span></code></pre></div></div></section><section id="semana-8-segurança-de-camada-2" class="guide-section" aria-labelledby="semana-8-segurança-de-camada-2-title"><div class="section-head"><h2 id="semana-8-segurança-de-camada-2-title"><span>Semana 8 - Segurança de camada 2</span></h2></div><div class="cert-conteudo"><p><strong>Objetivo:</strong> aplicar mecanismos de proteção em
         switches de acesso.</p>
         <table>
         <thead>
@@ -992,11 +702,7 @@ a:focus-visible { outline: 2px solid #0b5cad; outline-offset: 2px; border-radius
 <span id="cb8-5"><a href="#cb8-5" aria-hidden="true" tabindex="-1"></a><span class="ex">switchport</span> port-security maximum 2</span>
 <span id="cb8-6"><a href="#cb8-6" aria-hidden="true" tabindex="-1"></a><span class="ex">switchport</span> port-security violation restrict</span>
 <span id="cb8-7"><a href="#cb8-7" aria-hidden="true" tabindex="-1"></a><span class="ex">show</span> port-security</span>
-<span id="cb8-8"><a href="#cb8-8" aria-hidden="true" tabindex="-1"></a><span class="ex">show</span> port-security interface fa0/1</span></code></pre></div>
-        <hr />
-        <h2 id="semana-9-roteamento-estático">Semana 9 - Roteamento
-        estático</h2>
-        <p><strong>Objetivo:</strong> compreender a tabela de roteamento
+<span id="cb8-8"><a href="#cb8-8" aria-hidden="true" tabindex="-1"></a><span class="ex">show</span> port-security interface fa0/1</span></code></pre></div></div></section><section id="semana-9-roteamento-estático" class="guide-section" aria-labelledby="semana-9-roteamento-estático-title"><div class="section-head"><h2 id="semana-9-roteamento-estático-title"><span>Semana 9 - Roteamento estático</span></h2></div><div class="cert-conteudo"><p><strong>Objetivo:</strong> compreender a tabela de roteamento
         e configurar rotas estáticas, default e flutuantes.</p>
         <table>
         <thead>
@@ -1054,11 +760,7 @@ a:focus-visible { outline: 2px solid #0b5cad; outline-offset: 2px; border-radius
         class="sourceCode bash"><code class="sourceCode bash"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a><span class="ex">ip</span> route 192.168.20.0 255.255.255.0 10.0.0.2</span>
 <span id="cb9-2"><a href="#cb9-2" aria-hidden="true" tabindex="-1"></a><span class="ex">ip</span> route 0.0.0.0 0.0.0.0 10.0.0.1</span>
 <span id="cb9-3"><a href="#cb9-3" aria-hidden="true" tabindex="-1"></a><span class="ex">show</span> ip route</span>
-<span id="cb9-4"><a href="#cb9-4" aria-hidden="true" tabindex="-1"></a><span class="ex">traceroute</span></span></code></pre></div>
-        <hr />
-        <h2 id="semana-10-ospfv2-single-area">Semana 10 - OSPFv2
-        single-area</h2>
-        <p><strong>Objetivo:</strong> configurar e diagnosticar OSPFv2
+<span id="cb9-4"><a href="#cb9-4" aria-hidden="true" tabindex="-1"></a><span class="ex">traceroute</span></span></code></pre></div></div></section><section id="semana-10-ospfv2-single-area" class="guide-section" aria-labelledby="semana-10-ospfv2-single-area-title"><div class="section-head"><h2 id="semana-10-ospfv2-single-area-title"><span>Semana 10 - OSPFv2 single-area</span></h2></div><div class="cert-conteudo"><p><strong>Objetivo:</strong> configurar e diagnosticar OSPFv2
         em área única.</p>
         <table>
         <thead>
@@ -1120,10 +822,7 @@ a:focus-visible { outline: 2px solid #0b5cad; outline-offset: 2px; border-radius
 <span id="cb10-5"><a href="#cb10-5" aria-hidden="true" tabindex="-1"></a><span class="ex">passive-interface</span> g0/0</span>
 <span id="cb10-6"><a href="#cb10-6" aria-hidden="true" tabindex="-1"></a><span class="ex">show</span> ip ospf neighbor</span>
 <span id="cb10-7"><a href="#cb10-7" aria-hidden="true" tabindex="-1"></a><span class="ex">show</span> ip ospf interface brief</span>
-<span id="cb10-8"><a href="#cb10-8" aria-hidden="true" tabindex="-1"></a><span class="ex">show</span> ip route ospf</span></code></pre></div>
-        <hr />
-        <h2 id="semana-11-serviços-ip-i">Semana 11 - Serviços IP I</h2>
-        <p><strong>Objetivo:</strong> configurar serviços essenciais de
+<span id="cb10-8"><a href="#cb10-8" aria-hidden="true" tabindex="-1"></a><span class="ex">show</span> ip route ospf</span></code></pre></div></div></section><section id="semana-11-serviços-ip-i" class="guide-section" aria-labelledby="semana-11-serviços-ip-i-title"><div class="section-head"><h2 id="semana-11-serviços-ip-i-title"><span>Semana 11 - Serviços IP I</span></h2></div><div class="cert-conteudo"><p><strong>Objetivo:</strong> configurar serviços essenciais de
         rede como DHCP, DNS e NAT.</p>
         <table>
         <thead>
@@ -1185,11 +884,7 @@ a:focus-visible { outline: 2px solid #0b5cad; outline-offset: 2px; border-radius
 <span id="cb11-6"><a href="#cb11-6" aria-hidden="true" tabindex="-1"></a><span class="ex">ip</span> nat inside source list 1 interface g0/1 overload</span>
 <span id="cb11-7"><a href="#cb11-7" aria-hidden="true" tabindex="-1"></a><span class="ex">access-list</span> 1 permit 192.168.10.0 0.0.0.255</span>
 <span id="cb11-8"><a href="#cb11-8" aria-hidden="true" tabindex="-1"></a><span class="ex">show</span> ip dhcp binding</span>
-<span id="cb11-9"><a href="#cb11-9" aria-hidden="true" tabindex="-1"></a><span class="ex">show</span> ip nat translations</span></code></pre></div>
-        <hr />
-        <h2 id="semana-12-serviços-ip-ii">Semana 12 - Serviços IP
-        II</h2>
-        <p><strong>Objetivo:</strong> estudar serviços auxiliares de
+<span id="cb11-9"><a href="#cb11-9" aria-hidden="true" tabindex="-1"></a><span class="ex">show</span> ip nat translations</span></code></pre></div></div></section><section id="semana-12-serviços-ip-ii" class="guide-section" aria-labelledby="semana-12-serviços-ip-ii-title"><div class="section-head"><h2 id="semana-12-serviços-ip-ii-title"><span>Semana 12 - Serviços IP II</span></h2></div><div class="cert-conteudo"><p><strong>Objetivo:</strong> estudar serviços auxiliares de
         operação e gerenciamento de redes.</p>
         <table>
         <thead>
@@ -1248,11 +943,7 @@ a:focus-visible { outline: 2px solid #0b5cad; outline-offset: 2px; border-radius
 <span id="cb12-3"><a href="#cb12-3" aria-hidden="true" tabindex="-1"></a><span class="ex">logging</span> host 192.168.10.100</span>
 <span id="cb12-4"><a href="#cb12-4" aria-hidden="true" tabindex="-1"></a><span class="ex">show</span> logging</span>
 <span id="cb12-5"><a href="#cb12-5" aria-hidden="true" tabindex="-1"></a><span class="ex">copy</span> running-config startup-config</span>
-<span id="cb12-6"><a href="#cb12-6" aria-hidden="true" tabindex="-1"></a><span class="ex">copy</span> running-config tftp</span></code></pre></div>
-        <hr />
-        <h2 id="semana-13-wireless-e-gerenciamento">Semana 13 - Wireless
-        e gerenciamento</h2>
-        <p><strong>Objetivo:</strong> compreender conceitos de redes sem
+<span id="cb12-6"><a href="#cb12-6" aria-hidden="true" tabindex="-1"></a><span class="ex">copy</span> running-config tftp</span></code></pre></div></div></section><section id="semana-13-wireless-e-gerenciamento" class="guide-section" aria-labelledby="semana-13-wireless-e-gerenciamento-title"><div class="section-head"><h2 id="semana-13-wireless-e-gerenciamento-title"><span>Semana 13 - Wireless e gerenciamento</span></h2></div><div class="cert-conteudo"><p><strong>Objetivo:</strong> compreender conceitos de redes sem
         fio e acesso administrativo seguro.</p>
         <table>
         <thead>
@@ -1317,10 +1008,7 @@ a:focus-visible { outline: 2px solid #0b5cad; outline-offset: 2px; border-radius
 <span id="cb13-7"><a href="#cb13-7" aria-hidden="true" tabindex="-1"></a><span class="ex">transport</span> input ssh</span>
 <span id="cb13-8"><a href="#cb13-8" aria-hidden="true" tabindex="-1"></a><span class="ex">show</span> ip ssh</span>
 <span id="cb13-9"><a href="#cb13-9" aria-hidden="true" tabindex="-1"></a><span class="ex">show</span> cdp neighbors</span>
-<span id="cb13-10"><a href="#cb13-10" aria-hidden="true" tabindex="-1"></a><span class="ex">show</span> lldp neighbors</span></code></pre></div>
-        <hr />
-        <h2 id="semana-14-segurança">Semana 14 - Segurança</h2>
-        <p><strong>Objetivo:</strong> aplicar controles básicos de
+<span id="cb13-10"><a href="#cb13-10" aria-hidden="true" tabindex="-1"></a><span class="ex">show</span> lldp neighbors</span></code></pre></div></div></section><section id="semana-14-segurança" class="guide-section" aria-labelledby="semana-14-segurança-title"><div class="section-head"><h2 id="semana-14-segurança-title"><span>Semana 14 - Segurança</span></h2></div><div class="cert-conteudo"><p><strong>Objetivo:</strong> aplicar controles básicos de
         segurança em dispositivos e tráfego de rede.</p>
         <table>
         <thead>
@@ -1385,11 +1073,7 @@ a:focus-visible { outline: 2px solid #0b5cad; outline-offset: 2px; border-radius
 <span id="cb14-8"><a href="#cb14-8" aria-hidden="true" tabindex="-1"></a><span class="ex">permit</span> ip any any</span>
 <span id="cb14-9"><a href="#cb14-9" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb14-10"><a href="#cb14-10" aria-hidden="true" tabindex="-1"></a><span class="ex">show</span> access-lists</span>
-<span id="cb14-11"><a href="#cb14-11" aria-hidden="true" tabindex="-1"></a><span class="ex">show</span> ip interface</span></code></pre></div>
-        <hr />
-        <h2 id="semana-15-automação-sdn-e-programabilidade">Semana 15 -
-        Automação, SDN e programabilidade</h2>
-        <p><strong>Objetivo:</strong> compreender conceitos modernos de
+<span id="cb14-11"><a href="#cb14-11" aria-hidden="true" tabindex="-1"></a><span class="ex">show</span> ip interface</span></code></pre></div></div></section><section id="semana-15-automação-sdn-e-programabilidade" class="guide-section" aria-labelledby="semana-15-automação-sdn-e-programabilidade-title"><div class="section-head"><h2 id="semana-15-automação-sdn-e-programabilidade-title"><span>Semana 15 - Automação, SDN e programabilidade</span></h2></div><div class="cert-conteudo"><p><strong>Objetivo:</strong> compreender conceitos modernos de
         automação, APIs e redes baseadas em controladora.</p>
         <table>
         <thead>
@@ -1452,11 +1136,7 @@ a:focus-visible { outline: 2px solid #0b5cad; outline-offset: 2px; border-radius
         <li>Ansible;</li>
         <li>Terraform;</li>
         <li>automação versus configuração manual.</li>
-        </ul>
-        <hr />
-        <h2 id="semana-16-revisão-final-e-simulado">Semana 16 - Revisão
-        final e simulado</h2>
-        <p><strong>Objetivo:</strong> consolidar o conteúdo e avaliar
+        </ul></div></section><section id="semana-16-revisão-final-e-simulado" class="guide-section" aria-labelledby="semana-16-revisão-final-e-simulado-title"><div class="section-head"><h2 id="semana-16-revisão-final-e-simulado-title"><span>Semana 16 - Revisão final e simulado</span></h2></div><div class="cert-conteudo"><p><strong>Objetivo:</strong> consolidar o conteúdo e avaliar
         prontidão para a prova.</p>
         <table>
         <thead>
@@ -1515,11 +1195,7 @@ a:focus-visible { outline: 2px solid #0b5cad; outline-offset: 2px; border-radius
         <li>SSH;</li>
         <li>Port Security;</li>
         <li>STP com root bridge definido.</li>
-        </ul>
-        <hr />
-        <h1 id="checklist-de-comandos-essenciais">Checklist de
-        comandos essenciais</h1>
-        <div class="sourceCode" id="cb16"><pre
+        </ul></div></section><section id="checklist-de-comandos-essenciais" class="guide-section" aria-labelledby="checklist-de-comandos-essenciais-title"><div class="section-head"><h2 id="checklist-de-comandos-essenciais-title"><span>Checklist de comandos essenciais</span></h2></div><div class="cert-conteudo"><div class="sourceCode" id="cb16"><pre
         class="sourceCode bash"><code class="sourceCode bash"><span id="cb16-1"><a href="#cb16-1" aria-hidden="true" tabindex="-1"></a><span class="ex">show</span> running-config</span>
 <span id="cb16-2"><a href="#cb16-2" aria-hidden="true" tabindex="-1"></a><span class="ex">show</span> startup-config</span>
 <span id="cb16-3"><a href="#cb16-3" aria-hidden="true" tabindex="-1"></a><span class="ex">show</span> ip interface brief</span>
@@ -1540,11 +1216,7 @@ a:focus-visible { outline: 2px solid #0b5cad; outline-offset: 2px; border-radius
 <span id="cb16-18"><a href="#cb16-18" aria-hidden="true" tabindex="-1"></a><span class="ex">show</span> ip dhcp binding</span>
 <span id="cb16-19"><a href="#cb16-19" aria-hidden="true" tabindex="-1"></a><span class="ex">show</span> cdp neighbors</span>
 <span id="cb16-20"><a href="#cb16-20" aria-hidden="true" tabindex="-1"></a><span class="ex">show</span> lldp neighbors</span>
-<span id="cb16-21"><a href="#cb16-21" aria-hidden="true" tabindex="-1"></a><span class="ex">copy</span> running-config startup-config</span></code></pre></div>
-        <hr />
-        <h1 id="temas-prioritários-para-aprovação">Temas prioritários
-        para aprovação</h1>
-        <table>
+<span id="cb16-21"><a href="#cb16-21" aria-hidden="true" tabindex="-1"></a><span class="ex">copy</span> running-config startup-config</span></code></pre></div></div></section><section id="temas-prioritários-para-aprovação" class="guide-section" aria-labelledby="temas-prioritários-para-aprovação-title"><div class="section-head"><h2 id="temas-prioritários-para-aprovação-title"><span>Temas prioritários para aprovação</span></h2></div><div class="cert-conteudo"><table>
         <colgroup>
         <col style="width: 40%" />
         <col style="width: 30%" />
@@ -1599,11 +1271,7 @@ a:focus-visible { outline: 2px solid #0b5cad; outline-offset: 2px; border-radius
         <td>Conteúdo menor, mas decisivo para pontuação</td>
         </tr>
         </tbody>
-        </table>
-        <hr />
-        <h1 id="regra-de-estudo-para-subnetting">Regra de estudo para
-        subnetting</h1>
-        <p>Subnetting deve ser praticado durante todo o plano.</p>
+        </table></div></section><section id="regra-de-estudo-para-subnetting" class="guide-section" aria-labelledby="regra-de-estudo-para-subnetting-title"><div class="section-head"><h2 id="regra-de-estudo-para-subnetting-title"><span>Regra de estudo para subnetting</span></h2></div><div class="cert-conteudo"><p>Subnetting deve ser praticado durante todo o plano.</p>
         <p>Recomendação mínima:</p>
         <ul>
         <li>10 minutos, 3 vezes por semana;</li>
@@ -1614,11 +1282,7 @@ a:focus-visible { outline: 2px solid #0b5cad; outline-offset: 2px; border-radius
         <li>depois incluir <code>/16</code>, <code>/20</code>,
         <code>/22</code>, <code>/26</code>, <code>/27</code>,
         <code>/28</code> e <code>/29</code>.</li>
-        </ul>
-        <hr />
-        <h1 id="critério-para-marcar-a-prova">Critério para marcar a
-        prova</h1>
-        <p>Recomenda-se marcar a prova quando os seguintes critérios
+        </ul></div></section><section id="critério-para-marcar-a-prova" class="guide-section" aria-labelledby="critério-para-marcar-a-prova-title"><div class="section-head"><h2 id="critério-para-marcar-a-prova-title"><span>Critério para marcar a prova</span></h2></div><div class="cert-conteudo"><p>Recomenda-se marcar a prova quando os seguintes critérios
         forem atendidos:</p>
         <table>
         <thead>
@@ -1657,10 +1321,7 @@ a:focus-visible { outline: 2px solid #0b5cad; outline-offset: 2px; border-radius
         <td>Atingir 80% ou mais de acertos de forma consistente</td>
         </tr>
         </tbody>
-        </table>
-        <hr />
-        <h1 id="cronograma-resumido">Cronograma resumido</h1>
-        <table>
+        </table></div></section><section id="cronograma-resumido" class="guide-section" aria-labelledby="cronograma-resumido-title"><div class="section-head"><h2 id="cronograma-resumido-title"><span>Cronograma resumido</span></h2></div><div class="cert-conteudo"><table>
         <thead>
         <tr class="header">
         <th style="text-align: right;">Semana</th>
@@ -1755,10 +1416,7 @@ a:focus-visible { outline: 2px solid #0b5cad; outline-offset: 2px; border-radius
         <td style="text-align: right;"><strong>112h</strong></td>
         </tr>
         </tbody>
-        </table>
-        <hr />
-        <h1 id="observações-finais">Observações finais</h1>
-        <p>Este plano foi construído para uma rotina realista de
+        </table></div></section><section id="observações-finais" class="guide-section" aria-labelledby="observações-finais-title"><div class="section-head"><h2 id="observações-finais-title"><span>Observações finais</span></h2></div><div class="cert-conteudo"><p>Este plano foi construído para uma rotina realista de
         <strong>60 minutos por dia</strong>. A chave para aprovação é
         manter consistência, praticar laboratórios semanalmente e
         resolver questões desde o início.</p>
@@ -1775,15 +1433,6 @@ a:focus-visible { outline: 2px solid #0b5cad; outline-offset: 2px; border-radius
         <p>A recomendação é considerar a marcação da prova após a 16ª
         semana, desde que os simulados estejam consistentemente acima de
         80%.</p>
-        <div class="callout"><strong>Observação:</strong> mantenha a prática de subnetting e laboratórios como rotina fixa. A consistência diária é o principal fator de aprovação.</div>
-      </article>
-    </main>
-  </div>
-
-  <footer class="pt-rodape">
-  <p><strong>Prof. Dr. Laerte Peotta de Melo</strong> · Universidade de Brasília (UnB) · <a href="../index.html">peotta.github.io</a></p>
-</footer>
-
-
-</body>
+        <div class="callout"><strong>Observação:</strong> mantenha a prática de subnetting e laboratórios como rotina fixa. A consistência diária é o principal fator de aprovação.</div></div></section><p class="callout cert-outras">Outros planos de certificação:<!-- --> <span><a href="/certificacoes/ccna-cybersecurity.html">CCNA Cybersecurity</a></span><span> · <a href="/certificacoes/ccst.html">CCST Cybersecurity</a></span><span> · <a href="/certificacoes/fortinet.html">Fortinet NSE</a></span>.</p></div></div></main><footer class="site-footer"><div class="container footer-inner"><p><span class="prompt">©</span> <span>2026</span> <!-- -->Prof. Dr. Laerte Peotta de Melo - Universidade de Brasília (UnB) - Departamento de Engenharia Elétrica.</p><div class="footer-links"><a href="#topo">Voltar ao topo ↑</a></div></div></footer></div>
+  </body>
 </html>

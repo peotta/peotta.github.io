@@ -1,487 +1,33 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="pt-BR">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Plano de Estudos CCNA Cybersecurity 200-201 CCNACBR | Prof. Dr. Laerte Peotta de Melo</title>
-  <meta name="description" content="Plano de estudos para a certificação Cisco CCNA Cybersecurity 200-201 CCNACBR, com rotina semanal, laboratórios, revisão e preparação para atuação em SOC." />
-  <meta name="author" content="Prof. Dr. Laerte Peotta de Melo" />
-
-  <style>
-    :root {
-      --bg: #ffffff;
-      --bg-soft: #f3f6fa;
-      --panel: #f3f6fa;
-      --panel-2: #f3f6fa;
-      --text: #1d2733;
-      --muted: #5b6776;
-      --green: #006633;
-      --green-2: #006633;
-      --green-dark: #5b6776;
-      --line: rgba(0, 51, 102, 0.22);
-      --warning: #a8500a;
-      --shadow: 0 1px 3px rgba(16, 32, 56, 0.08);
-      --radius: 22px;
-      --max: 1180px;
-      --mono: "Cascadia Code", "Fira Code", "Consolas", monospace;
-      --sans: Inter, Segoe UI, Roboto, Arial, sans-serif;
-    }
-
-    * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-
-    body {
-      margin: 0;
-      min-height: 100vh;
-      color: var(--text);
-      background: radial-gradient(circle at 20% 10%, rgba(0, 51, 102, 0.08), transparent 30%),
-                  radial-gradient(circle at 80% 20%, rgba(0, 51, 102, 0.06), transparent 25%),
-                  linear-gradient(180deg, #ffffff 0%, #f3f6fa 45%, #ffffff 100%);
-      font-family: var(--sans);
-      line-height: 1.62;
-      overflow-x: hidden;
-    }
-
-
-    .overlay {
-      position: fixed;
-      inset: 0;
-      z-index: -1;
-      pointer-events: none;
-      background: linear-gradient(180deg, rgba(0, 51, 102, 0.04), #f3f6fa),
-                  repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.03) 0, rgba(255, 255, 255, 0.03) 1px, transparent 1px, transparent 4px);
-    }
-
-    a { color: var(--green-2); text-decoration: none; }
-    a:hover { text-shadow: none; }
-
-    .wrap {
-      width: min(calc(100% - 32px), var(--max));
-      margin: 0 auto;
-    }
-
-    .topbar {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 18px;
-      padding: 22px 0;
-      flex-wrap: wrap;
-    }
-
-    .brand {
-      font-family: var(--mono);
-      font-weight: 900;
-      color: #1d2733;
-      letter-spacing: .05em;
-      text-transform: uppercase;
-      text-shadow: var(--shadow);
-    }
-
-    .brand small {
-      display: block;
-      margin-top: 4px;
-      color: var(--muted);
-      font-size: .78rem;
-      letter-spacing: .03em;
-      text-transform: none;
-      font-weight: 600;
-    }
-
-    .nav {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: flex-end;
-      gap: 8px;
-    }
-
-    .nav a, .exam-link {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      padding: 10px 14px;
-      border-radius: 14px;
-      border: 1px solid rgba(0, 51, 102, 0.22);
-      background: rgba(0, 51, 102, 0.05);
-      color: #1d2733;
-      font-weight: 800;
-      text-transform: uppercase;
-      letter-spacing: .04em;
-      font-size: .82rem;
-      transition: .18s ease;
-    }
-
-    .nav a:hover, .exam-link:hover {
-      transform: translateY(-2px);
-      background: rgba(0, 51, 102, 0.10);
-      box-shadow: var(--shadow);
-    }
-
-    header.hero { padding-bottom: 28px; }
-
-    .hero-grid {
-      display: grid;
-      grid-template-columns: 1.38fr .62fr;
-      gap: 18px;
-      align-items: stretch;
-    }
-
-    .hero-card, .stat-card, section.card, .week-card, .mini-card {
-      border: 1px solid var(--line);
-      background: linear-gradient(180deg, #f3f6fa, #f3f6fa);
-      box-shadow: 0 1px 3px rgba(16, 32, 56, 0.08);
-      backdrop-filter: blur(12px);
-    }
-
-    .hero-card {
-      position: relative;
-      overflow: hidden;
-      border-radius: 30px;
-      padding: 42px;
-    }
-
-    .hero-card:before, section.card:before, .week-card:before {
-      content: "";
-      position: absolute;
-      top: 0;
-      left: 0;
-      right: 0;
-      height: 34px;
-      background: radial-gradient(circle at 18px 17px, #003366 0 4px, transparent 4.5px),
-                  radial-gradient(circle at 38px 17px, #003366 0 4px, transparent 4.5px),
-                  radial-gradient(circle at 58px 17px, #f3f6fa 0 4px, transparent 4.5px),
-                  linear-gradient(180deg, rgba(0, 51, 102, 0.07), rgba(0, 51, 102, 0.02));
-      border-bottom: 1px solid rgba(0, 51, 102, 0.22);
-    }
-
-    .eyebrow {
-      display: inline-flex;
-      margin-top: 12px;
-      margin-bottom: 14px;
-      padding: 8px 12px;
-      border-radius: 999px;
-      border: 1px solid rgba(0, 51, 102, 0.22);
-      background: rgba(0, 51, 102, 0.05);
-      color: #1d2733;
-      font-family: var(--mono);
-      font-size: .86rem;
-      letter-spacing: .04em;
-    }
-
-    h1 {
-      margin: 0;
-      color: #1d2733;
-      font-size: clamp(2.2rem, 4.8vw, 4.7rem);
-      line-height: 1.02;
-      letter-spacing: -.055em;
-      text-shadow: none;
-    }
-
-    .lead {
-      max-width: 78ch;
-      color: var(--muted);
-      font-size: 1.08rem;
-      margin: 18px 0 0;
-    }
-
-    .hero-tags {
-      display: flex;
-      gap: 10px;
-      flex-wrap: wrap;
-      margin-top: 22px;
-    }
-
-    .tag {
-      border: 1px solid rgba(0, 51, 102, 0.22);
-      background: rgba(0, 51, 102, 0.04);
-      padding: 8px 12px;
-      border-radius: 999px;
-      font-family: var(--mono);
-      color: #1d2733;
-      font-size: .88rem;
-    }
-
-    .stats {
-      display: grid;
-      gap: 12px;
-    }
-
-    .stat-card {
-      border-radius: 22px;
-      padding: 22px;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      min-height: 112px;
-    }
-
-    .stat-card strong {
-      font-family: var(--mono);
-      color: var(--green);
-      font-size: 2rem;
-      line-height: 1;
-      text-shadow: var(--shadow);
-    }
-
-    .stat-card span {
-      margin-top: 8px;
-      color: var(--muted);
-    }
-
-    main { padding: 18px 0 56px; }
-
-    section.card {
-      position: relative;
-      overflow: hidden;
-      border-radius: var(--radius);
-      padding: 52px 28px 28px;
-      margin: 18px 0;
-    }
-
-    .section-title {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      margin-bottom: 16px;
-    }
-
-    .dot {
-      width: 12px;
-      height: 12px;
-      border-radius: 999px;
-      background: var(--green);
-      box-shadow: 0 1px 3px rgba(16, 32, 56, 0.08);
-      flex: 0 0 auto;
-    }
-
-    h2 {
-      margin: 0;
-      font-size: clamp(1.45rem, 2.8vw, 2.2rem);
-      letter-spacing: -.03em;
-      text-transform: uppercase;
-      color: #1d2733;
-    }
-
-    h3 { margin: 0 0 8px; color: #1d2733; }
-    h4 { margin: 18px 0 8px; color: var(--green-2); }
-
-    p { margin: 0 0 12px; }
-
-    .muted { color: var(--muted); }
-
-    .summary-list {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 12px;
-    }
-
-    .summary-list a, .mini-card {
-      border-radius: 18px;
-      border: 1px solid rgba(0, 51, 102, 0.22);
-      background: rgba(0, 51, 102, 0.03);
-      padding: 16px;
-    }
-
-    .grid-2, .grid-3 {
-      display: grid;
-      gap: 14px;
-    }
-
-    .grid-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-    .grid-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-
-    .callout {
-      margin: 18px 0 0;
-      padding: 16px;
-      border-radius: 18px;
-      border: 1px solid rgba(0, 51, 102, 0.22);
-      background: linear-gradient(135deg, rgba(0, 51, 102, 0.07), rgba(0, 51, 102, 0.02));
-      color: #1d2733;
-    }
-
-    .callout.warning {
-      border-color: rgba(168, 80, 10, 0.22);
-      background: linear-gradient(135deg, rgba(168, 80, 10, 0.07), rgba(0, 51, 102, 0.02));
-    }
-
-    table {
-      width: 100%;
-      border-collapse: collapse;
-      overflow: hidden;
-      border-radius: 18px;
-      border: 1px solid rgba(0, 51, 102, 0.22);
-      margin-top: 12px;
-    }
-
-    th, td {
-      padding: 13px 14px;
-      border-bottom: 1px solid rgba(0, 51, 102, 0.22);
-      vertical-align: top;
-      text-align: left;
-    }
-
-    th {
-      background: rgba(0, 51, 102, 0.07);
-      color: #1d2733;
-      font-family: var(--mono);
-      font-size: .88rem;
-      text-transform: uppercase;
-      letter-spacing: .04em;
-    }
-
-    tr:last-child td { border-bottom: 0; }
-    td { color: var(--muted); }
-    td strong { color: var(--text); }
-
-    ul {
-      margin: 8px 0 0;
-      padding-left: 20px;
-      color: var(--muted);
-    }
-
-    li { margin: 7px 0; }
-
-    pre {
-      white-space: pre-wrap;
-      word-break: break-word;
-      background: rgba(0, 51, 102, 0.04);
-      border: 1px solid rgba(0, 51, 102, 0.22);
-      border-radius: 18px;
-      color: #1d2733;
-      padding: 16px;
-      overflow: auto;
-    }
-
-    code { font-family: var(--mono); }
-
-    .weeks {
-      display: grid;
-      gap: 18px;
-    }
-
-    .week-card {
-      position: relative;
-      overflow: hidden;
-      border-radius: 22px;
-      padding: 50px 20px 20px;
-    }
-
-    .week-card:after {
-      content: attr(data-week);
-      position: absolute;
-      right: 16px;
-      top: 38px;
-      font-family: var(--mono);
-      font-weight: 900;
-      font-size: 4rem;
-      line-height: 1;
-      color: rgba(0, 102, 51, 0.08);
-    }
-
-    footer {
-      padding: 28px 0 46px;
-      text-align: center;
-      color: var(--muted);
-      font-family: var(--mono);
-      font-size: .9rem;
-    }
-
-    @media (max-width: 980px) {
-      .hero-grid, .grid-2, .grid-3, .summary-list { grid-template-columns: 1fr; }
-      .hero-card { padding: 36px 24px 24px; }
-      .nav { justify-content: flex-start; }
-      .stat-card { min-height: auto; }
-    }
-
-    @media (max-width: 640px) {
-      .hero-card, .stat-card, section.card, .week-card, .mini-card, table, pre { border-radius: 16px; }
-      th, td { display: block; width: 100%; }
-      th { border-bottom: 1px solid rgba(0, 51, 102, 0.22); }
-      tr { display: block; border-bottom: 1px solid rgba(0, 51, 102, 0.22); }
-      tr:last-child { border-bottom: 0; }
-    }
-  </style>
-  <link rel="canonical" href="https://peotta.github.io/certificacoes/ccna-cybersecurity.html">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="Plano de Estudos CCNA Cybersecurity 200-201 CCNACBR | Prof. Dr. Laerte Peotta de Melo">
-  <meta property="og:description" content="Plano de estudos para a certificação Cisco CCNA Cybersecurity 200-201 CCNACBR, com rotina semanal, laboratórios, revisão e preparação para atuação em SOC.">
-  <meta property="og:url" content="https://peotta.github.io/certificacoes/ccna-cybersecurity.html">
-  <meta property="og:image" content="https://peotta.github.io/assets/img/foto-perfil-og.jpg">
-
-<style id="tema-unb">
-/* Tema institucional UnB: mesma paleta das páginas das disciplinas */
-body { background: #ffffff !important; color: #1d2733; font-family: Inter, "Segoe UI", system-ui, -apple-system, sans-serif !important; }
-pre, code, kbd, samp, .mono, [class*="code"], [class*="terminal"], [class*="cmd"] { font-family: "JetBrains Mono", Consolas, "Courier New", monospace; }
-body::before, body::after { background-image: none !important; opacity: 0 !important; }
-h1, h2 { color: #003366; text-shadow: none !important; }
-::selection { background: #cfe3d6; color: #1d2733; }
-a { text-shadow: none !important; }
-/* Links clicáveis no meio do texto: cor, peso e sublinhado visíveis */
-:where(p, td, dd, li, blockquote, figcaption, small, label, .callout, .note, .notice, .alert) a:not([class*="btn"]):not([class*="button"]):not([class*="pill"]):not([class*="chip"]):not([class*="tag"]):not([class*="cta"]):not(nav a):not(header a):not(aside a) {
-  color: #0b5cad !important; font-weight: 600; text-decoration: underline !important;
-  text-decoration-thickness: 1.5px !important; text-underline-offset: 3px; text-decoration-color: rgba(11, 92, 173, 0.45) !important;
-  border: 0 !important; background: transparent !important; padding: 0 !important; box-shadow: none !important; border-radius: 0 !important; transition: color .15s, text-decoration-color .15s;
-}
-:where(p, td, dd, li, blockquote, figcaption, small, label, .callout, .note, .notice, .alert) a:not([class*="btn"]):not([class*="button"]):not([class*="pill"]):not([class*="chip"]):not([class*="tag"]):not([class*="cta"]):not(nav a):not(header a):not(aside a):hover {
-  color: #006633 !important; text-decoration-color: currentColor !important; background: rgba(0, 102, 51, 0.07) !important;
-}
-a:focus-visible { outline: 2px solid #0b5cad; outline-offset: 2px; border-radius: 2px; }
-</style>
-  <meta name="theme-color" content="#003366">
-  <link rel="icon" type="image/svg+xml" href="../assets/img/favicon.svg">
-  <link rel="stylesheet" href="../assets/css/padrao.css">
-</head>
-<body>
-  <div class="overlay" aria-hidden="true"></div>
-
-  <header class="hero">
-    <div class="wrap">
-      <div class="topbar">
-        <div class="brand">
-          Prof. Dr. Laerte Peotta de Melo
-          <small>Professor • Pesquisador • Segurança Cibernética • Redes</small>
-        </div>
-<nav class="nav" aria-label="Navegação principal">
-          <a href="../index.html" class="nav-back">← Início</a>
-          <a href="#objetivo">Objetivo</a>
-          <a href="#dominios">Domínios</a>
-          <a href="#rotina">Rotina</a>
-          <a href="#semanas">8 semanas</a>
-          <a href="#labs">Labs</a>
-          <a href="#labs-wireshark">Wireshark</a>
-          <a href="#exame">Exame</a>
-        </nav>
-      </div>
-
-      <div class="hero-grid">
-        <div class="hero-card">
-          <div class="eyebrow">Cisco CCNA Cybersecurity 200-201 CCNACBR • Plano de estudos</div>
-          <h1>Preparação para CCNA Cybersecurity com foco em SOC</h1>
-          <p class="lead">Roteiro progressivo de 8 semanas para estudar fundamentos, monitoramento, análise em host, análise de intrusão em rede e procedimentos de resposta.</p>
-          <p class="lead">A proposta combina teoria curta, revisão, laboratórios defensivos, análise de logs, leitura de PCAP e simulados.</p>
-          <div class="hero-tags">
-            <span class="tag">8 semanas</span>
-            <span class="tag">SOC</span>
-            <span class="tag">Wireshark</span>
-            <span class="tag">Logs</span>
-            <span class="tag">200-201 CCNACBR</span>
-          </div>
-        </div>
-
-        <div class="stats">
-          <div class="stat-card"><strong>200-201</strong><span>Exame CCNACBR v1.2</span></div>
-          <div class="stat-card"><strong>120 min</strong><span>Duração oficial do exame</span></div>
-          <div class="stat-card"><strong>US$ 300</strong><span>Preço informado pela Cisco</span></div>
-          <div class="stat-card"><strong>Inglês</strong><span>Idioma informado pela Cisco</span></div>
-        </div>
-      </div>
-    </div>
-  </header>
-
-  <main class="wrap">
-    <section class="card" id="netacad">
-      <div class="section-title"><span class="dot"></span><h2>Turma específica na NetAcad</h2></div>
-      <p>O professor abrirá uma turma específica na <strong>Cisco Networking Academy</strong>.</p>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="author" content="Prof. Dr. Laerte Peotta de Melo" />
+    <title>Plano de Estudos CCNA Cybersecurity 200-201 CCNACBR | Prof. Dr. Laerte Peotta de Melo</title>
+    <meta name="description" content="Plano de estudos para a certificação Cisco CCNA Cybersecurity 200-201 CCNACBR, com rotina semanal, laboratórios, revisão e preparação para atuação em SOC." />
+    <meta name="theme-color" content="#003366" />
+    <link rel="canonical" href="https://peotta.github.io/certificacoes/ccna-cybersecurity.html" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Plano de Estudos CCNA Cybersecurity 200-201 CCNACBR | Prof. Dr. Laerte Peotta de Melo" />
+    <meta property="og:description" content="Plano de estudos para a certificação Cisco CCNA Cybersecurity 200-201 CCNACBR, com rotina semanal, laboratórios, revisão e preparação para atuação em SOC." />
+    <meta property="og:url" content="https://peotta.github.io/certificacoes/ccna-cybersecurity.html" />
+    <meta property="og:image" content="https://peotta.github.io/assets/img/foto-perfil-og.jpg" />
+    <link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/assets/css/terminal.css" />
+    <script defer src="/assets/js/terminal.js"></script>
+    <script type="module" crossorigin src="/assets/react/theme-unb-04FydKKL.js"></script>
+    <script type="module" crossorigin src="/assets/react/theme-unb-guia-PJ3o8kyM.js"></script>
+    <script type="module" crossorigin src="/assets/react/main-mEwIlZD3.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/react/theme-unb-CIBiq1CC.css">
+    <link rel="stylesheet" crossorigin href="/assets/react/theme-unb-guia-DRSmJDUY.css">
+    <link rel="stylesheet" crossorigin href="/assets/react/main-Df1qyodn.css">
+  </head>
+  <body>
+    <div id="root" data-pagina="ccna-cybersecurity"><a class="skip-link" href="#conteudo-guia">Pular para o conteúdo</a><header class="site-header guide-header"><div class="container nav-inner"><a class="brand" href="/"><span class="brand-mark" aria-hidden="true">LP</span><span class="brand-text"><span class="brand-name">Laerte Peotta</span><span class="brand-sub">certificações / CCNA Cybersecurity</span></span></a><nav id="menu-guia" class="menu" aria-label="Seções do plano"><div class="toc-group"><a class="toc-group-label" href="#netacad">Plano</a><a href="#netacad">Turma na NetAcad</a><a href="#objetivo">Objetivo do plano</a><a href="#dominios">Domínios do exame</a><a href="#estrategia">Estratégia geral de estudo</a><a href="#rotina">Rotina semanal sugerida</a><a href="#ferramentas">Ferramentas recomendadas</a><a href="#semanas">Plano de 8 semanas</a></div><div class="toc-group"><a class="toc-group-label" href="#labs">Prática e prova</a><a href="#labs">Laboratórios recomendados</a><a href="#labs-wireshark">Laboratórios Wireshark</a><a href="#checklist">Checklist antes da prova</a><a href="#exame">Exame e agendamento</a><a href="#referencias">Referências</a></div></nav><div class="nav-tools"><a class="button button-ghost button-sm back-link" href="/"><span aria-hidden="true">←</span> Site principal</a><button type="button" class="menu-toggle" aria-expanded="false" aria-controls="menu-guia" aria-label="Abrir seções"><span></span><span></span><span></span></button></div></div><div class="scroll-progress" style="transform:scaleX(0)" aria-hidden="true"></div></header><main id="conteudo-guia"><section class="hero guide-hero" id="topo" aria-labelledby="cert-title"><div class="container hero-grid"><div class="hero-copy"><p class="eyebrow">Cisco CCNA Cybersecurity 200-201 CCNACBR • Plano de estudos</p><h1 id="cert-title">Preparação para CCNA Cybersecurity com foco em SOC</h1><p class="hero-text">Roteiro progressivo de 8 semanas para estudar fundamentos, monitoramento, análise em host, análise de intrusão em rede e procedimentos de resposta.</p><p class="hero-text">A proposta combina teoria curta, revisão, laboratórios defensivos, análise de logs, leitura de PCAP e simulados.</p><ul class="tag-cloud tag-cloud-sm cert-tags" aria-label="Características do plano"><li>8 semanas</li><li>SOC</li><li>Wireshark</li><li>Logs</li><li>200-201 CCNACBR</li></ul><div class="hero-actions"><a class="button button-primary" href="#netacad">Começar o plano <span aria-hidden="true">↓</span></a><a class="button button-ghost" href="/#conteudos">Outros materiais <span aria-hidden="true">→</span></a></div></div><dl class="card hero-summary"><div><dt>Exame CCNACBR v1.2</dt><dd>200-201</dd></div><div><dt>Duração oficial do exame</dt><dd>120 min</dd></div><div><dt>Preço informado pela Cisco</dt><dd>US$ 300</dd></div><div><dt>Idioma informado pela Cisco</dt><dd>Inglês</dd></div></dl></div></section><div class="container guide-layout"><aside class="guide-toc" aria-label="Nesta página"><p class="toc-title">Nesta página</p><nav><div class="toc-group"><a class="toc-group-label" href="#netacad">Plano</a><a href="#netacad">Turma na NetAcad</a><a href="#objetivo">Objetivo do plano</a><a href="#dominios">Domínios do exame</a><a href="#estrategia">Estratégia geral de estudo</a><a href="#rotina">Rotina semanal sugerida</a><a href="#ferramentas">Ferramentas recomendadas</a><a href="#semanas">Plano de 8 semanas</a></div><div class="toc-group"><a class="toc-group-label" href="#labs">Prática e prova</a><a href="#labs">Laboratórios recomendados</a><a href="#labs-wireshark">Laboratórios Wireshark</a><a href="#checklist">Checklist antes da prova</a><a href="#exame">Exame e agendamento</a><a href="#referencias">Referências</a></div></nav></aside><div class="guide-body"><section id="netacad" class="guide-section" aria-labelledby="netacad-title"><div class="section-head"><h2 id="netacad-title"><span>Turma específica na NetAcad</span></h2></div><div class="cert-conteudo"><p>O professor abrirá uma turma específica na <strong>Cisco Networking Academy</strong>.</p>
       <p>O curso utilizado será o <strong>CyberOps Associate</strong>.</p>
       <p>Essa turma apoiará a preparação para a <strong>CCNA Cybersecurity 200-201 CCNACBR</strong>.</p>
       <p>Os alunos deverão acompanhar os módulos, atividades e avaliações diretamente na plataforma NetAcad.</p>
@@ -502,29 +48,7 @@ a:focus-visible { outline: 2px solid #0b5cad; outline-offset: 2px; border-radius
           <p>O link de inscrição será informado pelo professor após a criação da turma.</p>
           <p><a class="exam-link" href="https://www.netacad.com/" target="_blank" rel="noreferrer">Acessar Cisco Networking Academy</a></p>
         </div>
-      </div>
-    </section>
-
-    <section class="card" id="sumario">
-      <div class="section-title"><span class="dot"></span><h2>Sumário</h2></div>
-      <div class="summary-list">
-        <a href="#netacad">Turma NetAcad</a>
-        <a href="#objetivo">Plano de estudos</a>
-        <a href="#dominios">Domínios do exame</a>
-        <a href="#estrategia">Estratégia de estudo</a>
-        <a href="#rotina">Rotina semanal</a>
-        <a href="#ferramentas">Ferramentas</a>
-        <a href="#semanas">Plano de 8 semanas</a>
-        <a href="#labs">Laboratórios</a>
-        <a href="#labs-wireshark">Laboratórios Wireshark</a>
-        <a href="#checklist">Checklist</a>
-        <a href="#exame">Exame e agendamento</a>
-      </div>
-    </section>
-
-    <section class="card" id="objetivo">
-      <div class="section-title"><span class="dot"></span><h2>Plano de Estudos CCNA Cybersecurity</h2></div>
-      <p><strong>Prof:</strong> Dr. Laerte Peotta de Melo</p>
+      </div></div></section><section id="objetivo" class="guide-section" aria-labelledby="objetivo-title"><div class="section-head"><h2 id="objetivo-title"><span>Plano de Estudos CCNA Cybersecurity</span></h2></div><div class="cert-conteudo"><p><strong>Prof:</strong> Dr. Laerte Peotta de Melo</p>
       <p><strong>Certificação:</strong> CCNA Cybersecurity</p>
       <p><strong>Exame:</strong> 200-201 CCNACBR v1.2</p>
       <p><strong>Nome do exame:</strong> Understanding Cisco Cybersecurity Operations Fundamentals</p>
@@ -538,12 +62,7 @@ a:focus-visible { outline: 2px solid #0b5cad; outline-offset: 2px; border-radius
 
       <div class="callout warning">
         <strong>Turma específica na Cisco Networking Academy.</strong> O professor abrirá uma turma própria na NetAcad para o curso <strong>CyberOps Associate</strong>. Essa turma servirá como apoio estruturado ao estudo da CCNA Cybersecurity.
-      </div>
-    </section>
-
-    <section class="card" id="dominios">
-      <div class="section-title"><span class="dot"></span><h2>Domínios do exame</h2></div>
-      <p>O exame avalia competências fundamentais para operações de segurança.</p>
+      </div></div></section><section id="dominios" class="guide-section" aria-labelledby="dominios-title"><div class="section-head"><h2 id="dominios-title"><span>Domínios do exame</span></h2></div><div class="cert-conteudo"><p>O exame avalia competências fundamentais para operações de segurança.</p>
       <p>O foco é interpretar eventos, identificar ameaças e aplicar procedimentos de análise e resposta.</p>
       <table>
         <thead>
@@ -556,12 +75,7 @@ a:focus-visible { outline: 2px solid #0b5cad; outline-offset: 2px; border-radius
           <tr><td>Network Intrusion Analysis</td><td>PCAP, NetFlow, TCP/IP, portas, protocolos, IDS, assinaturas e padrões de ataque.</td><td>Muito alta</td></tr>
           <tr><td>Security Policies and Procedures</td><td>Resposta a incidentes, escalonamento, severidade, cadeia de custódia, relatórios e conformidade.</td><td>Alta</td></tr>
         </tbody>
-      </table>
-    </section>
-
-    <section class="card" id="estrategia">
-      <div class="section-title"><span class="dot"></span><h2>Estratégia geral de estudo</h2></div>
-      <p>Estude com ciclos curtos.</p>
+      </table></div></section><section id="estrategia" class="guide-section" aria-labelledby="estrategia-title"><div class="section-head"><h2 id="estrategia-title"><span>Estratégia geral de estudo</span></h2></div><div class="cert-conteudo"><p>Estude com ciclos curtos.</p>
       <p>Leia, pratique, registre evidências e revise os erros.</p>
       <p>Não concentre a preparação apenas em teoria.</p>
       <p>A prova exige leitura de cenário e raciocínio operacional.</p>
@@ -576,12 +90,7 @@ a:focus-visible { outline: 2px solid #0b5cad; outline-offset: 2px; border-radius
           <tr><td>Revisão</td><td>Corrigir erros recorrentes.</td><td>Aumentar retenção.</td></tr>
           <tr><td>Simulado</td><td>Treinar tempo e tomada de decisão.</td><td>Medir prontidão.</td></tr>
         </tbody>
-      </table>
-    </section>
-
-    <section class="card" id="rotina">
-      <div class="section-title"><span class="dot"></span><h2>Rotina semanal sugerida</h2></div>
-      <div class="grid-3">
+      </table></div></section><section id="rotina" class="guide-section" aria-labelledby="rotina-title"><div class="section-head"><h2 id="rotina-title"><span>Rotina semanal sugerida</span></h2></div><div class="cert-conteudo"><div class="grid-3">
         <div class="mini-card">
           <h3>Segunda e terça</h3>
           <p>Estudo teórico do domínio da semana.</p>
@@ -603,12 +112,7 @@ a:focus-visible { outline: 2px solid #0b5cad; outline-offset: 2px; border-radius
       </div>
       <div class="callout">
         <strong>Domingo.</strong> Use 30 minutos para revisão leve ou descanso. Evite estudar somente por memorização.
-      </div>
-    </section>
-
-    <section class="card" id="ferramentas">
-      <div class="section-title"><span class="dot"></span><h2>Ferramentas recomendadas</h2></div>
-      <div class="grid-2">
+      </div></div></section><section id="ferramentas" class="guide-section" aria-labelledby="ferramentas-title"><div class="section-head"><h2 id="ferramentas-title"><span>Ferramentas recomendadas</span></h2></div><div class="cert-conteudo"><div class="grid-2">
         <div class="mini-card">
           <h3>Prática técnica</h3>
           <ul>
@@ -628,12 +132,7 @@ a:focus-visible { outline: 2px solid #0b5cad; outline-offset: 2px; border-radius
             <li>Checklist de prontidão antes da prova.</li>
           </ul>
         </div>
-      </div>
-    </section>
-
-    <section class="card" id="semanas">
-      <div class="section-title"><span class="dot"></span><h2>Plano semanal completo - 8 semanas</h2></div>
-      <div class="weeks">
+      </div></div></section><section id="semanas" class="guide-section" aria-labelledby="semanas-title"><div class="section-head"><h2 id="semanas-title"><span>Plano semanal completo - 8 semanas</span></h2></div><div class="cert-conteudo"><div class="weeks">
         <article class="week-card" data-week="01">
           <h3>Semana 1 - Fundamentos de segurança</h3>
           <p><strong>Objetivo:</strong> revisar os conceitos essenciais de cibersegurança.</p>
@@ -676,7 +175,7 @@ a:focus-visible { outline: 2px solid #0b5cad; outline-offset: 2px; border-radius
             <tr><td>Triagem</td><td>Severidade, prioridade e falso positivo.</td></tr>
           </table>
           <h4>Mini-playbook</h4>
-          <pre><code>Alerta: conexão com domínio suspeito.
+          <pre data-sem-terminal><code>Alerta: conexão com domínio suspeito.
 1. Validar origem do alerta
 2. Identificar host afetado
 3. Consultar usuário logado
@@ -697,7 +196,7 @@ a:focus-visible { outline: 2px solid #0b5cad; outline-offset: 2px; border-radius
             <tr><td>Endpoint security</td><td>Antivírus, EDR, hardening e patching.</td></tr>
           </table>
           <h4>Comandos úteis</h4>
-          <pre><code>Windows: tasklist, netstat, PowerShell, Event Viewer
+          <pre data-sem-terminal><code>Windows: tasklist, netstat, PowerShell, Event Viewer
 Linux: ps aux, ss -tunap, journalctl, last, who</code></pre>
         </article>
 
@@ -713,7 +212,7 @@ Linux: ps aux, ss -tunap, journalctl, last, who</code></pre>
             <tr><td>IDS signatures</td><td>Leitura de alertas e correlação com tráfego.</td></tr>
           </table>
           <h4>Perguntas para o PCAP</h4>
-          <pre><code>Quem iniciou a comunicação?
+          <pre data-sem-terminal><code>Quem iniciou a comunicação?
 Qual protocolo foi usado?
 Qual porta foi acessada?
 Há tráfego DNS incomum?
@@ -764,12 +263,7 @@ O alerta parece verdadeiro ou falso positivo?</code></pre>
             <tr><td>Agendamento</td><td>Conferir documento, horário e requisitos.</td></tr>
           </table>
         </article>
-      </div>
-    </section>
-
-    <section class="card" id="labs">
-      <div class="section-title"><span class="dot"></span><h2>Laboratórios recomendados</h2></div>
-      <div class="grid-2">
+      </div></div></section><section id="labs" class="guide-section" aria-labelledby="labs-title"><div class="section-head"><h2 id="labs-title"><span>Laboratórios recomendados</span></h2></div><div class="cert-conteudo"><div class="grid-2">
         <div class="mini-card">
           <h3>Lab 1 - Wireshark básico</h3>
           <p>Capture ICMP, DNS, TCP e HTTP.</p>
@@ -793,13 +287,7 @@ O alerta parece verdadeiro ou falso positivo?</code></pre>
       </div>
       <div class="callout" style="margin-top: 18px;">
         <strong>Arquivos de apoio.</strong> Os laboratórios práticos de Wireshark estão disponíveis na pasta <strong>arquivos/ccna-200-201/</strong>.
-      </div>
-    </section>
-
-
-    <section class="card" id="labs-wireshark">
-      <div class="section-title"><span class="dot"></span><h2>Laboratórios Wireshark</h2></div>
-      <p>Use estes arquivos como prática guiada para análise de pacotes.</p>
+      </div></div></section><section id="labs-wireshark" class="guide-section" aria-labelledby="labs-wireshark-title"><div class="section-head"><h2 id="labs-wireshark-title"><span>Laboratórios Wireshark</span></h2></div><div class="cert-conteudo"><p>Use estes arquivos como prática guiada para análise de pacotes.</p>
       <p>Os links apontam para a pasta <strong>arquivos/ccna-200-201/</strong>.</p>
 
       <div class="grid-2">
@@ -851,12 +339,7 @@ O alerta parece verdadeiro ou falso positivo?</code></pre>
           <p>Demonstra a importância da criptografia no acesso remoto.</p>
           <p><a class="exam-link" href="../arquivos/ccna-200-201/21.2.12-lab---examining-telnet-and-ssh-in-wireshark_pt-br.pdf" target="_blank" rel="noreferrer">Abrir laboratório PDF</a></p>
         </div>
-      </div>
-    </section>
-
-    <section class="card" id="checklist">
-      <div class="section-title"><span class="dot"></span><h2>Checklist antes da prova</h2></div>
-      <div class="grid-2">
+      </div></div></section><section id="checklist" class="guide-section" aria-labelledby="checklist-title"><div class="section-head"><h2 id="checklist-title"><span>Checklist antes da prova</span></h2></div><div class="cert-conteudo"><div class="grid-2">
         <div class="mini-card">
           <h3>Conceitos</h3>
           <ul>
@@ -880,12 +363,7 @@ O alerta parece verdadeiro ou falso positivo?</code></pre>
       </div>
       <div class="callout warning">
         <strong>Critério de prontidão.</strong> Recomenda-se marcar a prova quando o aluno atingir 80% ou mais em simulados e conseguir justificar os erros corrigidos.
-      </div>
-    </section>
-
-    <section class="card" id="exame">
-      <div class="section-title"><span class="dot"></span><h2>Informações do exame e agendamento</h2></div>
-      <p>O exame <strong>200-201 CCNACBR v1.2</strong> tem duração oficial de <strong>120 minutos</strong>.</p>
+      </div></div></section><section id="exame" class="guide-section" aria-labelledby="exame-title"><div class="section-head"><h2 id="exame-title"><span>Informações do exame e agendamento</span></h2></div><div class="cert-conteudo"><p>O exame <strong>200-201 CCNACBR v1.2</strong> tem duração oficial de <strong>120 minutos</strong>.</p>
       <p>A Cisco informa o preço de <strong>US$ 300</strong> ou uso de Cisco Learning Credits.</p>
       <p>O idioma informado é <strong>inglês</strong>.</p>
       <p>O agendamento é realizado pela <strong>Pearson VUE</strong>, parceira autorizada da Cisco.</p>
@@ -922,12 +400,7 @@ O alerta parece verdadeiro ou falso positivo?</code></pre>
           <p>Lista oficial de tópicos do exame no Cisco Learning Network.</p>
           <p><a class="exam-link" href="https://learningnetwork.cisco.com/s/ccnacbr-exam-topics" target="_blank" rel="noreferrer">Ver tópicos do exame</a></p>
         </div>
-      </div>
-    </section>
-
-    <section class="card" id="referencias">
-      <div class="section-title"><span class="dot"></span><h2>Referências e links úteis</h2></div>
-      <ul>
+      </div></div></section><section id="referencias" class="guide-section" aria-labelledby="referencias-title"><div class="section-head"><h2 id="referencias-title"><span>Referências e links úteis</span></h2></div><div class="cert-conteudo"><ul>
         <li><a href="https://www.cisco.com/site/us/en/learn/training-certifications/exams/ccnacbr.html" target="_blank" rel="noopener">Página oficial Cisco - 200-201 CCNACBR</a></li>
         <li><a href="https://learningnetwork.cisco.com/s/ccnacbr-exam-topics" target="_blank" rel="noopener">Cisco Learning Network - tópicos do exame</a></li>
         <li><a href="https://www.cisco.com/site/us/en/learn/training-certifications/certifications/cybersecurity/ccna-cybersecurity/exams-and-training.html" target="_blank" rel="noopener">Cisco - CCNA Cybersecurity exam and training</a></li>
@@ -935,13 +408,6 @@ O alerta parece verdadeiro ou falso positivo?</code></pre>
         <li><a href="../arquivos/ccna-200-201/5.3.7-lab---introduction-to-wireshark_pt-br.pdf" target="_blank" rel="noopener">Laboratório 5.3.7 - Introdução ao Wireshark</a></li>
         <li><a href="../arquivos/ccna-200-201/8.2.8-lab---using-wireshark-to-examine-ethernet-frames_pt-br.pdf" target="_blank" rel="noopener">Laboratório 8.2.8 - Quadros Ethernet</a></li>
         <li><a href="../arquivos/ccna-200-201/9.2.6-lab---using-wireshark-to-observe-the-tcp-3-way-handshake_pt-br.pdf" target="_blank" rel="noopener">Laboratório 9.2.6 - Handshake triplo TCP</a></li>
-      </ul>
-    </section>
-  </main>
-
-  <footer class="pt-rodape">
-  <p><strong>Prof. Dr. Laerte Peotta de Melo</strong> · Universidade de Brasília (UnB) · <a href="../index.html">peotta.github.io</a></p>
-</footer>
-
-</body>
+      </ul></div></section><p class="callout cert-outras">Outros planos de certificação:<!-- --> <span><a href="/certificacoes/ccna.html">CCNA</a></span><span> · <a href="/certificacoes/ccst.html">CCST Cybersecurity</a></span><span> · <a href="/certificacoes/fortinet.html">Fortinet NSE</a></span>.</p></div></div></main><footer class="site-footer"><div class="container footer-inner"><p><span class="prompt">©</span> <span>2026</span> <!-- -->Prof. Dr. Laerte Peotta de Melo - Universidade de Brasília (UnB) - Departamento de Engenharia Elétrica.</p><div class="footer-links"><a href="#topo">Voltar ao topo ↑</a></div></div></footer></div>
+  </body>
 </html>

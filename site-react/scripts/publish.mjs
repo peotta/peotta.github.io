@@ -25,6 +25,10 @@ const PAGES = [
   'guias/windows-redes.html',
   'guias/index-linux.html',
   'guias/ravens.html',
+  'certificacoes/ccna.html',
+  'certificacoes/ccna-cybersecurity.html',
+  'certificacoes/ccst.html',
+  'certificacoes/fortinet.html',
 ];
 
 const bundleSrc = path.join(dist, 'assets', 'react');

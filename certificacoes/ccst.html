@@ -1,507 +1,33 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Plano de Estudos CCST Cybersecurity 100-160 | Prof. Dr. Laerte Peotta de Melo</title>
-  <meta name="description" content="Plano de estudos para a certificação Cisco Certified Support Technician CCST Cybersecurity 100-160, com rotina semanal, revisão, laboratórios e critérios de prontidão." />
-  <meta name="author" content="Prof. Dr. Laerte Peotta de Melo" />
-
-  <style>
-    :root {
-      --bg: #ffffff;
-      --bg-soft: #f3f6fa;
-      --panel: #f3f6fa;
-      --panel-2: #f3f6fa;
-      --text: #1d2733;
-      --muted: #5b6776;
-      --green: #006633;
-      --green-2: #006633;
-      --green-dark: #5b6776;
-      --line: rgba(0, 51, 102, 0.22);
-      --danger: #a8500a;
-      --shadow: 0 1px 3px rgba(16, 32, 56, 0.08);
-      --radius: 22px;
-      --max: 1180px;
-      --mono: "Cascadia Code", "Fira Code", "Consolas", monospace;
-      --sans: Inter, Segoe UI, Roboto, Arial, sans-serif;
-    }
-
-    * { box-sizing: border-box; }
-
-    html { scroll-behavior: smooth; }
-
-    body {
-      margin: 0;
-      min-height: 100vh;
-      color: var(--text);
-      background: radial-gradient(circle at 20% 10%, rgba(0, 51, 102, 0.08), transparent 30%),
-                  radial-gradient(circle at 80% 20%, rgba(0, 51, 102, 0.06), transparent 25%),
-                  linear-gradient(180deg, #ffffff 0%, #f3f6fa 45%, #ffffff 100%);
-      font-family: var(--sans);
-      line-height: 1.65;
-      overflow-x: hidden;
-    }
-
-
-    .overlay {
-      position: fixed;
-      inset: 0;
-      z-index: -1;
-      pointer-events: none;
-      background: linear-gradient(180deg, rgba(0, 51, 102, 0.04), #f3f6fa),
-                  repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.03) 0, rgba(255, 255, 255, 0.03) 1px, transparent 1px, transparent 4px);
-    }
-
-    a { color: var(--green-2); text-decoration: none; }
-    a:hover { text-shadow: none; }
-
-    .exam-link {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      margin-top: 8px;
-      padding: 10px 14px;
-      border-radius: 14px;
-      border: 1px solid rgba(0, 51, 102, 0.22);
-      background: rgba(0, 51, 102, 0.05);
-      color: #1d2733;
-      font-weight: 800;
-      text-transform: uppercase;
-      letter-spacing: .04em;
-      font-size: .86rem;
-    }
-
-    .exam-link:hover {
-      background: rgba(0, 51, 102, 0.08);
-      border-color: rgba(0, 51, 102, 0.22);
-    }
-
-    .wrap {
-      width: min(var(--max), calc(100% - 34px));
-      margin: 0 auto;
-    }
-
-    header.hero {
-      padding: 34px 0 22px;
-      border-bottom: 1px solid var(--line);
-      position: relative;
-    }
-
-    .topbar {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 18px;
-      margin-bottom: 34px;
-    }
-
-    .brand {
-      display: flex;
-      flex-direction: column;
-      gap: 4px;
-      color: var(--text);
-      font-weight: 700;
-      letter-spacing: .2px;
-    }
-
-    .brand small {
-      color: var(--muted);
-      font-family: var(--mono);
-      font-size: .82rem;
-      font-weight: 500;
-    }
-
-    .nav {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-      justify-content: flex-end;
-    }
-
-    .nav a {
-      border: 1px solid var(--line);
-      background: #f3f6fa;
-      padding: 9px 13px;
-      border-radius: 999px;
-      color: var(--text);
-      font-size: .9rem;
-      box-shadow: 0 1px 3px rgba(16, 32, 56, 0.08);
-    }
-
-    .hero-grid {
-      display: grid;
-      grid-template-columns: 1.35fr .65fr;
-      gap: 24px;
-      align-items: stretch;
-    }
-
-    .hero-card, .stat-card, section.card, .week-card {
-      border: 1px solid var(--line);
-      background: linear-gradient(180deg, #f3f6fa, #f3f6fa);
-      box-shadow: 0 1px 3px rgba(16, 32, 56, 0.08);
-      border-radius: var(--radius);
-      backdrop-filter: blur(8px);
-    }
-
-    .hero-card {
-      padding: 34px;
-      position: relative;
-      overflow: hidden;
-    }
-
-    .hero-card:before {
-      content: "";
-      position: absolute;
-      width: 280px;
-      height: 280px;
-      right: -120px;
-      top: -120px;
-      border-radius: 50%;
-      background: radial-gradient(circle, rgba(0, 51, 102, 0.10), transparent 60%);
-    }
-
-    .eyebrow {
-      font-family: var(--mono);
-      color: var(--green);
-      text-transform: uppercase;
-      letter-spacing: 1.4px;
-      font-size: .86rem;
-      margin-bottom: 10px;
-    }
-
-    h1 {
-      margin: 0;
-      font-size: clamp(2.2rem, 5vw, 4.6rem);
-      line-height: 1.03;
-      letter-spacing: -1.8px;
-      color: #1d2733;
-      text-shadow: none;
-    }
-
-    h2, h3, h4 { color: #1d2733; line-height: 1.25; }
-    h2 { font-size: clamp(1.55rem, 2.5vw, 2.2rem); margin: 0 0 16px; }
-    h3 { font-size: 1.28rem; margin: 26px 0 10px; }
-    h4 { font-size: 1.05rem; margin: 20px 0 8px; color: var(--green-2); }
-
-    .lead {
-      font-size: 1.12rem;
-      color: #1d2733;
-      max-width: 760px;
-      margin: 18px 0 0;
-    }
-
-    .hero-tags {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-      margin-top: 28px;
-    }
-
-    .tag {
-      border: 1px solid rgba(0, 51, 102, 0.22);
-      color: var(--green-2);
-      background: rgba(0, 51, 102, 0.05);
-      padding: 8px 12px;
-      border-radius: 999px;
-      font-family: var(--mono);
-      font-size: .86rem;
-    }
-
-    .stats {
-      display: grid;
-      gap: 14px;
-    }
-
-    .stat-card {
-      padding: 20px;
-    }
-
-    .stat-card strong {
-      display: block;
-      font-size: 1.58rem;
-      color: var(--green);
-      font-family: var(--mono);
-    }
-
-    .stat-card span { color: var(--muted); }
-
-    main { padding: 34px 0 60px; }
-
-    section.card {
-      padding: 28px;
-      margin: 24px 0;
-      scroll-margin-top: 18px;
-    }
-
-    .section-title {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      margin-bottom: 16px;
-    }
-
-    .section-title .dot {
-      width: 13px;
-      height: 13px;
-      border-radius: 50%;
-      background: var(--green);
-      box-shadow: 0 1px 3px rgba(16, 32, 56, 0.08);
-      flex: 0 0 auto;
-    }
-
-    .grid-2 {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 18px;
-    }
-
-    .grid-3 {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 18px;
-    }
-
-    .mini-card {
-      border: 1px solid rgba(0, 51, 102, 0.22);
-      background: #f3f6fa;
-      border-radius: 18px;
-      padding: 18px;
-    }
-
-    .mini-card p { margin: 6px 0 0; color: #1d2733; }
-
-    table {
-      width: 100%;
-      border-collapse: collapse;
-      overflow: hidden;
-      border-radius: 16px;
-      border: 1px solid rgba(0, 51, 102, 0.22);
-      margin: 16px 0 8px;
-      background: #f3f6fa;
-    }
-
-    th, td {
-      padding: 12px 14px;
-      text-align: left;
-      border-bottom: 1px solid rgba(0, 51, 102, 0.22);
-      vertical-align: top;
-    }
-
-    th {
-      color: var(--green);
-      font-family: var(--mono);
-      background: rgba(0, 51, 102, 0.05);
-      font-weight: 700;
-    }
-
-    tr:last-child td { border-bottom: none; }
-
-    ul, ol { padding-left: 1.25rem; }
-    li { margin: 6px 0; }
-
-    code, pre {
-      font-family: var(--mono);
-    }
-
-    code {
-      color: var(--green-2);
-      background: rgba(0, 51, 102, 0.05);
-      border: 1px solid rgba(0, 51, 102, 0.22);
-      border-radius: 6px;
-      padding: 2px 6px;
-    }
-
-    pre {
-      margin: 14px 0;
-      padding: 18px;
-      overflow-x: auto;
-      border-radius: 18px;
-      border: 1px solid rgba(0, 51, 102, 0.22);
-      background: #f3f6fa;
-      color: #1d2733;
-      box-shadow: 0 1px 3px rgba(16, 32, 56, 0.08);
-    }
-
-    .weeks {
-      display: grid;
-      gap: 20px;
-    }
-
-    .week-card {
-      padding: 24px;
-      position: relative;
-      overflow: hidden;
-    }
-
-    .week-card:before {
-      content: attr(data-week);
-      position: absolute;
-      right: 20px;
-      top: 10px;
-      font-family: var(--mono);
-      font-size: 3.3rem;
-      color: rgba(0, 102, 51, 0.07);
-      font-weight: 800;
-    }
-
-    .week-card h3 {
-      margin-top: 0;
-      color: var(--green-2);
-    }
-
-    .callout {
-      border-left: 4px solid var(--green);
-      background: rgba(0, 51, 102, 0.04);
-      padding: 16px 18px;
-      border-radius: 14px;
-      margin: 18px 0;
-    }
-
-    .warning {
-      border-left-color: var(--danger);
-      background: rgba(168, 80, 10, 0.05);
-    }
-
-    .summary-list {
-      display: grid;
-      gap: 10px;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      margin-top: 14px;
-    }
-
-    .summary-list a {
-      display: block;
-      padding: 12px 14px;
-      border: 1px solid rgba(0, 51, 102, 0.22);
-      border-radius: 14px;
-      background: #f3f6fa;
-      color: #1d2733;
-    }
-
-    footer {
-      border-top: 1px solid var(--line);
-      padding: 26px 0 40px;
-      color: var(--muted);
-      text-align: center;
-      font-family: var(--mono);
-      font-size: .88rem;
-    }
-
-    @media (max-width: 900px) {
-      .hero-grid, .grid-2, .grid-3, .summary-list { grid-template-columns: 1fr; }
-      .topbar { align-items: flex-start; flex-direction: column; }
-      .nav { justify-content: flex-start; }
-      .hero-card { padding: 26px; }
-    }
-
-    @media print {
-      .overlay, .nav { display: none; }
-      body { background: #ffffff; color: #ffffff; }
-      .hero-card, .stat-card, section.card, .week-card, .mini-card, table, pre {
-        box-shadow: none;
-        background: #ffffff;
-        border-color: #d9dee5;
-        color: #ffffff;
-      }
-      h1, h2, h3, h4, .eyebrow, .stat-card strong, th, a { color: #ffffff; text-shadow: none; }
-      .tag, code { color: #ffffff; border-color: #d9dee5; background: #f1f1f1; }
-    }
-  </style>
-  <link rel="canonical" href="https://peotta.github.io/certificacoes/ccst.html">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="Plano de Estudos CCST Cybersecurity 100-160 | Prof. Dr. Laerte Peotta de Melo">
-  <meta property="og:description" content="Plano de estudos para a certificação Cisco Certified Support Technician CCST Cybersecurity 100-160, com rotina semanal, revisão, laboratórios e critérios de prontidão.">
-  <meta property="og:url" content="https://peotta.github.io/certificacoes/ccst.html">
-  <meta property="og:image" content="https://peotta.github.io/assets/img/foto-perfil-og.jpg">
-
-<style id="tema-unb">
-/* Tema institucional UnB: mesma paleta das páginas das disciplinas */
-body { background: #ffffff !important; color: #1d2733; font-family: Inter, "Segoe UI", system-ui, -apple-system, sans-serif !important; }
-pre, code, kbd, samp, .mono, [class*="code"], [class*="terminal"], [class*="cmd"] { font-family: "JetBrains Mono", Consolas, "Courier New", monospace; }
-body::before, body::after { background-image: none !important; opacity: 0 !important; }
-h1, h2 { color: #003366; text-shadow: none !important; }
-::selection { background: #cfe3d6; color: #1d2733; }
-a { text-shadow: none !important; }
-/* Links clicáveis no meio do texto: cor, peso e sublinhado visíveis */
-:where(p, td, dd, li, blockquote, figcaption, small, label, .callout, .note, .notice, .alert) a:not([class*="btn"]):not([class*="button"]):not([class*="pill"]):not([class*="chip"]):not([class*="tag"]):not([class*="cta"]):not(nav a):not(header a):not(aside a) {
-  color: #0b5cad !important; font-weight: 600; text-decoration: underline !important;
-  text-decoration-thickness: 1.5px !important; text-underline-offset: 3px; text-decoration-color: rgba(11, 92, 173, 0.45) !important;
-  border: 0 !important; background: transparent !important; padding: 0 !important; box-shadow: none !important; border-radius: 0 !important; transition: color .15s, text-decoration-color .15s;
-}
-:where(p, td, dd, li, blockquote, figcaption, small, label, .callout, .note, .notice, .alert) a:not([class*="btn"]):not([class*="button"]):not([class*="pill"]):not([class*="chip"]):not([class*="tag"]):not([class*="cta"]):not(nav a):not(header a):not(aside a):hover {
-  color: #006633 !important; text-decoration-color: currentColor !important; background: rgba(0, 102, 51, 0.07) !important;
-}
-a:focus-visible { outline: 2px solid #0b5cad; outline-offset: 2px; border-radius: 2px; }
-</style>
-  <meta name="theme-color" content="#003366">
-  <link rel="icon" type="image/svg+xml" href="../assets/img/favicon.svg">
-  <link rel="stylesheet" href="../assets/css/padrao.css">
-</head>
-
-<body>
-  <div class="overlay" aria-hidden="true"></div>
-
-  <header class="hero">
-    <div class="wrap">
-      <div class="topbar">
-        <div class="brand">
-          Prof. Dr. Laerte Peotta de Melo
-          <small>Professor • Pesquisador • Segurança Cibernética • Redes</small>
-        </div>
-<nav class="nav" aria-label="Navegação principal">
-          <a href="../index.html" class="nav-back">← Início</a>
-          <a href="#objetivo">Objetivo</a>
-          <a href="#dominios">Domínios</a>
-          <a href="#rotina">Rotina</a>
-          <a href="#semanas">6 semanas</a>
-          <a href="#prontidao">Prontidão</a>
-          <a href="#exame">Exame</a>
-        </nav>
-      </div>
-
-      <div class="hero-grid">
-        <div class="hero-card">
-          <div class="eyebrow">Cisco CCST Cybersecurity 100-160 • Plano de estudos</div>
-          <h1>Preparação CCST Cybersecurity em 60 minutos por dia</h1>
-          <p class="lead">Roteiro progressivo de 6 semanas com teoria, revisão, laboratórios defensivos, vocabulário essencial, questões e simulado final para a certificação Cisco Certified Support Technician Cybersecurity.</p>
-          <div class="hero-tags">
-            <span class="tag">6 semanas</span>
-            <span class="tag">42 horas</span>
-            <span class="tag">Labs defensivos</span>
-            <span class="tag">SOC nível 1</span>
-          </div>
-        </div>
-
-        <div class="stats">
-          <div class="stat-card"><strong>100-160</strong><span>Exame CCST Cybersecurity</span></div>
-          <div class="stat-card"><strong>50 min</strong><span>Duração oficial do exame</span></div>
-          <div class="stat-card"><strong>40-50</strong><span>Questões aproximadas, podendo variar</span></div>
-          <div class="stat-card"><strong>US$ 125</strong><span>Preço informado pela Cisco</span></div>
-        </div>
-      </div>
-    </div>
-  </header>
-
-  <main class="wrap">
-    <section class="card" id="sumario">
-      <div class="section-title"><span class="dot"></span><h2>Sumário</h2></div>
-      <div class="summary-list">
-        <a href="#objetivo">Plano de Estudos CCST Cybersecurity 100-160</a>
-        <a href="#dominios">Domínios do exame</a>
-        <a href="#estrategia">Estratégia geral de estudo</a>
-        <a href="#rotina">Organização da sessão de 60 minutos</a>
-        <a href="#ferramentas">Ferramentas recomendadas</a>
-        <a href="#semanas">Plano semanal completo</a>
-        <a href="#checklist">Checklist essencial</a>
-        <a href="#prontidao">Critério para marcar a prova</a>
-        <a href="#exame">Informações do exame e agendamento</a>
-      </div>
-    </section>
-
-    <section class="card" id="objetivo">
-      <div class="section-title"><span class="dot"></span><h2>Plano de Estudos CCST Cybersecurity 100-160</h2></div>
-      <p><strong>Prof:</strong> Dr. Laerte Peotta de Melo</p>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="author" content="Prof. Dr. Laerte Peotta de Melo" />
+    <title>Plano de Estudos CCST Cybersecurity 100-160 | Prof. Dr. Laerte Peotta de Melo</title>
+    <meta name="description" content="Plano de estudos para a certificação Cisco Certified Support Technician CCST Cybersecurity 100-160, com rotina semanal, revisão, laboratórios e critérios de prontidão." />
+    <meta name="theme-color" content="#003366" />
+    <link rel="canonical" href="https://peotta.github.io/certificacoes/ccst.html" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Plano de Estudos CCST Cybersecurity 100-160 | Prof. Dr. Laerte Peotta de Melo" />
+    <meta property="og:description" content="Plano de estudos para a certificação Cisco Certified Support Technician CCST Cybersecurity 100-160, com rotina semanal, revisão, laboratórios e critérios de prontidão." />
+    <meta property="og:url" content="https://peotta.github.io/certificacoes/ccst.html" />
+    <meta property="og:image" content="https://peotta.github.io/assets/img/foto-perfil-og.jpg" />
+    <link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/assets/css/terminal.css" />
+    <script defer src="/assets/js/terminal.js"></script>
+    <script type="module" crossorigin src="/assets/react/theme-unb-04FydKKL.js"></script>
+    <script type="module" crossorigin src="/assets/react/theme-unb-guia-PJ3o8kyM.js"></script>
+    <script type="module" crossorigin src="/assets/react/main-mEwIlZD3.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/react/theme-unb-CIBiq1CC.css">
+    <link rel="stylesheet" crossorigin href="/assets/react/theme-unb-guia-DRSmJDUY.css">
+    <link rel="stylesheet" crossorigin href="/assets/react/main-Df1qyodn.css">
+  </head>
+  <body>
+    <div id="root" data-pagina="ccst"><a class="skip-link" href="#conteudo-guia">Pular para o conteúdo</a><header class="site-header guide-header"><div class="container nav-inner"><a class="brand" href="/"><span class="brand-mark" aria-hidden="true">LP</span><span class="brand-text"><span class="brand-name">Laerte Peotta</span><span class="brand-sub">certificações / CCST Cybersecurity</span></span></a><nav id="menu-guia" class="menu" aria-label="Seções do plano"><div class="toc-group"><a class="toc-group-label" href="#objetivo">Plano</a><a href="#objetivo">Objetivo do plano</a><a href="#dominios">Domínios do exame</a><a href="#estrategia">Estratégia geral de estudo</a><a href="#rotina">Sessão de 60 minutos</a><a href="#ferramentas">Ferramentas recomendadas</a><a href="#semanas">Plano de 6 semanas</a></div><div class="toc-group"><a class="toc-group-label" href="#checklist">Prova</a><a href="#checklist">Checklist essencial</a><a href="#prontidao">Critério para marcar a prova</a><a href="#exame">Exame e agendamento</a><a href="#cronograma">Cronograma resumido</a><a href="#referencias">Referências</a></div></nav><div class="nav-tools"><a class="button button-ghost button-sm back-link" href="/"><span aria-hidden="true">←</span> Site principal</a><button type="button" class="menu-toggle" aria-expanded="false" aria-controls="menu-guia" aria-label="Abrir seções"><span></span><span></span><span></span></button></div></div><div class="scroll-progress" style="transform:scaleX(0)" aria-hidden="true"></div></header><main id="conteudo-guia"><section class="hero guide-hero" id="topo" aria-labelledby="cert-title"><div class="container hero-grid"><div class="hero-copy"><p class="eyebrow">Cisco CCST Cybersecurity 100-160 • Plano de estudos</p><h1 id="cert-title">Preparação CCST Cybersecurity em 60 minutos por dia</h1><p class="hero-text">Roteiro progressivo de 6 semanas com teoria, revisão, laboratórios defensivos, vocabulário essencial, questões e simulado final para a certificação Cisco Certified Support Technician Cybersecurity.</p><ul class="tag-cloud tag-cloud-sm cert-tags" aria-label="Características do plano"><li>6 semanas</li><li>42 horas</li><li>Labs defensivos</li><li>SOC nível 1</li></ul><div class="hero-actions"><a class="button button-primary" href="#objetivo">Começar o plano <span aria-hidden="true">↓</span></a><a class="button button-ghost" href="/#conteudos">Outros materiais <span aria-hidden="true">→</span></a></div></div><dl class="card hero-summary"><div><dt>Exame CCST Cybersecurity</dt><dd>100-160</dd></div><div><dt>Duração oficial do exame</dt><dd>50 min</dd></div><div><dt>Questões aproximadas, podendo variar</dt><dd>40-50</dd></div><div><dt>Preço informado pela Cisco</dt><dd>US$ 125</dd></div></dl></div></section><div class="container guide-layout"><aside class="guide-toc" aria-label="Nesta página"><p class="toc-title">Nesta página</p><nav><div class="toc-group"><a class="toc-group-label" href="#objetivo">Plano</a><a href="#objetivo">Objetivo do plano</a><a href="#dominios">Domínios do exame</a><a href="#estrategia">Estratégia geral de estudo</a><a href="#rotina">Sessão de 60 minutos</a><a href="#ferramentas">Ferramentas recomendadas</a><a href="#semanas">Plano de 6 semanas</a></div><div class="toc-group"><a class="toc-group-label" href="#checklist">Prova</a><a href="#checklist">Checklist essencial</a><a href="#prontidao">Critério para marcar a prova</a><a href="#exame">Exame e agendamento</a><a href="#cronograma">Cronograma resumido</a><a href="#referencias">Referências</a></div></nav></aside><div class="guide-body"><section id="objetivo" class="guide-section" aria-labelledby="objetivo-title"><div class="section-head"><h2 id="objetivo-title"><span>Plano de Estudos CCST Cybersecurity 100-160</span></h2></div><div class="cert-conteudo"><p><strong>Prof:</strong> Dr. Laerte Peotta de Melo</p>
       <p><strong>Certificação:</strong> Cisco Certified Support Technician - CCST Cybersecurity</p>
       <p><strong>Exame:</strong> 100-160 CCST Cybersecurity</p>
       <p><strong>Quantidade de questões:</strong> aproximadamente 40 a 50 questões, podendo variar conforme a versão do exame.</p>
@@ -512,12 +38,7 @@ a:focus-visible { outline: 2px solid #0b5cad; outline-offset: 2px; border-radius
 
       <div class="callout">
         <strong>Objetivo do plano.</strong> Organizar uma preparação objetiva, progressiva e prática para a certificação CCST Cybersecurity, formando uma base sólida para quem deseja avançar depois para Cisco CyberOps Associate, CCNA Cybersecurity ou trilhas profissionais em operações de segurança.
-      </div>
-    </section>
-
-    <section class="card" id="dominios">
-      <div class="section-title"><span class="dot"></span><h2>Domínios do exame CCST Cybersecurity</h2></div>
-      <p>O exame valida conhecimentos iniciais de cibersegurança, com foco em princípios de segurança, segurança de redes, segurança de endpoints, avaliação de vulnerabilidades, gestão de risco e tratamento de incidentes.</p>
+      </div></div></section><section id="dominios" class="guide-section" aria-labelledby="dominios-title"><div class="section-head"><h2 id="dominios-title"><span>Domínios do exame CCST Cybersecurity</span></h2></div><div class="cert-conteudo"><p>O exame valida conhecimentos iniciais de cibersegurança, com foco em princípios de segurança, segurança de redes, segurança de endpoints, avaliação de vulnerabilidades, gestão de risco e tratamento de incidentes.</p>
       <table>
         <thead>
           <tr><th>Domínio</th><th>Foco de estudo</th><th>Prioridade</th></tr>
@@ -529,12 +50,7 @@ a:focus-visible { outline: 2px solid #0b5cad; outline-offset: 2px; border-radius
           <tr><td>Vulnerability Assessment and Risk Management</td><td>CVE, CVSS, scanner, exposição, probabilidade, impacto e tratamento de risco</td><td>Alta</td></tr>
           <tr><td>Incident Handling</td><td>Eventos, incidentes, logs, escalonamento, contenção, erradicação e recuperação</td><td>Muito alta</td></tr>
         </tbody>
-      </table>
-    </section>
-
-    <section class="card" id="estrategia">
-      <div class="section-title"><span class="dot"></span><h2>Estratégia geral de estudo</h2></div>
-      <p>Com apenas 60 minutos por dia, o estudo deve ser direto, recorrente e orientado a conceitos aplicados. A recomendação é estudar todos os dias, alternando teoria, revisão, questões e laboratórios defensivos simples.</p>
+      </table></div></section><section id="estrategia" class="guide-section" aria-labelledby="estrategia-title"><div class="section-head"><h2 id="estrategia-title"><span>Estratégia geral de estudo</span></h2></div><div class="cert-conteudo"><p>Com apenas 60 minutos por dia, o estudo deve ser direto, recorrente e orientado a conceitos aplicados. A recomendação é estudar todos os dias, alternando teoria, revisão, questões e laboratórios defensivos simples.</p>
       <table>
         <thead>
           <tr><th>Dia</th><th>Atividade principal</th><th>Tempo</th></tr>
@@ -548,12 +64,7 @@ a:focus-visible { outline: 2px solid #0b5cad; outline-offset: 2px; border-radius
           <tr><td>Sábado</td><td>Revisão acumulada</td><td>60 min</td></tr>
           <tr><td>Domingo</td><td>Simulado curto ou revisão leve</td><td>60 min</td></tr>
         </tbody>
-      </table>
-    </section>
-
-    <section class="card" id="rotina">
-      <div class="section-title"><span class="dot"></span><h2>Organização de cada sessão de 60 minutos</h2></div>
-      <div class="grid-3">
+      </table></div></section><section id="rotina" class="guide-section" aria-labelledby="rotina-title"><div class="section-head"><h2 id="rotina-title"><span>Organização de cada sessão de 60 minutos</span></h2></div><div class="cert-conteudo"><div class="grid-3">
         <div class="mini-card">
           <h3>Dia de teoria</h3>
           <table>
@@ -584,12 +95,7 @@ a:focus-visible { outline: 2px solid #0b5cad; outline-offset: 2px; border-radius
             <tr><td>Marcar dúvidas</td><td>5 min</td></tr>
           </table>
         </div>
-      </div>
-    </section>
-
-    <section class="card" id="ferramentas">
-      <div class="section-title"><span class="dot"></span><h2>Ferramentas recomendadas</h2></div>
-      <div class="grid-2">
+      </div></div></section><section id="ferramentas" class="guide-section" aria-labelledby="ferramentas-title"><div class="section-head"><h2 id="ferramentas-title"><span>Ferramentas recomendadas</span></h2></div><div class="cert-conteudo"><div class="grid-2">
         <div class="mini-card">
           <h3>Ambiente de prática</h3>
           <ul>
@@ -609,12 +115,7 @@ a:focus-visible { outline: 2px solid #0b5cad; outline-offset: 2px; border-radius
             <li>Questões de revisão próprias, flashcards e pequenos estudos de caso.</li>
           </ul>
         </div>
-      </div>
-    </section>
-
-    <section class="card" id="semanas">
-      <div class="section-title"><span class="dot"></span><h2>Plano semanal completo - 6 semanas</h2></div>
-      <div class="weeks">
+      </div></div></section><section id="semanas" class="guide-section" aria-labelledby="semanas-title"><div class="section-head"><h2 id="semanas-title"><span>Plano semanal completo - 6 semanas</span></h2></div><div class="cert-conteudo"><div class="weeks">
         <article class="week-card" id="semana-1" data-week="01">
           <h3>Semana 1 - Princípios essenciais de segurança</h3>
           <p><strong>Objetivo:</strong> compreender a base conceitual de cibersegurança e diferenciar ameaça, vulnerabilidade, risco, controle, evento e incidente.</p>
@@ -646,7 +147,7 @@ a:focus-visible { outline: 2px solid #0b5cad; outline-offset: 2px; border-radius
             <tr><td>Questões e revisão</td><td>1h</td></tr>
           </table>
           <h4>Topologia conceitual</h4>
-          <pre><code>Internet -> Firewall -> DMZ -> Servidor Web
+          <pre data-sem-terminal><code>Internet -> Firewall -> DMZ -> Servidor Web
                   |
                   +-> Rede Interna -> Estações de trabalho
                   |
@@ -667,7 +168,7 @@ a:focus-visible { outline: 2px solid #0b5cad; outline-offset: 2px; border-radius
             <tr><td>Questões e revisão</td><td>1h</td></tr>
           </table>
           <h4>Checklist mínimo</h4>
-          <pre><code>- Sistema operacional atualizado
+          <pre data-sem-terminal><code>- Sistema operacional atualizado
 - Antivírus ou EDR ativo
 - Firewall local habilitado
 - Usuário sem privilégio administrativo
@@ -707,7 +208,7 @@ a:focus-visible { outline: 2px solid #0b5cad; outline-offset: 2px; border-radius
             <tr><td>Questões e revisão</td><td>1h</td></tr>
           </table>
           <h4>Cenário de estudo</h4>
-          <pre><code>Um computador interno começou a enviar tráfego suspeito para a Internet.
+          <pre data-sem-terminal><code>Um computador interno começou a enviar tráfego suspeito para a Internet.
 1. Identificar o evento
 2. Classificar a severidade
 3. Isolar o host, se necessário
@@ -732,12 +233,7 @@ a:focus-visible { outline: 2px solid #0b5cad; outline-offset: 2px; border-radius
           <h4>Revisão final</h4>
           <p>Antes da prova, o aluno deve explicar os principais termos sem consulta e acertar simulados de forma consistente.</p>
         </article>
-      </div>
-    </section>
-
-    <section class="card" id="checklist">
-      <div class="section-title"><span class="dot"></span><h2>Checklist essencial para a prova</h2></div>
-      <div class="grid-2">
+      </div></div></section><section id="checklist" class="guide-section" aria-labelledby="checklist-title"><div class="section-head"><h2 id="checklist-title"><span>Checklist essencial para a prova</span></h2></div><div class="cert-conteudo"><div class="grid-2">
         <div class="mini-card">
           <h3>Conceitos que devem estar claros</h3>
           <ul>
@@ -760,12 +256,7 @@ a:focus-visible { outline: 2px solid #0b5cad; outline-offset: 2px; border-radius
             <li>Containment, eradication, recovery e lessons learned.</li>
           </ul>
         </div>
-      </div>
-    </section>
-
-    <section class="card" id="prontidao">
-      <div class="section-title"><span class="dot"></span><h2>Critério para marcar a prova</h2></div>
-      <p>Recomenda-se marcar a prova quando os seguintes critérios forem atendidos:</p>
+      </div></div></section><section id="prontidao" class="guide-section" aria-labelledby="prontidao-title"><div class="section-head"><h2 id="prontidao-title"><span>Critério para marcar a prova</span></h2></div><div class="cert-conteudo"><p>Recomenda-se marcar a prova quando os seguintes critérios forem atendidos:</p>
       <table>
         <thead>
           <tr><th>Habilidade</th><th>Meta</th></tr>
@@ -781,12 +272,7 @@ a:focus-visible { outline: 2px solid #0b5cad; outline-offset: 2px; border-radius
       </table>
       <div class="callout warning">
         <strong>Observação.</strong> A CCST Cybersecurity é uma certificação de entrada. Para uma trilha mais forte em cibersegurança, use este plano como base e avance para Cisco CyberOps Associate, CCNA Cybersecurity ou CCNP Cybersecurity.
-      </div>
-    </section>
-
-    <section class="card" id="exame">
-      <div class="section-title"><span class="dot"></span><h2>Informações do exame e agendamento</h2></div>
-      <p>O exame <strong>100-160 CCST Cybersecurity</strong> possui duração oficial de <strong>50 minutos</strong>. A Cisco não informa publicamente um número fixo de questões na página do exame; por isso, para fins de planejamento, recomenda-se considerar aproximadamente <strong>40 a 50 questões</strong>, com possibilidade de variação conforme a versão aplicada.</p>
+      </div></div></section><section id="exame" class="guide-section" aria-labelledby="exame-title"><div class="section-head"><h2 id="exame-title"><span>Informações do exame e agendamento</span></h2></div><div class="cert-conteudo"><p>O exame <strong>100-160 CCST Cybersecurity</strong> possui duração oficial de <strong>50 minutos</strong>. A Cisco não informa publicamente um número fixo de questões na página do exame; por isso, para fins de planejamento, recomenda-se considerar aproximadamente <strong>40 a 50 questões</strong>, com possibilidade de variação conforme a versão aplicada.</p>
 
       <div class="grid-3">
         <div class="mini-card">
@@ -822,13 +308,7 @@ a:focus-visible { outline: 2px solid #0b5cad; outline-offset: 2px; border-radius
 
       <div class="callout">
         <strong>Orientação para o aluno.</strong> Antes de marcar a prova, confirme a disponibilidade de idioma, modalidade, centro autorizado, prova online e eventuais taxas diretamente nos ambientes oficiais da Cisco, Pearson VUE e Certiport, pois essas opções podem variar por país, cidade e período.
-      </div>
-    </section>
-
-
-    <section class="card" id="cronograma">
-      <div class="section-title"><span class="dot"></span><h2>Cronograma resumido</h2></div>
-      <table>
+      </div></div></section><section id="cronograma" class="guide-section" aria-labelledby="cronograma-title"><div class="section-head"><h2 id="cronograma-title"><span>Cronograma resumido</span></h2></div><div class="cert-conteudo"><table>
         <thead><tr><th>Semana</th><th>Tema principal</th><th>Carga</th></tr></thead>
         <tbody>
           <tr><td>1</td><td>Princípios essenciais de segurança</td><td>7h</td></tr>
@@ -839,23 +319,11 @@ a:focus-visible { outline: 2px solid #0b5cad; outline-offset: 2px; border-radius
           <tr><td>6</td><td>Revisão final e simulado</td><td>7h</td></tr>
           <tr><td><strong>Total</strong></td><td><strong>Plano completo</strong></td><td><strong>42h</strong></td></tr>
         </tbody>
-      </table>
-    </section>
-
-    <section class="card" id="referencias">
-      <div class="section-title"><span class="dot"></span><h2>Referências e links úteis</h2></div>
-      <ul>
+      </table></div></section><section id="referencias" class="guide-section" aria-labelledby="referencias-title"><div class="section-head"><h2 id="referencias-title"><span>Referências e links úteis</span></h2></div><div class="cert-conteudo"><ul>
         <li><a href="https://www.cisco.com/site/us/en/learn/training-certifications/exams/ccst-cybersecurity.html" target="_blank" rel="noopener">Página oficial do exame Cisco CCST Cybersecurity 100-160</a></li>
         <li><a href="https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics" target="_blank" rel="noopener">Tópicos oficiais do exame no Cisco Learning Network</a></li>
         <li><a href="https://www.netacad.com/" target="_blank" rel="noopener">Cisco Networking Academy</a></li>
         <li><a href="https://www.ciscopress.com/store/cisco-certified-support-technician-ccst-cybersecurity-9780138203924" target="_blank" rel="noopener">Cisco Press - CCST Cybersecurity 100-160 Official Cert Guide</a></li>
-      </ul>
-    </section>
-  </main>
-
-  <footer class="pt-rodape">
-  <p><strong>Prof. Dr. Laerte Peotta de Melo</strong> · Universidade de Brasília (UnB) · <a href="../index.html">peotta.github.io</a></p>
-</footer>
-
-</body>
+      </ul></div></section><p class="callout cert-outras">Outros planos de certificação:<!-- --> <span><a href="/certificacoes/ccna.html">CCNA</a></span><span> · <a href="/certificacoes/ccna-cybersecurity.html">CCNA Cybersecurity</a></span><span> · <a href="/certificacoes/fortinet.html">Fortinet NSE</a></span>.</p></div></div></main><footer class="site-footer"><div class="container footer-inner"><p><span class="prompt">©</span> <span>2026</span> <!-- -->Prof. Dr. Laerte Peotta de Melo - Universidade de Brasília (UnB) - Departamento de Engenharia Elétrica.</p><div class="footer-links"><a href="#topo">Voltar ao topo ↑</a></div></div></footer></div>
+  </body>
 </html>
