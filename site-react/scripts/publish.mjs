@@ -21,6 +21,10 @@ const PAGES = [
   'labs/lab03-protocolos.html',
   'labs/lab04-ataques.html',
   'labs/lab05-ferramentas.html',
+  'guias/linux.html',
+  'guias/windows-redes.html',
+  'guias/index-linux.html',
+  'guias/ravens.html',
 ];
 
 const bundleSrc = path.join(dist, 'assets', 'react');

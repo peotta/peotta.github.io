@@ -76,7 +76,6 @@ peotta.github.io/
 ├── orientacao/                    # 🎓 Orientação de Pós-Graduação
 │   └── mestrado-ppee.html
 ├── assets/                        # 🎨 Recursos Estáticos Compartilhados
-│   ├── style.css, app.js, m3m4.js # Estilo e scripts do curso de Linux (guias/index-linux.html)
 │   ├── react/                     # Build de produção do portal (gerado por site-react, não editar)
 │   └── img/                       # Imagens e banners (kebab-case)
 │       ├── foto-perfil-unb.webp, foto-perfil-og.jpg
@@ -91,7 +90,7 @@ peotta.github.io/
 
 ## 🚀 Como Executar e Testar Localmente
 
-Por se tratar de um site estático publicado no GitHub Pages, não há dependência de servidor em produção. As páginas de guias, laboratórios e certificações são HTML puro; o portal (`index.html`, `guias/dicas.html` e `orientacao/mestrado-ppee.html`) é gerado a partir de `site-react/` (React + Vite) e o resultado fica em `assets/react/`.
+Por se tratar de um site estático publicado no GitHub Pages, não há dependência de servidor em produção. As páginas de certificações e `guias/dht22.html` são HTML puro; o portal (`index.html`), os guias (`guias/`, exceto `dht22.html`), `orientacao/mestrado-ppee.html` e os laboratórios (`labs/`) são gerados a partir de `site-react/` (React + Vite) e o resultado fica em `assets/react/`.
 
 ### Alterar o portal React
 

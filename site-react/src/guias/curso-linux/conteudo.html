@@ -1,6 +1,826 @@
-(function(){
-var html = `
-<!-- ══════════ MÓDULO 3 ══════════ -->
+<!-- Conteúdo de guias/index-linux.html (módulos e referências). As avaliações são renderizadas pelo React. -->
+<section id="mapa">
+<div class="module-title"><span class="num">Mapa</span><h2>Organização acadêmica do curso</h2></div>
+<div class="timeline">
+  <div><strong>1. Teoria</strong><span>conceito, contexto e risco</span></div>
+  <div><strong>2. Diagrama</strong><span>visualização da arquitetura</span></div>
+  <div><strong>3. Comando</strong><span>finalidade e sintaxe</span></div>
+  <div><strong>4. Saída</strong><span>o que observar</span></div>
+  <div><strong>5. Prática</strong><span>execução em laboratório</span></div>
+  <div><strong>6. Avaliação</strong><span>questões objetivas</span></div>
+</div>
+</section>
+
+<section class="module module-block" id="m1">
+<div class="module-title"><span class="num">Módulo 1</span><h2>Fundamentos Linux</h2></div>
+<p class="lead">Do Unix ao shell: visão histórica e conceitual, terminal, árvore de diretórios, documentação e comandos essenciais - tudo conectado à prática de redes.</p>
+<div class="module-map">
+  <a class="mini-card" href="#m1-a1"><strong>Aula 1.1 - Unix, GNU/Linux e distribuições</strong><span>Origem, filosofia e por que o Linux domina infraestruturas de rede.</span></a>
+  <a class="mini-card" href="#m1-a2"><strong>Aula 1.2 - Kernel, shell e syscalls</strong><span>Arquitetura de camadas: usuário, espaço de kernel e hardware.</span></a>
+  <a class="mini-card" href="#m1-a3"><strong>Aula 1.3 - Hierarquia de diretórios (FHS)</strong><span>Localizar configurações, logs, binários e sistemas de arquivo virtuais.</span></a>
+  <a class="mini-card" href="#m1-a4"><strong>Aula 1.4 - Navegação, arquivos e pipes</strong><span>Terminal autônomo: pipes, redirecionamento e documentação interna.</span></a>
+</div>
+
+<!-- M1-A1 -->
+<article class="lesson" id="m1-a1">
+<div class="lesson-head"><span class="lesson-code">M1-A1</span><h3>Aula 1.1 - Unix, GNU/Linux e distribuições</h3></div>
+<p class="objective"><strong>Objetivo:</strong> Compreender a origem do Linux, o papel das distribuições e por que servidores, redes e segurança usam amplamente ambientes Unix-like.</p>
+
+<div class="theory">
+<h4>Teoria essencial</h4>
+<ul>
+  <li><strong>Unix (1969, Bell Labs):</strong> sistema multitarefa e multiusuário que introduziu a filosofia de <em>ferramentas pequenas, combinadas por texto</em>. Cada programa faz uma coisa bem; a composição cria poder.</li>
+  <li><strong>GNU (1983, Richard Stallman):</strong> projeto para criar um sistema operacional livre compatível com Unix. Produziu compiladores (GCC), editores (Emacs), shell (bash) e centenas de utilitários - mas não o kernel.</li>
+  <li><strong>Linux (1991, Linus Torvalds):</strong> o kernel que completou o sistema GNU. A combinação GNU/Linux forma o que popularmente chamamos de "Linux".</li>
+  <li><strong>Distribuição:</strong> integração de kernel + shell + bibliotecas + gerenciador de pacotes + documentação + comunidade. Exemplos: Debian, Ubuntu, RHEL, Fedora, Arch.</li>
+  <li><strong>Relevância para redes:</strong> mais de 70 % dos servidores, 90 % da infraestrutura em nuvem, roteadores comerciais (Cisco IOS-XE, Junos) e switches correm Linux ou derivados Unix.</li>
+</ul>
+</div>
+
+<div class="callout callout-info">
+<strong>Conceito-chave: filosofia Unix</strong>
+"Escreva programas que façam uma coisa e façam bem. Escreva programas que trabalhem juntos. Escreva programas que tratem texto como interface universal." - Doug McIlroy, 1978.
+Essa filosofia é o motivo pelo qual <code>grep | awk | sort | uniq</code> é mais poderoso que qualquer ferramenta monolítica.
+</div>
+
+<h4>Famílias de distribuições Linux</h4>
+<table class="table">
+<thead><tr><th>Família</th><th>Distribuições</th><th>Gerenciador</th><th>Uso típico em redes</th></tr></thead>
+<tbody>
+<tr><td><strong>Debian</strong></td><td>Debian, Ubuntu, Kali Linux, Raspberry Pi OS</td><td>apt / dpkg</td><td>Laboratórios, servidores web, pentest (Kali)</td></tr>
+<tr><td><strong>Red Hat</strong></td><td>RHEL, Rocky Linux, AlmaLinux, Fedora, CentOS</td><td>dnf / rpm</td><td>Servidores corporativos, ambientes certificados</td></tr>
+<tr><td><strong>SUSE</strong></td><td>openSUSE Leap, SLES</td><td>zypper / rpm</td><td>Telecomunicações, mainframe</td></tr>
+<tr><td><strong>Arch</strong></td><td>Arch Linux, Manjaro</td><td>pacman</td><td>Uso avançado, customização total</td></tr>
+</tbody>
+</table>
+
+<div class="callout callout-tip">
+<strong>Dica para engenheiros de redes</strong>
+Em laboratórios acadêmicos, prefira <strong>Ubuntu Server LTS</strong> (suporte de 5 anos). Em ambientes corporativos, RHEL/Rocky Linux são os mais exigidos no mercado. Em testes de segurança, Kali Linux já traz ferramentas instaladas.
+</div>
+
+<h4>Comandos explicados</h4>
+<pre class="cmd"><code><span class="tok-prompt">$</span> <span class="tok-cmd">uname</span> <span class="tok-opt">-a</span>          <span class="tok-comment"># Kernel, hostname, arquitetura e data de compilação</span>
+<span class="tok-prompt">$</span> <span class="tok-cmd">cat</span> <span class="tok-path">/etc/os-release</span> <span class="tok-comment"># Nome e versão da distribuição</span>
+<span class="tok-prompt">$</span> <span class="tok-cmd">hostnamectl</span>       <span class="tok-comment"># Hostname, distro, kernel e tipo de virtualização</span>
+<span class="tok-prompt">$</span> <span class="tok-cmd">lsb_release</span> <span class="tok-opt">-a</span>   <span class="tok-comment"># Resumo da distro (requer lsb-release instalado)</span>
+<span class="tok-prompt">$</span> <span class="tok-cmd">whoami</span>            <span class="tok-comment"># Usuário efetivo da sessão</span></code></pre>
+<pre class="output"><code>Linux debian 6.1.0-21-amd64 #1 SMP PREEMPT_DYNAMIC Debian 6.1.90-1 x86_64 GNU/Linux
+PRETTY_NAME="Debian GNU/Linux 12 (bookworm)"
+NAME="Debian GNU/Linux"
+VERSION_ID="12"
+ID=debian
+   Static hostname: srv-redes
+         Icon name: computer-vm
+           Chassis: vm
+        Machine ID: a3f2...
+           Boot ID: c91e...
+  Operating System: Debian GNU/Linux 12 (bookworm)
+            Kernel: Linux 6.1.0-21-amd64
+      Architecture: x86-64
+   Virtualization: kvm</code></pre>
+
+<div class="activity">
+<h4>Atividade prática exigida</h4>
+<ol>
+  <li>Identifique distribuição, versão, kernel e arquitetura.</li>
+  <li>Descubra a família da distribuição e qual gerenciador de pacotes ela usa.</li>
+  <li>Explique a diferença entre "Linux como kernel" e "Linux como distribuição".</li>
+  <li>Pesquise qual distro é mais utilizada em servidores de ISP na sua região.</li>
+</ol>
+<p><strong>Entrega:</strong> relatório Markdown - comando, saída, interpretação e conclusão.</p>
+</div>
+</article>
+
+<!-- M1-A2 -->
+<article class="lesson" id="m1-a2">
+<div class="lesson-head"><span class="lesson-code">M1-A2</span><h3>Aula 1.2 - Kernel, shell e chamadas de sistema</h3></div>
+<p class="objective"><strong>Objetivo:</strong> Entender que comandos não falam diretamente com o hardware: o shell interpreta, programas executam syscalls e o kernel gerencia todos os recursos.</p>
+
+<div class="theory">
+<h4>Teoria essencial</h4>
+<ul>
+  <li><strong>Kernel:</strong> núcleo do SO. Controla processos, memória, sistema de arquivos, dispositivos e rede. Roda em <em>modo privilegiado</em> (Ring 0 na arquitetura x86), com acesso irrestrito ao hardware.</li>
+  <li><strong>User Space:</strong> onde rodam aplicações, shell e bibliotecas. Operam em Ring 3 - sem acesso direto ao hardware. Para acessar recursos do kernel, precisam fazer syscalls.</li>
+  <li><strong>Syscall (chamada de sistema):</strong> mecanismo de solicitação controlada ao kernel. Ex: <code>open()</code> para abrir arquivo, <code>socket()</code> para criar socket de rede, <code>send()</code>/<code>recv()</code> para transmitir dados.</li>
+  <li><strong>Shell:</strong> interpretador de comandos que recebe texto do usuário, faz expansões (variáveis, globs, subshells), e cria processos (fork + exec) para cada comando.</li>
+  <li><strong>Importância para segurança:</strong> a separação kernel/user impede que processos comuns acessem memória de outros processos ou hardware diretamente - base do isolamento de segurança.</li>
+</ul>
+</div>
+
+<h4>Diagrama: Arquitetura de camadas do Linux</h4>
+<div class="svg-wrap">
+<svg viewBox="0 0 680 340" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:680px;display:block;margin:0 auto;">
+  <defs>
+    <marker id="arw" markerWidth="7" markerHeight="5" refX="7" refY="2.5" orient="auto">
+      <polygon points="0 0,7 2.5,0 5" fill="#006633"/>
+    </marker>
+  </defs>
+  <rect width="680" height="340" fill="#ffffff" rx="10"/>
+  <!-- Hardware -->
+  <rect x="10" y="285" width="660" height="46" fill="rgba(91, 103, 118, 0.14)" rx="7" stroke="rgba(217, 222, 229, 0.60)" stroke-width="1"/>
+  <text x="340" y="302" text-anchor="middle" font-family="Courier New" font-size="9" font-weight="900" fill="#5b6776" letter-spacing="2">HARDWARE</text>
+  <text x="90"  y="321" text-anchor="middle" font-family="Courier New" font-size="9" fill="#0b6e80">CPU</text>
+  <text x="210" y="321" text-anchor="middle" font-family="Courier New" font-size="9" fill="#0b6e80">RAM</text>
+  <text x="340" y="321" text-anchor="middle" font-family="Courier New" font-size="9" fill="#0b6e80">DISCO</text>
+  <text x="470" y="321" text-anchor="middle" font-family="Courier New" font-size="9" fill="#0b6e80">PLACA DE REDE</text>
+  <text x="600" y="321" text-anchor="middle" font-family="Courier New" font-size="9" fill="#0b6e80">USB/PCI</text>
+  <!-- Kernel Space -->
+  <rect x="10" y="120" width="660" height="155" fill="rgba(179, 38, 30, 0.05)" rx="7" stroke="rgba(179, 38, 30, 0.22)" stroke-width="1"/>
+  <text x="340" y="138" text-anchor="middle" font-family="Courier New" font-size="9" font-weight="900" fill="#b3261e" letter-spacing="2">KERNEL SPACE - Ring 0</text>
+  <!-- Scheduler -->
+  <rect x="22"  y="148" width="130" height="42" fill="rgba(179, 38, 30, 0.13)" rx="5" stroke="rgba(179, 38, 30, 0.22)" stroke-width="1"/>
+  <text x="87"  y="165" text-anchor="middle" font-family="Courier New" font-size="8" font-weight="700" fill="#b3261e">Scheduler</text>
+  <text x="87"  y="178" text-anchor="middle" font-family="Courier New" font-size="7" fill="#b3261e">Processos/CPU</text>
+  <!-- Memory -->
+  <rect x="160" y="148" width="130" height="42" fill="rgba(179, 38, 30, 0.13)" rx="5" stroke="rgba(179, 38, 30, 0.22)" stroke-width="1"/>
+  <text x="225" y="165" text-anchor="middle" font-family="Courier New" font-size="8" font-weight="700" fill="#b3261e">Memória</text>
+  <text x="225" y="178" text-anchor="middle" font-family="Courier New" font-size="7" fill="#b3261e">Paginação/Swap</text>
+  <!-- Network Stack -->
+  <rect x="298" y="148" width="130" height="42" fill="rgba(179, 38, 30, 0.13)" rx="5" stroke="rgba(179, 38, 30, 0.22)" stroke-width="1"/>
+  <text x="363" y="165" text-anchor="middle" font-family="Courier New" font-size="8" font-weight="700" fill="#b3261e">Stack TCP/IP</text>
+  <text x="363" y="178" text-anchor="middle" font-family="Courier New" font-size="7" fill="#b3261e">Sockets/Filtros</text>
+  <!-- VFS -->
+  <rect x="436" y="148" width="100" height="42" fill="rgba(179, 38, 30, 0.13)" rx="5" stroke="rgba(179, 38, 30, 0.22)" stroke-width="1"/>
+  <text x="486" y="165" text-anchor="middle" font-family="Courier New" font-size="8" font-weight="700" fill="#b3261e">VFS</text>
+  <text x="486" y="178" text-anchor="middle" font-family="Courier New" font-size="7" fill="#b3261e">ext4/xfs/tmpfs</text>
+  <!-- LSM -->
+  <rect x="544" y="148" width="116" height="42" fill="rgba(106, 61, 168, 0.10)" rx="5" stroke="rgba(106, 61, 168, 0.22)" stroke-width="1"/>
+  <text x="602" y="165" text-anchor="middle" font-family="Courier New" font-size="8" font-weight="700" fill="#6a3da8">LSM</text>
+  <text x="602" y="178" text-anchor="middle" font-family="Courier New" font-size="7" fill="#6a3da8">SELinux/AppArmor</text>
+  <!-- Device Drivers -->
+  <rect x="22" y="200" width="638" height="36" fill="rgba(168, 80, 10, 0.07)" rx="5" stroke="rgba(168, 80, 10, 0.22)" stroke-width="1"/>
+  <text x="341" y="215" text-anchor="middle" font-family="Courier New" font-size="8" font-weight="700" fill="#a8500a">Drivers de Dispositivo</text>
+  <text x="341" y="228" text-anchor="middle" font-family="Courier New" font-size="7" fill="#a8500a">placa de rede · controladora de disco · USB · áudio · framebuffer · serial…</text>
+  <!-- Syscall line -->
+  <line x1="10" y1="118" x2="670" y2="118" stroke="#003366" stroke-width="2" stroke-dasharray="5,3"/>
+  <rect x="218" y="108" width="244" height="14" fill="#ffffff" rx="3"/>
+  <text x="340" y="119" text-anchor="middle" font-family="Courier New" font-size="8" font-weight="900" fill="#006633" letter-spacing="1">── INTERFACE DE SYSCALLS ──</text>
+  <!-- User Space -->
+  <rect x="10" y="15" width="660" height="96" fill="rgba(11, 110, 128, 0.05)" rx="7" stroke="rgba(11, 110, 128, 0.22)" stroke-width="1"/>
+  <text x="340" y="32" text-anchor="middle" font-family="Courier New" font-size="9" font-weight="900" fill="#0b6e80" letter-spacing="2">USER SPACE - Ring 3</text>
+  <!-- Applications -->
+  <rect x="22" y="40" width="175" height="42" fill="rgba(11, 110, 128, 0.10)" rx="5" stroke="rgba(11, 110, 128, 0.22)" stroke-width="1"/>
+  <text x="109" y="57" text-anchor="middle" font-family="Courier New" font-size="8" font-weight="700" fill="#0b6e80">Aplicações</text>
+  <text x="109" y="70" text-anchor="middle" font-family="Courier New" font-size="7" fill="#0b6e80">curl ssh vim ping ps nmap…</text>
+  <!-- Shell -->
+  <rect x="207" y="40" width="175" height="42" fill="rgba(0, 102, 51, 0.08)" rx="5" stroke="rgba(0, 51, 102, 0.22)" stroke-width="1"/>
+  <text x="294" y="57" text-anchor="middle" font-family="Courier New" font-size="8" font-weight="700" fill="#006633">Shell</text>
+  <text x="294" y="70" text-anchor="middle" font-family="Courier New" font-size="7" fill="#006633">bash · zsh · fish · dash</text>
+  <!-- Libraries -->
+  <rect x="392" y="40" width="268" height="42" fill="rgba(168, 80, 10, 0.07)" rx="5" stroke="rgba(168, 80, 10, 0.22)" stroke-width="1"/>
+  <text x="526" y="57" text-anchor="middle" font-family="Courier New" font-size="8" font-weight="700" fill="#a8500a">Bibliotecas de Sistema</text>
+  <text x="526" y="70" text-anchor="middle" font-family="Courier New" font-size="7" fill="#a8500a">glibc · musl · libpthread · OpenSSL…</text>
+  <!-- Arrows -->
+  <line x1="340" y1="91"  x2="340" y2="108" stroke="#003366" stroke-width="1.5" marker-end="url(#arw)"/>
+  <line x1="340" y1="248" x2="340" y2="280" stroke="#003366" stroke-width="1.5" marker-end="url(#arw)"/>
+</svg>
+<figcaption>Fig. 1 - Arquitetura de camadas do Linux. O kernel media todo acesso ao hardware; aplicações nunca acessam hardware diretamente.</figcaption>
+</div>
+
+<h4>Chamadas de sistema relevantes para redes</h4>
+<table class="table">
+<thead><tr><th>Syscall</th><th>O que faz</th><th>Exemplo de uso</th></tr></thead>
+<tbody>
+<tr><td><code>socket()</code></td><td>Cria um socket de rede</td><td>Qualquer aplicação cliente/servidor</td></tr>
+<tr><td><code>bind()</code></td><td>Associa socket a endereço/porta</td><td>Servidor HTTP ouvindo na porta 80</td></tr>
+<tr><td><code>connect()</code></td><td>Inicia conexão TCP</td><td>curl abrindo conexão HTTPS</td></tr>
+<tr><td><code>send()/recv()</code></td><td>Envia/recebe dados</td><td>Transferência de dados em qualquer protocolo</td></tr>
+<tr><td><code>open()</code></td><td>Abre arquivo (retorna file descriptor)</td><td>cat, ls lendo /proc/net/tcp</td></tr>
+<tr><td><code>fork()/exec()</code></td><td>Cria processo filho / substitui imagem</td><td>Shell criando cada comando</td></tr>
+</tbody>
+</table>
+
+<div class="callout callout-warn">
+<strong>Atenção - segurança</strong>
+A separação entre kernel space e user space é a principal barreira de segurança do SO. Vulnerabilidades de <em>privilege escalation</em> geralmente exploram falhas que permitem que código de user space execute com privilégios de Ring 0. Por isso, manter o kernel atualizado é obrigação, não opção.
+</div>
+
+<h4>Comandos explicados</h4>
+<pre class="cmd"><code><span class="tok-prompt">$</span> <span class="tok-cmd">echo</span> <span class="tok-var">$SHELL</span>                          <span class="tok-comment"># Shell padrão configurado na conta</span>
+<span class="tok-prompt">$</span> <span class="tok-cmd">ps</span> <span class="tok-opt">-p</span> <span class="tok-var">$$</span>                           <span class="tok-comment"># Processo do shell atual (PID e nome)</span>
+<span class="tok-prompt">$</span> <span class="tok-cmd">strace</span> <span class="tok-opt">-c</span> <span class="tok-cmd">ls</span> <span class="tok-op">&gt;</span><span class="tok-path">/dev/null</span> 2&gt;&amp;1       <span class="tok-comment"># Resume syscalls feitas por ls</span>
+<span class="tok-prompt">$</span> <span class="tok-cmd">strace</span> <span class="tok-opt">-e</span> trace=network <span class="tok-cmd">curl</span> -s http://1.1.1.1 <span class="tok-op">&gt;</span><span class="tok-path">/dev/null</span> <span class="tok-comment"># Syscalls de rede do curl</span>
+<span class="tok-prompt">$</span> <span class="tok-cmd">dmesg</span> <span class="tok-op">|</span> <span class="tok-cmd">tail</span> <span class="tok-opt">-20</span>                  <span class="tok-comment"># Mensagens recentes do kernel</span>
+<span class="tok-prompt">$</span> <span class="tok-cmd">cat</span> <span class="tok-path">/proc/version</span>                  <span class="tok-comment"># Versão do kernel e compilador usado</span></code></pre>
+<pre class="output"><code>/bin/bash
+  PID TTY          TIME CMD
+ 1234 pts/0    00:00:00 bash
+
+% time     seconds  usecs/call     calls    errors syscall
+------ ----------- ----------- --------- --------- ----------------
+ 28.45    0.000112          11        10           read
+ 24.88    0.000098           8        12         2 openat
+ 18.52    0.000073           6        12           mmap
+ ...
+socket(AF_INET, SOCK_STREAM, IPPROTO_TCP) = 3
+connect(3, {sa_family=AF_INET, sin_port=htons(80), sin_addr=...}, 16)</code></pre>
+
+<div class="activity">
+<h4>Atividade prática exigida</h4>
+<ol>
+  <li>Desenhe o fluxo completo: Usuário → Shell → Programa → Syscall → Kernel → Hardware.</li>
+  <li>Use <code>strace -e trace=network</code> em um comando de rede e identifique a syscall <code>connect()</code>.</li>
+  <li>Compare a saída de <code>echo $SHELL</code> e <code>ps -p $$</code> - eles sempre batem? Por quê?</li>
+  <li>Explique por que <code>dmesg</code> pode exigir privilégios em sistemas modernos.</li>
+</ol>
+<p><strong>Entrega:</strong> relatório Markdown - comando, saída, interpretação e conclusão.</p>
+</div>
+</article>
+
+<!-- M1-A3 -->
+<article class="lesson" id="m1-a3">
+<div class="lesson-head"><span class="lesson-code">M1-A3</span><h3>Aula 1.3 - Hierarquia de diretórios Linux (FHS)</h3></div>
+<p class="objective"><strong>Objetivo:</strong> Localizar configurações, logs, usuários, binários, dispositivos e arquivos virtuais do kernel com segurança e precisão.</p>
+
+<div class="theory">
+<h4>Teoria essencial</h4>
+<ul>
+  <li><strong>FHS - Filesystem Hierarchy Standard:</strong> padrão que define onde cada tipo de arquivo deve residir. Garante previsibilidade entre distros.</li>
+  <li><strong>Raiz única (<code>/</code>):</strong> Linux usa uma árvore única. Discos, partições e dispositivos de rede são <em>montados</em> como subdiretórios - não existem letras de unidade como no Windows.</li>
+  <li><strong>Inode:</strong> estrutura interna que armazena metadados (permissões, dono, timestamps, tamanho, ponteiros para blocos). O <em>nome</em> do arquivo é apenas uma entrada de diretório que aponta para o inode.</li>
+  <li><strong>Sistemas de arquivos virtuais:</strong> <code>/proc</code> e <code>/sys</code> não existem em disco - são gerados pelo kernel em tempo real, expondo estado interno. <code>/dev</code> é gerenciado pelo <code>udev</code>.</li>
+  <li><strong>Implicação para redes:</strong> configurações de interfaces de rede ficam em <code>/etc/network/</code> ou <code>/etc/netplan/</code>; logs em <code>/var/log/</code>; dispositivos de rede em <code>/sys/class/net/</code>.</li>
+</ul>
+</div>
+
+<h4>Mapa visual da hierarquia</h4>
+<div class="svg-wrap">
+<svg viewBox="0 0 960 430" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:960px;display:block;margin:0 auto;">
+  <rect width="960" height="430" fill="#ffffff" rx="10"/>
+
+  <!-- ROOT -->
+  <rect x="420" y="10" width="120" height="34" fill="rgba(0, 102, 51, 0.15)" rx="6" stroke="rgba(0, 51, 102, 0.22)" stroke-width="1.5"/>
+  <text x="480" y="33" text-anchor="middle" font-family="Courier New" font-size="13" font-weight="900" fill="#006633">/</text>
+
+  <!-- Root drop + horizontal trunk -->
+  <line x1="480" y1="44" x2="480" y2="58" stroke="#003366" stroke-width="1" stroke-dasharray="3,2"/>
+  <line x1="48"  y1="58" x2="912" y2="58" stroke="rgba(0, 51, 102, 0.22)" stroke-width="1"/>
+
+  <!-- Vertical drops to L1 boxes (centers: 48,144,240,336,432,528,624,720,816,912) -->
+  <line x1="48"  y1="58" x2="48"  y2="68" stroke="rgba(0, 51, 102, 0.22)" stroke-width="1"/>
+  <line x1="144" y1="58" x2="144" y2="68" stroke="rgba(0, 51, 102, 0.22)" stroke-width="1"/>
+  <line x1="240" y1="58" x2="240" y2="68" stroke="rgba(0, 51, 102, 0.22)" stroke-width="1"/>
+  <line x1="336" y1="58" x2="336" y2="68" stroke="rgba(0, 51, 102, 0.22)" stroke-width="1"/>
+  <line x1="432" y1="58" x2="432" y2="68" stroke="rgba(0, 51, 102, 0.22)" stroke-width="1"/>
+  <line x1="528" y1="58" x2="528" y2="68" stroke="rgba(0, 51, 102, 0.22)" stroke-width="1"/>
+  <line x1="624" y1="58" x2="624" y2="68" stroke="rgba(0, 51, 102, 0.22)" stroke-width="1"/>
+  <line x1="720" y1="58" x2="720" y2="68" stroke="rgba(0, 51, 102, 0.22)" stroke-width="1"/>
+  <line x1="816" y1="58" x2="816" y2="68" stroke="rgba(0, 51, 102, 0.22)" stroke-width="1"/>
+  <line x1="912" y1="58" x2="912" y2="68" stroke="rgba(0, 51, 102, 0.22)" stroke-width="1"/>
+
+  <!-- ── L1 BOXES (x=center-44, width=88, height=66) ── -->
+  <!-- /bin  center=48  x=4 -->
+  <rect x="4"   y="68" width="88" height="66" fill="rgba(11, 110, 128, 0.08)" rx="5" stroke="rgba(11, 110, 128, 0.22)"  stroke-width="1"/>
+  <text x="48"  y="88"  text-anchor="middle" font-family="Courier New" font-size="11" font-weight="900" fill="#0b6e80">/bin</text>
+  <text x="48"  y="104" text-anchor="middle" font-family="Courier New" font-size="10" fill="#5b6776">Binários</text>
+  <text x="48"  y="128" text-anchor="middle" font-family="Courier New" font-size="10" fill="#5b6776">essenciais</text>
+
+  <!-- /boot center=144 x=100 -->
+  <rect x="100" y="68" width="88" height="66" fill="rgba(11, 110, 128, 0.08)" rx="5" stroke="rgba(11, 110, 128, 0.22)"  stroke-width="1"/>
+  <text x="144" y="88"  text-anchor="middle" font-family="Courier New" font-size="11" font-weight="900" fill="#0b6e80">/boot</text>
+  <text x="144" y="104" text-anchor="middle" font-family="Courier New" font-size="10" fill="#5b6776">Kernel e</text>
+  <text x="144" y="120" text-anchor="middle" font-family="Courier New" font-size="10" fill="#5b6776">bootloader</text>
+
+  <!-- /dev  center=240 x=196 -->
+  <rect x="196" y="68" width="88" height="66" fill="rgba(168, 80, 10, 0.07)" rx="5" stroke="rgba(168, 80, 10, 0.22)" stroke-width="1"/>
+  <text x="240" y="88"  text-anchor="middle" font-family="Courier New" font-size="11" font-weight="900" fill="#a8500a">/dev</text>
+  <text x="240" y="104" text-anchor="middle" font-family="Courier New" font-size="10" fill="#5b6776">Dispositivos</text>
+  <text x="240" y="120" text-anchor="middle" font-family="Courier New" font-size="10" fill="#5b6776">(virtual)</text>
+
+  <!-- /etc  center=336 x=292 ★ -->
+  <rect x="292" y="68" width="88" height="66" fill="rgba(0, 102, 51, 0.10)"   rx="5" stroke="rgba(0, 51, 102, 0.22)"  stroke-width="1.5"/>
+  <text x="336" y="88"  text-anchor="middle" font-family="Courier New" font-size="11" font-weight="900" fill="#006633">/etc</text>
+  <text x="336" y="104" text-anchor="middle" font-family="Courier New" font-size="10" fill="#5b6776">Configs</text>
+  <text x="336" y="120" text-anchor="middle" font-family="Courier New" font-size="10" fill="#5b6776">do sistema</text>
+
+  <!-- /home center=432 x=388 -->
+  <rect x="388" y="68" width="88" height="66" fill="rgba(11, 110, 128, 0.08)" rx="5" stroke="rgba(11, 110, 128, 0.22)"  stroke-width="1"/>
+  <text x="432" y="88"  text-anchor="middle" font-family="Courier New" font-size="11" font-weight="900" fill="#0b6e80">/home</text>
+  <text x="432" y="104" text-anchor="middle" font-family="Courier New" font-size="10" fill="#5b6776">Diretórios</text>
+  <text x="432" y="120" text-anchor="middle" font-family="Courier New" font-size="10" fill="#5b6776">usuários</text>
+
+  <!-- /proc center=528 x=484 ★ virtual -->
+  <rect x="484" y="68" width="88" height="66" fill="rgba(106, 61, 168, 0.10)"  rx="5" stroke="rgba(106, 61, 168, 0.22)" stroke-width="1.5"/>
+  <text x="528" y="88"  text-anchor="middle" font-family="Courier New" font-size="11" font-weight="900" fill="#6a3da8">/proc</text>
+  <text x="528" y="104" text-anchor="middle" font-family="Courier New" font-size="10" fill="#5b6776">Processos</text>
+  <text x="528" y="120" text-anchor="middle" font-family="Courier New" font-size="10" fill="#5b6776">(virtual)</text>
+
+  <!-- /sys  center=624 x=580 ★ virtual -->
+  <rect x="580" y="68" width="88" height="66" fill="rgba(106, 61, 168, 0.10)"  rx="5" stroke="rgba(106, 61, 168, 0.22)" stroke-width="1.5"/>
+  <text x="624" y="88"  text-anchor="middle" font-family="Courier New" font-size="11" font-weight="900" fill="#6a3da8">/sys</text>
+  <text x="624" y="104" text-anchor="middle" font-family="Courier New" font-size="10" fill="#5b6776">Hardware</text>
+  <text x="624" y="120" text-anchor="middle" font-family="Courier New" font-size="10" fill="#5b6776">(virtual)</text>
+
+  <!-- /usr  center=720 x=676 -->
+  <rect x="676" y="68" width="88" height="66" fill="rgba(11, 110, 128, 0.08)" rx="5" stroke="rgba(11, 110, 128, 0.22)"  stroke-width="1"/>
+  <text x="720" y="88"  text-anchor="middle" font-family="Courier New" font-size="11" font-weight="900" fill="#0b6e80">/usr</text>
+  <text x="720" y="104" text-anchor="middle" font-family="Courier New" font-size="10" fill="#5b6776">Programas</text>
+  <text x="720" y="120" text-anchor="middle" font-family="Courier New" font-size="10" fill="#5b6776">e libs</text>
+
+  <!-- /var  center=816 x=772 ★ -->
+  <rect x="772" y="68" width="88" height="66" fill="rgba(0, 102, 51, 0.10)"   rx="5" stroke="rgba(0, 51, 102, 0.22)"  stroke-width="1.5"/>
+  <text x="816" y="88"  text-anchor="middle" font-family="Courier New" font-size="11" font-weight="900" fill="#006633">/var</text>
+  <text x="816" y="104" text-anchor="middle" font-family="Courier New" font-size="10" fill="#5b6776">Logs e</text>
+  <text x="816" y="120" text-anchor="middle" font-family="Courier New" font-size="10" fill="#5b6776">dados var.</text>
+
+  <!-- /tmp  center=912 x=868 -->
+  <rect x="868" y="68" width="88" height="66" fill="rgba(179, 38, 30, 0.07)" rx="5" stroke="rgba(179, 38, 30, 0.22)" stroke-width="1"/>
+  <text x="912" y="88"  text-anchor="middle" font-family="Courier New" font-size="11" font-weight="900" fill="#b3261e">/tmp</text>
+  <text x="912" y="104" text-anchor="middle" font-family="Courier New" font-size="10" fill="#5b6776">Temporários</text>
+  <text x="912" y="120" text-anchor="middle" font-family="Courier New" font-size="10" fill="#5b6776">limpos boot</text>
+
+  <!-- ── /etc SUBDIRS branch ── -->
+  <!-- Connector: /etc center=336, bottom of L1=134 -->
+  <line x1="336" y1="134" x2="336" y2="150" stroke="rgba(0, 51, 102, 0.22)" stroke-width="1" stroke-dasharray="3,2"/>
+  <!-- Horizontal branch: spans 5 L2 boxes centered at 116,222,328,434,540 -->
+  <line x1="116" y1="150" x2="540" y2="150" stroke="rgba(0, 51, 102, 0.22)" stroke-width="1"/>
+  <!-- Drops to L2 -->
+  <line x1="116" y1="150" x2="116" y2="162" stroke="rgba(0, 51, 102, 0.22)" stroke-width="1"/>
+  <line x1="222" y1="150" x2="222" y2="162" stroke="rgba(0, 51, 102, 0.22)" stroke-width="1"/>
+  <line x1="328" y1="150" x2="328" y2="162" stroke="rgba(0, 51, 102, 0.22)" stroke-width="1"/>
+  <line x1="434" y1="150" x2="434" y2="162" stroke="rgba(0, 51, 102, 0.22)" stroke-width="1"/>
+  <line x1="540" y1="150" x2="540" y2="162" stroke="rgba(0, 51, 102, 0.22)" stroke-width="1"/>
+
+  <!-- L2 /etc boxes (width=96, height=48, x=center-48) -->
+  <rect x="68"  y="162" width="96" height="48" fill="rgba(0, 102, 51, 0.07)" rx="4" stroke="rgba(0, 51, 102, 0.22)" stroke-width="1"/>
+  <text x="116" y="181" text-anchor="middle" font-family="Courier New" font-size="11" font-weight="700" fill="#006633">passwd</text>
+  <text x="116" y="199" text-anchor="middle" font-family="Courier New" font-size="10" fill="#5b6776">shadow · group</text>
+
+  <rect x="174" y="162" width="96" height="48" fill="rgba(0, 102, 51, 0.07)" rx="4" stroke="rgba(0, 51, 102, 0.22)" stroke-width="1"/>
+  <text x="222" y="181" text-anchor="middle" font-family="Courier New" font-size="11" font-weight="700" fill="#006633">network/</text>
+  <text x="222" y="199" text-anchor="middle" font-family="Courier New" font-size="10" fill="#5b6776">netplan/ iface</text>
+
+  <rect x="280" y="162" width="96" height="48" fill="rgba(0, 102, 51, 0.07)" rx="4" stroke="rgba(0, 51, 102, 0.22)" stroke-width="1"/>
+  <text x="328" y="181" text-anchor="middle" font-family="Courier New" font-size="11" font-weight="700" fill="#006633">ssh/</text>
+  <text x="328" y="199" text-anchor="middle" font-family="Courier New" font-size="10" fill="#5b6776">sshd_config</text>
+
+  <rect x="386" y="162" width="96" height="48" fill="rgba(0, 102, 51, 0.07)" rx="4" stroke="rgba(0, 51, 102, 0.22)" stroke-width="1"/>
+  <text x="434" y="181" text-anchor="middle" font-family="Courier New" font-size="11" font-weight="700" fill="#006633">hosts</text>
+  <text x="434" y="199" text-anchor="middle" font-family="Courier New" font-size="10" fill="#5b6776">resolv.conf</text>
+
+  <rect x="492" y="162" width="96" height="48" fill="rgba(0, 102, 51, 0.07)" rx="4" stroke="rgba(0, 51, 102, 0.22)" stroke-width="1"/>
+  <text x="540" y="181" text-anchor="middle" font-family="Courier New" font-size="11" font-weight="700" fill="#006633">fstab</text>
+  <text x="540" y="199" text-anchor="middle" font-family="Courier New" font-size="10" fill="#5b6776">crontab · sysctl</text>
+
+  <!-- ── /var SUBDIRS branch ── -->
+  <!-- Connector: /var center=816, bottom of L1=134 -->
+  <line x1="816" y1="134" x2="816" y2="150" stroke="rgba(0, 51, 102, 0.22)" stroke-width="1" stroke-dasharray="3,2"/>
+  <!-- Horizontal branch: 3 L2 boxes centered at 720,816,912 -->
+  <line x1="720" y1="150" x2="912" y2="150" stroke="rgba(0, 51, 102, 0.22)" stroke-width="1"/>
+  <line x1="720" y1="150" x2="720" y2="162" stroke="rgba(0, 51, 102, 0.22)" stroke-width="1"/>
+  <line x1="816" y1="150" x2="816" y2="162" stroke="rgba(0, 51, 102, 0.22)" stroke-width="1"/>
+  <line x1="912" y1="150" x2="912" y2="162" stroke="rgba(0, 51, 102, 0.22)" stroke-width="1"/>
+
+  <!-- L2 /var boxes (width=96, height=48) -->
+  <rect x="672" y="162" width="96" height="48" fill="rgba(0, 102, 51, 0.07)" rx="4" stroke="rgba(0, 51, 102, 0.22)" stroke-width="1"/>
+  <text x="720" y="181" text-anchor="middle" font-family="Courier New" font-size="11" font-weight="700" fill="#006633">log/</text>
+  <text x="720" y="199" text-anchor="middle" font-family="Courier New" font-size="10" fill="#5b6776">syslog · auth.log</text>
+
+  <rect x="768" y="162" width="96" height="48" fill="rgba(0, 102, 51, 0.07)" rx="4" stroke="rgba(0, 51, 102, 0.22)" stroke-width="1"/>
+  <text x="816" y="181" text-anchor="middle" font-family="Courier New" font-size="11" font-weight="700" fill="#006633">cache/</text>
+  <text x="816" y="199" text-anchor="middle" font-family="Courier New" font-size="10" fill="#5b6776">apt/ pip/</text>
+
+  <rect x="864" y="162" width="96" height="48" fill="rgba(0, 102, 51, 0.07)" rx="4" stroke="rgba(0, 51, 102, 0.22)" stroke-width="1"/>
+  <text x="912" y="181" text-anchor="middle" font-family="Courier New" font-size="11" font-weight="700" fill="#006633">spool/</text>
+  <text x="912" y="199" text-anchor="middle" font-family="Courier New" font-size="10" fill="#5b6776">mail · cron</text>
+
+  <!-- ── LEGEND ── -->
+  <rect x="10" y="358" width="940" height="62" fill="rgba(255, 255, 255, 0.70)" rx="6" stroke="rgba(0, 51, 102, 0.22)" stroke-width="1"/>
+  <text x="22" y="375" font-family="Courier New" font-size="11" font-weight="700" fill="#5b6776">Legenda:</text>
+  <rect x="90"  y="365" width="12" height="12" fill="rgba(0, 102, 51, 0.15)" rx="2" stroke="rgba(0, 51, 102, 0.22)"  stroke-width="1"/>
+  <text x="108" y="376" font-family="Courier New" font-size="10" fill="#5b6776">Configs/logs (mais usados em administração)</text>
+  <rect x="380" y="365" width="12" height="12" fill="rgba(106, 61, 168, 0.12)" rx="2" stroke="rgba(106, 61, 168, 0.22)" stroke-width="1"/>
+  <text x="398" y="376" font-family="Courier New" font-size="10" fill="#5b6776">Sistema de arquivos virtual (kernel)</text>
+  <rect x="640" y="365" width="12" height="12" fill="rgba(11, 110, 128, 0.10)" rx="2" stroke="rgba(11, 110, 128, 0.22)" stroke-width="1"/>
+  <text x="658" y="376" font-family="Courier New" font-size="10" fill="#5b6776">Binários / dados de sistema</text>
+  <text x="22"  y="408" font-family="Courier New" font-size="10" fill="#5b6776">Arquivos virtuais em /proc e /sys não estão em disco - são gerados pelo kernel em tempo real e refletem o estado atual do sistema.</text>
+</svg>
+<figcaption>Fig. 2 - Hierarquia FHS com subdiretórios de /etc e /var mais relevantes para administração de redes.</figcaption>
+</div>
+
+<h4>Comandos explicados</h4>
+<pre class="cmd"><code><span class="tok-prompt">$</span> <span class="tok-cmd">ls</span> <span class="tok-opt">-lah</span> <span class="tok-path">/</span>                          <span class="tok-comment"># Lista raiz com tamanhos legíveis</span>
+<span class="tok-prompt">$</span> <span class="tok-cmd">find</span> <span class="tok-path">/etc</span> <span class="tok-opt">-maxdepth</span> 1 <span class="tok-opt">-type</span> f <span class="tok-op">|</span> <span class="tok-cmd">head</span> <span class="tok-comment"># Arquivos diretos em /etc</span>
+<span class="tok-prompt">$</span> <span class="tok-cmd">cat</span> <span class="tok-path">/proc/net/if_inet6</span>              <span class="tok-comment"># Interfaces IPv6 via sysfs virtual</span>
+<span class="tok-prompt">$</span> <span class="tok-cmd">ls</span> <span class="tok-path">/sys/class/net</span>                   <span class="tok-comment"># Interfaces de rede expostas pelo kernel</span>
+<span class="tok-prompt">$</span> <span class="tok-cmd">stat</span> <span class="tok-path">/etc/passwd</span>                    <span class="tok-comment"># Inode, permissões e timestamps de arquivo</span>
+<span class="tok-prompt">$</span> <span class="tok-cmd">df</span> <span class="tok-opt">-hT</span>                               <span class="tok-comment"># Sistemas de arquivos montados com tipo</span>
+<span class="tok-prompt">$</span> <span class="tok-cmd">mount</span> <span class="tok-op">|</span> <span class="tok-cmd">grep</span> <span class="tok-opt">-E</span> "proc|sys|dev"      <span class="tok-comment"># Confirma que /proc e /sys são virtuais</span></code></pre>
+
+<div class="activity">
+<h4>Atividade prática exigida</h4>
+<ol>
+  <li>Monte uma tabela com 12 diretórios, suas funções e um arquivo de exemplo em cada um.</li>
+  <li>Identifique três arquivos em <code>/etc</code> relacionados a redes e explique cada um.</li>
+  <li>Compare <code>/proc</code> e <code>/sys</code>: qual expõe processos? Qual expõe hardware?</li>
+  <li>Execute <code>stat</code> em dois arquivos e explique cada campo do inode exibido.</li>
+</ol>
+<p><strong>Entrega:</strong> relatório Markdown com comando, saída, interpretação e conclusão.</p>
+</div>
+</article>
+
+<!-- M1-A4 -->
+<article class="lesson" id="m1-a4">
+<div class="lesson-head"><span class="lesson-code">M1-A4</span><h3>Aula 1.4 - Navegação, arquivos, pipes e redirecionamento</h3></div>
+<p class="objective"><strong>Objetivo:</strong> Usar o terminal com autonomia - pipes, redirecionamentos, manipulação de arquivos e documentação interna - sem depender de memorização mecânica.</p>
+
+<div class="theory">
+<h4>Teoria essencial</h4>
+<ul>
+  <li><strong>Caminho absoluto vs relativo:</strong> caminho absoluto começa em <code>/</code> e identifica o arquivo de forma única independentemente do diretório atual. Relativo parte do diretório corrente (<code>pwd</code>).</li>
+  <li><strong>Redirecionamento:</strong> operadores que controlam fluxo de stdin (0), stdout (1) e stderr (2). Fundamentais para automação e scripts de rede.</li>
+  <li><strong>Pipe (<code>|</code>):</strong> encadeia comandos: stdout de um é stdin do próximo. Permite filtrar, ordenar e analisar saídas de comandos sem criar arquivos intermediários.</li>
+  <li><strong>Documentação interna:</strong> <code>man</code>, <code>info</code>, <code>--help</code>, <code>apropos</code> e <code>whatis</code> devem ser a primeira fonte de consulta - não a Internet - para construir autonomia técnica.</li>
+</ul>
+</div>
+
+<h4>Operadores de redirecionamento</h4>
+<table class="table">
+<thead><tr><th>Operador</th><th>Significado</th><th>Exemplo</th></tr></thead>
+<tbody>
+<tr><td><code>&gt;</code></td><td>Redireciona stdout - cria/sobrescreve arquivo</td><td><code>ip addr show &gt; interfaces.txt</code></td></tr>
+<tr><td><code>&gt;&gt;</code></td><td>Redireciona stdout - acrescenta ao arquivo</td><td><code>date &gt;&gt; audit.log</code></td></tr>
+<tr><td><code>2&gt;</code></td><td>Redireciona stderr</td><td><code>find / -name x 2&gt;/dev/null</code></td></tr>
+<tr><td><code>2&gt;&amp;1</code></td><td>Redireciona stderr para stdout</td><td><code>comando &gt; saida.txt 2&gt;&amp;1</code></td></tr>
+<tr><td><code>&lt;</code></td><td>Redireciona stdin de arquivo</td><td><code>sort &lt; lista.txt</code></td></tr>
+<tr><td><code>|</code></td><td>Pipe: stdout → stdin do próximo</td><td><code>ss -tulpen | grep 22</code></td></tr>
+</tbody>
+</table>
+
+<div class="callout callout-tip">
+<strong>Combinações poderosas para redes</strong>
+<code>ss -tulpen | grep LISTEN | awk '{print $5, $7}'</code> - filtra portas em escuta e mostra endereço e processo.<br/>
+<code>cat /var/log/auth.log | grep "Failed" | awk '{print $11}' | sort | uniq -c | sort -rn | head</code> - top IPs com falha de autenticação.
+</div>
+
+<h4>Comandos explicados</h4>
+<pre class="cmd"><code><span class="tok-prompt">$</span> <span class="tok-cmd">pwd</span>                                 <span class="tok-comment"># Diretório corrente (Print Working Directory)</span>
+<span class="tok-prompt">$</span> <span class="tok-cmd">ls</span> <span class="tok-opt">-lah</span> <span class="tok-opt">--color=auto</span>              <span class="tok-comment"># Lista com tamanho, ocultos, cor</span>
+<span class="tok-prompt">$</span> <span class="tok-cmd">cd</span> <span class="tok-path">/var/log</span> <span class="tok-op">&amp;&amp;</span> <span class="tok-cmd">ls</span>               <span class="tok-comment"># Muda para /var/log e lista se sucesso</span>
+<span class="tok-prompt">$</span> <span class="tok-cmd">mkdir</span> <span class="tok-opt">-p</span> lab/{conf,logs,scripts}  <span class="tok-comment"># Cria estrutura de diretórios de uma vez</span>
+<span class="tok-prompt">$</span> <span class="tok-cmd">cp</span> <span class="tok-path">/etc/hosts</span> lab/conf/           <span class="tok-comment"># Copia arquivo preservando nome</span>
+<span class="tok-prompt">$</span> <span class="tok-cmd">grep</span> <span class="tok-opt">-n</span> "nameserver" <span class="tok-path">/etc/resolv.conf</span> <span class="tok-comment"># Busca com número de linha</span>
+<span class="tok-prompt">$</span> <span class="tok-cmd">wc</span> <span class="tok-opt">-l</span> <span class="tok-path">/var/log/syslog</span>              <span class="tok-comment"># Conta linhas do log</span>
+<span class="tok-prompt">$</span> <span class="tok-cmd">tail</span> <span class="tok-opt">-f</span> <span class="tok-path">/var/log/syslog</span>            <span class="tok-comment"># Monitora log em tempo real (Ctrl+C para sair)</span>
+<span class="tok-prompt">$</span> <span class="tok-cmd">man</span> <span class="tok-cmd">ip</span>                              <span class="tok-comment"># Manual completo do comando ip</span>
+<span class="tok-prompt">$</span> <span class="tok-cmd">apropos</span> "network interface"          <span class="tok-comment"># Busca páginas de manual por palavra-chave</span></code></pre>
+
+<div class="callout callout-danger">
+<strong>Cuidado - operações destrutivas</strong>
+<code>rm -rf /caminho/errado</code> não tem confirmação e não tem lixeira. Em servidores, <code>rm</code>, <code>mv</code> e redirecionamento com <code>&gt;</code> podem apagar dados irrecuperáveis. Sempre confira o caminho antes de executar.
+</div>
+
+<div class="activity">
+<h4>Atividade prática exigida</h4>
+<ol>
+  <li>Crie a estrutura <code>~/lab/{conf,logs,scripts}</code> e coloque um arquivo de exemplo em cada pasta.</li>
+  <li>Use um pipe com <code>grep</code>, <code>sort</code> e <code>uniq -c</code> para analisar <code>/var/log/auth.log</code>.</li>
+  <li>Use <code>man ls</code> para descobrir a opção que ordena por data de modificação.</li>
+  <li>Explique a diferença entre <code>2&gt;/dev/null</code> e <code>&gt;/dev/null 2&gt;&amp;1</code>.</li>
+</ol>
+<p><strong>Entrega:</strong> relatório Markdown com comando, saída, interpretação e conclusão.</p>
+</div>
+</article>
+
+<!-- avaliação m1 -->
+</section>
+
+<section class="module module-block" id="m2">
+<div class="module-title"><span class="num">Módulo 2</span><h2>Administração Linux</h2></div>
+<p class="lead">Usuários, grupos, permissões, processos, serviços, pacotes, logs e automação com cron - controle total do ambiente Linux.</p>
+<div class="module-map">
+  <a class="mini-card" href="#m2-a1"><strong>Aula 2.1 - Usuários, grupos e identidade</strong><span>UID, GID, /etc/passwd, /etc/shadow e princípio do menor privilégio.</span></a>
+  <a class="mini-card" href="#m2-a2"><strong>Aula 2.2 - Permissões em arquivos</strong><span>rwx, octal, bits especiais (SUID, SGID, sticky), umask e ACLs.</span></a>
+  <a class="mini-card" href="#m2-a3"><strong>Aula 2.3 - Processos e serviços</strong><span>Estados de processo, sinais, systemd, journald e cgroups.</span></a>
+  <a class="mini-card" href="#m2-a4"><strong>Aula 2.4 - Pacotes, logs e cron</strong><span>apt/dnf, logrotate, journalctl e automação de tarefas.</span></a>
+</div>
+
+<!-- M2-A1 -->
+<article class="lesson" id="m2-a1">
+<div class="lesson-head"><span class="lesson-code">M2-A1</span><h3>Aula 2.1 - Usuários, grupos e identidade</h3></div>
+<p class="objective"><strong>Objetivo:</strong> Entender como o Linux representa identidades e como UID/GID afetam acesso a arquivos, processos e serviços.</p>
+
+<div class="theory">
+<h4>Teoria essencial</h4>
+<ul>
+  <li><strong>UID (User ID):</strong> número inteiro que identifica unicamente um usuário no kernel. O kernel trabalha apenas com UIDs; nomes são resolvidos por bibliotecas. UID 0 = root.</li>
+  <li><strong>GID (Group ID):</strong> análogo ao UID para grupos. Um usuário tem um GID primário e pode pertencer a vários grupos suplementares.</li>
+  <li><strong>Contas de serviço (UIDs 1-999):</strong> criadas para daemons (www-data, sshd, nobody). Não têm shell interativo (<code>/usr/sbin/nologin</code>) e não devem ter senha válida.</li>
+  <li><strong>Contas de usuários (UIDs ≥ 1000):</strong> contas humanas com diretório home e shell válido.</li>
+  <li><strong>Princípio do menor privilégio:</strong> cada processo, serviço e usuário deve ter apenas as permissões mínimas necessárias para sua função.</li>
+</ul>
+</div>
+
+<h4>Estrutura dos arquivos de identidade</h4>
+<div class="diagram">
+/etc/passwd  - Contas de usuário (legível por todos)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+usuario : x : UID : GID : GECOS : home : shell
+   │      │    │     │     │       │       │
+   │      │    │     │     │       │       └─ /bin/bash ou /sbin/nologin
+   │      │    │     │     │       └─ /home/usuario
+   │      │    │     │     └─ descrição (nome completo, sala...)
+   │      │    │     └─ GID primário
+   │      │    └─ UID numérico
+   │      └─ 'x' → senha está em /etc/shadow
+   └─ nome de login
+
+/etc/shadow  - Hashes de senha (apenas root)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+usuario : $6$salt$hash : last : min : max : warn : inactive : expire : :
+           └─ $6$ = SHA-512 (recomendado)
+
+/etc/group   - Grupos
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+grupo : x : GID : membro1,membro2</div>
+
+<div class="callout callout-warn">
+<strong>Atenção - /etc/shadow</strong>
+<code>/etc/shadow</code> deve ter permissão 640 ou 000, legível apenas por root (ou grupo shadow). Contém hashes de senha - exposição permite ataque offline de dicionário. Verifique: <code>ls -l /etc/shadow</code> deve mostrar <code>-rw-r-----</code> ou <code>----------</code>.
+</div>
+
+<h4>Comandos explicados</h4>
+<pre class="cmd"><code><span class="tok-prompt">$</span> <span class="tok-cmd">id</span>                                  <span class="tok-comment"># UID, GID primário e todos os grupos</span>
+<span class="tok-prompt">$</span> <span class="tok-cmd">id</span> www-data                         <span class="tok-comment"># Identidade de conta de serviço</span>
+<span class="tok-prompt">$</span> <span class="tok-cmd">getent</span> passwd <span class="tok-var">$USER</span>                <span class="tok-comment"># Linha de /etc/passwd do usuário atual</span>
+<span class="tok-prompt">$</span> <span class="tok-cmd">getent</span> group sudo                   <span class="tok-comment"># Membros do grupo sudo</span>
+<span class="tok-prompt">$</span> <span class="tok-cmd">groups</span>                              <span class="tok-comment"># Grupos do usuário atual</span>
+<span class="tok-prompt">$</span> <span class="tok-cmd">sudo</span> <span class="tok-opt">-l</span>                             <span class="tok-comment"># Permissões sudo disponíveis para o usuário</span>
+<span class="tok-prompt">$</span> <span class="tok-cmd">sudo</span> <span class="tok-cmd">useradd</span> <span class="tok-opt">-m</span> <span class="tok-opt">-s</span> /bin/bash aluno2 <span class="tok-comment"># Cria usuário com home e shell</span>
+<span class="tok-prompt">$</span> <span class="tok-cmd">sudo</span> <span class="tok-cmd">usermod</span> <span class="tok-opt">-aG</span> sudo aluno2       <span class="tok-comment"># Adiciona ao grupo sudo (Debian/Ubuntu)</span>
+<span class="tok-prompt">$</span> <span class="tok-cmd">sudo</span> <span class="tok-cmd">passwd</span> <span class="tok-opt">-l</span> aluno2              <span class="tok-comment"># Bloqueia conta sem remover</span></code></pre>
+<pre class="output"><code>uid=1000(aluno) gid=1000(aluno) groups=1000(aluno),4(adm),24(cdrom),27(sudo),30(dip)
+
+aluno:x:1000:1000:Aluno de Redes,,,:/home/aluno:/bin/bash
+
+uid=33(www-data) gid=33(www-data) groups=33(www-data)</code></pre>
+
+<div class="activity">
+<h4>Atividade prática exigida</h4>
+<ol>
+  <li>Liste UID, GID e grupos suplementares de sua conta. Identifique grupos privilegiados.</li>
+  <li>Identifique 3 contas de serviço em <code>/etc/passwd</code> e explique o que cada daemon faz.</li>
+  <li>Crie uma conta de laboratório, defina senha e verifique o hash gerado em <code>/etc/shadow</code>.</li>
+  <li>Explique por que pertencer ao grupo <code>sudo</code> ou <code>wheel</code> é equivalente a ter acesso root.</li>
+</ol>
+<p><strong>Entrega:</strong> relatório Markdown com comando, saída, interpretação e conclusão.</p>
+</div>
+</article>
+
+<!-- M2-A2 -->
+<article class="lesson" id="m2-a2">
+<div class="lesson-head"><span class="lesson-code">M2-A2</span><h3>Aula 2.2 - Permissões em arquivos e diretórios</h3></div>
+<p class="objective"><strong>Objetivo:</strong> Dominar rwx, notação octal, bits especiais e entender como permissões se comportam de forma diferente em arquivos e diretórios.</p>
+
+<div class="theory">
+<h4>Teoria essencial</h4>
+<ul>
+  <li><strong>Modelo DAC (Discretionary Access Control):</strong> o dono do arquivo controla quem pode acessá-lo. O kernel avalia: dono → grupo → outros (em ordem, parando na primeira correspondência).</li>
+  <li><strong>Em arquivo:</strong> <code>r</code> = ler conteúdo, <code>w</code> = modificar conteúdo, <code>x</code> = executar como programa.</li>
+  <li><strong>Em diretório:</strong> <code>r</code> = listar nomes dos arquivos, <code>w</code> = criar/remover entradas (mais crítico que em arquivo!), <code>x</code> = traversar o caminho.</li>
+  <li><strong>SUID (4):</strong> executável roda com UID do dono em vez do usuário chamador. Ex: <code>passwd</code> precisa de SUID para escrever em <code>/etc/shadow</code>.</li>
+  <li><strong>SGID (2):</strong> em diretório, novos arquivos herdam o grupo do diretório - útil para colaboração.</li>
+  <li><strong>Sticky bit (1):</strong> em diretório, só o dono pode remover seus próprios arquivos. Ex: <code>/tmp</code>.</li>
+</ul>
+</div>
+
+<h4>Tabela de permissões octais</h4>
+<table class="table">
+<thead><tr><th>Octal</th><th>Binário</th><th>Permissão</th><th>Exemplo de uso</th></tr></thead>
+<tbody>
+<tr><td><strong>7</strong></td><td>111</td><td>rwx</td><td>Dono de diretório de projeto</td></tr>
+<tr><td><strong>6</strong></td><td>110</td><td>rw-</td><td>Arquivo de configuração do dono</td></tr>
+<tr><td><strong>5</strong></td><td>101</td><td>r-x</td><td>Script executável para grupo</td></tr>
+<tr><td><strong>4</strong></td><td>100</td><td>r--</td><td>Arquivo público somente leitura</td></tr>
+<tr><td><strong>3</strong></td><td>011</td><td>-wx</td><td>Raro; diretório de escrita sem listagem</td></tr>
+<tr><td><strong>2</strong></td><td>010</td><td>-w-</td><td>Raro em prática</td></tr>
+<tr><td><strong>1</strong></td><td>001</td><td>--x</td><td>Traversar diretório sem listar</td></tr>
+<tr><td><strong>0</strong></td><td>000</td><td>---</td><td>Sem acesso</td></tr>
+</tbody>
+</table>
+
+<div class="callout callout-info">
+<strong>Conceito-chave: chmod 750</strong>
+<code>chmod 750 projeto</code> → dono: rwx (7) | grupo: r-x (5) | outros: --- (0)<br/>
+Intepretação: o dono pode tudo; o grupo pode ler e entrar; usuários fora do grupo não veem nada.
+Uso comum: diretório de projeto compartilhado dentro de uma equipe.
+</div>
+
+<h4>Comandos explicados</h4>
+<pre class="cmd"><code><span class="tok-prompt">$</span> <span class="tok-cmd">ls</span> <span class="tok-opt">-l</span> <span class="tok-path">/etc/passwd</span> <span class="tok-path">/etc/shadow</span>       <span class="tok-comment"># Compara permissões dos dois arquivos</span>
+<span class="tok-prompt">$</span> <span class="tok-cmd">chmod</span> 750 projeto                    <span class="tok-comment"># Define rwxr-x---</span>
+<span class="tok-prompt">$</span> <span class="tok-cmd">chmod</span> <span class="tok-opt">-R</span> 640 projeto/conf/           <span class="tok-comment"># Aplica recursivamente</span>
+<span class="tok-prompt">$</span> <span class="tok-cmd">chown</span> aluno:turma projeto            <span class="tok-comment"># Altera dono e grupo</span>
+<span class="tok-prompt">$</span> <span class="tok-cmd">chmod</span> g+s projeto/                   <span class="tok-comment"># SGID: novos arquivos herdam grupo</span>
+<span class="tok-prompt">$</span> <span class="tok-cmd">chmod</span> +t <span class="tok-path">/tmp/compartilhado</span>        <span class="tok-comment"># Sticky bit: só dono remove seus arquivos</span>
+<span class="tok-prompt">$</span> <span class="tok-cmd">umask</span>                                <span class="tok-comment"># Máscara padrão (022 → arquivos 644, dirs 755)</span>
+<span class="tok-prompt">$</span> <span class="tok-cmd">find</span> <span class="tok-path">/</span> <span class="tok-opt">-perm</span> <span class="tok-opt">-4000</span> <span class="tok-opt">-type</span> f 2<span class="tok-op">&gt;</span><span class="tok-path">/dev/null</span> <span class="tok-op">|</span> <span class="tok-cmd">head</span> <span class="tok-comment"># Binários SUID no sistema</span></code></pre>
+<pre class="output"><code>-rw-r--r-- 1 root root   2890 Jan 10 08:00 /etc/passwd
+-rw-r----- 1 root shadow 1520 Jan 10 08:00 /etc/shadow
+
+/usr/bin/passwd
+/usr/bin/sudo
+/usr/bin/su
+/usr/bin/newgrp
+/usr/bin/mount</code></pre>
+
+<div class="callout callout-danger">
+<strong>Risco - binários SUID</strong>
+Cada binário SUID mal configurado é um vetor de escalonamento de privilégios. Um invasor com shell limitado pode usar um binário SUID vulnerável para obter root. Mantenha a lista de binários SUID mínima e auditada regularmente.
+</div>
+
+<div class="activity">
+<h4>Atividade prática exigida</h4>
+<ol>
+  <li>Crie <code>empresa/{financeiro,rh,ti}</code> com grupos e permissões coerentes para cada setor.</li>
+  <li>Aplique SGID ao diretório compartilhado e valide que novos arquivos herdam o grupo.</li>
+  <li>Explique em que cenário o sticky bit em <code>/tmp</code> previne problemas entre usuários.</li>
+  <li>Liste binários SUID e justifique quais são necessários e quais deveriam ser auditados.</li>
+</ol>
+<p><strong>Entrega:</strong> relatório Markdown com comando, saída, interpretação e conclusão.</p>
+</div>
+</article>
+
+<!-- M2-A3 -->
+<article class="lesson" id="m2-a3">
+<div class="lesson-head"><span class="lesson-code">M2-A3</span><h3>Aula 2.3 - Processos e serviços</h3></div>
+<p class="objective"><strong>Objetivo:</strong> Analisar processos, estados, sinais e serviços persistentes gerenciados pelo systemd.</p>
+
+<div class="theory">
+<h4>Teoria essencial</h4>
+<ul>
+  <li><strong>Processo:</strong> instância em execução de um programa. Cada processo tem PID único, PPID (pai), UID/GID (segurança) e descritores de arquivo abertos.</li>
+  <li><strong>systemd (PID 1):</strong> init system moderno que gerencia todos os processos de usuário. Substituiu SysV init. Mantém unidades (units): <code>.service</code>, <code>.socket</code>, <code>.timer</code>, <code>.mount</code>, <code>.target</code>.</li>
+  <li><strong>cgroups (Control Groups):</strong> mecanismo do kernel para agrupar processos e limitar uso de CPU, memória, I/O de disco e de rede por grupo. systemd usa cgroups internamente.</li>
+  <li><strong>journald:</strong> daemon que coleta logs de todos os serviços, kernel e sistema de forma estruturada, com suporte a filtros poderosos.</li>
+</ul>
+</div>
+
+<h4>Estados de processo no Linux</h4>
+<div class="svg-wrap">
+<svg viewBox="0 0 680 220" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:680px;display:block;margin:0 auto;">
+  <defs>
+    <marker id="pa" markerWidth="7" markerHeight="5" refX="7" refY="2.5" orient="auto">
+      <polygon points="0 0,7 2.5,0 5" fill="#006633"/>
+    </marker>
+    <marker id="pa2" markerWidth="7" markerHeight="5" refX="7" refY="2.5" orient="auto">
+      <polygon points="0 0,7 2.5,0 5" fill="#5b6776"/>
+    </marker>
+  </defs>
+  <rect width="680" height="220" fill="#ffffff" rx="10"/>
+  <!-- Created -->
+  <rect x="20"  y="85" width="90" height="40" fill="rgba(0, 102, 51, 0.12)" rx="7" stroke="rgba(0, 51, 102, 0.22)" stroke-width="1.5"/>
+  <text x="65"  y="106" text-anchor="middle" font-family="Courier New" font-size="9" font-weight="900" fill="#006633">CRIADO</text>
+  <text x="65"  y="118" text-anchor="middle" font-family="Courier New" font-size="7" fill="#5b6776">fork()</text>
+  <!-- Ready -->
+  <rect x="160" y="85" width="90" height="40" fill="rgba(11, 110, 128, 0.12)" rx="7" stroke="rgba(11, 110, 128, 0.22)" stroke-width="1.5"/>
+  <text x="205" y="106" text-anchor="middle" font-family="Courier New" font-size="9" font-weight="900" fill="#0b6e80">PRONTO</text>
+  <text x="205" y="118" text-anchor="middle" font-family="Courier New" font-size="7" fill="#5b6776">aguarda CPU</text>
+  <!-- Running -->
+  <rect x="300" y="85" width="90" height="40" fill="rgba(0, 102, 51, 0.20)" rx="7" stroke="rgba(0, 51, 102, 0.22)" stroke-width="2"/>
+  <text x="345" y="106" text-anchor="middle" font-family="Courier New" font-size="9" font-weight="900" fill="#006633">RODANDO</text>
+  <text x="345" y="118" text-anchor="middle" font-family="Courier New" font-size="7" fill="#5b6776">na CPU (R)</text>
+  <!-- Sleeping -->
+  <rect x="440" y="35" width="110" height="40" fill="rgba(11, 110, 128, 0.10)" rx="7" stroke="rgba(11, 110, 128, 0.22)" stroke-width="1"/>
+  <text x="495" y="51" text-anchor="middle" font-family="Courier New" font-size="8" font-weight="700" fill="#0b6e80">DORMINDO</text>
+  <text x="495" y="64" text-anchor="middle" font-family="Courier New" font-size="7" fill="#5b6776">interruptível S</text>
+  <!-- Unint Sleep -->
+  <rect x="440" y="135" width="110" height="40" fill="rgba(168, 80, 10, 0.10)" rx="7" stroke="rgba(168, 80, 10, 0.22)" stroke-width="1"/>
+  <text x="495" y="151" text-anchor="middle" font-family="Courier New" font-size="8" font-weight="700" fill="#a8500a">ESPERANDO</text>
+  <text x="495" y="164" text-anchor="middle" font-family="Courier New" font-size="7" fill="#5b6776">ininterrupt. D</text>
+  <!-- Stopped -->
+  <rect x="560" y="85" width="90" height="40" fill="rgba(168, 80, 10, 0.12)" rx="7" stroke="rgba(168, 80, 10, 0.22)" stroke-width="1.5"/>
+  <text x="605" y="101" text-anchor="middle" font-family="Courier New" font-size="9" font-weight="900" fill="#a8500a">PARADO</text>
+  <text x="605" y="116" text-anchor="middle" font-family="Courier New" font-size="7" fill="#5b6776">SIGSTOP (T)</text>
+  <!-- Zombie -->
+  <rect x="300" y="160" width="90" height="40" fill="rgba(179, 38, 30, 0.12)" rx="7" stroke="rgba(179, 38, 30, 0.22)" stroke-width="1.5"/>
+  <text x="345" y="176" text-anchor="middle" font-family="Courier New" font-size="9" font-weight="900" fill="#b3261e">ZUMBI</text>
+  <text x="345" y="189" text-anchor="middle" font-family="Courier New" font-size="7" fill="#5b6776">sem wait() Z</text>
+  <!-- Arrows -->
+  <line x1="110" y1="105" x2="158" y2="105" stroke="#003366" stroke-width="1.5" marker-end="url(#pa)"/>
+  <line x1="250" y1="105" x2="298" y2="105" stroke="#003366" stroke-width="1.5" marker-end="url(#pa)"/>
+  <line x1="390" y1="95" x2="438" y2="68"  stroke="#d9dee5" stroke-width="1" marker-end="url(#pa2)"/>
+  <line x1="390" y1="115" x2="438" y2="148" stroke="#d9dee5" stroke-width="1" marker-end="url(#pa2)"/>
+  <line x1="440" y1="59" x2="345" y2="85"  stroke="#d9dee5" stroke-width="1" stroke-dasharray="3,2" marker-end="url(#pa2)"/>
+  <line x1="440" y1="155" x2="390" y2="130" stroke="#d9dee5" stroke-width="1" stroke-dasharray="3,2" marker-end="url(#pa2)"/>
+  <line x1="390" y1="105" x2="558" y2="105" stroke="#a8500a" stroke-width="1" marker-end="url(#pa)"/>
+  <line x1="345" y1="125" x2="345" y2="158" stroke="#b3261e" stroke-width="1" marker-end="url(#pa)"/>
+</svg>
+<figcaption>Fig. 3 - Estados de processo no Linux. Processos no estado D (uninterruptible sleep) geralmente aguardam I/O de disco ou rede - importante para diagnóstico de travamentos.</figcaption>
+</div>
+
+<h4>Sinais Unix importantes</h4>
+<table class="sig-table">
+<thead><tr><th>Sinal</th><th>Número</th><th>Comportamento padrão</th><th>Uso típico</th></tr></thead>
+<tbody>
+<tr><td>SIGHUP</td><td class="sig-num">1</td><td>Encerrar (ou recarregar config em daemons)</td><td><code>kill -HUP</code> para recarregar nginx/sshd sem parar</td></tr>
+<tr><td>SIGINT</td><td class="sig-num">2</td><td>Interromper processo</td><td>Ctrl+C no terminal</td></tr>
+<tr><td>SIGTERM</td><td class="sig-num">15</td><td>Encerrar controladamente (pode ser capturado)</td><td>Padrão de <code>kill PID</code> - processo pode limpar</td></tr>
+<tr><td>SIGKILL</td><td class="sig-num">9</td><td>Encerrar imediatamente (não pode ser ignorado)</td><td>Último recurso - processo não pode limpar estado</td></tr>
+<tr><td>SIGSTOP</td><td class="sig-num">19</td><td>Pausar processo (não pode ser ignorado)</td><td>Suspender processo temporariamente</td></tr>
+<tr><td>SIGCONT</td><td class="sig-num">18</td><td>Continuar processo parado</td><td>Retomar processo suspenso por SIGSTOP</td></tr>
+</tbody>
+</table>
+
+<h4>Comandos explicados</h4>
+<pre class="cmd"><code><span class="tok-prompt">$</span> <span class="tok-cmd">ps</span> aux <span class="tok-op">|</span> <span class="tok-cmd">head</span> <span class="tok-opt">-15</span>                 <span class="tok-comment"># Lista processos com usuário, CPU e memória</span>
+<span class="tok-prompt">$</span> <span class="tok-cmd">ps</span> <span class="tok-opt">-eo</span> pid,ppid,user,stat,cmd <span class="tok-op">|</span> <span class="tok-cmd">head</span> <span class="tok-comment"># Formato customizado</span>
+<span class="tok-prompt">$</span> <span class="tok-cmd">pgrep</span> <span class="tok-opt">-a</span> sshd                      <span class="tok-comment"># PID(s) do processo sshd</span>
+<span class="tok-prompt">$</span> <span class="tok-cmd">systemctl</span> status ssh               <span class="tok-comment"># Estado do serviço SSH</span>
+<span class="tok-prompt">$</span> <span class="tok-cmd">systemctl</span> <span class="tok-opt">--type=service</span> <span class="tok-opt">--state=running</span> <span class="tok-comment"># Todos os serviços ativos</span>
+<span class="tok-prompt">$</span> <span class="tok-cmd">journalctl</span> <span class="tok-opt">-u</span> ssh <span class="tok-opt">--since</span> today    <span class="tok-comment"># Logs do serviço SSH de hoje</span>
+<span class="tok-prompt">$</span> <span class="tok-cmd">kill</span> <span class="tok-opt">-TERM</span> 1234                    <span class="tok-comment"># Encerramento controlado (PID 1234)</span>
+<span class="tok-prompt">$</span> <span class="tok-cmd">kill</span> <span class="tok-opt">-9</span> 1234                       <span class="tok-comment"># Encerramento forçado - só se -TERM falhar</span>
+<span class="tok-prompt">$</span> <span class="tok-cmd">systemctl</span> list-units <span class="tok-opt">--failed</span>      <span class="tok-comment"># Serviços com falha</span></code></pre>
+
+<div class="activity">
+<h4>Atividade prática exigida</h4>
+<ol>
+  <li>Liste todos os processos em estado <code>D</code> (uninterruptible sleep) e explique o que pode causá-los.</li>
+  <li>Escolha um serviço instalado, verifique status, logs e dependências com <code>systemctl show</code>.</li>
+  <li>Explique por que usar <code>kill -9</code> indiscriminadamente é ruim em servidores de banco de dados.</li>
+  <li>Identifique o serviço de rede ativo (ssh, nginx, etc.) e verifique se ele reinicia automaticamente (<code>Restart=</code> na unit).</li>
+</ol>
+<p><strong>Entrega:</strong> relatório Markdown com comando, saída, interpretação e conclusão.</p>
+</div>
+</article>
+
+<!-- M2-A4 -->
+<article class="lesson" id="m2-a4">
+<div class="lesson-head"><span class="lesson-code">M2-A4</span><h3>Aula 2.4 - Pacotes, logs e automação com cron</h3></div>
+<p class="objective"><strong>Objetivo:</strong> Administrar instalação, atualização e diagnóstico de pacotes, interpretar logs e automatizar tarefas periódicas sem quebrar o sistema.</p>
+
+<div class="theory">
+<h4>Teoria essencial</h4>
+<ul>
+  <li><strong>Gerenciador de pacotes:</strong> resolve dependências, verifica integridade (assinatura GPG) e mantém banco de dados local do que está instalado. <code>apt</code> (Debian/Ubuntu) e <code>dnf</code>/<code>yum</code> (RHEL/Fedora) são os principais.</li>
+  <li><strong>Ciclo de atualização:</strong> em servidores de produção, atualizações devem ter janela de manutenção, testes em staging e plano de rollback - não só <code>apt upgrade -y</code>.</li>
+  <li><strong>logrotate:</strong> rotaciona, comprime e expira arquivos de log automaticamente, prevenindo que <code>/var/log</code> encha o disco.</li>
+  <li><strong>cron:</strong> agendador de tarefas. Sintaxe de 5 campos: minuto hora dia-do-mês mês dia-da-semana. <code>systemd timers</code> é a alternativa moderna.</li>
+</ul>
+</div>
+
+<h4>Comparação apt vs dnf</h4>
+<table class="table">
+<thead><tr><th>Operação</th><th>apt (Debian/Ubuntu)</th><th>dnf (RHEL/Fedora)</th></tr></thead>
+<tbody>
+<tr><td>Atualizar índice</td><td><code>apt update</code></td><td><code>dnf check-update</code></td></tr>
+<tr><td>Instalar pacote</td><td><code>apt install NOME</code></td><td><code>dnf install NOME</code></td></tr>
+<tr><td>Remover pacote</td><td><code>apt remove NOME</code></td><td><code>dnf remove NOME</code></td></tr>
+<tr><td>Atualizar sistema</td><td><code>apt upgrade</code></td><td><code>dnf upgrade</code></td></tr>
+<tr><td>Buscar pacote</td><td><code>apt search NOME</code></td><td><code>dnf search NOME</code></td></tr>
+<tr><td>Info do pacote</td><td><code>apt show NOME</code></td><td><code>dnf info NOME</code></td></tr>
+<tr><td>Listar instalados</td><td><code>dpkg -l</code></td><td><code>rpm -qa</code></td></tr>
+<tr><td>Qual pacote tem arquivo</td><td><code>dpkg -S /caminho</code></td><td><code>rpm -qf /caminho</code></td></tr>
+</tbody>
+</table>
+
+<h4>Sintaxe do crontab</h4>
+<div class="diagram">
+┌──── minuto    (0-59)
+│  ┌─── hora      (0-23)
+│  │  ┌── dia do mês (1-31)
+│  │  │  ┌─ mês      (1-12)
+│  │  │  │  ┌ dia da semana (0-7, 0=Dom)
+│  │  │  │  │
+*  *  *  *  *  /comando/a/executar
+
+Exemplos:
+0  2  *  *  *  /usr/bin/rsync -av /dados /backup     # todos os dias 02:00
+*/5 * *  *  *  /usr/local/bin/check_iface.sh         # a cada 5 minutos
+0  0  1  *  *  /usr/bin/apt update && apt upgrade -y # 1º dia do mês 00:00</div>
+
+<h4>Comandos explicados</h4>
+<pre class="cmd"><code><span class="tok-prompt">$</span> <span class="tok-cmd">sudo</span> <span class="tok-cmd">apt</span> update <span class="tok-op">&amp;&amp;</span> <span class="tok-cmd">apt</span> list <span class="tok-opt">--upgradable</span> <span class="tok-comment"># Atualiza índice e lista o que pode ser atualizado</span>
+<span class="tok-prompt">$</span> <span class="tok-cmd">dpkg</span> <span class="tok-opt">--verify</span>                        <span class="tok-comment"># Verifica integridade dos pacotes instalados</span>
+<span class="tok-prompt">$</span> <span class="tok-cmd">journalctl</span> <span class="tok-opt">-p</span> warning <span class="tok-opt">--since</span> today  <span class="tok-comment"># Avisos e erros desde hoje</span>
+<span class="tok-prompt">$</span> <span class="tok-cmd">journalctl</span> <span class="tok-opt">-u</span> ssh <span class="tok-opt">-n</span> 50 <span class="tok-opt">--no-pager</span>  <span class="tok-comment"># Últimas 50 linhas do log SSH</span>
+<span class="tok-prompt">$</span> <span class="tok-cmd">du</span> <span class="tok-opt">-sh</span> <span class="tok-path">/var/log</span><span class="tok-path">/*</span> <span class="tok-op">|</span> <span class="tok-cmd">sort</span> <span class="tok-opt">-rh</span> <span class="tok-op">|</span> <span class="tok-cmd">head</span> <span class="tok-comment"># Maiores arquivos de log</span>
+<span class="tok-prompt">$</span> <span class="tok-cmd">crontab</span> <span class="tok-opt">-l</span>                           <span class="tok-comment"># Lista crontab do usuário atual</span>
+<span class="tok-prompt">$</span> <span class="tok-cmd">crontab</span> <span class="tok-opt">-e</span>                           <span class="tok-comment"># Edita crontab do usuário atual</span>
+<span class="tok-prompt">$</span> <span class="tok-cmd">cat</span> <span class="tok-path">/etc/cron.d/</span>*                    <span class="tok-comment"># Crontabs de sistema e de pacotes</span></code></pre>
+
+<div class="callout callout-warn">
+<strong>Atenção - atualização em produção</strong>
+Nunca execute <code>apt upgrade</code> diretamente em servidor de produção sem: (1) testar antes em staging, (2) fazer backup/snapshot, (3) ler o changelog dos pacotes críticos (kernel, bibliotecas SSL, banco de dados), (4) ter plano de rollback definido.
+</div>
+
+<div class="activity">
+<h4>Atividade prática exigida</h4>
+<ol>
+  <li>Liste pacotes atualizáveis e identifique quais são críticos (kernel, openssl, openssh).</li>
+  <li>Crie um crontab que faça backup de <code>/etc</code> toda noite às 03:00 para <code>/backup/etc-AAAA-MM-DD/</code>.</li>
+  <li>Identifique os 5 maiores arquivos de log e proponha política de logrotate para eles.</li>
+  <li>Explique os riscos de atualizar OpenSSL em um servidor SSH ativo.</li>
+</ol>
+<p><strong>Entrega:</strong> relatório Markdown com comando, saída, interpretação e conclusão.</p>
+</div>
+</article>
+
+<!-- avaliação m2 -->
+</section>
+
 <section class="module module-block" id="m3">
 <div class="module-title"><span class="num">Módulo 3</span><h2>Linux para Redes</h2></div>
 <p class="lead">Interfaces, TCP/IP, portas, DNS, rotas, diagnóstico e captura de tráfego - tudo com método e evidência técnica.</p>
@@ -334,16 +1154,9 @@ tcpdump captura TODO o tráfego da interface, incluindo dados de outros usuário
 </ol><p><strong>Entrega:</strong> relatório Markdown com evidência de cada passo do diagnóstico.</p></div>
 </article>
 
-<div class="quiz" id="quiz-m3">
-<h3>Avaliação do módulo - Linux para Redes</h3>
-<p>10 questões objetivas. Aprovação: 70 % (7/10).</p>
-<div class="quiz-body" data-module="m3"></div>
-<button onclick="gradeQuiz('m3')">Corrigir avaliação</button>
-<div class="result" id="result-m3"></div>
-</div>
+<!-- avaliação m3 -->
 </section>
 
-<!-- ══════════ MÓDULO 4 ══════════ -->
 <section class="module module-block" id="m4">
 <div class="module-title"><span class="num">Módulo 4</span><h2>Segurança Linux</h2></div>
 <p class="lead">Hardening, autenticação, logs, firewall, SSH seguro, fail2ban e auditoria defensiva - base para operar servidores em ambientes adversariais.</p>
@@ -385,7 +1198,7 @@ tcpdump captura TODO o tráfego da interface, incluindo dados de outros usuário
 <span class="tok-prompt">$</span> <span class="tok-cmd">find</span> <span class="tok-path">/</span> <span class="tok-opt">-perm</span> <span class="tok-opt">-4000</span> <span class="tok-opt">-type</span> f 2<span class="tok-op">&gt;</span><span class="tok-path">/dev/null</span> <span class="tok-comment"># Binários SUID</span>
 <span class="tok-prompt">$</span> <span class="tok-cmd">find</span> <span class="tok-path">/</span> <span class="tok-opt">-perm</span> <span class="tok-opt">-2000</span> <span class="tok-opt">-type</span> f 2<span class="tok-op">&gt;</span><span class="tok-path">/dev/null</span> <span class="tok-comment"># Binários SGID</span>
 <span class="tok-prompt">$</span> <span class="tok-cmd">awk</span> <span class="tok-opt">-F:</span> '($3==0){print}' <span class="tok-path">/etc/passwd</span>  <span class="tok-comment"># Contas com UID 0 (root) - deve ser só root</span>
-<span class="tok-prompt">$</span> <span class="tok-cmd">grep</span> <span class="tok-opt">-v</span> "nologin\|false" <span class="tok-path">/etc/passwd</span>   <span class="tok-comment"># Contas com shell interativo</span>
+<span class="tok-prompt">$</span> <span class="tok-cmd">grep</span> <span class="tok-opt">-v</span> "nologin|false" <span class="tok-path">/etc/passwd</span>   <span class="tok-comment"># Contas com shell interativo</span>
 <span class="tok-prompt">$</span> <span class="tok-cmd">dpkg</span> <span class="tok-opt">-l</span> <span class="tok-op">|</span> <span class="tok-cmd">grep</span> <span class="tok-opt">-E</span> "telnet|ftp|rsh"    <span class="tok-comment"># Protocolos legados inseguros</span></code></pre>
 <div class="callout callout-tip">
 <strong>Dica - hardening pós-instalação</strong>
@@ -415,8 +1228,8 @@ Execute os seguintes passos em qualquer servidor novo: (1) <code>apt update &amp
 <thead><tr><th>Fonte</th><th>Conteúdo</th><th>Comando</th></tr></thead>
 <tbody>
 <tr><td><code>journalctl -u ssh</code></td><td>Eventos do serviço SSH via systemd</td><td><code>journalctl -u ssh --since today</code></td></tr>
-<tr><td><code>/var/log/auth.log</code></td><td>Autenticações, sudo, SSH (Debian/Ubuntu)</td><td><code>grep "Failed\|Accepted" /var/log/auth.log</code></td></tr>
-<tr><td><code>/var/log/secure</code></td><td>Equivalente em RHEL/CentOS</td><td><code>grep "Failed\|Accepted" /var/log/secure</code></td></tr>
+<tr><td><code>/var/log/auth.log</code></td><td>Autenticações, sudo, SSH (Debian/Ubuntu)</td><td><code>grep "Failed|Accepted" /var/log/auth.log</code></td></tr>
+<tr><td><code>/var/log/secure</code></td><td>Equivalente em RHEL/CentOS</td><td><code>grep "Failed|Accepted" /var/log/secure</code></td></tr>
 <tr><td><code>last</code> / <code>lastb</code></td><td>Logins bem-sucedidos / falhos (binário wtmp/btmp)</td><td><code>last -20</code> / <code>sudo lastb -20</code></td></tr>
 <tr><td><code>lastlog</code></td><td>Último login por usuário</td><td><code>lastlog | grep -v "Never"</code></td></tr>
 </tbody>
@@ -637,16 +1450,9 @@ Em iptables/nftables, regras são avaliadas em ordem. A primeira que corresponde
 </ol><p><strong>Entrega:</strong> relatório Markdown com configurações, evidências e checklist.</p></div>
 </article>
 
-<div class="quiz" id="quiz-m4">
-<h3>Avaliação do módulo - Segurança Linux</h3>
-<p>10 questões objetivas. Aprovação: 70 % (7/10).</p>
-<div class="quiz-body" data-module="m4"></div>
-<button onclick="gradeQuiz('m4')">Corrigir avaliação</button>
-<div class="result" id="result-m4"></div>
-</div>
+<!-- avaliação m4 -->
 </section>
 
-<!-- ══════════ REF: DIRETÓRIOS ══════════ -->
 <section class="reference" id="diretorios">
 <div class="module-title"><span class="num">Referência</span><h2>Diretórios Linux - função e conteúdo</h2></div>
 <p class="lead">Esta referência apoia as aulas 1.3, 2.4, 3.1 e 4.2. Distinga arquivos reais, pontos de montagem e sistemas de arquivos virtuais.</p>
@@ -682,7 +1488,6 @@ Em iptables/nftables, regras são avaliadas em ordem. A primeira que corresponde
 </table>
 </section>
 
-<!-- ══════════ REF: PERMISSÕES ══════════ -->
 <section class="reference" id="permissoes">
 <div class="module-title"><span class="num">Referência</span><h2>Permissões de arquivos e diretórios</h2></div>
 <p class="lead">Permissões são avaliadas por dono → grupo → outros. A semântica muda entre arquivo e diretório.</p>
@@ -713,7 +1518,6 @@ Bits especiais (prefixo):
 </table>
 </section>
 
-<!-- ══════════ LAB ENVIRONMENT ══════════ -->
 <section class="reference" id="lab">
 <div class="module-title"><span class="num">Laboratório</span><h2>Ambiente de laboratório recomendado</h2></div>
 <p class="lead">Para praticar todos os módulos você precisa de um ambiente Linux funcional com acesso a rede. Abaixo as opções em ordem de recomendação para Engenharia de Redes.</p>
@@ -820,7 +1624,6 @@ WSL2 usa NAT e não expõe a interface de rede diretamente. Comandos como tcpdum
 </div>
 </section>
 
-<!-- ══════════ GLOSSÁRIO ══════════ -->
 <section class="reference" id="glossario">
 <div class="module-title"><span class="num">Glossário</span><h2>Glossário técnico do curso</h2></div>
 <p class="lead">Termos essenciais que aparecem ao longo do curso, explicados no contexto de Linux e Engenharia de Redes.</p>
@@ -858,7 +1661,6 @@ WSL2 usa NAT e não expõe a interface de rede diretamente. Comandos como tcpdum
 </div>
 </section>
 
-<!-- ══════════ CHEATSHEET ══════════ -->
 <section class="reference" id="cheatsheet">
 <div class="module-title"><span class="num">Referência Rápida</span><h2>Comandos essenciais - cheatsheet</h2></div>
 <p class="lead">Referência rápida organizada por tema. Use junto com <code>man COMANDO</code> para detalhes de opções.</p>
@@ -900,7 +1702,6 @@ WSL2 usa NAT e não expõe a interface de rede diretamente. Comandos como tcpdum
 </div>
 </section>
 
-<!-- ══════════ RUBRICA ══════════ -->
 <section id="rubrica">
 <div class="module-title"><span class="num">Avaliação</span><h2>Rubrica das atividades práticas</h2></div>
 <table class="table">
@@ -914,6 +1715,3 @@ WSL2 usa NAT e não expõe a interface de rede diretamente. Comandos como tcpdum
 </table>
 <p class="footer-note">Curso Linux Essentials &amp; Security - Prof. Dr. Laerte Peotta de Melo - v3.0</p>
 </section>
-`;
-document.querySelector('main').insertAdjacentHTML('beforeend', html);
-})();

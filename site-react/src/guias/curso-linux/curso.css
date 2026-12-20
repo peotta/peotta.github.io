@@ -1,0 +1,637 @@
+/* Curso Linux Essentials & Security (guias/index-linux.html), no tema UnB.
+   Regras do antigo assets/style.css, limitadas ao conteúdo do curso (.curso-conteudo).
+   Os blocos <pre> viram terminal pelo /assets/js/terminal.js. */
+.curso-conteudo {
+  --c-linha: #d9dee5;
+  --c-linha2: #e6ebf1;
+  --c-painel: #f3f6fa;
+  --c-verde: #006633;
+  --c-verde3: rgba(0, 102, 51, 0.08);
+  --c-azul: #003366;
+  --c-teal: #0b6e80;
+  --c-ambar: #a8500a;
+  --c-vermelho: #b3261e;
+  --c-roxo: #6a3da8;
+  color: var(--text);
+  line-height: 1.65;
+}
+
+.curso-conteudo > * + * {
+  margin-top: 1rem;
+}
+
+.curso-conteudo h3 {
+  margin: 0;
+  color: var(--azul);
+  font-size: 1.12rem;
+}
+
+.curso-conteudo h4 {
+  margin: 1.1rem 0 0.5rem;
+  color: var(--c-verde);
+  font-size: 0.86rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.curso-conteudo p + p {
+  margin-top: 0.6rem;
+}
+
+.curso-conteudo ul,
+.curso-conteudo ol {
+  padding-left: 1.25rem;
+}
+
+.curso-conteudo ul {
+  list-style: disc;
+}
+
+.curso-conteudo ol {
+  list-style: decimal;
+}
+
+.curso-conteudo li + li {
+  margin-top: 0.3rem;
+}
+
+.curso-conteudo :not(pre) > code {
+  padding: 0.05rem 0.35rem;
+  border: 1px solid var(--c-linha);
+  border-radius: 6px;
+  background: var(--c-painel);
+  color: var(--azul);
+  font-family: var(--mono);
+  font-size: 0.86em;
+}
+
+/* Mapa do módulo (atalhos para as aulas) */
+.curso-conteudo .module-map {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr));
+  gap: 0.8rem;
+}
+
+.curso-conteudo .mini-card {
+  display: block;
+  padding: 0.85rem 0.95rem;
+  border: 1px solid var(--c-linha);
+  border-radius: 12px;
+  background: #fff;
+  color: var(--muted);
+  text-decoration: none;
+  transition: border-color 0.15s;
+}
+
+.curso-conteudo .mini-card:hover {
+  border-color: var(--c-verde);
+}
+
+.curso-conteudo .mini-card strong {
+  display: block;
+  margin-bottom: 0.3rem;
+  color: var(--azul);
+  font-size: 0.92rem;
+}
+
+.curso-conteudo .mini-card span {
+  font-size: 0.85rem;
+}
+
+/* Mapa do curso: etapas */
+.curso-conteudo .timeline {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  padding: 0;
+  border: 0;
+}
+
+.curso-conteudo .timeline div {
+  min-width: 150px;
+  padding: 0.55rem 0.8rem;
+  border: 1px solid var(--c-linha);
+  border-radius: 12px;
+  background: #fff;
+}
+
+.curso-conteudo .timeline strong {
+  display: block;
+  color: var(--azul);
+  font-family: inherit;
+  font-size: 0.92rem;
+}
+
+.curso-conteudo .timeline span {
+  display: block;
+  color: var(--muted);
+  font-size: 0.8rem;
+}
+
+/* Aulas */
+.curso-conteudo .lesson,
+.curso-conteudo .reference {
+  scroll-margin-top: 90px;
+  padding: 1.2rem 1.3rem;
+  border: 1px solid var(--c-linha);
+  border-radius: 14px;
+  background: #fff;
+  box-shadow: var(--shadow);
+}
+
+.curso-conteudo .lesson-head {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.7rem;
+  margin-bottom: 0.8rem;
+  padding-bottom: 0.6rem;
+  border-bottom: 1px solid var(--c-linha2);
+}
+
+.curso-conteudo .lesson-code {
+  flex-shrink: 0;
+  margin-top: 0.15rem;
+  padding: 0.15rem 0.55rem;
+  border-radius: 999px;
+  background: var(--c-verde);
+  color: #fff;
+  font-family: var(--mono);
+  font-size: 0.7rem;
+  font-weight: 700;
+}
+
+.curso-conteudo .theory {
+  margin: 0.9rem 0;
+  padding: 0.8rem 1rem;
+  border-left: 4px solid var(--c-teal);
+  border-radius: 0 10px 10px 0;
+  background: rgba(11, 110, 128, 0.05);
+}
+
+.curso-conteudo .theory h4 {
+  margin-top: 0;
+  color: var(--c-teal);
+}
+
+.curso-conteudo .activity {
+  margin-top: 1rem;
+  padding: 0.85rem 1rem;
+  border: 1px solid rgba(168, 80, 10, 0.22);
+  border-left: 4px solid var(--c-ambar);
+  border-radius: 0 10px 10px 0;
+  background: rgba(168, 80, 10, 0.04);
+}
+
+.curso-conteudo .activity h4 {
+  margin-top: 0;
+  color: var(--c-ambar);
+}
+
+/* Caixas de destaque */
+.curso-conteudo .callout {
+  margin: 0.8rem 0;
+  padding: 0.75rem 1rem;
+  border: 1px solid var(--c-linha);
+  border-left: 4px solid var(--c-verde);
+  border-radius: 0 10px 10px 0;
+  background: var(--c-painel);
+  font-size: 0.93rem;
+}
+
+.curso-conteudo .callout strong:first-child {
+  display: block;
+  margin-bottom: 0.2rem;
+  font-size: 0.8rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.curso-conteudo .callout-tip strong:first-child { color: var(--c-verde); }
+.curso-conteudo .callout-warn { border-left-color: var(--c-ambar); background: rgba(168, 80, 10, 0.04); }
+.curso-conteudo .callout-warn strong:first-child { color: var(--c-ambar); }
+.curso-conteudo .callout-danger { border-left-color: var(--c-vermelho); background: rgba(179, 38, 30, 0.04); }
+.curso-conteudo .callout-danger strong:first-child { color: var(--c-vermelho); }
+.curso-conteudo .callout-info { border-left-color: var(--c-teal); background: rgba(11, 110, 128, 0.04); }
+.curso-conteudo .callout-info strong:first-child { color: var(--c-teal); }
+
+/* Diagramas em texto e SVG */
+.curso-conteudo .diagram {
+  overflow-x: auto;
+  padding: 1rem;
+  border: 1px solid var(--c-linha);
+  border-radius: 12px;
+  background: #fff;
+  color: var(--text);
+  font-family: var(--mono);
+  font-size: 0.84rem;
+  font-weight: 600;
+  line-height: 1.4;
+  white-space: pre;
+}
+
+.curso-conteudo .svg-wrap {
+  margin: 1rem 0;
+  padding: 0.8rem;
+  overflow-x: auto;
+  border: 1px solid var(--c-linha);
+  border-radius: 12px;
+  background: #fff;
+  text-align: center;
+}
+
+.curso-conteudo .svg-wrap figcaption {
+  margin-top: 0.45rem;
+  color: var(--muted);
+  font-size: 0.8rem;
+  font-style: italic;
+}
+
+/* Atributos de apresentação do SVG perdem para o CSS: aumenta o texto sem mexer no desenho. */
+.curso-conteudo .svg-wrap svg text { font-size: 11px; }
+.curso-conteudo .svg-wrap svg text[font-weight="700"] { font-size: 12.5px; }
+.curso-conteudo .svg-wrap svg text[font-weight="900"] { font-size: 14px; }
+
+/* Tabelas */
+.curso-conteudo .table,
+.curso-conteudo .sig-table {
+  display: block;
+  width: 100%;
+  overflow-x: auto;
+  border-collapse: collapse;
+  font-size: 0.88rem;
+}
+
+.curso-conteudo .table th,
+.curso-conteudo .table td,
+.curso-conteudo .sig-table th,
+.curso-conteudo .sig-table td {
+  padding: 0.55rem 0.7rem;
+  border: 1px solid var(--c-linha);
+  text-align: left;
+  vertical-align: top;
+}
+
+.curso-conteudo .table th,
+.curso-conteudo .sig-table th {
+  background: var(--c-painel);
+  color: var(--azul);
+}
+
+.curso-conteudo .sig-num {
+  color: var(--c-ambar);
+  font-family: var(--mono);
+  font-weight: 700;
+}
+
+/* Permissões (rwx coloridos) */
+.curso-conteudo .perm {
+  font-family: var(--mono);
+  font-size: 1.7rem;
+  letter-spacing: 0.15rem;
+}
+
+.curso-conteudo .perm span {
+  display: inline-block;
+  margin: 0.08rem;
+  padding: 0.15rem 0.35rem;
+  border-radius: 7px;
+}
+
+.curso-conteudo .perm .type { background: var(--c-painel); color: var(--text); }
+.curso-conteudo .perm .user { background: rgba(0, 102, 51, 0.1); color: var(--c-verde); }
+.curso-conteudo .perm .group { background: rgba(11, 110, 128, 0.1); color: var(--c-teal); }
+.curso-conteudo .perm .other { background: rgba(179, 38, 30, 0.1); color: var(--c-vermelho); }
+
+/* Saída de comandos (antes da conversão em terminal) */
+.curso-conteudo pre {
+  overflow-x: auto;
+  padding: 1rem;
+  border-radius: 12px;
+  background: #1b4a7f;
+  color: #e8eef7;
+  font-family: var(--mono);
+  font-size: 0.84rem;
+}
+
+/* Etiquetas */
+.curso-conteudo .port-badge,
+.curso-conteudo [class^='st-'] {
+  display: inline-block;
+  padding: 0.05rem 0.4rem;
+  border: 1px solid var(--c-linha);
+  border-radius: 5px;
+  background: var(--c-painel);
+  color: var(--c-verde);
+  font-family: var(--mono);
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+.curso-conteudo .st-sleep { color: var(--c-teal); }
+.curso-conteudo .st-zombie { color: var(--c-vermelho); }
+.curso-conteudo .st-stop { color: var(--c-ambar); }
+
+/* Glossário */
+.curso-conteudo .terms-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr));
+  gap: 0.65rem;
+}
+
+.curso-conteudo .term {
+  padding: 0.7rem 0.9rem;
+  border: 1px solid var(--c-linha);
+  border-radius: 10px;
+  background: #fff;
+}
+
+.curso-conteudo .term dt {
+  margin-bottom: 0.2rem;
+  color: var(--c-verde);
+  font-weight: 700;
+}
+
+.curso-conteudo .term dd {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.88rem;
+  line-height: 1.5;
+}
+
+/* Referência rápida */
+.curso-conteudo .cheat-group h4 {
+  color: var(--c-ambar);
+}
+
+.curso-conteudo .cheat-row {
+  display: flex;
+  gap: 0.75rem;
+  padding: 0.35rem 0;
+  border-bottom: 1px solid var(--c-linha2);
+}
+
+.curso-conteudo .cheat-cmd {
+  flex-shrink: 0;
+  min-width: 240px;
+  color: var(--c-teal);
+  font-family: var(--mono);
+  font-size: 0.84rem;
+  font-weight: 700;
+}
+
+.curso-conteudo .cheat-desc {
+  color: var(--muted);
+  font-size: 0.88rem;
+}
+
+/* Ambiente de laboratório */
+.curso-conteudo .lab-step {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  padding: 0.7rem 0;
+  border-bottom: 1px solid var(--c-linha2);
+}
+
+.curso-conteudo .lab-num {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--c-verde);
+  color: #fff;
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+.curso-conteudo .lab-text {
+  flex: 1;
+  color: var(--muted);
+}
+
+.curso-conteudo .lab-text strong {
+  display: block;
+  color: var(--text);
+}
+
+.curso-conteudo .footer-note {
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+@media (max-width: 640px) {
+  .curso-conteudo .cheat-row {
+    flex-direction: column;
+    gap: 0.1rem;
+  }
+  .curso-conteudo .cheat-cmd {
+    min-width: 0;
+  }
+}
+
+/* ---------- Painel do aluno ---------- */
+.curso-progresso p {
+  display: flex;
+  justify-content: space-between;
+  margin: 0.6rem 0 0.25rem;
+  font-size: 0.92rem;
+}
+
+.curso-progresso p span {
+  color: var(--muted);
+  font-family: var(--mono);
+  font-size: 0.82rem;
+}
+
+.curso-progresso .progress {
+  height: 10px;
+  overflow: hidden;
+  border: 1px solid var(--linha);
+  border-radius: 999px;
+  background: var(--painel-unb);
+}
+
+.curso-progresso .progress span {
+  display: block;
+  height: 100%;
+  background: var(--verde);
+  transition: width 0.3s ease;
+}
+
+.curso-ajuda {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.curso-entrar,
+.curso-sessao .button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.curso-entrar {
+  margin-top: 0.9rem;
+}
+
+.curso-perfil {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  margin: 0.6rem 0 0.9rem;
+}
+
+.curso-perfil img {
+  border: 2px solid var(--verde);
+  border-radius: 50%;
+}
+
+.curso-perfil > div {
+  min-width: 0;
+}
+
+.curso-perfil p {
+  margin: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.curso-perfil-nome {
+  font-weight: 700;
+}
+
+.curso-perfil-login,
+.curso-perfil-bio {
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+.curso-sessao-ativa {
+  padding: 0.5rem 0.75rem;
+  border: 1px solid var(--linha);
+  border-radius: 8px;
+  background: var(--painel-unb);
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+.curso-sessao-ativa strong {
+  color: var(--verde);
+}
+
+.curso-sair {
+  color: #b3261e;
+}
+
+.curso-dialogo {
+  width: min(420px, 92vw);
+  padding: 1.6rem;
+  border: 1px solid var(--linha);
+  border-radius: 14px;
+  box-shadow: 0 12px 40px rgba(0, 51, 102, 0.18);
+  color: var(--text);
+}
+
+.curso-dialogo::backdrop {
+  background: rgba(12, 35, 64, 0.45);
+}
+
+.curso-dialogo h3 {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 0 0 0.8rem;
+  color: var(--azul);
+}
+
+.curso-dialogo p {
+  font-size: 0.92rem;
+}
+
+.curso-dialogo label {
+  display: block;
+  margin: 0.9rem 0 0.3rem;
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+.curso-dialogo input {
+  width: 100%;
+  padding: 0.6rem 0.8rem;
+  border: 1px solid var(--linha);
+  border-radius: 8px;
+  font-family: var(--mono);
+  font-size: 0.92rem;
+}
+
+.curso-dialogo input:focus {
+  border-color: var(--verde);
+  outline: 2px solid rgba(0, 102, 51, 0.2);
+}
+
+.curso-erro {
+  min-height: 1.2rem;
+  margin: 0.4rem 0 0.6rem;
+  color: #b3261e;
+  font-size: 0.85rem;
+}
+
+/* ---------- Avaliação do módulo ---------- */
+.curso-avaliacao {
+  scroll-margin-top: 90px;
+  padding: 1.2rem 1.3rem;
+  border: 1px solid var(--linha);
+  border-left: 4px solid var(--azul);
+  border-radius: 0 14px 14px 0;
+  background: var(--painel-unb);
+}
+
+.curso-avaliacao h3 {
+  margin: 0 0 0.3rem;
+  color: var(--azul);
+}
+
+.curso-avaliacao > p {
+  color: var(--muted);
+}
+
+.curso-questao {
+  margin: 0.8rem 0;
+  padding: 0.85rem 1rem;
+  border: 1px solid var(--linha);
+  border-radius: 10px;
+  background: #fff;
+}
+
+.curso-questao legend {
+  float: left;
+  width: 100%;
+  margin-bottom: 0.4rem;
+  font-weight: 700;
+}
+
+.curso-questao label {
+  display: block;
+  clear: both;
+  margin: 0.3rem 0;
+  color: var(--text);
+  cursor: pointer;
+}
+
+.curso-resultado {
+  min-height: 1.4rem;
+  margin-top: 0.8rem;
+  font-weight: 700;
+}
+
+.curso-resultado.is-ok {
+  color: var(--verde);
+}
+
+.curso-resultado.is-erro {
+  color: #b3261e;
+}

@@ -1,10 +1,13 @@
 import { useRef, useState } from 'react';
 
-export function GuideSection({ id, title, lead, children }) {
+// kicker: rótulo curto acima do título (ex.: "Tema 01"); actions: botões à direita do título.
+export function GuideSection({ id, title, lead, kicker, actions, className = '', hidden, children }) {
   return (
-    <section id={id} className="guide-section" aria-labelledby={`${id}-title`}>
-      <div className="section-head">
+    <section id={id} className={`guide-section ${className}`.trim()} aria-labelledby={`${id}-title`} hidden={hidden}>
+      <div className={`section-head${actions ? ' section-head-actions' : ''}`}>
+        {kicker && <p className="section-kicker">{kicker}</p>}
         <h2 id={`${id}-title`}>{title}</h2>
+        {actions && <div className="section-actions">{actions}</div>}
         {lead && <p className="lead">{lead}</p>}
       </div>
       {children}
