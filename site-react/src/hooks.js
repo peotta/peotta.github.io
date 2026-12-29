@@ -19,9 +19,11 @@ export function writeStorage(key, value) {
   }
 }
 
-// Tema claro (padrao) ou escuro. O script no <head> de index.html aplica a escolha salva antes da pintura.
+// Tema claro (padrao) ou escuro. O script no <head> de cada pagina aplica a escolha salva antes da pintura.
 export function useTheme() {
-  const [dark, setDark] = useState(() => document.documentElement.dataset.tema === 'escuro');
+  // Comeca em claro e sincroniza depois: as paginas internas sao pre-renderizadas, sem document.
+  const [dark, setDark] = useState(false);
+  useEffect(() => setDark(document.documentElement.dataset.tema === 'escuro'), []);
   const toggle = () => {
     const next = !dark;
     if (next) document.documentElement.dataset.tema = 'escuro';

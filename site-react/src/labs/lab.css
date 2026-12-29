@@ -1,10 +1,10 @@
 /* Conteúdo dos roteiros de laboratório (labs/lab01 a lab05), no tema UnB.
    Os blocos <pre> usam o terminal compartilhado (/assets/css/terminal.css). */
 .lab-conteudo {
-  --red: #b3261e;
-  --amber: #a8500a;
-  --green: #006633;
-  --blue: #0b6e80;
+  --red: var(--vermelho);
+  --amber: var(--ambar);
+  --green: var(--verde);
+  --blue: var(--teal);
   color: var(--text);
 }
 
@@ -36,7 +36,7 @@
   overflow-x: auto;
   border: 1px solid var(--card-border);
   border-radius: 12px;
-  background: #fff;
+  background: var(--superficie);
 }
 
 .lab-conteudo table {
@@ -147,7 +147,7 @@
   padding: 0.4rem 0.75rem;
   border: 1px solid var(--card-border);
   border-radius: 999px;
-  background: #fff;
+  background: var(--superficie);
   font-family: var(--mono);
   font-size: 0.82rem;
   font-weight: 700;
@@ -199,7 +199,7 @@
   margin-top: 0.35rem;
   padding: 0.4rem 0.8rem;
   border-radius: 999px;
-  background: var(--secondary);
+  background: var(--verde-fundo);
   color: #fff;
   font-size: 0.85rem;
   font-weight: 700;
@@ -207,7 +207,7 @@
 }
 
 .lab-conteudo a.lc-link:hover {
-  background: var(--verde-esc, #004d26);
+  background: var(--verde-fundo-esc);
 }
 
 /* Etiquetas do cabeçalho do roteiro */

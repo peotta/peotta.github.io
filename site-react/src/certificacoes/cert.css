@@ -1,10 +1,10 @@
 /* Conteúdo dos planos de estudo de certificação (certificacoes/), no tema UnB.
    As classes vêm das páginas originais; os blocos <pre> usam o terminal compartilhado. */
 .cert-conteudo {
-  --red: #b3261e;
-  --amber: #a8500a;
-  --green: #006633;
-  --blue: #0b6e80;
+  --red: var(--vermelho);
+  --amber: var(--ambar);
+  --green: var(--verde);
+  --blue: var(--teal);
   --cert-linha: var(--card-border);
   color: var(--text);
 }
@@ -76,7 +76,7 @@
   overflow: hidden;
   border: 1px solid var(--cert-linha);
   border-radius: 12px;
-  background: #fff;
+  background: var(--superficie);
   color: var(--text);
   border-collapse: separate;
   border-spacing: 0;
@@ -233,9 +233,9 @@
 }
 
 .cert-conteudo .level-row.fundamentals { border-left-color: var(--blue); }
-.cert-conteudo .level-row.associate { border-left-color: #6a3da8; }
+.cert-conteudo .level-row.associate { border-left-color: var(--roxo); }
 .cert-conteudo .level-row.professional { border-left-color: var(--red); }
-.cert-conteudo .level-row.specialist { border-left-color: #003366; }
+.cert-conteudo .level-row.specialist { border-left-color: var(--azul); }
 .cert-conteudo .level-row.expert { border-left-color: var(--muted); }
 
 .cert-conteudo .level-name,
@@ -244,7 +244,7 @@
   padding: 0.75rem 0.85rem;
   border: 1px solid var(--cert-linha);
   border-radius: 10px;
-  background: #fff;
+  background: var(--superficie);
 }
 
 .cert-conteudo .level-name,
@@ -290,7 +290,7 @@
   padding: 0.25rem 0.65rem;
   border: 1px solid var(--cert-linha);
   border-radius: 999px;
-  background: #fff;
+  background: var(--superficie);
   color: var(--text);
   font-size: 0.8rem;
   font-weight: 600;
@@ -341,7 +341,7 @@
   place-items: center;
   padding: 0.5rem;
   border-radius: 10px;
-  background: #003366;
+  background: var(--azul-fundo);
   color: #fff;
   font-weight: 800;
   text-align: center;
@@ -435,7 +435,7 @@
   overflow: hidden;
   border: 1px solid var(--cert-linha);
   border-radius: 12px;
-  background: #fff;
+  background: var(--superficie);
 }
 
 .cert-conteudo .cert-ficha > div {

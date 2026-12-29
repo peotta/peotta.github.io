@@ -6,6 +6,7 @@ import '../guias/shared/guia.css';
 import '../theme-unb.css';
 import '../guias/shared/theme-unb-guia.css';
 import './cert.css';
+import '../tema-escuro.css';
 
 // Uma entrada para os quatro planos: a página diz qual é em <div id="root" data-pagina>.
 const root = document.getElementById('root');

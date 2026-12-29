@@ -11,7 +11,10 @@
   /* Fundos com texto branco e superfícies: separados das cores de texto para o tema escuro. */
   --azul-fundo: #003366;
   --verde-fundo: #006633;
+  --verde-fundo-esc: #004d26;
   --superficie: #ffffff;
+  --vermelho: #b3261e;
+  --roxo: #6a3da8;
   --leitura: #000000;
   --link: #0b5cad;
   --link-hover: #006633;

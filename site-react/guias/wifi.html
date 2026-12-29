@@ -7,6 +7,13 @@
     <title>Laboratórios de Segurança Wi-Fi | Prof. Dr. Laerte Peotta de Melo</title>
     <meta name="description" content="Laboratórios práticos de segurança em redes Wi-Fi IEEE 802.11 - Prof. Dr. Laerte Peotta de Melo." />
     <meta name="theme-color" content="#003366" />
+    <script>
+      try {
+        if (localStorage.getItem('site-tema') === 'escuro') document.documentElement.dataset.tema = 'escuro';
+      } catch (e) {
+        /* sem armazenamento: tema claro */
+      }
+    </script>
     <link rel="canonical" href="https://peotta.github.io/guias/wifi.html" />
     <meta property="og:type" content="website" />
     <meta property="og:title" content="Lab Wi-Fi | Prof. Dr. Laerte Peotta de Melo" />

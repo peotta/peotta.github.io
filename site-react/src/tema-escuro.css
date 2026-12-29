@@ -1,4 +1,4 @@
-/* Tema escuro da página inicial, ligado por data-tema='escuro' no <html>.
+/* Tema escuro de todas as páginas do portal, ligado por data-tema='escuro' no <html>.
    Redefine as variáveis de theme-unb.css; carregar depois dele. */
 :root[data-tema='escuro'] {
   --azul: #a9cdf5;
@@ -10,7 +10,10 @@
   --painel-unb: #14263c;
   --azul-fundo: #1f5c99;
   --verde-fundo: #0a7a42;
+  --verde-fundo-esc: #086235;
   --superficie: #1a2f49;
+  --vermelho: #ff9d96;
+  --roxo: #c3a6f2;
   --leitura: #e6edf6;
   --link: #8fc1f7;
   --link-hover: #7fd1a0;
@@ -42,3 +45,13 @@
 [data-tema='escuro'] .path-links button:hover { background: #24405f; }
 [data-tema='escuro'] .path-links button .chip-count { background: var(--azul-fundo); }
 [data-tema='escuro'] .path-links button[aria-current='true'] .chip-count { background: var(--verde-fundo); }
+
+/* Páginas internas */
+[data-tema='escuro'] .phase-banner { background: #0a2c52; border-color: var(--verde-fundo); }
+[data-tema='escuro'] .mini-card-avoid { background: #2b2620; border-color: #5c4630; }
+[data-tema='escuro'] mark { background: #5c4a12; color: #fff; }
+[data-tema='escuro'] .code-box { border-color: var(--linha); }
+[data-tema='escuro'] .cmd-mapa tbody tr:hover td { background: #213a57; }
+[data-tema='escuro'] .cert-conteudo .week-card[data-week]::before { color: rgba(127, 209, 160, 0.14); }
+/* Os desenhos SVG do curso foram feitos para fundo claro: a moldura segue branca. */
+[data-tema='escuro'] main .guide-body .svg-wrap figcaption { color: #333; }

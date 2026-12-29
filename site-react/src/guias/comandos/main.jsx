@@ -6,6 +6,7 @@ import '../shared/guia.css';
 import '../../theme-unb.css';
 import '../shared/theme-unb-guia.css';
 import './comandos.css';
+import '../../tema-escuro.css';
 
 // Uma entrada para os dois guias: a página diz qual é em <div id="root" data-pagina>.
 const root = document.getElementById('root');

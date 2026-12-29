@@ -1,15 +1,23 @@
 /* Página do grupo RAVENS (guias/ravens.html). */
-.ravens-hero-logo {
-  display: grid;
-  place-items: center;
+/* O logo ocupa a coluna direita da capa; a arte já tem moldura e fundo escuro próprios. */
+.guide-hero .hero-grid:has(.ravens-hero-logo) {
+  align-items: center;
 }
 
 .ravens-hero-logo img {
-  width: min(260px, 60vw);
+  display: block;
+  width: min(100%, 420px);
   height: auto;
-  padding: 1rem;
+  margin-left: auto;
   border-radius: 20px;
-  background: #fff;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+}
+
+@media (max-width: 860px) {
+  .ravens-hero-logo img {
+    width: min(100%, 360px);
+    margin-right: auto;
+  }
 }
 
 .ravens-areas dt {

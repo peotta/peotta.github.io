@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { useActiveSection, useScrollProgress } from '../../hooks.js';
+import ThemeToggle from '../../components/ThemeToggle.jsx';
 import { FOOTER_TEXT } from '../../components/Sections.jsx';
 
 // Estrutura comum das páginas de guia: cabeçalho, sumário lateral agrupado, conteúdo e rodapé.
@@ -62,6 +63,7 @@ function Header({ toc, active, progress, brandSub, menuLabel }) {
         </nav>
 
         <div className="nav-tools">
+          <ThemeToggle />
           <a className="button button-ghost button-sm back-link" href="/">
             <span aria-hidden="true">←</span> Site principal
           </a>

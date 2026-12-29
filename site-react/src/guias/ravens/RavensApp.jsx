@@ -129,7 +129,7 @@ function Hero() {
           </div>
         </div>
         <div className="ravens-hero-logo">
-          <img src="/assets/img/ravens-logo.webp" alt="Logo do Ravens Research Group" width="260" height="260" />
+          <img src="/assets/img/ravens-logo.webp" alt="Logo do Ravens Research Group" width="800" height="800" />
         </div>
       </div>
     </section>

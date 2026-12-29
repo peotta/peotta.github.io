@@ -6,6 +6,7 @@ import '../guias/shared/guia.css';
 import '../theme-unb.css';
 import '../guias/shared/theme-unb-guia.css';
 import './lab.css';
+import '../tema-escuro.css';
 
 // Uma entrada para o índice e os cinco roteiros: a página diz qual é em <div id="root" data-pagina>.
 const root = document.getElementById('root');

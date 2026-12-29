@@ -361,12 +361,12 @@ echo -n "SuaSenha123" | sha1sum | cut -c1-5
     <div class="table-wrap">
       <table>
         <tr><th>Protocolo</th><th>Ano</th><th>Criptografia</th><th>Situação</th></tr>
-        <tr><td>WEP</td><td>1997</td><td>RC4 (quebrado)</td><td><strong style="color:#b3261e">Obsoleto - nunca use</strong></td></tr>
-        <tr><td>WPA</td><td>2003</td><td>TKIP (fraco)</td><td><strong style="color:#b3261e">Obsoleto - nunca use</strong></td></tr>
-        <tr><td>WPA2-TKIP</td><td>2004</td><td>TKIP (fraco)</td><td><strong style="color:#b3261e">Evitar</strong></td></tr>
-        <tr><td>WPA2-AES</td><td>2004</td><td>AES-CCMP 128 bits</td><td><strong style="color:#5b6776">Aceitável</strong></td></tr>
-        <tr><td>WPA3-Personal</td><td>2018</td><td>AES-CCMP 128 bits + SAE</td><td><strong style="color:#5b6776">Recomendado</strong></td></tr>
-        <tr><td>WPA3-Enterprise</td><td>2018</td><td>AES-GCMP 256 bits</td><td><strong style="color:#0b6e80">Máxima segurança</strong></td></tr>
+        <tr><td>WEP</td><td>1997</td><td>RC4 (quebrado)</td><td><strong style="color:var(--vermelho)">Obsoleto - nunca use</strong></td></tr>
+        <tr><td>WPA</td><td>2003</td><td>TKIP (fraco)</td><td><strong style="color:var(--vermelho)">Obsoleto - nunca use</strong></td></tr>
+        <tr><td>WPA2-TKIP</td><td>2004</td><td>TKIP (fraco)</td><td><strong style="color:var(--vermelho)">Evitar</strong></td></tr>
+        <tr><td>WPA2-AES</td><td>2004</td><td>AES-CCMP 128 bits</td><td><strong style="color:var(--muted)">Aceitável</strong></td></tr>
+        <tr><td>WPA3-Personal</td><td>2018</td><td>AES-CCMP 128 bits + SAE</td><td><strong style="color:var(--muted)">Recomendado</strong></td></tr>
+        <tr><td>WPA3-Enterprise</td><td>2018</td><td>AES-GCMP 256 bits</td><td><strong style="color:var(--teal)">Máxima segurança</strong></td></tr>
       </table>
     </div>
 
