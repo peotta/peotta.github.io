@@ -11,6 +11,7 @@ const cta = {
   discipline: { pt: 'Acessar disciplina', en: 'Open course page', es: 'Acceder a la disciplina' },
   guide: { pt: 'Acessar guia', en: 'Access guide', es: 'Acceder a la guía' },
   read: { pt: 'Ler material', en: 'Read material', es: 'Leer material' },
+  site: { pt: 'Acessar site', en: 'Open site', es: 'Acceder al sitio' },
   sim: { pt: 'Abrir simulador', en: 'Open simulator', es: 'Abrir simulador' },
 };
 
@@ -328,6 +329,59 @@ const allItems = [
     tags: ['Doutorado', 'CTI', 'Guerra Cibernética'],
   },
   {
+    id: 'engenharias-iv',
+    ownSection: true,
+    categories: ['labs'],
+    href: 'https://peotta.github.io/engenharias-iv/#/',
+    external: true,
+    cta: cta.site,
+    meta: {
+      pt: 'Material de apoio • Pós-graduação e pesquisa',
+      en: 'Support material • Graduate studies and research',
+      es: 'Material de apoyo • Posgrado e investigación',
+    },
+    title: {
+      pt: 'Engenharias IV: periódicos no ciclo 2025-2028',
+      en: 'Engenharias IV: journals in the 2025-2028 cycle',
+      es: 'Engenharias IV: revistas en el ciclo 2025-2028',
+    },
+    text: {
+      pt: 'Ferramenta de consulta para pesquisadores, orientadores e alunos de pós-graduação da área de Engenharias IV da CAPES. Ajuda a escolher onde publicar no ciclo 2025-2028: estima o estrato dos periódicos pelas regras do Documento de Área e mostra a conta passo a passo. É um site independente, com estimativas não oficiais: a decisão final é da comissão da área.',
+      en: 'Lookup tool for researchers, advisors, and graduate students in the CAPES Engenharias IV area (Brazil). It helps choose where to publish in the 2025-2028 cycle: it estimates journal strata using the rules of the Area Document and shows the calculation step by step. It is an independent site with unofficial estimates: the final decision rests with the area committee.',
+      es: 'Herramienta de consulta para investigadores, orientadores y estudiantes de posgrado del área de Engenharias IV de la CAPES (Brasil). Ayuda a elegir dónde publicar en el ciclo 2025-2028: estima el estrato de las revistas según las reglas del Documento de Área y muestra el cálculo paso a paso. Es un sitio independiente, con estimaciones no oficiales: la decisión final corresponde a la comisión del área.',
+    },
+    topics: {
+      pt: [
+        'Revistas: percentis do Scopus e do JCR, fator de impacto e uso pelos programas da área',
+        'Eventos mais usados pelos programas da área',
+        'Programas de pós-graduação, com as notas da Avaliação Quadrienal 2025',
+        'Docentes permanentes, com linhas de pesquisa e bolsa de produtividade',
+        'Seleção voltada à cibersegurança',
+      ],
+      en: [
+        'Journals: Scopus and JCR percentiles, impact factor, and use by programs in the area',
+        'Events most used by programs in the area',
+        'Graduate programs, with their 2025 Quadrennial Evaluation grades',
+        'Permanent faculty, with research lines and productivity grants',
+        'Selection focused on cybersecurity',
+      ],
+      es: [
+        'Revistas: percentiles de Scopus y JCR, factor de impacto y uso por los programas del área',
+        'Eventos más usados por los programas del área',
+        'Programas de posgrado, con las notas de la Evaluación Cuadrienal 2025',
+        'Docentes permanentes, con líneas de investigación y beca de productividad',
+        'Selección centrada en ciberseguridad',
+      ],
+    },
+    image: '/assets/img/engenharias-iv.webp',
+    alt: {
+      pt: 'Símbolo do site Engenharias IV: metade engrenagem com um raio e metade circuito',
+      en: 'Engenharias IV website symbol: half gear with a lightning bolt, half circuit',
+      es: 'Símbolo del sitio Engenharias IV: mitad engranaje con un rayo y mitad circuito',
+    },
+    tags: ['CAPES', 'Periódicos', 'Qualis'],
+  },
+  {
     id: 'guide-linux',
     categories: ['labs'],
     href: '/guias/linux.html',
@@ -501,8 +555,9 @@ const allItems = [
   },
 ];
 
-// O catalogo mostra laboratorios, cursos e disciplinas; os simuladores ficam em secao propria.
-export const resources = allItems.filter((r) => !r.categories.includes('simulators'));
+// O catalogo mostra laboratorios, cursos e disciplinas; os simuladores e os itens com ownSection ficam em secao propria.
+export const resources = allItems.filter((r) => !r.categories.includes('simulators') && !r.ownSection);
+export const engenhariasIv = allItems.find((r) => r.id === 'engenharias-iv');
 export const simulators = allItems.filter((r) => r.categories.includes('simulators'));
 // Busca global (paleta de comandos) cobre tudo.
 export const searchable = allItems;

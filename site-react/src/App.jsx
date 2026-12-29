@@ -9,7 +9,7 @@ import CommandPalette from './components/CommandPalette.jsx';
 import Ravens from './components/Ravens.jsx';
 import Interviews from './components/Interviews.jsx';
 import SimulNet from './components/SimulNet.jsx';
-import { About, Contact, Footer, Podcast } from './components/Sections.jsx';
+import { About, Contact, EngenhariasIv, Footer, Podcast } from './components/Sections.jsx';
 
 // Ancoras do site classico redirecionadas para o catalogo ja filtrado.
 const LEGACY_HASH = {
@@ -94,6 +94,7 @@ export default function App() {
         <SimulNet t={t} />
         <Featured t={t} />
         <Ravens t={t} lang={lang} />
+        <EngenhariasIv t={t} lang={lang} />
         <Podcast t={t} />
         <Interviews t={t} />
         <Contact t={t} />

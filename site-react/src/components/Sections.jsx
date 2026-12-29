@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { profiles, SPOTIFY_URL } from '../data.js';
+import { engenhariasIv, profiles, SPOTIFY_URL } from '../data.js';
 import { awards, pubGroup, publications, registrations } from '../publicacoes.js';
 import Records from './Records.jsx';
 
@@ -107,6 +107,33 @@ export function About({ t, lang }) {
           </ul>
         </section>
         <Records t={t} lang={lang} view={view} count={viewCount} onClose={close} />
+      </div>
+    </section>
+  );
+}
+
+// Mesmo modelo visual do podcast; textos e link em data.js.
+export function EngenhariasIv({ t, lang }) {
+  const e = engenhariasIv;
+  return (
+    <section id="engenharias-iv" className="section" aria-labelledby="engenharias-iv-title">
+      <div className="container podcast-grid">
+        <div className="podcast-copy">
+          <h2 id="engenharias-iv-title">{e.title[lang]}</h2>
+          <p className="lead">{e.text[lang]}</p>
+          <ul className="check-list">
+            {e.topics[lang].map((x) => (
+              <li key={x}>{x}</li>
+            ))}
+          </ul>
+          <a className="button button-primary" href={e.href} target="_blank" rel="noreferrer">
+            {e.cta[lang]} <span aria-hidden="true">↗</span>
+            <span className="sr-only"> ({t.catalog.external})</span>
+          </a>
+        </div>
+        <a className="podcast-cover" href={e.href} target="_blank" rel="noreferrer">
+          <img src={e.image} alt={e.alt[lang]} width="680" height="680" loading="lazy" />
+        </a>
       </div>
     </section>
   );

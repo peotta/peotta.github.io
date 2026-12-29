@@ -6,6 +6,13 @@
     <title>Prof. Dr. Laerte Peotta de Melo</title>
     <meta name="description" content="Site acadêmico e profissional de Prof. Dr. Laerte Peotta de Melo, com atuação em cibersegurança, redes de computadores, crimes cibernéticos e forense digital." />
     <meta name="theme-color" content="#003366" />
+    <script>
+      try {
+        if (localStorage.getItem('site-tema') === 'escuro') document.documentElement.dataset.tema = 'escuro';
+      } catch (e) {
+        /* sem armazenamento: tema claro */
+      }
+    </script>
     <link rel="canonical" href="https://peotta.github.io/" />
     <meta property="og:type" content="website" />
     <meta property="og:title" content="Prof. Dr. Laerte Peotta de Melo" />
@@ -20,7 +27,7 @@
   <body>
     <div id="root"></div>
     <noscript>
-      <p style="color:#d8ffe7;padding:2rem;font-family:sans-serif">Este site requer JavaScript.</p>
+      <p style="color:#003366;padding:2rem;font-family:sans-serif">Este site requer JavaScript.</p>
     </noscript>
     <script type="module" src="/src/main.jsx"></script>
   </body>

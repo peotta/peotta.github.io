@@ -19,6 +19,19 @@ export function writeStorage(key, value) {
   }
 }
 
+// Tema claro (padrao) ou escuro. O script no <head> de index.html aplica a escolha salva antes da pintura.
+export function useTheme() {
+  const [dark, setDark] = useState(() => document.documentElement.dataset.tema === 'escuro');
+  const toggle = () => {
+    const next = !dark;
+    if (next) document.documentElement.dataset.tema = 'escuro';
+    else delete document.documentElement.dataset.tema;
+    writeStorage('site-tema', next ? 'escuro' : 'claro');
+    setDark(next);
+  };
+  return [dark, toggle];
+}
+
 // Retorna o id da secao visivel para destacar o item ativo do menu.
 export function useActiveSection(ids) {
   const [active, setActive] = useState('');
