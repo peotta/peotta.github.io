@@ -26,10 +26,10 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="/assets/css/terminal.css" />
     <script defer src="/assets/js/terminal.js"></script>
-    <script type="module" crossorigin src="/assets/react/tema-escuro-CGVslxuG.js"></script>
-    <script type="module" crossorigin src="/assets/react/theme-unb-guia-O8jrPd6j.js"></script>
-    <script type="module" crossorigin src="/assets/react/main-CUYZGg4x.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/react/tema-escuro-9kwfgUED.css">
+    <script type="module" crossorigin src="/assets/react/tema-escuro-3Njav-Uw.js"></script>
+    <script type="module" crossorigin src="/assets/react/theme-unb-guia-CTiWz01w.js"></script>
+    <script type="module" crossorigin src="/assets/react/main-D_HwIgMU.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/react/tema-escuro-DuGWq4yj.css">
     <link rel="stylesheet" crossorigin href="/assets/react/theme-unb-guia-CZF84F4s.css">
     <link rel="stylesheet" crossorigin href="/assets/react/main-CM8iFgDz.css">
   </head>
@@ -165,7 +165,7 @@ telnet 192.168.1.10 25
 
 <span class="sh-comment"># 04. Processo dono de porta - Identifica processo que ocupa porta ou arquivo.</span>
 <span class="sh-sudo">sudo</span> fuser <span class="sh-flag">-v</span> 80/tcp
-<span class="sh-sudo">sudo</span> fuser <span class="sh-flag">-k</span> 8080/tcp
+<span class="sh-sudo">sudo</span> fuser <span class="sh-flag">-k</span> 8080/tcp<span class="sh-comment">  # atenção: encerra o processo que usa a porta</span>
 
 <span class="sh-comment"># 05. Estado de serviços - Mostra se um serviço está ativo, falhou ou reiniciando.</span>
 <span class="sh-cmd">systemctl</span> <span class="sh-sub">status</span> <span class="sh-cmd">ssh</span>
@@ -358,8 +358,8 @@ bmon</code></pre></div></div><div class="cmd-mapa"><h3>Mapa rápido de uso</h3><
 dmesg <span class="sh-flag">-T</span><span class="sh-pipe"> | </span>tail <span class="sh-flag">-100</span>
 
 <span class="sh-comment"># 03. Autenticação - Mostra tentativas de login, sudo e SSH.</span>
-<span class="sh-sudo">sudo</span> <span class="sh-cmd">grep</span> <span class="sh-flag">-i</span> <span class="sh-str">&quot;failed|accepted|sudo&quot;</span> /var/log/auth.log
-<span class="sh-sudo">sudo</span> <span class="sh-cmd">grep</span> <span class="sh-flag">-i</span> <span class="sh-str">&quot;failed|accepted|sudo&quot;</span> /var/log/secure
+<span class="sh-sudo">sudo</span> <span class="sh-cmd">grep</span> <span class="sh-flag">-Ei</span> <span class="sh-str">&quot;failed|accepted|sudo&quot;</span> /var/log/auth.log
+<span class="sh-sudo">sudo</span> <span class="sh-cmd">grep</span> <span class="sh-flag">-Ei</span> <span class="sh-str">&quot;failed|accepted|sudo&quot;</span> /var/log/secure
 
 <span class="sh-comment"># 04. Acompanhamento em tempo real - Segue logs enquanto eventos ocorrem.</span>
 <span class="sh-sudo">sudo</span> tail <span class="sh-flag">-f</span> /var/log/syslog
@@ -382,7 +382,7 @@ last <span class="sh-flag">-F</span><span class="sh-pipe"> | </span>head <span c
 <span class="sh-cmd">for</span> <span class="sh-cmd">ip</span> in 192.168.1.{1..254}; <span class="sh-cmd">do</span> <span class="sh-cmd">ping</span> <span class="sh-flag">-c1</span> <span class="sh-flag">-W1</span> <span class="sh-var">$ip</span> &gt;/dev/null<span class="sh-pipe"> &amp;&amp; </span><span class="sh-cmd">echo</span> <span class="sh-str">&quot;$ip ativo&quot;</span>; <span class="sh-cmd">done</span>
 
 <span class="sh-comment"># 02. Comando remoto com SSH - Executa comando em vários servidores listados em arquivo.</span>
-<span class="sh-cmd">while</span> read <span class="sh-cmd">host</span>; <span class="sh-cmd">do</span> <span class="sh-cmd">ssh</span> <span class="sh-var">$host</span> <span class="sh-str">&quot;hostname; ip -br addr&quot;</span>; <span class="sh-cmd">done</span> &lt; hosts.txt
+<span class="sh-cmd">while</span> read <span class="sh-cmd">host</span>; <span class="sh-cmd">do</span> <span class="sh-cmd">ssh</span> <span class="sh-flag">-n</span> <span class="sh-var">$host</span> <span class="sh-str">&quot;hostname; ip -br addr&quot;</span>; <span class="sh-cmd">done</span> &lt; hosts.txt
 
 <span class="sh-comment"># 03. Teste com Ansible - Valida conectividade e autenticação no inventário.</span>
 <span class="sh-cmd">ansible</span> all <span class="sh-flag">-i</span> hosts.ini <span class="sh-flag">-m</span> <span class="sh-cmd">ping</span>

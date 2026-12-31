@@ -124,7 +124,7 @@ print('redes.csv gerado')
 
     <h3>Identificar probe requests - riscos de privacidade</h3>
     <pre><code><span class="cm"># Listar dispositivos e redes que estão procurando</span>
-grep "probe" kismet.log | awk '{print , }'
+grep "probe" kismet.log | awk '{print $5, $8}'
 
 <span class="cs">Device AA:11:22:33:44:55  →  "CasaAntiga_WiFi"
 Device BB:66:77:88:99:00  →  "HotelABC_Guest"

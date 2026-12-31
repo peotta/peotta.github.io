@@ -1,4 +1,4 @@
-import{f as e,v as t,y as n}from"./tema-escuro-CGVslxuG.js";import{s as r,u as i}from"./theme-unb-guia-O8jrPd6j.js";var a=n(),o=t(),s={ccna:{arquivo:`certificacoes/ccna.html`,nome:`CCNA`,brandSub:`certificações / CCNA`,eyebrow:`Cisco CCNA 200-301 v1.1 • Plano de estudos`,titulo:`Preparação CCNA em 60 minutos por dia`,lead:[`Roteiro progressivo de 16 semanas com teoria, laboratórios, revisão, questões, comandos Cisco IOS e simulado final, alinhado à rotina de estudo diária.`],tags:[`16 semanas`,`112 horas`,`Laboratórios semanais`,`Subnetting recorrente`],stats:[{rotulo:`Exame`,valor:`200-301 CCNA v1.1`},{rotulo:`Duração da prova`,valor:`120 min`},{rotulo:`Preço informado pela Cisco`,valor:`US$ 300`},{rotulo:`Plano de estudo`,valor:`16 semanas`}],rotulos:{"plano-de-estudos-ccna-cisco-200-301":`Ficha do plano`,"objetivo-do-plano":`Objetivo do plano`,"estratégia-geral-de-estudo":`Estratégia geral`,"organização-de-cada-sessão-de-60-minutos":`Sessão de 60 minutos`,"regra-de-estudo-para-subnetting":`Regra para subnetting`,"ferramentas-recomendadas":`Ferramentas e materiais`,"plano-semanal-completo-16-semanas":`Visão das 16 semanas`,"checklist-de-comandos-essenciais":`Checklist de comandos`,"temas-prioritários-para-aprovação":`Temas prioritários`,"critério-para-marcar-a-prova":`Critério para marcar a prova`,"observações-finais":`Observações finais`,exame:`Exame e agendamento`,referencias:`Referências`}},"ccna-cybersecurity":{arquivo:`certificacoes/ccna-cybersecurity.html`,nome:`CCNA Cybersecurity`,brandSub:`certificações / CCNA Cybersecurity`,eyebrow:`Cisco CCNA Cybersecurity 200-201 CCNACBR • Plano de estudos`,titulo:`Preparação para CCNA Cybersecurity com foco em SOC`,lead:[`Roteiro progressivo de 8 semanas para estudar fundamentos, monitoramento, análise em host, análise de intrusão em rede e procedimentos de resposta.`,`A proposta combina teoria curta, revisão, laboratórios defensivos, análise de logs, leitura de PCAP e simulados.`],tags:[`8 semanas`,`SOC`,`Wireshark`,`Logs`,`200-201 CCNACBR`],stats:[{rotulo:`Exame`,valor:`200-201 CCNACBR v1.2`},{rotulo:`Duração da prova`,valor:`120 min`},{rotulo:`Preço informado pela Cisco`,valor:`US$ 300`},{rotulo:`Plano de estudo`,valor:`8 semanas`}],rotulos:{objetivo:`Objetivo do plano`,netacad:`Turma na NetAcad`,estrategia:`Estratégia geral`,rotina:`Rotina semanal`,ferramentas:`Ferramentas e materiais`,semanas:`Visão das 8 semanas`,labs:`Laboratórios recomendados`,"labs-wireshark":`Laboratórios Wireshark`,checklist:`Checklist antes da prova`,prontidao:`Critério para marcar a prova`,exame:`Exame e agendamento`,referencias:`Referências`}},ccst:{arquivo:`certificacoes/ccst.html`,nome:`CCST Cybersecurity`,brandSub:`certificações / CCST Cybersecurity`,eyebrow:`Cisco CCST Cybersecurity 100-160 • Plano de estudos`,titulo:`Preparação CCST Cybersecurity em 60 minutos por dia`,lead:[`Roteiro progressivo de 6 semanas com teoria, revisão, laboratórios defensivos, vocabulário essencial, questões e simulado final para a certificação Cisco Certified Support Technician Cybersecurity.`],tags:[`6 semanas`,`42 horas`,`Labs defensivos`,`SOC nível 1`],stats:[{rotulo:`Exame`,valor:`100-160 CCST Cybersecurity`},{rotulo:`Duração da prova`,valor:`50 min`},{rotulo:`Preço informado pela Cisco`,valor:`US$ 125`},{rotulo:`Plano de estudo`,valor:`6 semanas`}],rotulos:{objetivo:`Objetivo do plano`,estrategia:`Estratégia geral`,rotina:`Sessão de 60 minutos`,ferramentas:`Ferramentas e materiais`,semanas:`Visão das 6 semanas`,checklist:`Checklist essencial`,prontidao:`Critério para marcar a prova`,exame:`Exame e agendamento`,referencias:`Referências`}},fortinet:{arquivo:`certificacoes/fortinet.html`,nome:`Fortinet NSE`,brandSub:`certificações / Fortinet NSE`,eyebrow:`Redes • Cibersegurança • Fortinet`,titulo:`Guia de Estudos Fortinet NSE 1 a NSE 3`,lead:[`Roteiro detalhado para iniciar a trilha Fortinet, entender a relação entre os antigos níveis NSE 1, NSE 2 e NSE 3 e as certificações atuais FCF e FCA, além de acessar cursos, certificações e cadastro de novo usuário.`],tags:[],stats:[{rotulo:`Fundamentos de cibersegurança`,valor:`FCF`},{rotulo:`Operação básica com FortiGate`,valor:`FCA`},{rotulo:`Da base ao especialista`,valor:`5 níveis`},{rotulo:`Certificações NSE atuais`,valor:`11 cert.`}],grupos:[{label:`Trilha`,ids:[`visao-geral`,`niveis`,`trilha`,`cadastro`,`badges`]},{label:`Estudo`,ids:[`topicos`,`custos`,`cronograma`,`links`,`checklist`]}],rotulos:{niveis:`Níveis da certificação`,trilha:`Trilha NSE 1 a NSE 3`,cadastro:`Cadastro no portal`,badges:`Badges`,topicos:`Tópicos cobrados`,custos:`Custos e acesso`,cronograma:`Plano de estudo`}}},c=`20/12/2026`,l=[`A certificação`,`O que cai na prova`,`Como estudar`,`Plano semanal`,`Prática`,`Reta final`,`Exame e agendamento`],u={ccna:{partes:[[`plano-de-estudos-ccna-cisco-200-301`,`objetivo-do-plano`,`@ficha`],[`@dominios`],[`estratégia-geral-de-estudo`,`organização-de-cada-sessão-de-60-minutos`,`regra-de-estudo-para-subnetting`,`ferramentas-recomendadas`],[`plano-semanal-completo-16-semanas`,`@semanas`],[`@praticas`,`checklist-de-comandos-essenciais`],[`temas-prioritários-para-aprovação`,`critério-para-marcar-a-prova`,`@cronograma`,`observações-finais`],[`exame`,`referencias`]],secaoDominios:`domínios-do-exame-ccna-200-301`,secaoCronograma:`cronograma-resumido`,ficha:[[`Exame`,`200-301 CCNA v1.1`],[`Nome oficial`,`Implementing and Administering Cisco Solutions`],[`Duração`,`120 minutos`],[`Preço`,`US$ 300 ou Cisco Learning Credits`],[`Idioma`,`Inglês`],[`Número de questões`,`Não informado pela Cisco`],[`Resultado`,`Aprovado ou reprovado, disponível online em até 48 horas`],[`Pré-requisitos`,`Nenhum`],[`Validade`,`3 anos`],[`Agendamento`,`Pearson VUE, parceira da Cisco que aplica o exame`]],avisoFicha:`<strong>Mudança de versão.</strong> Segundo a Cisco, a versão 1.1 do exame pode ser feita até <strong>2 de fevereiro de 2027</strong>. A partir de <strong>3 de fevereiro de 2027</strong> passa a valer a versão 2.0, com tópicos revistos. Este plano segue a versão 1.1.`,fontes:[[`Página do exame 200-301 CCNA`,`https://www.cisco.com/site/us/en/learn/training-certifications/exams/ccna.html`],[`Página da certificação CCNA`,`https://www.cisco.com/site/us/en/learn/training-certifications/certifications/enterprise/ccna/index.html`]],fonteDominios:[`Tópicos oficiais do exame 200-301 CCNA v1.1`,`https://learningnetwork.cisco.com/s/ccna-v1-1-exam-topics`],dominios:[{nome:`Network Fundamentals`,peso:`20%`,foco:`Fundamentos de redes, IPv4, subnetting e IPv6`,prioridade:`Alta`,semanas:[1,2,3]},{nome:`Network Access`,peso:`20%`,foco:`Switching, VLANs e trunk, inter-VLAN routing, EtherChannel, STP, wireless, CDP e LLDP`,prioridade:`Alta`,semanas:[4,5,6,7,13]},{nome:`IP Connectivity`,peso:`25%`,foco:`Roteamento estático e OSPFv2 single-area`,prioridade:`Muito alta`,semanas:[9,10]},{nome:`IP Services`,peso:`10%`,foco:`DHCP, DNS, NAT/PAT, NTP, Syslog, SNMP, QoS, backup de configuração e SSH`,prioridade:`Média`,semanas:[11,12,13]},{nome:`Security Fundamentals`,peso:`15%`,foco:`Segurança de camada 2, senhas, SSH, ACLs e VPNs`,prioridade:`Alta`,semanas:[8,14]},{nome:`Automation and Programmability`,peso:`10%`,foco:`SDN, APIs REST, JSON, Ansible e Terraform`,prioridade:`Média`,semanas:[15]}],revisao:`A semana 16 revisa todos os domínios.`,fases:[{nome:`Fundamentos de redes`,semanas:[1,2,3]},{nome:`Switching e camada 2`,semanas:[4,5,6,7,8]},{nome:`Roteamento`,semanas:[9,10]},{nome:`Serviços IP, wireless e gerenciamento`,semanas:[11,12,13]},{nome:`Segurança e automação`,semanas:[14,15]},{nome:`Revisão final`,semanas:[16]}]},"ccna-cybersecurity":{partes:[[`objetivo`,`netacad`,`@ficha`],[`@dominios`],[`estrategia`,`rotina`,`ferramentas`],[`semanas`,`@semanas`],[`@praticas`,`labs`,`labs-wireshark`],[`checklist`,`prontidao`,`@cronograma`],[`exame`,`referencias`]],secaoDominios:`dominios`,secaoCronograma:`cronograma`,ficha:[[`Exame`,`200-201 CCNACBR v1.2`],[`Nome oficial`,`Understanding Cisco Cybersecurity Operations Fundamentals`],[`Duração`,`120 minutos`],[`Preço`,`US$ 300 ou Cisco Learning Credits`],[`Idioma`,`Inglês`],[`Número de questões`,`Não informado pela Cisco`],[`Resultado`,`Aprovado ou reprovado, disponível online em até 48 horas`],[`Certificação obtida`,`CCNA Cybersecurity (o exame também vale para recertificação)`]],fontes:[[`Página do exame 200-201 CCNACBR`,`https://www.cisco.com/site/us/en/learn/training-certifications/exams/ccnacbr.html`],[`CCNA Cybersecurity: exames e treinamento`,`https://www.cisco.com/site/us/en/learn/training-certifications/certifications/cybersecurity/ccna-cybersecurity/exams-and-training.html`]],fonteDominios:[`Tópicos oficiais do exame 200-201 CCNACBR`,`https://learningnetwork.cisco.com/s/ccnacbr-exam-topics`],dominios:[{nome:`Security Concepts`,foco:`CIA, risco, ameaças, vulnerabilidades, malware, criptografia, identidade e controles.`,peso:`20%`,prioridade:`Alta`,semanas:[1,2]},{nome:`Security Monitoring`,foco:`Logs, SIEM, alertas, eventos, incidentes, IoC, falso positivo e falso negativo.`,peso:`25%`,prioridade:`Muito alta`,semanas:[3]},{nome:`Host-Based Analysis`,foco:`Processos, serviços, autenticação, arquivos suspeitos, persistência e evidências em endpoint.`,peso:`20%`,prioridade:`Muito alta`,semanas:[4]},{nome:`Network Intrusion Analysis`,foco:`PCAP, NetFlow, TCP/IP, portas, protocolos, IDS, assinaturas e padrões de ataque.`,peso:`20%`,prioridade:`Muito alta`,semanas:[5]},{nome:`Security Policies and Procedures`,foco:`Resposta a incidentes, escalonamento, severidade, cadeia de custódia, relatórios e conformidade.`,peso:`15%`,prioridade:`Alta`,semanas:[6]}],revisao:`As semanas 7 e 8 revisam todos os domínios.`,fases:[{nome:`Fundamentos`,semanas:[1,2]},{nome:`Monitoramento e análise`,semanas:[3,4,5]},{nome:`Políticas e resposta`,semanas:[6]},{nome:`Revisão e simulados`,semanas:[7,8]}]},ccst:{partes:[[`objetivo`,`@ficha`],[`@dominios`],[`estrategia`,`rotina`,`ferramentas`],[`semanas`,`@semanas`],[`@praticas`],[`checklist`,`prontidao`,`@cronograma`],[`exame`,`referencias`]],secaoDominios:`dominios`,secaoCronograma:`cronograma`,ficha:[[`Exame`,`100-160 CCST Cybersecurity`],[`Nome oficial`,`Cisco Certified Support Technician Cybersecurity`],[`Duração`,`50 minutos`],[`Preço`,`US$ 125`],[`Idiomas`,`Inglês, árabe, chinês, espanhol, francês, japonês e português`],[`Número de questões`,`Não informado pela Cisco`]],fontes:[[`Página do exame 100-160 CCST Cybersecurity`,`https://www.cisco.com/site/us/en/learn/training-certifications/exams/ccst-cybersecurity.html`]],fonteDominios:[`Tópicos oficiais do exame 100-160 CCST Cybersecurity`,`https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics`],semPeso:`A Cisco lista os cinco domínios do exame, mas não divulga o peso de cada um.`,dominios:[{nome:`Essential Security Principles`,foco:`CIA, ameaças, vulnerabilidades, risco, controles e conceitos básicos`,prioridade:`Alta`,semanas:[1]},{nome:`Basic Network Security Concepts`,foco:`Firewall, IDS/IPS, VPN, segmentação, portas, protocolos e tráfego`,prioridade:`Muito alta`,semanas:[2]},{nome:`Endpoint Security Concepts`,foco:`Antivírus, EDR, hardening, patching, backup e proteção de dispositivos`,prioridade:`Alta`,semanas:[3]},{nome:`Vulnerability Assessment and Risk Management`,foco:`CVE, CVSS, scanner, exposição, probabilidade, impacto e tratamento de risco`,prioridade:`Alta`,semanas:[4]},{nome:`Incident Handling`,foco:`Eventos, incidentes, logs, escalonamento, contenção, erradicação e recuperação`,prioridade:`Muito alta`,semanas:[5]}],revisao:`A semana 6 revisa todos os domínios.`,fases:[{nome:`Princípios e redes`,semanas:[1,2]},{nome:`Endpoints e risco`,semanas:[3,4]},{nome:`Incidentes`,semanas:[5]},{nome:`Revisão final`,semanas:[6]}]}},d={ccna:`<section id="plano-de-estudos-ccna-cisco-200-301">
+import{f as e,v as t,y as n}from"./tema-escuro-3Njav-Uw.js";import{s as r,u as i}from"./theme-unb-guia-CTiWz01w.js";var a=n(),o=t(),s={ccna:{arquivo:`certificacoes/ccna.html`,nome:`CCNA`,brandSub:`certificações / CCNA`,eyebrow:`Cisco CCNA 200-301 v1.1 • Plano de estudos`,titulo:`Preparação CCNA em 60 minutos por dia`,lead:[`Roteiro progressivo de 16 semanas com teoria, laboratórios, revisão, questões, comandos Cisco IOS e simulado final, alinhado à rotina de estudo diária.`],tags:[`16 semanas`,`112 horas`,`Laboratórios semanais`,`Subnetting recorrente`],stats:[{rotulo:`Exame`,valor:`200-301 CCNA v1.1`},{rotulo:`Duração da prova`,valor:`120 min`},{rotulo:`Preço informado pela Cisco`,valor:`US$ 300`},{rotulo:`Plano de estudo`,valor:`16 semanas`}],rotulos:{"plano-de-estudos-ccna-cisco-200-301":`Ficha do plano`,"objetivo-do-plano":`Objetivo do plano`,"estratégia-geral-de-estudo":`Estratégia geral`,"organização-de-cada-sessão-de-60-minutos":`Sessão de 60 minutos`,"regra-de-estudo-para-subnetting":`Regra para subnetting`,"ferramentas-recomendadas":`Ferramentas e materiais`,"plano-semanal-completo-16-semanas":`Visão das 16 semanas`,"checklist-de-comandos-essenciais":`Checklist de comandos`,"temas-prioritários-para-aprovação":`Temas prioritários`,"critério-para-marcar-a-prova":`Critério para marcar a prova`,"observações-finais":`Observações finais`,exame:`Exame e agendamento`,referencias:`Referências`}},"ccna-cybersecurity":{arquivo:`certificacoes/ccna-cybersecurity.html`,nome:`CCNA Cybersecurity`,brandSub:`certificações / CCNA Cybersecurity`,eyebrow:`Cisco CCNA Cybersecurity 200-201 CCNACBR • Plano de estudos`,titulo:`Preparação para CCNA Cybersecurity com foco em SOC`,lead:[`Roteiro progressivo de 8 semanas para estudar fundamentos, monitoramento, análise em host, análise de intrusão em rede e procedimentos de resposta.`,`A proposta combina teoria curta, revisão, laboratórios defensivos, análise de logs, leitura de PCAP e simulados.`],tags:[`8 semanas`,`SOC`,`Wireshark`,`Logs`,`200-201 CCNACBR`],stats:[{rotulo:`Exame`,valor:`200-201 CCNACBR v1.2`},{rotulo:`Duração da prova`,valor:`120 min`},{rotulo:`Preço informado pela Cisco`,valor:`US$ 300`},{rotulo:`Plano de estudo`,valor:`8 semanas`}],rotulos:{objetivo:`Objetivo do plano`,netacad:`Turma na NetAcad`,estrategia:`Estratégia geral`,rotina:`Rotina semanal`,ferramentas:`Ferramentas e materiais`,semanas:`Visão das 8 semanas`,labs:`Laboratórios recomendados`,"labs-wireshark":`Laboratórios Wireshark`,checklist:`Checklist antes da prova`,prontidao:`Critério para marcar a prova`,exame:`Exame e agendamento`,referencias:`Referências`}},ccst:{arquivo:`certificacoes/ccst.html`,nome:`CCST Cybersecurity`,brandSub:`certificações / CCST Cybersecurity`,eyebrow:`Cisco CCST Cybersecurity 100-160 • Plano de estudos`,titulo:`Preparação CCST Cybersecurity em 60 minutos por dia`,lead:[`Roteiro progressivo de 6 semanas com teoria, revisão, laboratórios defensivos, vocabulário essencial, questões e simulado final para a certificação Cisco Certified Support Technician Cybersecurity.`],tags:[`6 semanas`,`42 horas`,`Labs defensivos`,`SOC nível 1`],stats:[{rotulo:`Exame`,valor:`100-160 CCST Cybersecurity`},{rotulo:`Duração da prova`,valor:`50 min`},{rotulo:`Preço informado pela Cisco`,valor:`US$ 125`},{rotulo:`Plano de estudo`,valor:`6 semanas`}],rotulos:{objetivo:`Objetivo do plano`,estrategia:`Estratégia geral`,rotina:`Sessão de 60 minutos`,ferramentas:`Ferramentas e materiais`,semanas:`Visão das 6 semanas`,checklist:`Checklist essencial`,prontidao:`Critério para marcar a prova`,exame:`Exame e agendamento`,referencias:`Referências`}},fortinet:{arquivo:`certificacoes/fortinet.html`,nome:`Fortinet NSE`,brandSub:`certificações / Fortinet NSE`,eyebrow:`Redes • Cibersegurança • Fortinet`,titulo:`Guia de Estudos Fortinet NSE 1 a NSE 3`,lead:[`Roteiro para iniciar a trilha Fortinet no programa em vigor desde julho de 2026: requisitos e cursos do NSE 1, NSE 2 e NSE 3, cadastro no portal, custos e plano de estudo.`],tags:[],stats:[{rotulo:`Cibersegurança e firewall`,valor:`NSE 1 e 2`},{rotulo:`Operação básica com FortiGate`,valor:`NSE 3`},{rotulo:`Da base ao especialista`,valor:`8 níveis`},{rotulo:`Validade de cada certificação`,valor:`2 anos`}],grupos:[{label:`Trilha`,ids:[`visao-geral`,`niveis`,`trilha`,`cadastro`,`badges`]},{label:`Estudo`,ids:[`topicos`,`custos`,`cronograma`,`links`,`checklist`]}],rotulos:{niveis:`Níveis da certificação`,trilha:`Trilha NSE 1 a NSE 3`,cadastro:`Cadastro no portal`,badges:`FCF e FCA antigas`,topicos:`Tópicos cobrados`,custos:`Custos e acesso`,cronograma:`Plano de estudo`}}},c=`20/12/2026`,l=[`A certificação`,`O que cai na prova`,`Como estudar`,`Plano semanal`,`Prática`,`Reta final`,`Exame e agendamento`],u={ccna:{partes:[[`plano-de-estudos-ccna-cisco-200-301`,`objetivo-do-plano`,`@ficha`],[`@dominios`],[`estratégia-geral-de-estudo`,`organização-de-cada-sessão-de-60-minutos`,`regra-de-estudo-para-subnetting`,`ferramentas-recomendadas`],[`plano-semanal-completo-16-semanas`,`@semanas`],[`@praticas`,`checklist-de-comandos-essenciais`],[`temas-prioritários-para-aprovação`,`critério-para-marcar-a-prova`,`@cronograma`,`observações-finais`],[`exame`,`referencias`]],secaoDominios:`domínios-do-exame-ccna-200-301`,secaoCronograma:`cronograma-resumido`,ficha:[[`Exame`,`200-301 CCNA v1.1`],[`Nome oficial`,`Implementing and Administering Cisco Solutions`],[`Duração`,`120 minutos`],[`Preço`,`US$ 300 ou Cisco Learning Credits`],[`Idioma`,`Inglês`],[`Número de questões`,`Não informado pela Cisco`],[`Resultado`,`Aprovado ou reprovado, disponível online em até 48 horas`],[`Pré-requisitos`,`Nenhum`],[`Validade`,`3 anos`],[`Agendamento`,`Pearson VUE, parceira da Cisco que aplica o exame`]],avisoFicha:`<strong>Mudança de versão.</strong> Segundo a Cisco, a versão 1.1 do exame pode ser feita até <strong>2 de fevereiro de 2027</strong>. A partir de <strong>3 de fevereiro de 2027</strong> passa a valer a versão 2.0, com tópicos revistos. Este plano segue a versão 1.1.`,fontes:[[`Página do exame 200-301 CCNA`,`https://www.cisco.com/site/us/en/learn/training-certifications/exams/ccna.html`],[`Página da certificação CCNA`,`https://www.cisco.com/site/us/en/learn/training-certifications/certifications/enterprise/ccna/index.html`]],fonteDominios:[`Tópicos oficiais do exame 200-301 CCNA v1.1`,`https://learningnetwork.cisco.com/s/ccna-v1-1-exam-topics`],dominios:[{nome:`Network Fundamentals`,peso:`20%`,foco:`Fundamentos de redes, IPv4, subnetting e IPv6`,prioridade:`Alta`,semanas:[1,2,3]},{nome:`Network Access`,peso:`20%`,foco:`Switching, VLANs e trunk, inter-VLAN routing, EtherChannel, STP, wireless, CDP e LLDP`,prioridade:`Alta`,semanas:[4,5,6,7,13]},{nome:`IP Connectivity`,peso:`25%`,foco:`Roteamento estático e OSPFv2 single-area`,prioridade:`Muito alta`,semanas:[9,10]},{nome:`IP Services`,peso:`10%`,foco:`DHCP, DNS, NAT/PAT, NTP, Syslog, SNMP, QoS, backup de configuração e SSH`,prioridade:`Média`,semanas:[11,12,13]},{nome:`Security Fundamentals`,peso:`15%`,foco:`Segurança de camada 2, senhas, SSH, ACLs e VPNs`,prioridade:`Alta`,semanas:[8,14]},{nome:`Automation and Programmability`,peso:`10%`,foco:`SDN, APIs REST, JSON, Ansible e Terraform`,prioridade:`Média`,semanas:[15]}],revisao:`A semana 16 revisa todos os domínios.`,fases:[{nome:`Fundamentos de redes`,semanas:[1,2,3]},{nome:`Switching e camada 2`,semanas:[4,5,6,7,8]},{nome:`Roteamento`,semanas:[9,10]},{nome:`Serviços IP, wireless e gerenciamento`,semanas:[11,12,13]},{nome:`Segurança e automação`,semanas:[14,15]},{nome:`Revisão final`,semanas:[16]}]},"ccna-cybersecurity":{partes:[[`objetivo`,`netacad`,`@ficha`],[`@dominios`],[`estrategia`,`rotina`,`ferramentas`],[`semanas`,`@semanas`],[`@praticas`,`labs`,`labs-wireshark`],[`checklist`,`prontidao`,`@cronograma`],[`exame`,`referencias`]],secaoDominios:`dominios`,secaoCronograma:`cronograma`,ficha:[[`Exame`,`200-201 CCNACBR v1.2`],[`Nome oficial`,`Understanding Cisco Cybersecurity Operations Fundamentals`],[`Duração`,`120 minutos`],[`Preço`,`US$ 300 ou Cisco Learning Credits`],[`Idioma`,`Inglês`],[`Número de questões`,`Não informado pela Cisco`],[`Resultado`,`Aprovado ou reprovado, disponível online em até 48 horas`],[`Certificação obtida`,`CCNA Cybersecurity (o exame também vale para recertificação)`]],fontes:[[`Página do exame 200-201 CCNACBR`,`https://www.cisco.com/site/us/en/learn/training-certifications/exams/ccnacbr.html`],[`CCNA Cybersecurity: exames e treinamento`,`https://www.cisco.com/site/us/en/learn/training-certifications/certifications/cybersecurity/ccna-cybersecurity/exams-and-training.html`]],fonteDominios:[`Tópicos oficiais do exame 200-201 CCNACBR`,`https://learningnetwork.cisco.com/s/ccnacbr-exam-topics`],dominios:[{nome:`Security Concepts`,foco:`CIA, risco, ameaças, vulnerabilidades, malware, criptografia, identidade e controles.`,peso:`20%`,prioridade:`Alta`,semanas:[1,2]},{nome:`Security Monitoring`,foco:`Logs, SIEM, alertas, eventos, incidentes, IoC, falso positivo e falso negativo.`,peso:`25%`,prioridade:`Muito alta`,semanas:[3]},{nome:`Host-Based Analysis`,foco:`Processos, serviços, autenticação, arquivos suspeitos, persistência e evidências em endpoint.`,peso:`20%`,prioridade:`Muito alta`,semanas:[4]},{nome:`Network Intrusion Analysis`,foco:`PCAP, NetFlow, TCP/IP, portas, protocolos, IDS, assinaturas e padrões de ataque.`,peso:`20%`,prioridade:`Muito alta`,semanas:[5]},{nome:`Security Policies and Procedures`,foco:`Resposta a incidentes, escalonamento, severidade, cadeia de custódia, relatórios e conformidade.`,peso:`15%`,prioridade:`Alta`,semanas:[6]}],revisao:`As semanas 7 e 8 revisam todos os domínios.`,fases:[{nome:`Fundamentos`,semanas:[1,2]},{nome:`Monitoramento e análise`,semanas:[3,4,5]},{nome:`Políticas e resposta`,semanas:[6]},{nome:`Revisão e simulados`,semanas:[7,8]}]},ccst:{partes:[[`objetivo`,`@ficha`],[`@dominios`],[`estrategia`,`rotina`,`ferramentas`],[`semanas`,`@semanas`],[`@praticas`],[`checklist`,`prontidao`,`@cronograma`],[`exame`,`referencias`]],secaoDominios:`dominios`,secaoCronograma:`cronograma`,ficha:[[`Exame`,`100-160 CCST Cybersecurity`],[`Nome oficial`,`Cisco Certified Support Technician Cybersecurity`],[`Duração`,`50 minutos`],[`Preço`,`US$ 125`],[`Idiomas`,`Inglês, árabe, chinês, espanhol, francês, japonês e português`],[`Número de questões`,`Não informado pela Cisco`]],fontes:[[`Página do exame 100-160 CCST Cybersecurity`,`https://www.cisco.com/site/us/en/learn/training-certifications/exams/ccst-cybersecurity.html`]],fonteDominios:[`Tópicos oficiais do exame 100-160 CCST Cybersecurity`,`https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics`],semPeso:`A Cisco lista os cinco domínios do exame, mas não divulga o peso de cada um.`,dominios:[{nome:`Essential Security Principles`,foco:`CIA, ameaças, vulnerabilidades, risco, controles e conceitos básicos`,prioridade:`Alta`,semanas:[1]},{nome:`Basic Network Security Concepts`,foco:`Firewall, IDS/IPS, VPN, segmentação, portas, protocolos e tráfego`,prioridade:`Muito alta`,semanas:[2]},{nome:`Endpoint Security Concepts`,foco:`Antivírus, EDR, hardening, patching, backup e proteção de dispositivos`,prioridade:`Alta`,semanas:[3]},{nome:`Vulnerability Assessment and Risk Management`,foco:`CVE, CVSS, scanner, exposição, probabilidade, impacto e tratamento de risco`,prioridade:`Alta`,semanas:[4]},{nome:`Incident Handling`,foco:`Eventos, incidentes, logs, escalonamento, contenção, erradicação e recuperação`,prioridade:`Muito alta`,semanas:[5]}],revisao:`A semana 6 revisa todos os domínios.`,fases:[{nome:`Princípios e redes`,semanas:[1,2]},{nome:`Endpoints e risco`,semanas:[3,4]},{nome:`Incidentes`,semanas:[5]},{nome:`Revisão final`,semanas:[6]}]}},d={ccna:`<section id="plano-de-estudos-ccna-cisco-200-301">
 <h2>Plano de Estudos CCNA Cisco 200-301</h2>
 <p><strong>Prof:</strong> Dr.\xA0Laerte Peotta de Melo<br />
         <strong>Certificação:</strong> Cisco Certified Network Associate
@@ -2393,13 +2393,13 @@ O alerta parece verdadeiro ou falso positivo?</code></pre>
 <div class="grid two">
         <div class="card highlight">
           <h3>O que mudou na trilha NSE?</h3>
-          <p>Os níveis antigos <strong>NSE 1</strong>, <strong>NSE 2</strong> e <strong>NSE 3</strong> foram reorganizados no programa atual da Fortinet. Na prática, a etapa inicial passou a ser representada principalmente pelas certificações <strong>FCF - Fortinet Certified Fundamentals in Cybersecurity</strong> e <strong>FCA - Fortinet Certified Associate in Cybersecurity</strong>.</p>
-          <p>Para quem está começando, o caminho mais coerente é estudar primeiro os fundamentos de ameaças e cibersegurança e, em seguida, avançar para a operação básica do <strong>FortiGate</strong>.</p>
+          <p>Desde <strong>15 de julho de 2026</strong>, o programa tem <strong>oito níveis</strong>, de NSE 1 a NSE 8. Cada nível voltou a ser uma certificação própria, e os nomes FCF, FCA, FCP, FCSS e FCX foram aposentados.</p>
+          <p>Para quem está começando, o caminho é: fundamentos de cibersegurança e nuvem (<strong>NSE 1</strong>), firewall de próxima geração (<strong>NSE 2</strong>) e operação do <strong>FortiGate</strong> (<strong>NSE 3</strong>).</p>
         </div>
         <div class="card">
           <h3>Aviso importante</h3>
-          <div class="callout"><strong>Atenção:</strong> a Fortinet anunciou alterações no programa NSE com vigência prevista para <strong>15 de julho de 2026</strong>. Portanto, este guia deve ser usado como referência para a trilha atual até essa mudança.</div>
-          <p>Antes de iniciar uma disciplina, turma, grupo de estudos ou treinamento corporativo, vale conferir novamente as páginas oficiais da Fortinet Training Institute.</p>
+          <div class="callout"><strong>Atenção:</strong> os cursos Introduction to the Threat Landscape, Getting Started in Cybersecurity e Technical Introduction to Cybersecurity foram aposentados na mesma data. Materiais antigos que citam esses cursos estão desatualizados.</div>
+          <p>Conteúdo conferido nas <a href="https://www.fortinet.com/nse-training-update" target="_blank" rel="noopener">páginas oficiais da Fortinet</a> em 31 de dezembro de 2026. Antes de iniciar uma turma ou grupo de estudos, confira novamente.</p>
         </div>
       </div>
 </section>
@@ -2407,77 +2407,82 @@ O alerta parece verdadeiro ou falso positivo?</code></pre>
 <section id="niveis">
 <h2>Como a certificação Fortinet é organizada em níveis</h2>
 <div class="card highlight">
-        <p>O programa NSE organiza as certificações em <strong>cinco níveis de proficiência</strong>, indo da formação básica em cibersegurança até o nível expert. A lógica é simples: quanto maior o nível NSE, maior a profundidade técnica exigida, maior a dependência de experiência prática e maior a complexidade dos exames. Para mais informações, acesse o <a href="../arquivos/nse-training-fortinet.pdf" target="_blank" rel="noopener">PDF com o guia de certificações Fortinet</a>.</p>
+        <p>O programa NSE tem <strong>oito níveis</strong>, da formação básica ao nível especialista. Todas as certificações valem por <strong>dois anos</strong>. A partir do NSE 5, é preciso manter ativas as certificações anteriores exigidas. As regras completas estão na <a href="https://www.fortinet.com/nse-training-update" target="_blank" rel="noopener">página oficial do programa</a>.</p>
         <div class="mini-summary-grid">
-          <div class="mini-summary"><strong>Fundamentos</strong><span>Base conceitual para quem está começando em cibersegurança.</span></div>
-          <div class="mini-summary"><strong>Operação e gestão</strong><span>Administração, implantação e monitoramento de soluções Fortinet.</span></div>
-          <div class="mini-summary"><strong>Especialização e arquitetura</strong><span>Projeto, solução de problemas e desenho de ambientes complexos.</span></div>
+          <div class="mini-summary"><strong>NSE 1 a NSE 3</strong><span>Fundamentos e operação básica, com curso on-line.</span></div>
+          <div class="mini-summary"><strong>NSE 4 a NSE 6</strong><span>Administração de produtos, com exame supervisionado.</span></div>
+          <div class="mini-summary"><strong>NSE 7 e NSE 8</strong><span>Arquitetura de soluções e nível especialista.</span></div>
         </div>
       </div>
 
       <div class="level-overview" style="margin-top:18px;">
         <div class="level-row expert">
-          <div class="level-name"><strong>Expert</strong><span>Fortinet Certified Expert</span></div>
-          <div class="exam-name"><strong>NSE 8</strong><span>Nível máximo</span></div>
+          <div class="level-name"><strong>Especialista</strong><span>Nível máximo</span></div>
+          <div class="exam-name"><strong>NSE 8</strong><span>Exames práticos</span></div>
           <div class="level-detail">
-            <p><strong>Certificação:</strong> FCX em Cybersecurity.</p>
-            <p><strong>Foco:</strong> conhecimento especialista em projeto, configuração e troubleshooting de segurança de rede em ambientes complexos.</p>
-            <p><strong>Exigência geral:</strong> aprovação no exame escrito NSE 8 e no exame prático NSE 8.</p>
+            <p><strong>Foco:</strong> projeto, configuração e solução de problemas em ambientes complexos.</p>
+            <p><strong>Exigência geral:</strong> NSE 4, NSE 5 ou 6 e NSE 7 ativos, mais o exame NSE 8 Core e um exame eletivo.</p>
           </div>
         </div>
 
         <div class="level-row specialist">
-          <div class="level-name"><strong>Solution Specialist</strong><span>Fortinet Certified Solution Specialist</span></div>
-          <div class="exam-name"><strong>NSE 6 e NSE 7</strong><span>Especialista</span></div>
+          <div class="level-name"><strong>Arquitetura</strong><span>Por trilha</span></div>
+          <div class="exam-name"><strong>NSE 7</strong><span>Exame supervisionado</span></div>
           <div class="level-detail">
-            <p><strong>Certificações:</strong> FCSS por trilha de solução.</p>
+            <p><strong>Foco:</strong> arquitetura de soluções na trilha escolhida.</p>
             <div class="level-tags">
               <span class="level-tag">Secure Networking</span>
               <span class="level-tag">SASE</span>
               <span class="level-tag">Cloud Security</span>
               <span class="level-tag">Security Operations</span>
             </div>
-            <p><strong>Foco:</strong> desenhar, administrar, monitorar e solucionar problemas em soluções avançadas da Fortinet.</p>
-            <p><strong>Exigência geral:</strong> aprovação em um exame NSE 6 e um exame NSE 7 da trilha escolhida.</p>
+            <p><strong>Exigência geral:</strong> NSE 4 e NSE 5 ou 6 da mesma trilha ativos, mais um exame NSE 7.</p>
           </div>
         </div>
 
         <div class="level-row professional">
-          <div class="level-name"><strong>Professional</strong><span>Fortinet Certified Professional</span></div>
-          <div class="exam-name"><strong>NSE 4 e NSE 5</strong><span>Profissional</span></div>
+          <div class="level-name"><strong>Administração</strong><span>Por produto</span></div>
+          <div class="exam-name"><strong>NSE 5 e NSE 6</strong><span>Exame supervisionado</span></div>
           <div class="level-detail">
-            <p><strong>Certificações:</strong> FCP por área de atuação.</p>
+            <p><strong>Foco:</strong> administração e análise com produtos específicos, como FortiAnalyzer, FortiManager, FortiSIEM e FortiWeb.</p>
             <div class="level-tags">
               <span class="level-tag">Secure Networking</span>
               <span class="level-tag">SASE</span>
               <span class="level-tag">Cloud Security</span>
               <span class="level-tag">Security Operations</span>
             </div>
-            <p><strong>Foco:</strong> proteger redes e aplicações por meio da implantação, administração e monitoramento dos produtos Fortinet.</p>
-            <p><strong>Exigência geral:</strong> aprovação no exame NSE 4 e em um exame NSE 5 da trilha correspondente.</p>
+            <p><strong>Exigência geral:</strong> NSE 4 ativo, mais um exame do nível.</p>
+          </div>
+        </div>
+
+        <div class="level-row professional">
+          <div class="level-name"><strong>FortiOS</strong><span>Base profissional</span></div>
+          <div class="exam-name"><strong>NSE 4</strong><span>Exame supervisionado</span></div>
+          <div class="level-detail">
+            <p><strong>Foco:</strong> administração do FortiOS, o sistema do FortiGate.</p>
+            <p><strong>Exigência geral:</strong> aprovação no exame FortiOS Administrator.</p>
           </div>
         </div>
 
         <div class="level-row associate">
-          <div class="level-name"><strong>Associate</strong><span>Fortinet Certified Associate</span></div>
-          <div class="exam-name"><strong>NSE 3</strong><span>Associado</span></div>
+          <div class="level-name"><strong>Operação</strong><span>FortiGate</span></div>
+          <div class="exam-name"><strong>NSE 3</strong><span>Curso e exame on-line</span></div>
           <div class="level-detail">
-            <p><strong>Certificação:</strong> FCA em Cybersecurity.</p>
-            <p><strong>Foco:</strong> operação em alto nível do FortiGate, incluindo recursos básicos, políticas, perfis de segurança, VPN e monitoramento.</p>
-            <p><strong>Exigência geral:</strong> conclusão do curso FortiGate Operator e aprovação no exame NSE 3 ao final do curso.</p>
+            <p><strong>Foco:</strong> operação dos recursos mais comuns do FortiGate.</p>
+            <p><strong>Exigência geral:</strong> concluir o curso FortiGate Operator e ser aprovado no exame on-line ao final.</p>
           </div>
         </div>
 
         <div class="level-row fundamentals">
-          <div class="level-name"><strong>Fundamentals</strong><span>Fortinet Certified Fundamentals</span></div>
-          <div class="exam-name"><strong>NSE 1 e NSE 2</strong><span>Fundamentos</span></div>
+          <div class="level-name"><strong>Fundamentos</strong><span>Cibersegurança e firewall</span></div>
+          <div class="exam-name"><strong>NSE 1 e NSE 2</strong><span>Curso on-line</span></div>
           <div class="level-detail">
-            <p><strong>Certificação:</strong> FCF em Cybersecurity.</p>
-            <p><strong>Foco:</strong> domínio dos conhecimentos técnicos e conceitos necessários para funções iniciais em cibersegurança.</p>
-            <p><strong>Exigência geral:</strong> conclusão de dois cursos: Introduction to the Threat Landscape e um curso complementar, como Getting Started in Cybersecurity ou Technical Introduction to Cybersecurity.</p>
+            <p><strong>Foco:</strong> conceitos de cibersegurança, nuvem e firewall de próxima geração.</p>
+            <p><strong>Exigência geral:</strong> concluir o curso on-line de cada nível, com a avaliação ao final.</p>
           </div>
         </div>
       </div>
+      <p>Há ainda duas certificações de setor, fora dos oito níveis: <strong>OT Security</strong> e <strong>MSSP Security</strong>.</p>
 </section>
 
 <section id="trilha">
@@ -2485,33 +2490,34 @@ O alerta parece verdadeiro ou falso positivo?</code></pre>
 <table>
         <thead>
           <tr>
-            <th>Etapa</th>
-            <th>Certificação atual</th>
-            <th>Curso ou exame associado</th>
+            <th>Certificação</th>
+            <th>Curso</th>
+            <th>Duração estimada</th>
             <th>Objetivo</th>
           </tr>
         </thead>
         <tbody>
           <tr>
-            <td>Antigo NSE 1</td>
-            <td>FCF - Fortinet Certified Fundamentals</td>
-            <td>Introduction to the Threat Landscape</td>
-            <td>Compreender o cenário de ameaças, conceitos de segurança e principais riscos digitais.</td>
+            <td>NSE 1</td>
+            <td><a href="https://training.fortinet.com/local/staticpage/view.php?page=library_cybersecurity-and-cloud-fundamentals" target="_blank" rel="noopener">Cybersecurity and Cloud Fundamentals</a></td>
+            <td>11 horas</td>
+            <td>Compreender ameaças, criptografia, controle de acesso, proteção de redes e nuvem.</td>
           </tr>
           <tr>
-            <td>Antigo NSE 2</td>
-            <td>FCF - Fortinet Certified Fundamentals</td>
-            <td>Getting Started in Cybersecurity ou Technical Introduction to Cybersecurity</td>
-            <td>Construir uma base técnica ou introdutória em cibersegurança.</td>
+            <td>NSE 2</td>
+            <td><a href="https://training.fortinet.com/local/staticpage/view.php?page=library_introduction-to-next-generation-firewall" target="_blank" rel="noopener">Introduction to Next Generation Firewall</a></td>
+            <td>2 horas</td>
+            <td>Entender o que é um firewall de próxima geração e como funcionam seus recursos.</td>
           </tr>
           <tr>
             <td>NSE 3</td>
-            <td>FCA - Fortinet Certified Associate</td>
-            <td>FortiGate Operator + NSE 3 Exam</td>
-            <td>Executar tarefas operacionais básicas em FortiGate.</td>
+            <td><a href="https://training.fortinet.com/local/staticpage/view.php?page=library_fortigate-operator" target="_blank" rel="noopener">FortiGate Operator</a></td>
+            <td>8 horas</td>
+            <td>Executar tarefas básicas de operação e monitoramento no FortiGate.</td>
           </tr>
         </tbody>
       </table>
+      <p>As durações são as estimativas informadas pela Fortinet em cada curso.</p>
 </section>
 
 <section id="cadastro">
@@ -2559,7 +2565,7 @@ O alerta parece verdadeiro ou falso positivo?</code></pre>
               <div class="step-num">6</div>
               <div>
                 <h3>Matricule-se nos cursos</h3>
-                <p>Busque por <strong>Introduction to the Threat Landscape</strong>, <strong>Technical Introduction to Cybersecurity</strong> e <strong>FortiGate Operator</strong>. Em seguida, inscreva-se ou inicie cada curso conforme a disponibilidade do portal.</p>
+                <p>Busque por <strong>Cybersecurity and Cloud Fundamentals</strong>, <strong>Introduction to Next Generation Firewall</strong> e <strong>FortiGate Operator</strong>. Em seguida, inscreva-se ou inicie cada curso conforme a disponibilidade do portal.</p>
               </div>
             </div>
           </div>
@@ -2581,81 +2587,73 @@ O alerta parece verdadeiro ou falso positivo?</code></pre>
 </section>
 
 <section id="badges">
-<h2>Badges das certificações</h2>
+<h2>Quem já tinha FCF ou FCA</h2>
+<p>As certificações que estavam ativas em 15 de julho de 2026 foram convertidas para os novos níveis, com a mesma data de validade. As antigas continuam no histórico de quem as obteve.</p>
 <div class="grid two">
         <div class="card highlight official-badge-card">
           <div class="official-badge-frame">
-            <img src="/assets/img/fortinet-fcf.webp" alt="Fortinet Certified Fundamentals in Cybersecurity" class="official-badge-img" />
+            <img src="/assets/img/fortinet-fcf.webp" alt="Badge antigo Fortinet Certified Fundamentals in Cybersecurity" class="official-badge-img" />
           </div>
           <div>
-            <h3>FCF - Fortinet Certified Fundamentals in Cybersecurity</h3>
-            <p><strong>Fortinet Certified Fundamentals in Cybersecurity</strong>, associado à base da trilha e aos conteúdos dos antigos NSE 1 e NSE 2 dentro da estrutura atual da Fortinet.</p>
-            <ul>
-              <li>Curso obrigatório: <strong>Introduction to the Threat Landscape</strong>.</li>
-              <li>Curso complementar: <strong>Getting Started in Cybersecurity</strong> ou <strong>Technical Introduction to Cybersecurity</strong>.</li>
-              <li>Perfil indicado: iniciantes, estudantes de redes, profissionais de TI e segurança.</li>
-            </ul>
+            <h3>FCF: virou NSE 1 e NSE 2</h3>
+            <p><strong>Fortinet Certified Fundamentals in Cybersecurity</strong>, aposentada. Quem a tinha ativa recebeu as certificações NSE 1 e NSE 2.</p>
           </div>
         </div>
         <div class="card official-badge-card">
           <div class="official-badge-frame">
-            <img src="/assets/img/fortinet-fca.webp" alt="Fortinet Certified Associate in Cybersecurity" class="official-badge-img" />
+            <img src="/assets/img/fortinet-fca.webp" alt="Badge antigo Fortinet Certified Associate in Cybersecurity" class="official-badge-img" />
           </div>
           <div>
-            <h3>FCA - Fortinet Certified Associate in Cybersecurity</h3>
-            <p>Certificação associada ao antigo NSE 3 e à operação básica do FortiGate.</p>
-            <ul>
-              <li>Curso-base: <strong>FortiGate Operator</strong>.</li>
-              <li>Exigência: aprovação no <strong>NSE 3 Exam</strong> apresentado ao final do curso.</li>
-              <li>Perfil indicado: administradores iniciantes, analistas e estudantes com foco em redes e cibersegurança.</li>
-            </ul>
+            <h3>FCA: virou NSE 3</h3>
+            <p><strong>Fortinet Certified Associate in Cybersecurity</strong>, aposentada. Quem a tinha ativa recebeu a certificação NSE 3.</p>
           </div>
         </div>
       </div>
+      <p>Para renovar, conclua novamente o curso do nível (no NSE 3, com o exame) ou conquiste um nível superior antes do vencimento. Obter ou renovar o NSE 3 renova também o NSE 1 e o NSE 2 que estiverem ativos.</p>
 </section>
 
 <section id="topicos">
 <h2>Tópicos cobrados e estudados</h2>
 <div class="grid three">
         <div class="card">
-          <h3>Introduction to the Threat Landscape</h3>
-          <p><strong>Foco:</strong> fundamentos do cenário de ameaças.</p>
+          <h3>NSE 1: Cybersecurity and Cloud Fundamentals</h3>
+          <p><strong>Foco:</strong> fundamentos de cibersegurança e nuvem.</p>
           <ul>
-            <li>Conceitos básicos de cibersegurança.</li>
-            <li>Princípios de segurança da informação.</li>
-            <li>Cenário atual de ameaças cibernéticas.</li>
-            <li>Atores maliciosos e motivações.</li>
-            <li>Engenharia social e phishing.</li>
-            <li>Malware, ransomware e técnicas de ataque comuns.</li>
-            <li>Impactos de incidentes de segurança em pessoas, empresas e governos.</li>
+            <li>Introdução à cibersegurança e cenário de ameaças.</li>
+            <li>Engenharia social e malware.</li>
+            <li>Criptografia e infraestrutura de chaves públicas (PKI).</li>
+            <li>Redes seguras.</li>
+            <li>Autenticação e controle de acesso.</li>
+            <li>Segurança de endpoints.</li>
+            <li>Proteção de dados e aplicações.</li>
+            <li>Segurança em nuvem e virtualização.</li>
           </ul>
         </div>
         <div class="card">
-          <h3>Technical Introduction to Cybersecurity</h3>
-          <p><strong>Foco:</strong> base técnica para alunos de redes, TI e segurança.</p>
+          <h3>NSE 2: Introduction to Next Generation Firewall</h3>
+          <p><strong>Foco:</strong> conceitos do firewall de próxima geração (NGFW).</p>
           <ul>
-            <li>Fundamentos técnicos de cibersegurança.</li>
-            <li>Redes, sistemas, usuários e ativos digitais.</li>
-            <li>Ameaças, vulnerabilidades e riscos.</li>
-            <li>Controles de proteção, detecção e resposta.</li>
-            <li>Firewalls e tecnologias de segurança de rede.</li>
-            <li>Defesa em camadas.</li>
-            <li>Preparação para cursos Fortinet mais avançados.</li>
-          </ul>
-        </div>
-        <div class="card">
-          <h3>FortiGate Operator</h3>
-          <p><strong>Foco:</strong> operação básica e segura de FortiGate.</p>
-          <ul>
-            <li>Visão geral do FortiGate e FortiOS.</li>
-            <li>Interfaces, rotas e conectividade.</li>
-            <li>Políticas de firewall.</li>
+            <li>O que é um NGFW.</li>
+            <li>Como funcionam as políticas de firewall.</li>
             <li>Autenticação de usuários.</li>
-            <li>Inspeção SSL.</li>
-            <li>Antimalware, IPS, Web Filtering e Application Control.</li>
-            <li>VPN IPsec e SSL VPN.</li>
+            <li>Bloqueio de malware e Web Filtering.</li>
+            <li>IPS e Application Control.</li>
+            <li>Conexão segura entre unidades.</li>
+            <li>Secure SD-WAN e SASE.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>NSE 3: FortiGate Operator</h3>
+          <p><strong>Foco:</strong> operação básica e segura do FortiGate.</p>
+          <ul>
+            <li>Acesso ao equipamento, sistema e rede básica.</li>
+            <li>Políticas de firewall e autenticação de usuários.</li>
+            <li>Inspeção SSL e bloqueio de malware.</li>
+            <li>Web Filtering, IPS e Application Control.</li>
+            <li>Acesso remoto com ZTNA e VPN IPsec.</li>
             <li>Logs, monitoramento e manutenção.</li>
             <li>Security Fabric, alta disponibilidade e FortiLink.</li>
+            <li>Proteção de nuvens públicas e privadas.</li>
           </ul>
         </div>
       </div>
@@ -2678,14 +2676,14 @@ O alerta parece verdadeiro ou falso positivo?</code></pre>
             <td>A Fortinet informa que os cursos individualizados, no formato self-paced, são gratuitos.</td>
           </tr>
           <tr>
-            <td>FCF - Fortinet Certified Fundamentals</td>
-            <td>Gratuito na trilha online</td>
-            <td>Requer a conclusão dos cursos exigidos dentro das regras da certificação.</td>
+            <td>NSE 1 e NSE 2</td>
+            <td>Sem exame pago à parte</td>
+            <td>Basta concluir o curso on-line de cada nível, com a avaliação ao final.</td>
           </tr>
           <tr>
-            <td>FCA - Fortinet Certified Associate</td>
-            <td>Gratuito na trilha online</td>
-            <td>Requer o curso FortiGate Operator e aprovação no exame NSE 3 apresentado ao final do curso.</td>
+            <td>NSE 3</td>
+            <td>Sem exame pago à parte</td>
+            <td>Requer o curso FortiGate Operator e aprovação no exame on-line apresentado ao final.</td>
           </tr>
           <tr>
             <td>Laboratórios sob demanda</td>
@@ -2693,9 +2691,9 @@ O alerta parece verdadeiro ou falso positivo?</code></pre>
             <td>São opcionais e podem complementar o aprendizado prático.</td>
           </tr>
           <tr>
-            <td>Exames profissionais posteriores</td>
-            <td>Podem ter taxa via Pearson VUE</td>
-            <td>Aplica-se principalmente a níveis posteriores da trilha, como FCP, FCSS e FCX.</td>
+            <td>Exames NSE 4 em diante</td>
+            <td>Pagos</td>
+            <td>São supervisionados. A Fortinet alterou os valores em 2 de novembro de 2026: consulte o <a href="https://training.fortinet.com/local/staticpage/view.php?page=purchasing_process" target="_blank" rel="noopener">processo de compra</a>.</td>
           </tr>
         </tbody>
       </table>
@@ -2708,41 +2706,41 @@ O alerta parece verdadeiro ou falso positivo?</code></pre>
         <div class="week">
           <div class="label">Semana 1</div>
           <div>
-            <h3>Cenário de ameaças</h3>
-            <p>Estudar o curso <strong>Introduction to the Threat Landscape</strong>. Criar anotações sobre tipos de ameaças, malware, phishing, engenharia social e impacto dos ataques.</p>
-            <div class="pill-list"><span class="pill">Ameaças</span><span class="pill">Phishing</span><span class="pill">Malware</span><span class="pill">Risco</span></div>
+            <h3>NSE 1: ameaças e criptografia</h3>
+            <p>Iniciar o curso <strong>Cybersecurity and Cloud Fundamentals</strong>: cenário de ameaças, engenharia social, malware, criptografia e PKI.</p>
+            <div class="pill-list"><span class="pill">Ameaças</span><span class="pill">Phishing</span><span class="pill">Malware</span><span class="pill">Criptografia</span></div>
           </div>
         </div>
         <div class="week">
           <div class="label">Semana 2</div>
           <div>
-            <h3>Fundamentos técnicos</h3>
-            <p>Realizar o curso <strong>Technical Introduction to Cybersecurity</strong>. Revisar conceitos de redes, ativos, controles, vulnerabilidades e defesa em camadas.</p>
-            <div class="pill-list"><span class="pill">Redes</span><span class="pill">Controles</span><span class="pill">Vulnerabilidades</span><span class="pill">Defesa em camadas</span></div>
+            <h3>NSE 1: redes, acesso e nuvem</h3>
+            <p>Concluir o curso: redes seguras, autenticação, endpoints, proteção de dados e nuvem. Fazer a avaliação e conferir a emissão do NSE 1.</p>
+            <div class="pill-list"><span class="pill">Controle de acesso</span><span class="pill">Endpoint</span><span class="pill">Nuvem</span><span class="pill">NSE 1</span></div>
           </div>
         </div>
         <div class="week">
           <div class="label">Semana 3</div>
           <div>
-            <h3>Revisão FCF</h3>
-            <p>Revisar os dois cursos da FCF, organizar flashcards, refazer avaliações internas e emitir o badge ou a certificação conforme disponibilidade na plataforma.</p>
-            <div class="pill-list"><span class="pill">FCF</span><span class="pill">Revisão</span><span class="pill">Flashcards</span><span class="pill">Badge</span></div>
+            <h3>NSE 2: firewall de próxima geração</h3>
+            <p>Realizar o curso <strong>Introduction to Next Generation Firewall</strong>. Revisar políticas, filtros, SD-WAN e SASE e conferir a emissão do NSE 2.</p>
+            <div class="pill-list"><span class="pill">NGFW</span><span class="pill">IPS</span><span class="pill">SD-WAN</span><span class="pill">NSE 2</span></div>
           </div>
         </div>
         <div class="week">
           <div class="label">Semana 4</div>
           <div>
-            <h3>FortiGate Operator</h3>
-            <p>Iniciar o curso <strong>FortiGate Operator</strong>. Priorizar interface, políticas de firewall, roteamento, perfis de segurança, logs e VPN.</p>
-            <div class="pill-list"><span class="pill">FortiGate</span><span class="pill">Firewall Policy</span><span class="pill">VPN</span><span class="pill">Logs</span></div>
+            <h3>NSE 3: FortiGate Operator</h3>
+            <p>Iniciar o curso <strong>FortiGate Operator</strong>. Priorizar interface, políticas de firewall, inspeção SSL, perfis de segurança e logs.</p>
+            <div class="pill-list"><span class="pill">FortiGate</span><span class="pill">Firewall Policy</span><span class="pill">Inspeção SSL</span><span class="pill">Logs</span></div>
           </div>
         </div>
         <div class="week">
           <div class="label">Semana 5</div>
           <div>
-            <h3>Exame NSE 3 e FCA</h3>
-            <p>Concluir o FortiGate Operator, revisar demonstrações e simulações interativas, realizar o exame NSE 3 ao final do curso e acompanhar a emissão do badge ou da certificação FCA.</p>
-            <div class="pill-list"><span class="pill">NSE 3</span><span class="pill">FCA</span><span class="pill">FortiOS</span><span class="pill">Operação</span></div>
+            <h3>NSE 3: revisão e exame</h3>
+            <p>Concluir o curso, refazer as simulações interativas, estudar ZTNA e VPN IPsec e realizar o exame on-line do NSE 3.</p>
+            <div class="pill-list"><span class="pill">ZTNA</span><span class="pill">VPN IPsec</span><span class="pill">FortiOS</span><span class="pill">NSE 3</span></div>
           </div>
         </div>
       </div>
@@ -2752,40 +2750,44 @@ O alerta parece verdadeiro ou falso positivo?</code></pre>
 <h2>Links oficiais</h2>
 <div class="link-grid">
         <div class="link-card">
-          <a href="../arquivos/nse-training-fortinet.pdf" target="_blank" rel="noopener">PDF - NSE Training Fortinet</a>
-          <small>Arquivo de apoio com detalhes sobre os níveis das certificações FOrtiNet</small>
-        </div>
-        <div class="link-card">
-          <a href="https://www.fortinet.com/br/nse-training" target="_blank" rel="noopener">Programa NSE - Fortinet Brasil</a>
-          <small>Visão geral oficial das certificações Fortinet e níveis NSE.</small>
+          <a href="https://www.fortinet.com/nse-training-update" target="_blank" rel="noopener">Atualização do programa NSE</a>
+          <small>Níveis, requisitos, renovação e transição das certificações antigas.</small>
         </div>
         <div class="link-card">
           <a href="https://training.fortinet.com/" target="_blank" rel="noopener">Fortinet Training Institute</a>
           <small>Portal oficial para acesso à biblioteca de cursos, cadastro e certificações.</small>
         </div>
         <div class="link-card">
-          <a href="https://training.fortinet.com/local/staticpage/view.php?page=fcf_cybersecurity" target="_blank" rel="noopener">FCF - Fortinet Certified Fundamentals</a>
-          <small>Página oficial da certificação de fundamentos.</small>
+          <a href="https://training.fortinet.com/local/staticpage/view.php?page=nse_1" target="_blank" rel="noopener">Certificação NSE 1</a>
+          <small>Requisitos, badges e renovação.</small>
         </div>
         <div class="link-card">
-          <a href="https://training.fortinet.com/local/staticpage/view.php?page=fca_cybersecurity" target="_blank" rel="noopener">FCA - Fortinet Certified Associate</a>
-          <small>Página oficial da certificação Associate.</small>
+          <a href="https://training.fortinet.com/local/staticpage/view.php?page=nse_2" target="_blank" rel="noopener">Certificação NSE 2</a>
+          <small>Requisitos, badges e renovação.</small>
         </div>
         <div class="link-card">
-          <a href="https://training.fortinet.com/local/staticpage/view.php?page=library_introduction-to-the-threat-landscape" target="_blank" rel="noopener">Introduction to the Threat Landscape</a>
-          <small>Curso introdutório sobre o cenário de ameaças.</small>
+          <a href="https://training.fortinet.com/local/staticpage/view.php?page=nse_3" target="_blank" rel="noopener">Certificação NSE 3</a>
+          <small>Requisitos, badges e renovação.</small>
         </div>
         <div class="link-card">
-          <a href="https://training.fortinet.com/local/library/" target="_blank" rel="noopener">Biblioteca de cursos Fortinet</a>
-          <small>Local para localizar Technical Introduction to Cybersecurity, FortiGate Operator e demais cursos.</small>
+          <a href="https://training.fortinet.com/local/staticpage/view.php?page=library_cybersecurity-and-cloud-fundamentals" target="_blank" rel="noopener">Cybersecurity and Cloud Fundamentals</a>
+          <small>Curso do NSE 1.</small>
+        </div>
+        <div class="link-card">
+          <a href="https://training.fortinet.com/local/staticpage/view.php?page=library_introduction-to-next-generation-firewall" target="_blank" rel="noopener">Introduction to Next Generation Firewall</a>
+          <small>Curso do NSE 2.</small>
         </div>
         <div class="link-card">
           <a href="https://training.fortinet.com/local/staticpage/view.php?page=library_fortigate-operator" target="_blank" rel="noopener">FortiGate Operator</a>
-          <small>Curso associado à certificação FCA e ao exame NSE 3.</small>
+          <small>Curso do NSE 3.</small>
+        </div>
+        <div class="link-card">
+          <a href="https://training.fortinet.com/local/library/" target="_blank" rel="noopener">Biblioteca de cursos Fortinet</a>
+          <small>Todos os cursos disponíveis no portal.</small>
         </div>
         <div class="link-card">
           <a href="https://training.fortinet.com/local/staticpage/view.php?page=purchasing_process" target="_blank" rel="noopener">Processo de compra e exames</a>
-          <small>Informações sobre exames, vouchers e Pearson VUE para certificações que exigem agendamento externo.</small>
+          <small>Exames, vouchers e laboratórios pagos.</small>
         </div>
       </div>
 </section>
@@ -2794,7 +2796,7 @@ O alerta parece verdadeiro ou falso positivo?</code></pre>
 <h2>Checklist</h2>
 <div class="grid two">
         <div class="card">
-          <h3>Antes da FCF</h3>
+          <h3>Antes de concluir o NSE 1 e o NSE 2</h3>
           <ul>
             <li>Consigo explicar o que é ameaça, vulnerabilidade, risco e controle.</li>
             <li>Reconheço os principais tipos de malware e engenharia social.</li>
@@ -2803,11 +2805,11 @@ O alerta parece verdadeiro ou falso positivo?</code></pre>
           </ul>
         </div>
         <div class="card">
-          <h3>Antes da FCA e NSE 3</h3>
+          <h3>Antes do exame NSE 3</h3>
           <ul>
             <li>Entendo a função de um firewall de próxima geração.</li>
             <li>Consigo interpretar regras básicas de firewall.</li>
-            <li>Sei a diferença entre VPN IPsec e SSL VPN.</li>
+            <li>Sei quando usar VPN IPsec e quando usar acesso ZTNA.</li>
             <li>Reconheço a função de IPS, antivírus, Web Filtering e Application Control.</li>
             <li>Consigo interpretar logs básicos e eventos de segurança.</li>
           </ul>

@@ -295,7 +295,7 @@ wifite --pmkid</code></pre>
       a captura para o formato nativo do Hashcat e utilizar a GPU da máquina de testes.
     </p>
     <pre><code><span class="cm"># Converter handshake .cap para formato Hashcat (hc22000)</span>
-hcxtools -i handshake.pcap -o hash.hc22000
+hcxpcapngtool -o hash.hc22000 handshake.pcap
 
 <span class="cm"># Executar crack com regras de mutação de senha</span>
 hashcat -m 22000 hash.hc22000 rockyou.txt --rules-file best64.rule

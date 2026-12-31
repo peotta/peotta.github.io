@@ -1,4 +1,4 @@
-import{f as e,v as t,y as n}from"./tema-escuro-CGVslxuG.js";import{s as r,u as i}from"./theme-unb-guia-O8jrPd6j.js";var a=n(),o=t(),s={linux:{arquivo:`guias/linux.html`,eyebrow:`Linux • Shell • Redes • Operação • Troubleshooting`,titulo:`Comandos Linux para Administração de Redes`,brandSub:`guias / comandos Linux`,nota:`<b>Boa prática:</b> comandos de consulta podem ser usados livremente em laboratórios. Comandos que alteram IP, rotas, firewall, interfaces, serviços ou NAT devem ser testados antes e aplicados com controle de mudança. Comandos com <strong>sudo</strong> exigem privilégios administrativos.`,vejaTambem:{href:`/guias/windows-redes.html`,label:`Guia Windows`}},"windows-redes":{arquivo:`guias/windows-redes.html`,eyebrow:`Windows • PowerShell • Redes • Troubleshooting`,titulo:`Comandos Windows para Administração de Redes`,brandSub:`guias / comandos Windows`,nota:`<b>Boa prática:</b> comandos de consulta podem ser usados livremente em laboratórios. Comandos que alteram IP, rotas, firewall, interfaces, serviços ou políticas devem ser testados antes e aplicados com controle de mudança. Comandos marcados com <strong>[Admin]</strong> requerem prompt elevado.`,vejaTambem:{href:`/guias/linux.html`,label:`Guia Linux`}}},c={linux:`<!-- Conteúdo de guias/linux.html: uma <section> por tema. -->
+import{f as e,v as t,y as n}from"./tema-escuro-3Njav-Uw.js";import{s as r,u as i}from"./theme-unb-guia-CTiWz01w.js";var a=n(),o=t(),s={linux:{arquivo:`guias/linux.html`,eyebrow:`Linux • Shell • Redes • Operação • Troubleshooting`,titulo:`Comandos Linux para Administração de Redes`,brandSub:`guias / comandos Linux`,nota:`<b>Boa prática:</b> comandos de consulta podem ser usados livremente em laboratórios. Comandos que alteram IP, rotas, firewall, interfaces, serviços ou NAT devem ser testados antes e aplicados com controle de mudança. Comandos com <strong>sudo</strong> exigem privilégios administrativos.`,vejaTambem:{href:`/guias/windows-redes.html`,label:`Guia Windows`}},"windows-redes":{arquivo:`guias/windows-redes.html`,eyebrow:`Windows • PowerShell • Redes • Troubleshooting`,titulo:`Comandos Windows para Administração de Redes`,brandSub:`guias / comandos Windows`,nota:`<b>Boa prática:</b> comandos de consulta podem ser usados livremente em laboratórios. Comandos que alteram IP, rotas, firewall, interfaces, serviços ou políticas devem ser testados antes e aplicados com controle de mudança. Comandos marcados com <strong>[Admin]</strong> requerem prompt elevado.`,vejaTambem:{href:`/guias/linux.html`,label:`Guia Linux`}}},c={linux:`<!-- Conteúdo de guias/linux.html: uma <section> por tema. -->
 <!-- hero
 <span class="eyebrow">Linux • Shell • Redes • Operação • Troubleshooting</span>
       <h1>Comandos Linux para Administração de Redes</h1>
@@ -157,7 +157,7 @@ telnet 192.168.1.10 25
 
 <span class="sh-comment"># 04. Processo dono de porta - Identifica processo que ocupa porta ou arquivo.</span>
 <span class="sh-sudo">sudo</span> fuser <span class="sh-flag">-v</span> 80/tcp
-<span class="sh-sudo">sudo</span> fuser <span class="sh-flag">-k</span> 8080/tcp
+<span class="sh-sudo">sudo</span> fuser <span class="sh-flag">-k</span> 8080/tcp<span class="sh-comment">  # atenção: encerra o processo que usa a porta</span>
 
 <span class="sh-comment"># 05. Estado de serviços - Mostra se um serviço está ativo, falhou ou reiniciando.</span>
 <span class="sh-cmd">systemctl</span> <span class="sh-sub">status</span> <span class="sh-cmd">ssh</span>
@@ -385,8 +385,8 @@ bmon</code></pre></div>
 dmesg <span class="sh-flag">-T</span><span class="sh-pipe"> | </span>tail <span class="sh-flag">-100</span>
 
 <span class="sh-comment"># 03. Autenticação - Mostra tentativas de login, sudo e SSH.</span>
-<span class="sh-sudo">sudo</span> <span class="sh-cmd">grep</span> <span class="sh-flag">-i</span> <span class="sh-str">&quot;failed|accepted|sudo&quot;</span> /var/log/auth.log
-<span class="sh-sudo">sudo</span> <span class="sh-cmd">grep</span> <span class="sh-flag">-i</span> <span class="sh-str">&quot;failed|accepted|sudo&quot;</span> /var/log/secure
+<span class="sh-sudo">sudo</span> <span class="sh-cmd">grep</span> <span class="sh-flag">-Ei</span> <span class="sh-str">&quot;failed|accepted|sudo&quot;</span> /var/log/auth.log
+<span class="sh-sudo">sudo</span> <span class="sh-cmd">grep</span> <span class="sh-flag">-Ei</span> <span class="sh-str">&quot;failed|accepted|sudo&quot;</span> /var/log/secure
 
 <span class="sh-comment"># 04. Acompanhamento em tempo real - Segue logs enquanto eventos ocorrem.</span>
 <span class="sh-sudo">sudo</span> tail <span class="sh-flag">-f</span> /var/log/syslog
@@ -414,7 +414,7 @@ last <span class="sh-flag">-F</span><span class="sh-pipe"> | </span>head <span c
 <span class="sh-cmd">for</span> <span class="sh-cmd">ip</span> in 192.168.1.{1..254}; <span class="sh-cmd">do</span> <span class="sh-cmd">ping</span> <span class="sh-flag">-c1</span> <span class="sh-flag">-W1</span> <span class="sh-var">$ip</span> &gt;/dev/null<span class="sh-pipe"> &amp;&amp; </span><span class="sh-cmd">echo</span> <span class="sh-str">&quot;$ip ativo&quot;</span>; <span class="sh-cmd">done</span>
 
 <span class="sh-comment"># 02. Comando remoto com SSH - Executa comando em vários servidores listados em arquivo.</span>
-<span class="sh-cmd">while</span> read <span class="sh-cmd">host</span>; <span class="sh-cmd">do</span> <span class="sh-cmd">ssh</span> <span class="sh-var">$host</span> <span class="sh-str">&quot;hostname; ip -br addr&quot;</span>; <span class="sh-cmd">done</span> &lt; hosts.txt
+<span class="sh-cmd">while</span> read <span class="sh-cmd">host</span>; <span class="sh-cmd">do</span> <span class="sh-cmd">ssh</span> <span class="sh-flag">-n</span> <span class="sh-var">$host</span> <span class="sh-str">&quot;hostname; ip -br addr&quot;</span>; <span class="sh-cmd">done</span> &lt; hosts.txt
 
 <span class="sh-comment"># 03. Teste com Ansible - Valida conectividade e autenticação no inventário.</span>
 <span class="sh-cmd">ansible</span> all <span class="sh-flag">-i</span> hosts.ini <span class="sh-flag">-m</span> <span class="sh-cmd">ping</span>
@@ -593,7 +593,7 @@ iperf3 <span class="ps-param">-c</span> 192.168.1.10 <span class="ps-param">-u</
 
 <span class="ps-comment"># 07. Habilitar roteamento IP no Windows - transforma a máquina em roteador [Admin].</span>
 <span class="ps-cmd">Set-ItemProperty</span> <span class="ps-param">-Path</span> <span class="ps-str">&quot;HKLM:\\SYSTEM\\CurrentControlSet\\Services\\Tcpip\\Parameters&quot;</span> <span class="ps-param">-Name</span> <span class="ps-str">&quot;IPEnableRouter&quot;</span> <span class="ps-param">-Value</span> 1
-<span class="ps-cmd">netsh</span> interface ipv4 set global forwarding=enabled
+<span class="ps-cmd">netsh</span> interface ipv4 set interface <span class="ps-str">&quot;Ethernet&quot;</span> forwarding=enabled
 
 <span class="ps-comment"># 08. Liberar e renovar endereço DHCP.</span>
 <span class="ps-cmd">ipconfig</span> <span class="ps-param">/release</span>
@@ -669,12 +669,12 @@ notepad C:\\Windows\\System32\\drivers\\etc\\hosts
 <span class="ps-cmd">Start-Service</span> <span class="ps-str">&quot;WinRM&quot;</span>
 <span class="ps-cmd">Stop-Service</span> <span class="ps-str">&quot;Spooler&quot;</span>
 <span class="ps-cmd">Restart-Service</span> <span class="ps-str">&quot;W32Time&quot;</span>
-sc start wuauserv
+sc.exe start wuauserv
 
 <span class="ps-comment"># 07. Varredura de portas locais autorizada - via PowerShell ou nmap.</span>
 1..1024<span class="ps-pipe"> | </span><span class="ps-cmd">ForEach-Object</span> {
     <span class="ps-var">$t</span>=<span class="ps-cmd">New-Object</span> <span class="ps-cmd">Net</span>.Sockets.TcpClient
-    Try{<span class="ps-var">$t.Connect</span>(<span class="ps-str">&quot;127.0.0.1&quot;</span>,<span class="ps-var">$_</span>);<span class="ps-cmd">Write-Host</span> <span class="ps-str">&quot;Porta $_: ABERTA&quot;</span>;}Catch{}
+    Try{<span class="ps-var">$t.Connect</span>(<span class="ps-str">&quot;127.0.0.1&quot;</span>,<span class="ps-var">$_</span>);<span class="ps-cmd">Write-Host</span> <span class="ps-str">&quot;Porta \${_}: ABERTA&quot;</span>;}Catch{}
     <span class="ps-var">$t.Close</span>()}
 nmap <span class="ps-param">-sV</span> 127.0.0.1<span class="ps-comment">                             # requer nmap for Windows</span>
 
@@ -703,10 +703,10 @@ while(<span class="ps-var">$true</span>){<span class="ps-cmd">Get-NetTCPConnecti
 <span class="ps-cmd">Remove-NetFirewallRule</span> <span class="ps-param">-DisplayName</span> <span class="ps-str">&quot;Permitir RDP 3389&quot;</span>
 <span class="ps-cmd">netsh</span> advfirewall firewall delete rule name=<span class="ps-str">&quot;SSH Entrada&quot;</span>
 
-<span class="ps-comment"># 06. Habilitar/desabilitar Firewall por perfil [Admin].</span>
+<span class="ps-comment"># 06. Habilitar e conferir o Firewall por perfil [Admin].</span>
 <span class="ps-cmd">Set-NetFirewallProfile</span> <span class="ps-param">-Profile</span> Domain,Public,Private <span class="ps-param">-Enabled</span> True
 <span class="ps-cmd">netsh</span> advfirewall set allprofiles state on
-<span class="ps-cmd">netsh</span> advfirewall set publicprofile state off<span class="ps-comment">  # desabilitar só o perfil público</span>
+<span class="ps-cmd">netsh</span> advfirewall show allprofiles state<span class="ps-comment">  # conferir o estado de cada perfil</span>
 
 <span class="ps-comment"># 07. Windows Defender - estado e varredura rápida [Admin].</span>
 <span class="ps-cmd">Get-MpComputerStatus</span><span class="ps-pipe"> | </span><span class="ps-cmd">Select-Object</span> AntivirusEnabled,RealTimeProtectionEnabled,AMProductVersion
@@ -1044,7 +1044,7 @@ wevtutil cl System<span class="ps-comment">   # limpar log do sistema</span></co
 <span class="ps-comment">## FLUXO 3 - Serviço não acessível na rede</span>
 <span class="ps-cmd">Test-NetConnection</span> <span class="ps-param">-ComputerName</span> 192.168.1.10 <span class="ps-param">-Port</span> 443<span class="ps-comment">   # 1. Porta TCP acessível?</span>
 <span class="ps-cmd">netstat</span> <span class="ps-param">-ano</span><span class="ps-pipe"> | </span><span class="ps-cmd">findstr</span> :443<span class="ps-comment">        # 2. Serviço está em escuta?</span>
-<span class="ps-cmd">Get-NetFirewallRule</span><span class="ps-pipe"> | </span><span class="ps-cmd">Where-Object</span>{<span class="ps-var">$_.LocalPort</span> <span class="ps-param">-eq</span> <span class="ps-str">&#x27;443&#x27;</span>}<span class="ps-comment">   # 3. Regra de firewall existe?</span>
+<span class="ps-cmd">Get-NetFirewallPortFilter</span><span class="ps-pipe"> | </span><span class="ps-cmd">Where-Object</span>{<span class="ps-var">$_.LocalPort</span> <span class="ps-param">-eq</span> <span class="ps-str">&#x27;443&#x27;</span>}<span class="ps-pipe"> | </span><span class="ps-cmd">Get-NetFirewallRule</span><span class="ps-comment">   # 3. Regra de firewall existe?</span>
 <span class="ps-cmd">Get-Service</span> <span class="ps-param">-Name</span> <span class="ps-str">&quot;W3SVC&quot;</span><span class="ps-comment">         # 4. Serviço está rodando?</span>
 <span class="ps-cmd">ping</span> 192.168.1.10<span class="ps-comment">                  # 5. Host responde ICMP?</span>
 <span class="ps-cmd">tracert</span> 192.168.1.10<span class="ps-comment">              # 6. Qual salto está bloqueando?</span>

@@ -199,7 +199,7 @@ A separação entre kernel space e user space é a principal barreira de seguran
 <h4>Comandos explicados</h4>
 <pre class="cmd"><code><span class="tok-prompt">$</span> <span class="tok-cmd">echo</span> <span class="tok-var">$SHELL</span>                          <span class="tok-comment"># Shell padrão configurado na conta</span>
 <span class="tok-prompt">$</span> <span class="tok-cmd">ps</span> <span class="tok-opt">-p</span> <span class="tok-var">$$</span>                           <span class="tok-comment"># Processo do shell atual (PID e nome)</span>
-<span class="tok-prompt">$</span> <span class="tok-cmd">strace</span> <span class="tok-opt">-c</span> <span class="tok-cmd">ls</span> <span class="tok-op">&gt;</span><span class="tok-path">/dev/null</span> 2&gt;&amp;1       <span class="tok-comment"># Resume syscalls feitas por ls</span>
+<span class="tok-prompt">$</span> <span class="tok-cmd">strace</span> <span class="tok-opt">-c</span> <span class="tok-cmd">ls</span> <span class="tok-op">&gt;</span><span class="tok-path">/dev/null</span>            <span class="tok-comment"># Resume syscalls feitas por ls</span>
 <span class="tok-prompt">$</span> <span class="tok-cmd">strace</span> <span class="tok-opt">-e</span> trace=network <span class="tok-cmd">curl</span> -s http://1.1.1.1 <span class="tok-op">&gt;</span><span class="tok-path">/dev/null</span> <span class="tok-comment"># Syscalls de rede do curl</span>
 <span class="tok-prompt">$</span> <span class="tok-cmd">dmesg</span> <span class="tok-op">|</span> <span class="tok-cmd">tail</span> <span class="tok-opt">-20</span>                  <span class="tok-comment"># Mensagens recentes do kernel</span>
 <span class="tok-prompt">$</span> <span class="tok-cmd">cat</span> <span class="tok-path">/proc/version</span>                  <span class="tok-comment"># Versão do kernel e compilador usado</span></code></pre>
@@ -610,7 +610,7 @@ Uso comum: diretório de projeto compartilhado dentro de uma equipe.
 <h4>Comandos explicados</h4>
 <pre class="cmd"><code><span class="tok-prompt">$</span> <span class="tok-cmd">ls</span> <span class="tok-opt">-l</span> <span class="tok-path">/etc/passwd</span> <span class="tok-path">/etc/shadow</span>       <span class="tok-comment"># Compara permissões dos dois arquivos</span>
 <span class="tok-prompt">$</span> <span class="tok-cmd">chmod</span> 750 projeto                    <span class="tok-comment"># Define rwxr-x---</span>
-<span class="tok-prompt">$</span> <span class="tok-cmd">chmod</span> <span class="tok-opt">-R</span> 640 projeto/conf/           <span class="tok-comment"># Aplica recursivamente</span>
+<span class="tok-prompt">$</span> <span class="tok-cmd">chmod</span> <span class="tok-opt">-R</span> u=rwX,g=rX,o= projeto/conf/  <span class="tok-comment"># Recursivo: X maiúsculo mantém o acesso às pastas</span>
 <span class="tok-prompt">$</span> <span class="tok-cmd">chown</span> aluno:turma projeto            <span class="tok-comment"># Altera dono e grupo</span>
 <span class="tok-prompt">$</span> <span class="tok-cmd">chmod</span> g+s projeto/                   <span class="tok-comment"># SGID: novos arquivos herdam grupo</span>
 <span class="tok-prompt">$</span> <span class="tok-cmd">chmod</span> +t <span class="tok-path">/tmp/compartilhado</span>        <span class="tok-comment"># Sticky bit: só dono remove seus arquivos</span>
@@ -1198,7 +1198,7 @@ tcpdump captura TODO o tráfego da interface, incluindo dados de outros usuário
 <span class="tok-prompt">$</span> <span class="tok-cmd">find</span> <span class="tok-path">/</span> <span class="tok-opt">-perm</span> <span class="tok-opt">-4000</span> <span class="tok-opt">-type</span> f 2<span class="tok-op">&gt;</span><span class="tok-path">/dev/null</span> <span class="tok-comment"># Binários SUID</span>
 <span class="tok-prompt">$</span> <span class="tok-cmd">find</span> <span class="tok-path">/</span> <span class="tok-opt">-perm</span> <span class="tok-opt">-2000</span> <span class="tok-opt">-type</span> f 2<span class="tok-op">&gt;</span><span class="tok-path">/dev/null</span> <span class="tok-comment"># Binários SGID</span>
 <span class="tok-prompt">$</span> <span class="tok-cmd">awk</span> <span class="tok-opt">-F:</span> '($3==0){print}' <span class="tok-path">/etc/passwd</span>  <span class="tok-comment"># Contas com UID 0 (root) - deve ser só root</span>
-<span class="tok-prompt">$</span> <span class="tok-cmd">grep</span> <span class="tok-opt">-v</span> "nologin|false" <span class="tok-path">/etc/passwd</span>   <span class="tok-comment"># Contas com shell interativo</span>
+<span class="tok-prompt">$</span> <span class="tok-cmd">grep</span> <span class="tok-opt">-Ev</span> "nologin|false" <span class="tok-path">/etc/passwd</span>   <span class="tok-comment"># Contas com shell interativo</span>
 <span class="tok-prompt">$</span> <span class="tok-cmd">dpkg</span> <span class="tok-opt">-l</span> <span class="tok-op">|</span> <span class="tok-cmd">grep</span> <span class="tok-opt">-E</span> "telnet|ftp|rsh"    <span class="tok-comment"># Protocolos legados inseguros</span></code></pre>
 <div class="callout callout-tip">
 <strong>Dica - hardening pós-instalação</strong>
@@ -1228,8 +1228,8 @@ Execute os seguintes passos em qualquer servidor novo: (1) <code>apt update &amp
 <thead><tr><th>Fonte</th><th>Conteúdo</th><th>Comando</th></tr></thead>
 <tbody>
 <tr><td><code>journalctl -u ssh</code></td><td>Eventos do serviço SSH via systemd</td><td><code>journalctl -u ssh --since today</code></td></tr>
-<tr><td><code>/var/log/auth.log</code></td><td>Autenticações, sudo, SSH (Debian/Ubuntu)</td><td><code>grep "Failed|Accepted" /var/log/auth.log</code></td></tr>
-<tr><td><code>/var/log/secure</code></td><td>Equivalente em RHEL/CentOS</td><td><code>grep "Failed|Accepted" /var/log/secure</code></td></tr>
+<tr><td><code>/var/log/auth.log</code></td><td>Autenticações, sudo, SSH (Debian/Ubuntu)</td><td><code>grep -E "Failed|Accepted" /var/log/auth.log</code></td></tr>
+<tr><td><code>/var/log/secure</code></td><td>Equivalente em RHEL/CentOS</td><td><code>grep -E "Failed|Accepted" /var/log/secure</code></td></tr>
 <tr><td><code>last</code> / <code>lastb</code></td><td>Logins bem-sucedidos / falhos (binário wtmp/btmp)</td><td><code>last -20</code> / <code>sudo lastb -20</code></td></tr>
 <tr><td><code>lastlog</code></td><td>Último login por usuário</td><td><code>lastlog | grep -v "Never"</code></td></tr>
 </tbody>
@@ -1346,8 +1346,8 @@ Top IPs com falha:
 <pre class="cmd"><code><span class="tok-prompt">$</span> <span class="tok-cmd">sudo</span> <span class="tok-cmd">nft</span> list ruleset                   <span class="tok-comment"># Regras nftables (moderno)</span>
 <span class="tok-prompt">$</span> <span class="tok-cmd">sudo</span> <span class="tok-cmd">iptables</span> <span class="tok-opt">-L</span> <span class="tok-opt">-n</span> <span class="tok-opt">-v</span> <span class="tok-opt">--line-numbers</span>  <span class="tok-comment"># Regras iptables com contadores</span>
 <span class="tok-prompt">$</span> <span class="tok-cmd">sudo</span> <span class="tok-cmd">ufw</span> status verbose                 <span class="tok-comment"># Estado do UFW (Ubuntu)</span>
+<span class="tok-prompt">$</span> <span class="tok-cmd">sudo</span> <span class="tok-cmd">ufw</span> allow 22/tcp                    <span class="tok-comment"># Libera SSH antes de ativar o firewall</span>
 <span class="tok-prompt">$</span> <span class="tok-cmd">sudo</span> <span class="tok-cmd">ufw</span> enable                          <span class="tok-comment"># Ativa UFW (política padrão: deny incoming)</span>
-<span class="tok-prompt">$</span> <span class="tok-cmd">sudo</span> <span class="tok-cmd">ufw</span> allow 22/tcp                    <span class="tok-comment"># Libera SSH</span>
 <span class="tok-prompt">$</span> <span class="tok-cmd">sudo</span> <span class="tok-cmd">ufw</span> limit 22/tcp                    <span class="tok-comment"># Libera SSH com rate-limiting (anti brute-force)</span>
 <span class="tok-prompt">$</span> <span class="tok-cmd">sudo</span> <span class="tok-cmd">ufw</span> allow from 192.168.0.0/24       <span class="tok-comment"># Libera sub-rede interna</span>
 <span class="tok-prompt">$</span> <span class="tok-cmd">sudo</span> <span class="tok-cmd">ufw</span> deny 23/tcp                     <span class="tok-comment"># Bloqueia Telnet explicitamente</span></code></pre>

@@ -86,6 +86,8 @@
     .github-link:hover { color: var(--green); text-decoration: underline; }
     .github-desc { color: var(--muted); font-size: 0.95rem; }
     .container { max-width: 1200px; margin: auto; }
+    .aviso { background: var(--card, #fff); color: var(--text); border: 1px solid var(--temp); border-radius: 12px; padding: 14px 18px; margin-bottom: 20px; }
+    .aviso[hidden] { display: none; }
     .erro {
       display: none;
       background: var(--erro-fundo);
@@ -168,7 +170,7 @@
   </div>
 
   <p>
-      Temperatura e umidade coletadas em tempo real a cada 5 minutos
+      Temperatura e umidade coletadas pelo sensor a cada 5 minutos
   </p>
 
 </header>
@@ -179,14 +181,16 @@
       Não foi possível carregar os dados da planilha. Verifique se a planilha continua publicada como CSV.
     </div>
 
+    <div id="aviso" class="aviso" role="status" hidden></div>
+
     <section class="cards">
       <div class="card">
-        <h2>Temperatura Atual</h2>
+        <h2 id="rotuloTemperatura">Temperatura</h2>
         <div id="temperaturaAtual" class="value temp">-- °C</div>
       </div>
 
       <div class="card">
-        <h2>Umidade Atual</h2>
+        <h2 id="rotuloUmidade">Umidade</h2>
         <div id="umidadeAtual" class="value hum">-- %</div>
       </div>
 
@@ -282,7 +286,7 @@
           .split("\n")
           .map(linha => linha.split(","));
 
-        const dados = linhas.slice(1).map(linha => {
+        const dados = linhas.map(linha => {
           return {
             dataHora: limparTexto(linha[0]),
             temperatura: converterNumero(linha[1]),
@@ -299,8 +303,14 @@
         }
 
         atualizarCards(dados);
-        atualizarGrafico(dados);
+        atualizarAviso(dados);
         atualizarTabela(dados);
+        try {
+          atualizarGrafico(dados);
+        } catch (e) {
+          // Sem a biblioteca do gráfico, os cartões e a tabela continuam valendo.
+          console.error("Gráfico indisponível:", e);
+        }
 
         document.getElementById("erro").style.display = "none";
 
@@ -324,6 +334,20 @@
           .replace(",", ".")
           .trim()
       );
+    }
+
+    // Sem leitura nova há mais de 1 hora, os valores deixam de ser apresentados como atuais.
+    function atualizarAviso(dados) {
+      const texto = dados[dados.length - 1].dataHora;
+      const m = texto.match(/^(\d{1,2})\/(\d{1,2})\/(\d{4})\s+(\d{1,2}):(\d{2})/);
+      if (!m) return;
+      const lido = Date.parse(`${m[3]}-${m[2].padStart(2, "0")}-${m[1].padStart(2, "0")}T${m[4].padStart(2, "0")}:${m[5]}:00-03:00`);
+      const parado = Date.now() - lido > 60 * 60 * 1000;
+      document.getElementById("rotuloTemperatura").textContent = parado ? "Última temperatura registrada" : "Temperatura atual";
+      document.getElementById("rotuloUmidade").textContent = parado ? "Última umidade registrada" : "Umidade atual";
+      const aviso = document.getElementById("aviso");
+      aviso.hidden = !parado;
+      aviso.textContent = parado ? `Sem novas leituras do sensor desde ${texto}. Os valores abaixo são os últimos recebidos.` : "";
     }
 
     function atualizarCards(dados) {

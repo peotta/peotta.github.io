@@ -102,14 +102,14 @@ export const CERTIFICACOES = {
     eyebrow: 'Redes • Cibersegurança • Fortinet',
     titulo: 'Guia de Estudos Fortinet NSE 1 a NSE 3',
     lead: [
-      'Roteiro detalhado para iniciar a trilha Fortinet, entender a relação entre os antigos níveis NSE 1, NSE 2 e NSE 3 e as certificações atuais FCF e FCA, além de acessar cursos, certificações e cadastro de novo usuário.',
+      'Roteiro para iniciar a trilha Fortinet no programa em vigor desde julho de 2026: requisitos e cursos do NSE 1, NSE 2 e NSE 3, cadastro no portal, custos e plano de estudo.',
     ],
     tags: [],
     stats: [
-      { rotulo: 'Fundamentos de cibersegurança', valor: 'FCF' },
-      { rotulo: 'Operação básica com FortiGate', valor: 'FCA' },
-      { rotulo: 'Da base ao especialista', valor: '5 níveis' },
-      { rotulo: 'Certificações NSE atuais', valor: '11 cert.' },
+      { rotulo: 'Cibersegurança e firewall', valor: 'NSE 1 e 2' },
+      { rotulo: 'Operação básica com FortiGate', valor: 'NSE 3' },
+      { rotulo: 'Da base ao especialista', valor: '8 níveis' },
+      { rotulo: 'Validade de cada certificação', valor: '2 anos' },
     ],
     grupos: [
       { label: 'Trilha', ids: ['visao-geral', 'niveis', 'trilha', 'cadastro', 'badges'] },
@@ -119,7 +119,7 @@ export const CERTIFICACOES = {
       niveis: 'Níveis da certificação',
       trilha: 'Trilha NSE 1 a NSE 3',
       cadastro: 'Cadastro no portal',
-      badges: 'Badges',
+      badges: 'FCF e FCA antigas',
       topicos: 'Tópicos cobrados',
       custos: 'Custos e acesso',
       cronograma: 'Plano de estudo',

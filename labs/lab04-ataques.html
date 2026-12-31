@@ -26,11 +26,11 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="/assets/css/terminal.css" />
     <script defer src="/assets/js/terminal.js"></script>
-    <script type="module" crossorigin src="/assets/react/tema-escuro-CGVslxuG.js"></script>
-    <script type="module" crossorigin src="/assets/react/theme-unb-guia-O8jrPd6j.js"></script>
-    <script type="module" crossorigin src="/assets/react/LabCard-CbYdGnga.js"></script>
-    <script type="module" crossorigin src="/assets/react/main-CX3rThc4.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/react/tema-escuro-9kwfgUED.css">
+    <script type="module" crossorigin src="/assets/react/tema-escuro-3Njav-Uw.js"></script>
+    <script type="module" crossorigin src="/assets/react/theme-unb-guia-CTiWz01w.js"></script>
+    <script type="module" crossorigin src="/assets/react/LabCard-CIrHsKL6.js"></script>
+    <script type="module" crossorigin src="/assets/react/main-CEkKiL2k.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/react/tema-escuro-DuGWq4yj.css">
     <link rel="stylesheet" crossorigin href="/assets/react/theme-unb-guia-CZF84F4s.css">
     <link rel="stylesheet" crossorigin href="/assets/react/main-BaXSbiF1.css">
   </head>
@@ -151,7 +151,7 @@ aircrack-ng -w /usr/share/wordlists/rockyou.txt handshake-01.cap
 Tempo: 8m 12s  |  Velocidade: 28.921 chaves/s</span>
 
 <span class="cm"># Alternativa mais rápida: hashcat com GPU</span>
-hcxtools -i handshake-01.cap -o hash.hc22000
+hcxpcapngtool -o hash.hc22000 handshake-01.cap
 hashcat -m 22000 hash.hc22000 rockyou.txt
 <span class="cs">Session: Cracked - Velocidade: 2.1 MH/s (RTX 3080)</span></code></pre></div></section><section id="wps" class="guide-section" aria-labelledby="wps-title"><div class="section-head"><h2 id="wps-title"><span>5. Ataque ao WPS PIN</span></h2></div><div class="lab-conteudo"><p>O WPS (Wi-Fi Protected Setup) permite configuração simplificada via PIN de 8 dígitos. A vulnerabilidade de design divide a verificação em duas metades de 4 dígitos, reduzindo o espaço de busca de 10<sup>8</sup> para 10<sup>4</sup> + 10<sup>3</sup> = 11.000 tentativas.</p>
     <pre><code><span class="cm"># Verificar APs com WPS habilitado</span>

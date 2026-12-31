@@ -132,11 +132,11 @@ const allItems = [
     meta: certMeta,
     title: { pt: 'Certificação Fortinet NSE 1 a NSE 3', en: 'Fortinet NSE 1 to NSE 3 Certification', es: 'Certificación Fortinet NSE 1 a NSE 3' },
     text: {
-      pt: 'Guia de estudos para a trilha Fortinet inicial, incluindo FCF, FCA, cadastro no portal, custos, tópicos cobrados e links oficiais.',
-      en: 'Study guide for the initial Fortinet track, including FCF, FCA, portal registration, costs, exam topics, and official links.',
-      es: 'Guía de estudios para la ruta inicial de Fortinet, incluyendo FCF, FCA, registro en el portal, costos, temas evaluados y enlaces oficiales.',
+      pt: 'Guia de estudos para a trilha Fortinet inicial, no programa de 2026: requisitos, cursos, cadastro no portal, custos, tópicos cobrados e links oficiais.',
+      en: 'Study guide for the initial Fortinet track, in the 2026 program: requirements, courses, portal registration, costs, exam topics, and official links.',
+      es: 'Guía de estudios para la ruta inicial de Fortinet, en el programa de 2026: requisitos, cursos, registro en el portal, costos, temas evaluados y enlaces oficiales.',
     },
-    tags: ['Fortinet', 'NSE', 'FCF/FCA'],
+    tags: ['Fortinet', 'NSE', 'FortiGate'],
   },
   {
     id: 'ene0011',

@@ -2056,7 +2056,7 @@ body:has(.records-dialog[open]) {
 
 .featured-labs li {
   animation: featured-pop 0.5s cubic-bezier(0.2, 0.9, 0.3, 1.3) both;
-  animation-delay: calc(0.9s + var(--i, 0) * 0.14s);
+  animation-delay: calc(0.9s + var(--i, 0) * 0.04s);
 }
 
 @keyframes featured-pop {
@@ -2065,7 +2065,7 @@ body:has(.records-dialog[open]) {
 
 .featured-labs .is-planned {
   animation: featured-pop 0.5s cubic-bezier(0.2, 0.9, 0.3, 1.3) both, featured-pending 2.4s ease-in-out infinite;
-  animation-delay: calc(0.9s + var(--i, 0) * 0.14s), calc(1.9s + var(--i, 0) * 0.25s);
+  animation-delay: calc(0.9s + var(--i, 0) * 0.04s), calc(1.9s + var(--i, 0) * 0.25s);
 }
 
 @keyframes featured-pending {

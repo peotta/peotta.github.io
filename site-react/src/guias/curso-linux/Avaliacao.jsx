@@ -1,6 +1,18 @@
 import { useState } from 'react';
 import { CABECALHOS, QUESTOES } from './avaliacoes.js';
 
+// Ordem de exibição das alternativas: fixa por questão (igual na pré-renderização e no navegador)
+// e com a resposta certa distribuída entre as posições. O valor gravado continua sendo o índice original.
+const POSICOES = [2, 0, 3, 1, 3, 2, 0, 1, 2, 3];
+const DESLOCAMENTO = { m1: 0, m2: 3, m3: 5, m4: 7 };
+
+function ordem(modulo, i, total, certa) {
+  const alvo = POSICOES[(i + DESLOCAMENTO[modulo]) % POSICOES.length] % total;
+  const indices = Array.from({ length: total }, (_, j) => j).filter((j) => j !== certa);
+  indices.splice(alvo, 0, certa);
+  return indices;
+}
+
 // Avaliação objetiva de um módulo. A nota fica no navegador (localStorage), como na página original.
 export default function Avaliacao({ modulo, onNota }) {
   const questoes = QUESTOES[modulo];
@@ -24,12 +36,12 @@ export default function Avaliacao({ modulo, onNota }) {
     <div className="curso-avaliacao" id={`quiz-${modulo}`}>
       <h3>{cab.titulo}</h3>
       <p>{cab.texto}</p>
-      {questoes.map(([enunciado, alternativas], i) => (
+      {questoes.map(([enunciado, alternativas, certa], i) => (
         <fieldset key={i} className="curso-questao">
           <legend>
             {i + 1}. {enunciado}
           </legend>
-          {alternativas.map((a, j) => (
+          {ordem(modulo, i, alternativas.length, certa).map((j) => (
             <label key={j}>
               <input
                 type="radio"
@@ -38,7 +50,7 @@ export default function Avaliacao({ modulo, onNota }) {
                 checked={respostas[i] === j}
                 onChange={() => setRespostas((r) => ({ ...r, [i]: j }))}
               />{' '}
-              {a}
+              {alternativas[j]}
             </label>
           ))}
         </fieldset>

@@ -26,11 +26,11 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="/assets/css/terminal.css" />
     <script defer src="/assets/js/terminal.js"></script>
-    <script type="module" crossorigin src="/assets/react/tema-escuro-CGVslxuG.js"></script>
-    <script type="module" crossorigin src="/assets/react/theme-unb-guia-O8jrPd6j.js"></script>
-    <script type="module" crossorigin src="/assets/react/LabCard-CbYdGnga.js"></script>
-    <script type="module" crossorigin src="/assets/react/main-CX3rThc4.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/react/tema-escuro-9kwfgUED.css">
+    <script type="module" crossorigin src="/assets/react/tema-escuro-3Njav-Uw.js"></script>
+    <script type="module" crossorigin src="/assets/react/theme-unb-guia-CTiWz01w.js"></script>
+    <script type="module" crossorigin src="/assets/react/LabCard-CIrHsKL6.js"></script>
+    <script type="module" crossorigin src="/assets/react/main-CEkKiL2k.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/react/tema-escuro-DuGWq4yj.css">
     <link rel="stylesheet" crossorigin href="/assets/react/theme-unb-guia-CZF84F4s.css">
     <link rel="stylesheet" crossorigin href="/assets/react/main-BaXSbiF1.css">
   </head>
@@ -310,7 +310,7 @@ wifite --pmkid</code></pre>
       a captura para o formato nativo do Hashcat e utilizar a GPU da máquina de testes.
     </p>
     <pre><code><span class="cm"># Converter handshake .cap para formato Hashcat (hc22000)</span>
-hcxtools -i handshake.pcap -o hash.hc22000
+hcxpcapngtool -o hash.hc22000 handshake.pcap
 
 <span class="cm"># Executar crack com regras de mutação de senha</span>
 hashcat -m 22000 hash.hc22000 rockyou.txt --rules-file best64.rule

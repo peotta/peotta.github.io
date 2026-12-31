@@ -27,7 +27,7 @@ const TOC = [
   })),
 ];
 
-const NORMAS = ['NBR 14724:2024', 'NBR 10520:2023', 'NBR 6023:2018', 'NBR 6028:2021'];
+const NORMAS = ['NBR 14724:2024', 'NBR 10520:2023', 'NBR 6023:2025', 'NBR 6028:2021'];
 
 function Hero() {
   const norma = useTypewriter(NORMAS);

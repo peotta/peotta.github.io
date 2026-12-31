@@ -102,7 +102,7 @@ iperf3 <span class="ps-param">-c</span> 192.168.1.10 <span class="ps-param">-u</
 
 <span class="ps-comment"># 07. Habilitar roteamento IP no Windows - transforma a máquina em roteador [Admin].</span>
 <span class="ps-cmd">Set-ItemProperty</span> <span class="ps-param">-Path</span> <span class="ps-str">&quot;HKLM:\SYSTEM\CurrentControlSet\Services\Tcpip\Parameters&quot;</span> <span class="ps-param">-Name</span> <span class="ps-str">&quot;IPEnableRouter&quot;</span> <span class="ps-param">-Value</span> 1
-<span class="ps-cmd">netsh</span> interface ipv4 set global forwarding=enabled
+<span class="ps-cmd">netsh</span> interface ipv4 set interface <span class="ps-str">&quot;Ethernet&quot;</span> forwarding=enabled
 
 <span class="ps-comment"># 08. Liberar e renovar endereço DHCP.</span>
 <span class="ps-cmd">ipconfig</span> <span class="ps-param">/release</span>
@@ -178,12 +178,12 @@ notepad C:\Windows\System32\drivers\etc\hosts
 <span class="ps-cmd">Start-Service</span> <span class="ps-str">&quot;WinRM&quot;</span>
 <span class="ps-cmd">Stop-Service</span> <span class="ps-str">&quot;Spooler&quot;</span>
 <span class="ps-cmd">Restart-Service</span> <span class="ps-str">&quot;W32Time&quot;</span>
-sc start wuauserv
+sc.exe start wuauserv
 
 <span class="ps-comment"># 07. Varredura de portas locais autorizada - via PowerShell ou nmap.</span>
 1..1024<span class="ps-pipe"> | </span><span class="ps-cmd">ForEach-Object</span> {
     <span class="ps-var">$t</span>=<span class="ps-cmd">New-Object</span> <span class="ps-cmd">Net</span>.Sockets.TcpClient
-    Try{<span class="ps-var">$t.Connect</span>(<span class="ps-str">&quot;127.0.0.1&quot;</span>,<span class="ps-var">$_</span>);<span class="ps-cmd">Write-Host</span> <span class="ps-str">&quot;Porta $_: ABERTA&quot;</span>;}Catch{}
+    Try{<span class="ps-var">$t.Connect</span>(<span class="ps-str">&quot;127.0.0.1&quot;</span>,<span class="ps-var">$_</span>);<span class="ps-cmd">Write-Host</span> <span class="ps-str">&quot;Porta ${_}: ABERTA&quot;</span>;}Catch{}
     <span class="ps-var">$t.Close</span>()}
 nmap <span class="ps-param">-sV</span> 127.0.0.1<span class="ps-comment">                             # requer nmap for Windows</span>
 
@@ -212,10 +212,10 @@ while(<span class="ps-var">$true</span>){<span class="ps-cmd">Get-NetTCPConnecti
 <span class="ps-cmd">Remove-NetFirewallRule</span> <span class="ps-param">-DisplayName</span> <span class="ps-str">&quot;Permitir RDP 3389&quot;</span>
 <span class="ps-cmd">netsh</span> advfirewall firewall delete rule name=<span class="ps-str">&quot;SSH Entrada&quot;</span>
 
-<span class="ps-comment"># 06. Habilitar/desabilitar Firewall por perfil [Admin].</span>
+<span class="ps-comment"># 06. Habilitar e conferir o Firewall por perfil [Admin].</span>
 <span class="ps-cmd">Set-NetFirewallProfile</span> <span class="ps-param">-Profile</span> Domain,Public,Private <span class="ps-param">-Enabled</span> True
 <span class="ps-cmd">netsh</span> advfirewall set allprofiles state on
-<span class="ps-cmd">netsh</span> advfirewall set publicprofile state off<span class="ps-comment">  # desabilitar só o perfil público</span>
+<span class="ps-cmd">netsh</span> advfirewall show allprofiles state<span class="ps-comment">  # conferir o estado de cada perfil</span>
 
 <span class="ps-comment"># 07. Windows Defender - estado e varredura rápida [Admin].</span>
 <span class="ps-cmd">Get-MpComputerStatus</span><span class="ps-pipe"> | </span><span class="ps-cmd">Select-Object</span> AntivirusEnabled,RealTimeProtectionEnabled,AMProductVersion
@@ -553,7 +553,7 @@ wevtutil cl System<span class="ps-comment">   # limpar log do sistema</span></co
 <span class="ps-comment">## FLUXO 3 - Serviço não acessível na rede</span>
 <span class="ps-cmd">Test-NetConnection</span> <span class="ps-param">-ComputerName</span> 192.168.1.10 <span class="ps-param">-Port</span> 443<span class="ps-comment">   # 1. Porta TCP acessível?</span>
 <span class="ps-cmd">netstat</span> <span class="ps-param">-ano</span><span class="ps-pipe"> | </span><span class="ps-cmd">findstr</span> :443<span class="ps-comment">        # 2. Serviço está em escuta?</span>
-<span class="ps-cmd">Get-NetFirewallRule</span><span class="ps-pipe"> | </span><span class="ps-cmd">Where-Object</span>{<span class="ps-var">$_.LocalPort</span> <span class="ps-param">-eq</span> <span class="ps-str">&#x27;443&#x27;</span>}<span class="ps-comment">   # 3. Regra de firewall existe?</span>
+<span class="ps-cmd">Get-NetFirewallPortFilter</span><span class="ps-pipe"> | </span><span class="ps-cmd">Where-Object</span>{<span class="ps-var">$_.LocalPort</span> <span class="ps-param">-eq</span> <span class="ps-str">&#x27;443&#x27;</span>}<span class="ps-pipe"> | </span><span class="ps-cmd">Get-NetFirewallRule</span><span class="ps-comment">   # 3. Regra de firewall existe?</span>
 <span class="ps-cmd">Get-Service</span> <span class="ps-param">-Name</span> <span class="ps-str">&quot;W3SVC&quot;</span><span class="ps-comment">         # 4. Serviço está rodando?</span>
 <span class="ps-cmd">ping</span> 192.168.1.10<span class="ps-comment">                  # 5. Host responde ICMP?</span>
 <span class="ps-cmd">tracert</span> 192.168.1.10<span class="ps-comment">              # 6. Qual salto está bloqueando?</span>

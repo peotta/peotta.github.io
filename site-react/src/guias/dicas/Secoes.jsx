@@ -605,7 +605,7 @@ export function Citacoes() {
 
 export function Referencias() {
   return (
-    <GuideSection id="referencias" title="Referências (NBR 6023:2018)">
+    <GuideSection id="referencias" title="Referências (NBR 6023:2025)">
       <div className="g2">
         <Card title="Regras gerais">
           <DashList
@@ -614,6 +614,7 @@ export function Referencias() {
               'Até três autores: todos. Quatro ou mais: convém indicar todos, sendo permitido usar o primeiro seguido de et al.',
               'Meses abreviados (jan., fev., mar.).',
               'Incluir o DOI sempre que existir.',
+              'Artigo sem paginação sequencial: informar o identificador eletrônico (e-location, exemplo: e185305) no lugar das páginas.',
               'Lista em ordem alfabética, alinhada à margem esquerda e com espaçamento simples.',
             ]}
           />
