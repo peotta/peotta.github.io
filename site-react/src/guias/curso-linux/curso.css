@@ -392,6 +392,8 @@ main .curso-conteudo ol > li::before {
 .curso-conteudo .cheat-cmd {
   flex-shrink: 0;
   min-width: 240px;
+  max-width: 65%;
+  overflow-wrap: anywhere;
   color: var(--c-teal);
   font-family: var(--mono);
   font-size: 0.84rem;
@@ -448,6 +450,7 @@ main .curso-conteudo ol > li::before {
   }
   .curso-conteudo .cheat-cmd {
     min-width: 0;
+    max-width: none;
   }
 }
 

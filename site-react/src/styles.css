@@ -1479,7 +1479,8 @@ body:has(.records-dialog[open]) {
 }
 
 /* ---------- Responsive ---------- */
-@media (max-width: 1024px) {
+/* O menu aberto so cabe ao lado da busca e dos idiomas acima de 1140 px (em espanhol, o mais longo). */
+@media (max-width: 1140px) {
   .menu-toggle {
     display: flex;
   }
@@ -1511,7 +1512,9 @@ body:has(.records-dialog[open]) {
     border-radius: 12px;
     font-size: 1rem;
   }
+}
 
+@media (max-width: 1024px) {
   .catalog-toolbar {
     position: static;
   }
@@ -1794,7 +1797,7 @@ body:has(.records-dialog[open]) {
   }
 }
 
-@media (max-width: 400px) {
+@media (max-width: 430px) {
   .brand-text {
     display: none;
   }
