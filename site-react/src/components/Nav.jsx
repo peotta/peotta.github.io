@@ -73,7 +73,9 @@ export default function Nav({ t, lang, onLang, active, filter, progress, onSearc
     return () => window.removeEventListener('keydown', onKey);
   }, [open]);
 
-  const isMac = typeof navigator !== 'undefined' && /Mac|iPhone|iPad/.test(navigator.platform);
+  // Depois da montagem, para coincidir com o HTML pre-renderizado.
+  const [isMac, setIsMac] = useState(false);
+  useEffect(() => setIsMac(/Mac|iPhone|iPad/.test(navigator.platform)), []);
 
   return (
     <header className={`site-header${scrolled ? ' is-scrolled' : ''}`}>

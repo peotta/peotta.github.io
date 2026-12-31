@@ -12,7 +12,18 @@
       } catch (e) {
         /* sem armazenamento: tema claro */
       }
+      // Visitante em ingles ou espanhol: nao mostra o texto pre-renderizado em portugues (ver src/main.jsx).
+      try {
+        var idioma = localStorage.getItem('site-lang') || (navigator.language || 'pt').slice(0, 2);
+        if (idioma === 'en' || idioma === 'es') document.documentElement.dataset.idioma = idioma;
+      } catch (e) {
+        /* sem armazenamento: mostra em portugues */
+      }
     </script>
+    <style>
+      [data-idioma] #root { visibility: hidden; animation: mostra-root 0s 4s forwards; }
+      @keyframes mostra-root { to { visibility: visible; } }
+    </style>
     <link rel="canonical" href="https://peotta.github.io/" />
     <meta property="og:type" content="website" />
     <meta property="og:title" content="Prof. Dr. Laerte Peotta de Melo" />
@@ -26,9 +37,6 @@
   </head>
   <body>
     <div id="root"></div>
-    <noscript>
-      <p style="color:#003366;padding:2rem;font-family:sans-serif">Este site requer JavaScript.</p>
-    </noscript>
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>

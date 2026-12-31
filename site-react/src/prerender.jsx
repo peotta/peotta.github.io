@@ -1,5 +1,8 @@
 import { StrictMode } from 'react';
 import { renderToString } from 'react-dom/server';
+import App from './App.jsx';
+import DicasApp from './guias/dicas/DicasApp.jsx';
+import MestradoApp from './guias/mestrado/MestradoApp.jsx';
 import WifiApp from './guias/wifi/WifiApp.jsx';
 import { PAGINAS_LABS, paginaLab } from './labs/paginas.jsx';
 import ComandosPage from './guias/comandos/ComandosPage.jsx';
@@ -11,6 +14,9 @@ import { CERTIFICACOES } from './certificacoes/certificacoes.js';
 // Páginas cujo HTML completo é gerado no build, para busca e prévias de links verem o conteúdo.
 // Chave: caminho da página em dist/ (o mesmo de rollupOptions.input em vite.config.js).
 const PAGES = {
+  'index.html': () => <App />,
+  'guias/dicas.html': () => <DicasApp />,
+  'orientacao/mestrado-ppee.html': () => <MestradoApp />,
   'guias/wifi.html': () => <WifiApp />,
   'guias/linux.html': () => <ComandosPage guia="linux" />,
   'guias/windows-redes.html': () => <ComandosPage guia="windows-redes" />,

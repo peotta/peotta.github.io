@@ -1163,8 +1163,18 @@ body:has(.records-dialog[open]) {
 }
 
 /* Introducao da secao de midia em uma linha so nas telas largas. */
-#midia .section-head {
+#midia .section-head,
+#conteudos .section-head {
   max-width: none;
+}
+
+/* Titulo em uma linha ao lado da imagem: a letra acompanha a largura da coluna. */
+#engenharias-iv .podcast-copy {
+  container-type: inline-size;
+}
+
+#engenharias-iv .podcast-copy h2 {
+  font-size: clamp(1.7rem, 4.3cqi, 2.3rem);
 }
 
 .media-more {

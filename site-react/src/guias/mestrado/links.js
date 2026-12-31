@@ -22,7 +22,7 @@ export const LINKS = {
   formProrrogacao: { href: `${UP}/2025/09/Prorrogacao-de-prazo-final.docx`, label: 'Formulário de prorrogação de prazo' },
   formTrancamento: { href: `${UP}/2025/09/Trancamento-de-disciplina-1.docx`, label: 'Formulário de trancamento de disciplina' },
   ofertaDisciplinas: { href: `${PPEE}/?page_id=4900`, label: 'Oferta de disciplinas' },
-  calendarioPos: { href: 'https://saa.unb.br/pos-graduacao/calendario-academico-pos', label: 'Calendário da pós-graduação' },
+  calendarioPos: { href: 'https://saa.unb.br/calendario-academico-pos-graduacao/', label: 'Calendário da pós-graduação' },
   diretrizesPub: {
     href: `${UP}/2025/02/Diretrizes-do-PPEE-para-publicacoes-em-periodicos-e-conferencias.pdf`,
     label: 'Diretrizes do PPEE para publicações',

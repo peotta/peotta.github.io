@@ -97,7 +97,7 @@ function Hero() {
               Guia Wi-Fi
             </a>
             <a className="button button-ghost" href="/Simul-Net/">
-              SimulNet
+              Simul-Net
             </a>
             <a className="button button-ghost" href="/certificacoes/ccna.html">
               CCNA

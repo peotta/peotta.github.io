@@ -213,7 +213,7 @@ export function Footer({ t }) {
     <footer className="site-footer">
       <div className="container footer-inner">
         <p>
-          <span className="prompt">©</span> {new Date().getFullYear()} {FOOTER_TEXT}
+          <span className="prompt">©</span> <span suppressHydrationWarning>{new Date().getFullYear()}</span> {FOOTER_TEXT}
         </p>
         <div className="footer-links">
           <a href="#topo">{t.footer.top} ↑</a>

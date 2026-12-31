@@ -21,15 +21,16 @@ const LEGACY_HASH = {
 
 const SECTION_IDS = SPY_IDS;
 
-function initialLang() {
+// Idioma salvo ou do navegador; a pagina inicial e pre-renderizada em portugues (ver main.jsx).
+export function initialLang() {
   const saved = readStorage('site-lang', '');
   if (strings[saved]) return saved;
   const nav = (navigator.language || 'pt').slice(0, 2);
   return strings[nav] ? nav : 'pt';
 }
 
-export default function App() {
-  const [lang, setLang] = useState(initialLang);
+export default function App({ idioma = 'pt' }) {
+  const [lang, setLang] = useState(idioma);
   const [filter, setFilter] = useState('disciplines');
   const [query, setQuery] = useState('');
   const [paletteOpen, setPaletteOpen] = useState(false);

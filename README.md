@@ -13,7 +13,7 @@ Este site reúne materiais acadêmicos, tutoriais práticos, guias para certific
 ### Principais Seções e Conteúdos
 
 - **⚡ Simuladores Interativos de Redes:**
-  - [SimulNet](https://peotta.github.io/Simul-Net/): projeto com os simuladores visuais de redes e protocolos seguros
+  - [Simul-Net](https://peotta.github.io/Simul-Net/): projeto com os simuladores visuais de redes e protocolos seguros
   - [DHCP (DORA)](https://peotta.github.io/Simul-Net/#/sim/dhcp)
   - [ICMP (ping, traceroute e PMTUD)](https://peotta.github.io/Simul-Net/#/sim/icmp)
   - [BGP (sessões, seleção de caminho e defesas)](https://peotta.github.io/Simul-Net/#/sim/bgp)
@@ -90,7 +90,7 @@ peotta.github.io/
 
 ## 🚀 Como Executar e Testar Localmente
 
-Por se tratar de um site estático publicado no GitHub Pages, não há dependência de servidor em produção. Apenas `guias/dht22.html` é HTML puro; o portal (`index.html`), os guias (`guias/`, exceto `dht22.html`), os planos de certificação (`certificacoes/`), `orientacao/mestrado-ppee.html` e os laboratórios (`labs/`) são gerados a partir de `site-react/` (React + Vite) e o resultado fica em `assets/react/`.
+Por se tratar de um site estático publicado no GitHub Pages, não há dependência de servidor em produção. Apenas `guias/dht22.html` e `404.html` são HTML puro; o portal (`index.html`), os guias (`guias/`, exceto `dht22.html`), os planos de certificação (`certificacoes/`), `orientacao/mestrado-ppee.html` e os laboratórios (`labs/`) são gerados a partir de `site-react/` (React + Vite) e o resultado fica em `assets/react/`.
 
 ### Alterar o portal React
 

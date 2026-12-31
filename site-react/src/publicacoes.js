@@ -16,7 +16,7 @@ export const publications = [
     venue: 'Núcleo de Estudos Prospectivos (NEP) / Ipea',
     details: 'Brasília, 645 p.',
     isbn: '9788578112509',
-    link: 'https://www.bdex.eb.mil.br/jspui/handle/1/481',
+    link: 'https://bdex.eb.mil.br/jspui/handle/1/481',
     cover: '/assets/img/livros/amazonia-atlantico-sul.jpg',
   },
   {
