@@ -222,11 +222,11 @@ h4 {
 }
 
 .number-list li::before {
-  content: counters(sec, '.') ' ';
+  content: counters(sec, '.');
   font-family: var(--mono);
   font-weight: 700;
   color: var(--primary);
-  margin-right: 0.35rem;
+  margin-right: 0.55rem;
 }
 
 .number-list ol {
@@ -491,6 +491,7 @@ table.tabela-ibge thead th {
 .disc-steps li {
   counter-increment: step;
   display: flex;
+  align-items: center;
   gap: 0.6rem;
 }
 
