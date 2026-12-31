@@ -804,6 +804,7 @@ export const profiles = [
   { id: 'lattes', icon: '▣', label: 'Lattes', value: 'lattes.cnpq.br/0746844511320579', href: 'https://lattes.cnpq.br/0746844511320579' },
   { id: 'scholar', icon: '◆', label: 'Google Acadêmico', value: 'Laerte Peotta', href: 'https://scholar.google.com/citations?user=-6hFEmYAAAAJ' },
   { id: 'semantic', icon: '◇', label: 'Semantic Scholar', value: 'author/2497037997', href: 'https://www.semanticscholar.org/author/2497037997' },
+  { id: 'openalex', icon: '◍', label: 'OpenAlex', value: 'A5007738809', href: 'https://openalex.org/authors/A5007738809' },
   { id: 'dblp', icon: '◫', label: 'DBLP', value: 'dblp.org/pid/235/0910', href: 'https://dblp.org/pid/235/0910.html' },
   { id: 'ieee', icon: '◈', label: 'IEEE Xplore', value: 'author/37089176368', href: 'https://ieeexplore.ieee.org/author/37089176368' },
   { id: 'wos', icon: '◉', label: 'Web of Science', value: 'ResearcherID KYQ-7047-2024', href: 'https://www.webofscience.com/wos/author/rid/KYQ-7047-2024' },

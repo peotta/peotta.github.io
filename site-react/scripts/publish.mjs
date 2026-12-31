@@ -12,6 +12,7 @@ const root = path.resolve(here, '..', '..');
 // Paginas geradas pelo Vite (mesmas entradas de rollupOptions.input em vite.config.js).
 const PAGES = [
   'index.html',
+  'publicacoes.html',
   'guias/dicas.html',
   'orientacao/mestrado-ppee.html',
   'guias/wifi.html',

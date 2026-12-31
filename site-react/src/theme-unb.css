@@ -161,8 +161,6 @@ h1, h2, h3 { color: var(--azul); }
 .featured-labs .is-planned { color: var(--ambar); }
 
 /* RAVENS, publicações, mídia, podcast, contato */
-.path-links button { background: var(--painel-unb); border-color: var(--linha); color: var(--muted); }
-.path-links button[aria-current='true'] { background: var(--azul-fundo); color: #fff; border-color: var(--azul-fundo); }
 .pub-type, .media-kind { background: var(--azul-fundo); color: #fff; }
 .pub-title, .media-title, .recognition-list strong { color: var(--azul); }
 .pub-year-label, .recognition-year, .media-year { color: var(--verde); }
@@ -194,23 +192,14 @@ h1, h2, h3 { color: var(--azul); }
 }
 a:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; border-radius: 2px; }
 
-/* Atalhos de Publicações, Prêmios e Registros: aparência de botão clicável */
-.path-links button {
-  background: var(--superficie); border: 1.5px solid var(--link); color: var(--link); font-weight: 600;
-  padding: 0.32rem 0.75rem; border-radius: 999px; text-decoration: none; display: inline-flex; align-items: center; gap: 0.3rem;
-  box-shadow: 0 1px 2px rgba(16, 32, 56, 0.08); cursor: pointer;
-  transition: background .15s, color .15s, border-color .15s, transform .15s;
-}
-.path-links button::after { content: " \2192"; font-weight: 700; opacity: .7; }
-.path-links button:hover { background: #e8f0fa; border-color: var(--azul); color: var(--azul); transform: translateY(-1px); }
-.path-links button:hover::after { opacity: 1; }
-.path-links button .chip-count { background: var(--link); color: #fff; }
-.path-links button[aria-current='true'] { background: var(--azul-fundo); border-color: var(--azul-fundo); color: #fff; }
-.path-links button[aria-current='true'] .chip-count { background: var(--verde-fundo); color: #fff; }
-.path-links button:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; }
-.path-label { color: var(--azul); font-weight: 700; }
-.path-links ul, .path-links > div { gap: 0.55rem 0.6rem; align-items: center; }
-.path-links .chip-count { margin-left: 0; }
+/* Faixa de produção acadêmica em "Sobre" */
+.path-links ul, .path-links li + li { border-color: var(--linha); }
+.path-links button { background: var(--superficie); color: var(--texto, var(--text)); }
+.path-links .path-count, .path-label { color: var(--azul); }
+.path-all { color: var(--link); }
+.path-links button:hover { background: #e8f0fa; color: var(--azul); }
+.path-links button[aria-current='true'], .path-links button[aria-current='true'] .path-count { background: var(--azul-fundo); color: #fff; }
+.path-links button:focus-visible { outline: 2px solid var(--link); outline-offset: -3px; border-radius: 10px; }
 
 a.inline-link { color: var(--link); font-weight: 600; text-decoration: underline; text-decoration-thickness: 1.5px; text-underline-offset: 3px; text-decoration-color: rgba(11, 92, 173, 0.45); }
 a.inline-link:hover { color: var(--link-hover); text-decoration-color: currentColor; background: rgba(0, 102, 51, 0.07); }

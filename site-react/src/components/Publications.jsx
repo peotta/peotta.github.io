@@ -84,6 +84,51 @@ export function Registrations({ t }) {
   );
 }
 
+// Uma publicacao da lista. Usada no popup de "Sobre" e em /publicacoes.html (que passa ancora e titulo h3).
+export function PubItem({ p, t, id, title: Title = 'p' }) {
+  return (
+    <li id={id} className={p.cover ? 'pub-item has-cover' : 'pub-item'}>
+      {p.cover && (
+        <img className="pub-cover" src={p.cover} alt={`${t.pubs.coverAlt}: ${p.venue.split(':')[0]}`} width="96" height="136" loading="lazy" />
+      )}
+      <div className="pub-body">
+        <span className="pub-type">{t.pubs.typeLabel[p.type]}</span>
+        <Title className="pub-title">{p.title}</Title>
+        <Authors list={p.authors} orgs={p.organizers ? t.pubs.eds : undefined} />
+        <p className="pub-venue">
+          {p.editors && `In: ${p.editors.join('; ')} (${t.pubs.eds}). `}
+          <em>{p.venue}</em>
+          {p.publisher ? `. ${p.publisher}` : ''}
+          {p.details ? `, ${p.details}` : ''}, {p.year}
+        </p>
+        <p className="pub-links">
+          {p.pdf && (
+            <a className="pub-action" href={p.pdf} target="_blank" rel="noreferrer">
+              PDF
+            </a>
+          )}
+          {p.link && (
+            <a className="pub-action" href={p.link} target="_blank" rel="noreferrer">
+              {t.pubs.bdex} <span aria-hidden="true">↗</span>
+            </a>
+          )}
+          {p.amazon && (
+            <a className="pub-action" href={p.amazon} target="_blank" rel="noreferrer">
+              {t.pubs.amazon} <span aria-hidden="true">↗</span>
+            </a>
+          )}
+          {p.doi && (
+            <a className="pub-action" href={`https://doi.org/${p.doi}`} target="_blank" rel="noreferrer">
+              DOI <span aria-hidden="true">↗</span>
+            </a>
+          )}
+          {p.authors.length > 0 && <CiteButton pub={p} t={t} />}
+        </p>
+      </div>
+    </li>
+  );
+}
+
 // Lista de publicacoes do popup de "Sobre": filtro por tipo (comeca no tipo clicado) e busca.
 const TYPES = ['all', 'journal', 'conference', 'book'];
 
@@ -171,45 +216,7 @@ export function PublicationBrowser({ t, initialType = 'all' }) {
             <h3 className="pub-year-label">{year}</h3>
             <ol className="pub-list">
               {items.map((p) => (
-                <li key={p.id} className={p.cover ? 'pub-item has-cover' : 'pub-item'}>
-                {p.cover && (
-                  <img className="pub-cover" src={p.cover} alt={`${t.pubs.coverAlt}: ${p.venue.split(':')[0]}`} width="96" height="136" loading="lazy" />
-                )}
-                <div className="pub-body">
-                  <span className="pub-type">{t.pubs.typeLabel[p.type]}</span>
-                  <p className="pub-title">{p.title}</p>
-                  <Authors list={p.authors} orgs={p.organizers ? t.pubs.eds : undefined} />
-                  <p className="pub-venue">
-                    {p.editors && `In: ${p.editors.join('; ')} (${t.pubs.eds}). `}
-                    <em>{p.venue}</em>
-                    {p.publisher ? `. ${p.publisher}` : ''}
-                    {p.details ? `, ${p.details}` : ''}, {p.year}
-                  </p>
-                  <p className="pub-links">
-                    {p.pdf && (
-                      <a className="pub-action" href={p.pdf} target="_blank" rel="noreferrer">
-                        PDF
-                      </a>
-                    )}
-                    {p.link && (
-                    <a className="pub-action" href={p.link} target="_blank" rel="noreferrer">
-                      {t.pubs.bdex} <span aria-hidden="true">↗</span>
-                    </a>
-                  )}
-                  {p.amazon && (
-                      <a className="pub-action" href={p.amazon} target="_blank" rel="noreferrer">
-                        {t.pubs.amazon} <span aria-hidden="true">↗</span>
-                      </a>
-                    )}
-                    {p.doi && (
-                      <a className="pub-action" href={`https://doi.org/${p.doi}`} target="_blank" rel="noreferrer">
-                        DOI <span aria-hidden="true">↗</span>
-                      </a>
-                    )}
-                    {p.authors.length > 0 && <CiteButton pub={p} t={t} />}
-                  </p>
-                  </div>
-                </li>
+                <PubItem key={p.id} p={p} t={t} />
               ))}
             </ol>
           </div>

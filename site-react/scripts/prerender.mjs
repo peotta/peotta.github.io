@@ -8,7 +8,7 @@ const here = path.dirname(fileURLToPath(import.meta.url));
 const dist = path.resolve(here, '..', 'dist');
 const ssr = path.resolve(here, '..', 'dist-ssr', 'prerender.js');
 
-const { render, pages } = await import(pathToFileURL(ssr).href);
+const { render, pages, dadosEstruturados } = await import(pathToFileURL(ssr).href);
 // <div id="root"></div>, com ou sem atributos (ex.: data-pagina).
 const MARK = /<div id="root"([^>]*)><\/div>/;
 
@@ -20,7 +20,9 @@ for (const page of pages) {
     process.exit(1);
   }
   const conteudo = render(page);
-  fs.writeFileSync(file, html.replace(MARK, (_, attrs) => `<div id="root"${attrs}>${conteudo}</div>`));
+  const dados = dadosEstruturados(page);
+  const cabeca = dados ? html.replace('</head>', () => `  <script type="application/ld+json">${dados}</script>\n  </head>`) : html;
+  fs.writeFileSync(file, cabeca.replace(MARK, (_, attrs) => `<div id="root"${attrs}>${conteudo}</div>`));
 }
 
 fs.rmSync(path.dirname(ssr), { recursive: true, force: true });

@@ -35,6 +35,8 @@ Este site reúne materiais acadêmicos, tutoriais práticos, guias para certific
   - [Cisco CCNA Cybersecurity 200-201](certificacoes/ccna-cybersecurity.html)
   - [Cisco CCST Cybersecurity 100-160](certificacoes/ccst.html)
   - [Fortinet NSE Training (NSE 1 a NSE 3)](certificacoes/fortinet.html)
+- **📄 Produção Científica:**
+  - [Publicações, prêmios e registros de software](publicacoes.html)
 - **📖 Guias, Manuais & Projetos:**
   - [Guia Linux & Comandos](guias/linux.html) | [Curso Linux](guias/index-linux.html)
   - [Windows & Redes](guias/windows-redes.html)
@@ -51,6 +53,7 @@ Este site reúne materiais acadêmicos, tutoriais práticos, guias para certific
 ```text
 peotta.github.io/
 ├── index.html                     # Portal principal unificado
+├── publicacoes.html               # 📄 Lista completa de publicações
 ├── labs/                          # 🧪 Laboratórios Práticos
 │   ├── index.html                 # Hub visual dos laboratórios
 │   ├── lab01-reconhecimento.html

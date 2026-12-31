@@ -1108,54 +1108,95 @@ body:has(.records-dialog[open]) {
   }
 }
 
+/* Produção acadêmica em "Sobre": título e link na mesma linha, totais em uma faixa única. */
 .path-links {
-  display: grid;
-  gap: 0.6rem;
   margin-top: 1.25rem;
   padding-top: 1.1rem;
   border-top: 1px solid var(--card-border-soft);
 }
 
-.path-links ul,
-.path-links > div {
+.path-head {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.35rem 1.1rem;
   align-items: baseline;
+  justify-content: space-between;
+  gap: 0.25rem 1rem;
+  margin-bottom: 0.8rem;
 }
 
 .path-label {
-  font-family: var(--mono);
-  font-size: 0.8rem;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
-  color: var(--muted);
-}
-
-.path-links button {
-  padding: 0;
-  border: 0;
-  background: none;
-  font: inherit;
-  color: var(--primary);
-  cursor: pointer;
-  text-decoration: underline;
-  text-decoration-color: transparent;
-  text-underline-offset: 0.25em;
-  transition: text-decoration-color 0.15s;
-}
-
-.path-links button:hover,
-.path-links button[aria-current='true'] {
-  text-decoration-color: currentColor;
-}
-
-.path-links button[aria-current='true'] {
+  font-weight: 700;
   color: var(--text-strong);
 }
 
-.path-links .chip-count {
-  margin-left: 0.2rem;
+.path-all {
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--primary);
+}
+
+.path-all:hover {
+  text-decoration: underline;
+  text-underline-offset: 0.25em;
+}
+
+.path-links ul {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  overflow: hidden;
+  border: 1px solid var(--card-border);
+  border-radius: 12px;
+}
+
+.path-links li + li {
+  border-left: 1px solid var(--card-border);
+}
+
+.path-links button {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.15rem;
+  width: 100%;
+  padding: 0.8rem 0.3rem;
+  border: 0;
+  font: inherit;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s;
+}
+
+.path-count {
+  font-size: 1.4rem;
+  font-weight: 700;
+  line-height: 1.2;
+  font-variant-numeric: tabular-nums;
+}
+
+/* No celular a faixa vira uma lista: nome à esquerda, total à direita. */
+@media (max-width: 560px) {
+  .path-links ul {
+    grid-template-columns: 1fr;
+  }
+
+  .path-links li + li {
+    border-left: 0;
+    border-top: 1px solid var(--card-border);
+  }
+
+  .path-links button {
+    flex-direction: row-reverse;
+    justify-content: space-between;
+    padding: 0.7rem 1rem;
+    font-size: 1rem;
+  }
+
+  .path-count {
+    font-size: 1.1rem;
+  }
 }
 
 .pub-toolbar {
@@ -2162,4 +2203,21 @@ body:has(.records-dialog[open]) {
 .busca-site small {
   display: block;
   color: var(--muted);
+}
+
+/* /publicacoes.html: ano dentro de cada secao por tipo */
+.guide-section h3.pub-title {
+  margin-bottom: 0;
+}
+
+.pub-item[id] {
+  scroll-margin-top: 6rem;
+}
+
+/* Totais por tipo: rotulo e numero na mesma linha, para o topo da pagina nao ficar alto. */
+.hero-summary .pub-resumo {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
 }

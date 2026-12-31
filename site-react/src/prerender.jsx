@@ -1,6 +1,7 @@
 import { StrictMode } from 'react';
 import { renderToString } from 'react-dom/server';
 import App from './App.jsx';
+import PublicacoesApp from './publicacoes/PublicacoesApp.jsx';
 import DicasApp from './guias/dicas/DicasApp.jsx';
 import MestradoApp from './guias/mestrado/MestradoApp.jsx';
 import WifiApp from './guias/wifi/WifiApp.jsx';
@@ -15,6 +16,7 @@ import { CERTIFICACOES } from './certificacoes/certificacoes.js';
 // Chave: caminho da página em dist/ (o mesmo de rollupOptions.input em vite.config.js).
 const PAGES = {
   'index.html': () => <App />,
+  'publicacoes.html': () => <PublicacoesApp />,
   'guias/dicas.html': () => <DicasApp />,
   'orientacao/mestrado-ppee.html': () => <MestradoApp />,
   'guias/wifi.html': () => <WifiApp />,
@@ -30,4 +32,5 @@ export function render(page) {
   return renderToString(<StrictMode>{PAGES[page]()}</StrictMode>);
 }
 
+export { dadosEstruturados } from './dados-estruturados.js';
 export const pages = Object.keys(PAGES);

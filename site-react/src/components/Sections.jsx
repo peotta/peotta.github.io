@@ -45,6 +45,11 @@ export function About({ t, lang }) {
   };
   const current = (kind, type) => view?.kind === kind && (kind !== 'pubs' || view.type === type);
   const count = (type) => publications.filter((p) => pubGroup(p) === type).length;
+  const producao = [
+    ...PUB_TYPES.map((k) => ({ id: k, label: t.pubs.types[k], total: count(k), view: { kind: 'pubs', type: k } })),
+    { id: 'awards', label: t.pubs.tabs.awards, total: awards.length, view: { kind: 'awards' } },
+    { id: 'regs', label: t.pubs.software, total: registrations.length, view: { kind: 'regs' } },
+  ];
   const viewCount = !view ? 0 : view.kind === 'pubs' ? count(view.type) : view.kind === 'awards' ? awards.length : registrations.length;
 
   return (
@@ -57,26 +62,21 @@ export function About({ t, lang }) {
             <p>{t.about.p1}</p>
             <p>{t.about.p2}</p>
             <nav className="path-links" aria-label={t.pubs.label}>
-              <div>
-                <span className="path-label">{t.pubs.tabs.pubs}</span>
-                <ul>
-                  {PUB_TYPES.map((k) => (
-                    <li key={k}>
-                      <button type="button" aria-current={current('pubs', k) ? 'true' : undefined} onClick={() => setView({ kind: 'pubs', type: k })}>
-                        {t.pubs.types[k]} <span className="chip-count">{count(k)}</span>
-                      </button>
-                    </li>
-                  ))}
-                </ul>
+              <div className="path-head">
+                <span className="path-label">{t.pubs.label}</span>
+                <a className="path-all" href="/publicacoes.html" hrefLang="pt-BR">
+                  {t.pubs.page} <span aria-hidden="true">→</span>
+                </a>
               </div>
-              <div>
-                <button type="button" className="path-single" aria-current={current('awards') ? 'true' : undefined} onClick={() => setView({ kind: 'awards' })}>
-                  {t.pubs.tabs.awards} <span className="chip-count">{awards.length}</span>
-                </button>
-                <button type="button" className="path-single" aria-current={current('regs') ? 'true' : undefined} onClick={() => setView({ kind: 'regs' })}>
-                  {t.pubs.tabs.regs} <span className="chip-count">{registrations.length}</span>
-                </button>
-              </div>
+              <ul>
+                {producao.map((x) => (
+                  <li key={x.id}>
+                    <button type="button" aria-current={current(x.view.kind, x.view.type) ? 'true' : undefined} onClick={() => setView(x.view)}>
+                      <span className="path-count">{x.total}</span> <span>{x.label}</span>
+                    </button>
+                  </li>
+                ))}
+              </ul>
             </nav>
           </article>
           <aside className="card">
