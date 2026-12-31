@@ -78,7 +78,6 @@ export const publications = [
     authors: ['Luis Amaral', 'Michael Schlichtig', 'Wagner Emanuel', 'Joilton Almeida', 'Carine Ferreira', 'Jerome Kempf', 'Rodrigo Bonifácio', 'Eric Bodden', 'Laerte Peotta', 'Gustavo Pinto', 'Márcio Ribeiro'],
     venue: 'IEEE International Conference on Software Analysis, Evolution and Reengineering (SANER 2026)',
     doi: '10.1109/SANER67736.2026.00039',
-    pdf: `${PDF}2026-legacy-designs-vulnerability-fixes-sast.pdf`,
   },
   {
     id: 'sbseg-2026-estilometria',
@@ -224,7 +223,6 @@ export const publications = [
     venue: '6th Workshop on Communication Networks and Power Systems (WCNPS 2021)',
     details: 'IEEE',
     doi: '10.1109/WCNPS53648.2021.9626270',
-    pdf: `${PDF}2021-preventing-apt-zero-trust-iot.pdf`,
   },
   {
     id: 'ijci-2023-humint-osint',

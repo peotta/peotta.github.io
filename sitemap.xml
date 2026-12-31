@@ -126,11 +126,6 @@
 
   <!-- Publicações (PDF) -->
   <url>
-    <loc>https://peotta.github.io/arquivos/publicacoes/2021-preventing-apt-zero-trust-iot.pdf</loc>
-    <priority>0.6</priority>
-    <changefreq>yearly</changefreq>
-  </url>
-  <url>
     <loc>https://peotta.github.io/arquivos/publicacoes/2021-study-apt-iot-networks.pdf</loc>
     <priority>0.6</priority>
     <changefreq>yearly</changefreq>
@@ -172,11 +167,6 @@
   </url>
   <url>
     <loc>https://peotta.github.io/arquivos/publicacoes/2026-cybersecurity-risks-devsecops-brazilian-organizations.pdf</loc>
-    <priority>0.6</priority>
-    <changefreq>yearly</changefreq>
-  </url>
-  <url>
-    <loc>https://peotta.github.io/arquivos/publicacoes/2026-legacy-designs-vulnerability-fixes-sast.pdf</loc>
     <priority>0.6</priority>
     <changefreq>yearly</changefreq>
   </url>
