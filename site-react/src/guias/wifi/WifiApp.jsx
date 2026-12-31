@@ -47,7 +47,7 @@ const LABS = [
     num: 'Laboratório 05 · Referência de Ferramentas',
     titulo: 'Ferramentas de Auditoria Wi-Fi - Kismet · Aircrack-ng · Reaver · Wifite',
     texto:
-      'Roteiro completo de auditoria com as principais ferramentas da suite Aircrack-ng, Kismet, Reaver e Wifite. Inclui setup do ambiente, adaptadores recomendados, acesso point de laboratório, fluxo de auditoria e hardening.',
+      'Roteiro completo de auditoria com as principais ferramentas da suite Aircrack-ng, Kismet, Reaver e Wifite. Inclui setup do ambiente, adaptadores recomendados, ponto de acesso de laboratório, fluxo de auditoria e hardening.',
     topicos: ['Kismet', 'Aircrack-ng', 'Reaver', 'Wifite', 'Hashcat', 'Hardening'],
     href: '/labs/lab05-ferramentas.html',
   },

@@ -26,9 +26,9 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="/assets/css/terminal.css" />
     <script defer src="/assets/js/terminal.js"></script>
-    <script type="module" crossorigin src="/assets/react/tema-escuro-C_NL_TuU.js"></script>
-    <script type="module" crossorigin src="/assets/react/theme-unb-guia-DmrWFYmD.js"></script>
-    <script type="module" crossorigin src="/assets/react/main-CZ15oqSV.js"></script>
+    <script type="module" crossorigin src="/assets/react/tema-escuro-JHvrQf3_.js"></script>
+    <script type="module" crossorigin src="/assets/react/theme-unb-guia-C6zYl9db.js"></script>
+    <script type="module" crossorigin src="/assets/react/main-CdJ5WEbC.js"></script>
     <link rel="stylesheet" crossorigin href="/assets/react/tema-escuro-DgAbtVt8.css">
     <link rel="stylesheet" crossorigin href="/assets/react/theme-unb-guia-B5vvdeuv.css">
     <link rel="stylesheet" crossorigin href="/assets/react/main-CM8iFgDz.css">
@@ -304,9 +304,12 @@ wavemon
 <span class="sh-cmd">scp</span> arquivo.txt usuario@servidor:/tmp/
 rsync <span class="sh-flag">-avz</span> ./dados/ usuario@servidor:/backup/dados/
 
-<span class="sh-comment"># 04. Cliente DHCP - Solicita ou renova endereço IP por DHCP.</span>
-<span class="sh-sudo">sudo</span> <span class="sh-cmd">dhclient</span> <span class="sh-flag">-v</span> eth0
+<span class="sh-comment"># 04. Cliente DHCP - Libera (-r) e solicita de novo o endereço IP. Em acesso remoto, -r derruba a conexão.</span>
 <span class="sh-sudo">sudo</span> <span class="sh-cmd">dhclient</span> <span class="sh-flag">-r</span> eth0
+<span class="sh-sudo">sudo</span> <span class="sh-cmd">dhclient</span> <span class="sh-flag">-v</span> eth0
+<span class="sh-comment"># Sem dhclient instalado: use o gerenciador de rede do sistema.</span>
+<span class="sh-sudo">sudo</span> <span class="sh-cmd">nmcli</span> device reapply eth0<span class="sh-comment">    # NetworkManager</span>
+<span class="sh-sudo">sudo</span> <span class="sh-cmd">networkctl</span> renew eth0<span class="sh-comment">       # systemd-networkd</span>
 
 <span class="sh-comment"># 05. Logs de DHCP client/server - Localiza eventos de concessão, renovação e falha.</span>
 <span class="sh-cmd">journalctl</span> <span class="sh-flag">-u</span> NetworkManager <span class="sh-flag">--since</span> today<span class="sh-pipe"> | </span><span class="sh-cmd">grep</span> <span class="sh-flag">-i</span> dhcp

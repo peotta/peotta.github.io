@@ -321,9 +321,12 @@ wavemon
 <span class="sh-cmd">scp</span> arquivo.txt usuario@servidor:/tmp/
 rsync <span class="sh-flag">-avz</span> ./dados/ usuario@servidor:/backup/dados/
 
-<span class="sh-comment"># 04. Cliente DHCP - Solicita ou renova endereço IP por DHCP.</span>
-<span class="sh-sudo">sudo</span> <span class="sh-cmd">dhclient</span> <span class="sh-flag">-v</span> eth0
+<span class="sh-comment"># 04. Cliente DHCP - Libera (-r) e solicita de novo o endereço IP. Em acesso remoto, -r derruba a conexão.</span>
 <span class="sh-sudo">sudo</span> <span class="sh-cmd">dhclient</span> <span class="sh-flag">-r</span> eth0
+<span class="sh-sudo">sudo</span> <span class="sh-cmd">dhclient</span> <span class="sh-flag">-v</span> eth0
+<span class="sh-comment"># Sem dhclient instalado: use o gerenciador de rede do sistema.</span>
+<span class="sh-sudo">sudo</span> <span class="sh-cmd">nmcli</span> device reapply eth0<span class="sh-comment">    # NetworkManager</span>
+<span class="sh-sudo">sudo</span> <span class="sh-cmd">networkctl</span> renew eth0<span class="sh-comment">       # systemd-networkd</span>
 
 <span class="sh-comment"># 05. Logs de DHCP client/server - Localiza eventos de concessão, renovação e falha.</span>
 <span class="sh-cmd">journalctl</span> <span class="sh-flag">-u</span> NetworkManager <span class="sh-flag">--since</span> today<span class="sh-pipe"> | </span><span class="sh-cmd">grep</span> <span class="sh-flag">-i</span> dhcp

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#003366">
+<title>Página não encontrada | Prof. Dr. Laerte Peotta de Melo</title>
+<meta name="description" content="O endereço acessado não existe neste site. Volte à página inicial ou abra uma das seções.">
+<link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg">
+<script>
+  try {
+    if (localStorage.getItem('site-tema') === 'escuro') document.documentElement.dataset.tema = 'escuro';
+  } catch (e) {}
+</script>
+<style>
+  :root { --fundo: #f5f8fc; --cartao: #ffffff; --texto: #0c2340; --suave: #4a5d78; --azul: #003366; --verde: #006633; --borda: #c8d5e5; }
+  :root[data-tema='escuro'] { --fundo: #0d1a2b; --cartao: #14263c; --texto: #e6edf6; --suave: #a9b8ca; --azul: #a9cdf5; --verde: #7fd1a0; --borda: #2f4866; color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; min-height: 100vh; display: grid; place-items: center; padding: 1.5rem; background: var(--fundo); color: var(--texto); font: 1rem/1.6 Inter, ui-sans-serif, system-ui, "Segoe UI", Roboto, sans-serif; }
+  main { width: 100%; max-width: 36rem; padding: 1.8rem; border: 1px solid var(--borda); border-radius: 18px; background: var(--cartao); }
+  .codigo { margin: 0; color: var(--verde); font-family: Menlo, Consolas, monospace; font-weight: 700; }
+  h1 { margin: 0.2rem 0 0.6rem; color: var(--azul); font-size: 1.7rem; line-height: 1.25; }
+  p { margin: 0 0 1rem; }
+  ul { margin: 0 0 1.2rem; padding-left: 1.2rem; }
+  li { margin-bottom: 0.35rem; }
+  a { color: var(--azul); font-weight: 600; }
+  .inicio { display: inline-block; padding: 0.65rem 1.1rem; border-radius: 10px; background: #003366; color: #ffffff; text-decoration: none; }
+  .inicio:hover { background: #006633; }
+  .ingles { margin: 1.2rem 0 0; color: var(--suave); font-size: 0.92rem; }
+</style>
+</head>
+<body>
+<main>
+  <p class="codigo">Erro 404</p>
+  <h1>Página não encontrada</h1>
+  <p>O endereço acessado não existe ou mudou de lugar. Você pode procurar o conteúdo por aqui:</p>
+  <ul>
+    <li><a href="/#conteudos">Disciplinas, laboratórios e cursos</a></li>
+    <li><a href="/#simuladores">Simuladores de redes</a></li>
+    <li><a href="/#cryptonet">CryptoNet Lab</a></li>
+    <li><a href="/#contato">Perfis e contato</a></li>
+  </ul>
+  <a class="inicio" href="/">Ir para a página inicial</a>
+  <p class="ingles" lang="en">Page not found. <a href="/">Go to the home page</a>.</p>
+</main>
+</body>
+</html>

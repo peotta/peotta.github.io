@@ -1,5 +1,5 @@
 // Busca do site: catalogo, simuladores, CryptoNet, RAVENS, podcast, publicacoes e entrevistas.
-import { RAVENS, SPOTIFY_URL, resources, searchable } from './data.js';
+import { RAVENS, SPOTIFY_URL, resources, searchable, tagLabel } from './data.js';
 import { interviews } from './entrevistas.js';
 import { pubGroup, publications } from './publicacoes.js';
 import { CRYPTONET } from './components/Featured.jsx';
@@ -17,7 +17,7 @@ const matcher = (query) => {
 
 export function searchIn(list, query, lang) {
   const match = matcher(query);
-  return list.filter((r) => match([r.title[lang], r.text[lang], r.meta?.[lang], r.code, ...(r.tags ?? [])]));
+  return list.filter((r) => match([r.title[lang], r.text[lang], r.meta?.[lang], r.code, ...(r.tags ?? []).map((tag) => tagLabel(tag, lang))]));
 }
 
 const toResult = (t, lang) => (r) => ({

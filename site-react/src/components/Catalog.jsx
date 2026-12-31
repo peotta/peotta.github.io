@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from 'react';
-import { CATEGORY_ORDER, resources } from '../data.js';
+import { CATEGORY_ORDER, resources, tagLabel } from '../data.js';
 import { normalize, searchElsewhere, searchIn } from '../busca.js';
 
 export { normalize };
@@ -21,7 +21,7 @@ export function ResourceCard({ r, lang, t, showCats }) {
       {r.tags?.length > 0 && (
         <ul className="resource-tags">
           {r.tags.map((tag) => (
-            <li key={tag}>{tag}</li>
+            <li key={tag}>{tagLabel(tag, lang)}</li>
           ))}
         </ul>
       )}

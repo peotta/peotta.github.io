@@ -70,6 +70,10 @@ main .curso-conteudo ol > li::before {
   margin-top: 0.3rem;
 }
 
+.curso-conteudo :is(li, p) > code {
+  overflow-wrap: anywhere;
+}
+
 .curso-conteudo :not(pre) > code {
   padding: 0.05rem 0.35rem;
   border: 1px solid var(--c-linha);

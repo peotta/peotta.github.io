@@ -23,6 +23,23 @@ const unbGrad = {
 
 const certMeta = { pt: 'Certificação profissional', en: 'Professional certification', es: 'Certificación profesional' };
 
+// Etiquetas em portugues que mudam nos outros idiomas; siglas e nomes proprios ficam iguais.
+const TAGS = {
+  Roteamento: { en: 'Routing', es: 'Enrutamiento' },
+  Criptografia: { en: 'Cryptography', es: 'Criptografía' },
+  IA: { en: 'AI', es: 'IA' },
+  TCC: { en: 'Capstone project', es: 'TFG' },
+  Mestrado: { en: 'Master’s', es: 'Maestría' },
+  Dissertação: { en: 'Dissertation', es: 'Disertación' },
+  'Segurança Cibernética': { en: 'Cybersecurity', es: 'Ciberseguridad' },
+  Doutorado: { en: 'Doctorate', es: 'Doctorado' },
+  'Guerra Cibernética': { en: 'Cyber warfare', es: 'Guerra cibernética' },
+  Periódicos: { en: 'Journals', es: 'Revistas' },
+  'Defesa de redes': { en: 'Network defense', es: 'Defensa de redes' },
+  Túneis: { en: 'Tunnels', es: 'Túneles' },
+};
+export const tagLabel = (tag, lang) => TAGS[tag]?.[lang] ?? tag;
+
 export const CATEGORY_ORDER = ['labs', 'courses', 'disciplines'];
 
 const allItems = [
