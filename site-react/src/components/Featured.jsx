@@ -3,7 +3,9 @@
 export const CRYPTONET = {
   url: 'https://peotta.github.io/CryptoNet/#/',
   repo: 'https://github.com/peotta/CryptoNet',
+  // Um SVG por tema, com as mesmas formas e tempos: ao mudar um, mudar o outro.
   image: '/assets/img/cryptonet-lab-unb.svg',
+  imageDark: '/assets/img/cryptonet-lab-unb-escuro.svg',
 };
 
 export default function Featured({ t }) {
@@ -27,7 +29,8 @@ export default function Featured({ t }) {
           </header>
 
           <a className="featured-stage" href={CRYPTONET.url} tabIndex={-1} aria-hidden="true">
-            <img src={CRYPTONET.image} alt="" width="1200" height="520" loading="lazy" />
+            <img className="so-claro" src={CRYPTONET.image} alt="" width="1200" height="520" loading="lazy" />
+            <img className="so-escuro" src={CRYPTONET.imageDark} alt="" width="1200" height="520" loading="lazy" />
           </a>
           <p className="sr-only">{f.imageAlt}</p>
 

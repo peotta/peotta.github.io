@@ -19,18 +19,17 @@ function searchIn(list, query, lang) {
 // Busca global (paleta de comandos): catalogo e simuladores.
 export const searchResources = (query, lang) => searchIn(searchable, query, lang);
 
-export function ResourceCard({ r, lang, t }) {
+// A categoria so aparece com o filtro "Tudo"; nos demais, repetiria o filtro em cada card.
+export function ResourceCard({ r, lang, t, showCats }) {
   const label = r.categories.map((c) => t.catalog.categories[c]);
   return (
     <article className={`resource-card${r.featured ? ' is-featured' : ''}`}>
-      <div className="resource-top">
-        {r.code ? (
-          <span className="resource-code">{r.code}</span>
-        ) : r.unb ? (
-          <span className="resource-code">UnB</span>
-        ) : null}
-        <span className="resource-cats">{label.join(' / ')}</span>
-      </div>
+      {(r.code || r.unb || showCats) && (
+        <div className="resource-top">
+          {(r.code || r.unb) && <span className="resource-code">{r.code ?? 'UnB'}</span>}
+          {showCats && <span className="resource-cats">{label.join(' / ')}</span>}
+        </div>
+      )}
       <h3>{r.title[lang]}</h3>
       <p>{r.text[lang]}</p>
       {r.meta && <p className="resource-meta">{r.unb && <span className="unb-dot" aria-hidden="true" />}{r.meta[lang]}</p>}
@@ -125,7 +124,7 @@ export default function Catalog({ t, lang, filter, onFilter, query, onQuery }) {
         {visible.length > 0 ? (
           <div className="resource-grid">
             {visible.map((r) => (
-              <ResourceCard key={r.id} r={r} lang={lang} t={t} />
+              <ResourceCard key={r.id} r={r} lang={lang} t={t} showCats={filter === 'all'} />
             ))}
           </div>
         ) : (

@@ -12,14 +12,12 @@ export const strings = {
     nav: { about: 'Sobre', content: 'Disciplinas', simulators: 'Simuladores', podcast: 'Podcast', media: 'Mídia', contact: 'Contato', dark: 'Usar tema escuro', light: 'Usar tema claro', menu: 'Abrir menu', close: 'Fechar menu', search: 'Buscar' },
     hero: {
       subtitle: 'Professor e pesquisador em segurança cibernética e redes de comunicação na Universidade de Brasília',
-      text: 'Professor, pesquisador e profissional com atuação em <strong>Cibersegurança</strong>, <strong>Engenharia de Redes</strong>, <strong>Ciência da Computação</strong>, <strong>Crimes Cibernéticos</strong>, <strong>Forense Digital</strong> e <strong>Segurança do Sistema Financeiro</strong>. Mestre e Doutor em Engenharia Elétrica, articula ensino, pesquisa aplicada e produção de materiais acadêmicos e técnicos voltados à formação e ao desenvolvimento profissional.',
+      text: 'Mestre e Doutor em Engenharia Elétrica, articula ensino, pesquisa aplicada e produção de materiais acadêmicos e técnicos voltados à formação e ao desenvolvimento profissional.',
       cta: 'Explorar conteúdos',
       photoAlt: 'Foto de perfil do Prof. Dr. Laerte Peotta de Melo',
     },
     metrics: [
       { title: 'Ensino', text: 'Graduação, especialização, mestrado e doutorado em Cibersegurança, Engenharia de Redes e Ciência da Computação' },
-      { title: 'Pesquisa', text: 'Segurança cibernética, vulnerabilidades, investigação e defesa' },
-      { title: 'Mercado', text: 'Red Team, Blue Team, Threat Hunting e inteligência cibernética' },
       { title: 'Inovação', text: 'Criador do BBCode para autorização segura de transações', link: 'https://peotta.github.io/CryptoNet/#/lab/dap', linkWord: 'BBCode' },
     ],
     featured: {
@@ -48,8 +46,6 @@ export const strings = {
     pubs: {
       close: 'Fechar',
       items: (n) => `${n} ${n === 1 ? 'item' : 'itens'}`,
-      awardsTitle: 'Prêmios e reconhecimentos',
-      regsTitle: 'Registros de software no INPI',
       label: 'Produção acadêmica',
       tabs: { pubs: 'Publicações', awards: 'Prêmios', regs: 'Registros de software' },
       listTitle: 'Publicações',
@@ -122,7 +118,6 @@ export const strings = {
       open: 'Acessar página do RAVENS',
       repo: 'Repositório no GitHub',
       logoAlt: 'Logo do RAVENS',
-      tabs: { group: 'O grupo', pubs: 'Publicações', recognition: 'Prêmios e registros' },
     },
     podcast: {
       title: 'Podcast Latência Zero',
@@ -131,6 +126,8 @@ export const strings = {
       alt: 'Capa do Podcast Latência Zero',
     },
     media: {
+      more: (n) => `Ver mais ${n}`,
+      less: 'Ver menos',
       title: 'Entrevistas e mídia',
       lead: 'Entrevistas, podcasts e comentários na imprensa sobre cibersegurança, fraudes, inteligência artificial e redes.',
       channel: 'Canal no YouTube',
@@ -168,14 +165,12 @@ export const strings = {
     nav: { about: 'About', content: 'Classes', simulators: 'Simulators', podcast: 'Podcast', media: 'Media', contact: 'Contact', dark: 'Use dark theme', light: 'Use light theme', menu: 'Open menu', close: 'Close menu', search: 'Search' },
     hero: {
       subtitle: 'Professor and researcher in cybersecurity and communication networks at the University of Brasília',
-      text: 'Professor, researcher, and professional working in <strong>Cybersecurity</strong>, <strong>Network Engineering</strong>, <strong>Computer Science</strong>, <strong>Cybercrime</strong>, <strong>Digital Forensics</strong>, and <strong>Financial System Security</strong>. Holding both M.Sc. and Ph.D. degrees in Electrical Engineering, he connects teaching, applied research, and the development of academic and technical materials aimed at education and professional growth.',
+      text: 'M.Sc. and Ph.D. in Electrical Engineering, connecting teaching, applied research, and the development of academic and technical materials aimed at education and professional growth.',
       cta: 'Explore content',
       photoAlt: 'Profile photo of Prof. Dr. Laerte Peotta de Melo',
     },
     metrics: [
       { title: 'Teaching', text: 'Undergraduate, specialization, master’s, and doctoral education in Cybersecurity, Network Engineering, and Computer Science' },
-      { title: 'Research', text: 'Cybersecurity, vulnerabilities, investigation, and defense' },
-      { title: 'Professional practice', text: 'Red Team, Blue Team, Threat Hunting, and cyber intelligence' },
       { title: 'Innovation', text: 'Creator of BBCode for secure transaction authorization', link: 'https://peotta.github.io/CryptoNet/#/lab/dap', linkWord: 'BBCode' },
     ],
     featured: {
@@ -204,8 +199,6 @@ export const strings = {
     pubs: {
       close: 'Close',
       items: (n) => `${n} ${n === 1 ? 'item' : 'items'}`,
-      awardsTitle: 'Awards and recognition',
-      regsTitle: 'Software registrations (INPI, Brazil)',
       label: 'Academic output',
       tabs: { pubs: 'Publications', awards: 'Awards', regs: 'Software registrations' },
       listTitle: 'Publications',
@@ -278,7 +271,6 @@ export const strings = {
       open: 'Open the RAVENS page',
       repo: 'GitHub repository',
       logoAlt: 'RAVENS logo',
-      tabs: { group: 'The group', pubs: 'Publications', recognition: 'Awards and registrations' },
     },
     podcast: {
       title: 'Latency Zero Podcast',
@@ -287,6 +279,8 @@ export const strings = {
       alt: 'Latency Zero Podcast cover',
     },
     media: {
+      more: (n) => `Show ${n} more`,
+      less: 'Show less',
       title: 'Interviews and media',
       lead: 'Interviews, podcasts, and press comments on cybersecurity, fraud, artificial intelligence, and networks. Titles are shown in the original language (Portuguese).',
       channel: 'YouTube channel',
@@ -324,14 +318,12 @@ export const strings = {
     nav: { about: 'Sobre', content: 'Asignaturas', simulators: 'Simuladores', podcast: 'Podcast', media: 'Medios', contact: 'Contacto', dark: 'Usar tema oscuro', light: 'Usar tema claro', menu: 'Abrir menú', close: 'Cerrar menú', search: 'Buscar' },
     hero: {
       subtitle: 'Profesor e investigador en ciberseguridad y redes de comunicación en la Universidad de Brasilia',
-      text: 'Profesor, investigador y profesional con actuación en <strong>Ciberseguridad</strong>, <strong>Ingeniería de Redes</strong>, <strong>Ciencias de la Computación</strong>, <strong>Ciberdelitos</strong>, <strong>Forense Digital</strong> y <strong>Seguridad del Sistema Financiero</strong>. Magíster y Doctor en Ingeniería Eléctrica, articula docencia, investigación aplicada y producción de materiales académicos y técnicos orientados a la formación y al desarrollo profesional.',
+      text: 'Magíster y Doctor en Ingeniería Eléctrica, articula docencia, investigación aplicada y producción de materiales académicos y técnicos orientados a la formación y al desarrollo profesional.',
       cta: 'Explorar contenidos',
       photoAlt: 'Foto de perfil del Prof. Dr. Laerte Peotta de Melo',
     },
     metrics: [
       { title: 'Docencia', text: 'Grado, especialización, maestría y doctorado en Ciberseguridad, Ingeniería de Redes y Ciencias de la Computación' },
-      { title: 'Investigación', text: 'Seguridad cibernética, vulnerabilidades, investigación y defensa' },
-      { title: 'Mercado', text: 'Red Team, Blue Team, Threat Hunting e inteligencia cibernética' },
       { title: 'Innovación', text: 'Creador de BBCode para autorización segura de transacciones', link: 'https://peotta.github.io/CryptoNet/#/lab/dap', linkWord: 'BBCode' },
     ],
     featured: {
@@ -360,8 +352,6 @@ export const strings = {
     pubs: {
       close: 'Cerrar',
       items: (n) => `${n} ${n === 1 ? 'elemento' : 'elementos'}`,
-      awardsTitle: 'Premios y reconocimientos',
-      regsTitle: 'Registros de software en el INPI (Brasil)',
       label: 'Producción académica',
       tabs: { pubs: 'Publicaciones', awards: 'Premios', regs: 'Registros de software' },
       listTitle: 'Publicaciones',
@@ -434,7 +424,6 @@ export const strings = {
       open: 'Acceder a la página de RAVENS',
       repo: 'Repositorio en GitHub',
       logoAlt: 'Logotipo de RAVENS',
-      tabs: { group: 'El grupo', pubs: 'Publicaciones', recognition: 'Premios y registros' },
     },
     podcast: {
       title: 'Podcast Latência Zero',
@@ -443,6 +432,8 @@ export const strings = {
       alt: 'Portada del Podcast Latência Zero',
     },
     media: {
+      more: (n) => `Ver ${n} más`,
+      less: 'Ver menos',
       title: 'Entrevistas y medios',
       lead: 'Entrevistas, podcasts y comentarios en la prensa sobre ciberseguridad, fraudes, inteligencia artificial y redes. Los títulos se muestran en el idioma original (portugués).',
       channel: 'Canal de YouTube',

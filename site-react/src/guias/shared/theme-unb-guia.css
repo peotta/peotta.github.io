@@ -1,9 +1,5 @@
 /* Tema institucional UnB para os guias (complementa theme-unb.css). */
-.guide-toc { background: var(--superficie); border-color: var(--linha); }
-.guide-toc a { color: var(--muted); }
-.guide-toc a:hover { color: var(--azul); }
-.guide-toc a.is-active { color: var(--azul); background: var(--painel-unb); border-color: var(--verde); box-shadow: none; }
-.toc-title, .guide-toc .toc-group-label { color: var(--verde-esc); }
+.guide-toc .toc-group-label { color: var(--verde-esc); }
 .guide-section .section-head h2 { color: var(--azul); }
 .eyebrow { color: #9fe0b2; }
 .hero-summary { background: rgba(255, 255, 255, 0.08); border-color: rgba(255, 255, 255, 0.25); }

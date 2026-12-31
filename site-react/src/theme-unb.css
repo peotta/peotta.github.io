@@ -142,6 +142,8 @@ h1, h2, h3 { color: var(--azul); }
 
 /* Projetos em destaque (Simul-Net, CryptoNet): moldura clara; o painel animado segue escuro */
 .featured-card { background: var(--painel-unb); border: 1px solid var(--linha); border-top: 6px solid var(--azul); box-shadow: none; }
+/* RAVENS, Engenharias IV e podcast: mesma faixa superior dos projetos em destaque */
+.podcast-grid { border-top: 6px solid var(--azul); }
 .featured-head h2 { color: var(--azul); }
 .featured-head h2 span { color: var(--verde); }
 .featured-subtitle, .featured-note { color: var(--muted); }
@@ -156,9 +158,10 @@ h1, h2, h3 { color: var(--azul); }
 .featured-progress p { color: var(--muted); }
 .featured-labs li { background: var(--superficie); border-color: var(--linha); color: var(--azul); }
 .featured-labs .is-ready { border-color: var(--verde); color: var(--verde); }
+.featured-labs .is-planned { color: var(--ambar); }
 
 /* RAVENS, publicações, mídia, podcast, contato */
-.path-links button, .ravens-tabs button { background: var(--painel-unb); border-color: var(--linha); color: var(--muted); }
+.path-links button { background: var(--painel-unb); border-color: var(--linha); color: var(--muted); }
 .path-links button[aria-current='true'] { background: var(--azul-fundo); color: #fff; border-color: var(--azul-fundo); }
 .pub-type, .media-kind { background: var(--azul-fundo); color: #fff; }
 .pub-title, .media-title, .recognition-list strong { color: var(--azul); }

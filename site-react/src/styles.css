@@ -883,12 +883,6 @@ kbd {
 }
 
 /* ---------- Publicacoes ---------- */
-.recognition-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 1rem;
-}
-
 .recognition-list {
   display: grid;
   gap: 1.1rem;
@@ -1008,14 +1002,6 @@ kbd {
 }
 
 /* ---------- Ravens ---------- */
-.ravens {
-  display: grid;
-  grid-template-columns: var(--photo) minmax(0, 1fr);
-  gap: clamp(1.5rem, 4vw, 3.5rem);
-  align-items: center;
-}
-
-.ravens-image,
 .podcast-cover {
   display: block;
   width: min(100%, var(--photo));
@@ -1023,12 +1009,10 @@ kbd {
   transition: box-shadow 0.25s ease;
 }
 
-.ravens-image:hover,
 .podcast-cover:hover {
   box-shadow: var(--glow);
 }
 
-.ravens-image img,
 .podcast-cover img {
   width: 100%;
   height: auto;
@@ -1174,22 +1158,18 @@ body:has(.records-dialog[open]) {
   margin-left: 0.2rem;
 }
 
-.ravens-tabs {
-  position: static;
-  margin-bottom: 1.75rem;
-}
-
 .pub-toolbar {
   position: static;
 }
 
-.ravens-copy .lead {
-  margin-top: 0;
+/* Introducao da secao de midia em uma linha so nas telas largas. */
+#midia .section-head {
+  max-width: none;
 }
 
-.ravens-copy h3 {
-  margin: 1.5rem 0 0.75rem;
-  font-size: 1.05rem;
+.media-more {
+  margin-top: 1.5rem;
+  text-align: center;
 }
 
 /* ---------- Podcast ---------- */
@@ -1211,6 +1191,16 @@ body:has(.records-dialog[open]) {
 
 .podcast-copy .check-list {
   margin-bottom: 1.4rem;
+}
+
+.podcast-copy .ravens-lines-title {
+  margin-bottom: 0.75rem;
+  font-size: 1.05rem;
+}
+
+.ravens-lines {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+  column-gap: 1.5rem;
 }
 
 /* ---------- Contact ---------- */
@@ -1759,18 +1749,11 @@ body:has(.records-dialog[open]) {
     max-width: none;
   }
 
-  .recognition-grid {
-    grid-template-columns: 1fr;
-  }
-
   .pub-year {
     grid-template-columns: 1fr;
     gap: 0.75rem;
   }
 
-  .ravens {
-    grid-template-columns: 1fr;
-  }
 }
 
 @media (max-width: 640px) {
@@ -1918,6 +1901,12 @@ body:has(.records-dialog[open]) {
   display: block;
   width: 100%;
   height: auto;
+}
+
+/* A animacao acompanha o tema: so a versao visivel e carregada. */
+:root:not([data-tema='escuro']) .featured-stage .so-escuro,
+:root[data-tema='escuro'] .featured-stage .so-claro {
+  display: none;
 }
 
 .featured-foot {

@@ -36,68 +36,6 @@ function CiteButton({ pub, t }) {
   );
 }
 
-export function PublicationList({ t, type }) {
-  const byYear = useMemo(() => {
-    const groups = new Map();
-    publications
-      .filter((p) => pubGroup(p) === type)
-      .forEach((p) => groups.set(p.year, [...(groups.get(p.year) ?? []), p]));
-    return [...groups.entries()].sort((a, b) => b[0] - a[0]);
-  }, [type]);
-
-  return (
-    <>
-      {byYear.map(([year, items]) => (
-        <div className="pub-year" key={year}>
-          <h3 className="pub-year-label">{year}</h3>
-          <ol className="pub-list">
-            {items.map((p) => (
-              <li key={p.id} className={p.cover ? 'pub-item has-cover' : 'pub-item'}>
-                {p.cover && (
-                  <img className="pub-cover" src={p.cover} alt={`${t.pubs.coverAlt}: ${p.venue.split(':')[0]}`} width="96" height="136" loading="lazy" />
-                )}
-                <div className="pub-body">
-                <p className="pub-title">{p.title}</p>
-                <Authors list={p.authors} orgs={p.organizers ? t.pubs.eds : undefined} />
-                <p className="pub-venue">
-                  {p.editors && `In: ${p.editors.join('; ')} (${t.pubs.eds}). `}
-                  <em>{p.venue}</em>
-                  {p.publisher ? `. ${p.publisher}` : ''}
-                  {p.details ? `, ${p.details}` : ''}, {p.year}
-                </p>
-                <p className="pub-links">
-                  {p.pdf && (
-                    <a className="pub-action" href={p.pdf} target="_blank" rel="noreferrer">
-                      PDF
-                    </a>
-                  )}
-                  {p.link && (
-                    <a className="pub-action" href={p.link} target="_blank" rel="noreferrer">
-                      {t.pubs.bdex} <span aria-hidden="true">↗</span>
-                    </a>
-                  )}
-                  {p.amazon && (
-                    <a className="pub-action" href={p.amazon} target="_blank" rel="noreferrer">
-                      {t.pubs.amazon} <span aria-hidden="true">↗</span>
-                    </a>
-                  )}
-                  {p.doi && (
-                    <a className="pub-action" href={`https://doi.org/${p.doi}`} target="_blank" rel="noreferrer">
-                      DOI <span aria-hidden="true">↗</span>
-                    </a>
-                  )}
-                  {p.authors.length > 0 && <CiteButton pub={p} t={t} />}
-                </p>
-                </div>
-              </li>
-            ))}
-          </ol>
-        </div>
-      ))}
-    </>
-  );
-}
-
 export function Awards({ t, lang }) {
   return (
     <ul className="recognition-list">
@@ -146,11 +84,11 @@ export function Registrations({ t }) {
   );
 }
 
-// Versao da aba Publicacoes do Ravens: filtro por tipo, busca e lista completa.
+// Lista de publicacoes do popup de "Sobre": filtro por tipo (comeca no tipo clicado) e busca.
 const TYPES = ['all', 'journal', 'conference', 'book'];
 
-export function PublicationBrowser({ t }) {
-  const [type, setType] = useState('all');
+export function PublicationBrowser({ t, initialType = 'all' }) {
+  const [type, setType] = useState(initialType);
   const [query, setQuery] = useState('');
 
   const counts = useMemo(
@@ -278,57 +216,5 @@ export function PublicationBrowser({ t }) {
         ))
       )}
     </>
-  );
-}
-
-export function Recognition({ t, lang }) {
-  return (
-    <div className="recognition-grid">
-      <div className="card">
-        <h3>{t.pubs.awardsTitle}</h3>
-        <ul className="recognition-list">
-          {awards.map((a) => (
-            <li key={a.id}>
-              <span className="recognition-year">{a.year}</span>
-              <div>
-                <strong>{a.title[lang]}</strong>
-                <p>{a.event[lang]}</p>
-                <p className="pub-links">
-                  <a className="pub-action" href={a.pdf} target="_blank" rel="noreferrer">
-                    {t.pubs.certificate}
-                  </a>
-                  {a.link && (
-                    <a className="pub-action" href={a.link} target="_blank" rel="noreferrer">
-                      {t.pubs.results} <span aria-hidden="true">↗</span>
-                    </a>
-                  )}
-                </p>
-              </div>
-            </li>
-          ))}
-        </ul>
-      </div>
-
-      <div className="card">
-        <h3>{t.pubs.regsTitle}</h3>
-        <ul className="recognition-list">
-          {registrations.map((r) => (
-            <li key={r.id}>
-              <span className="recognition-year">{r.year}</span>
-              <div>
-                <strong>{r.name}</strong>
-                <p>{r.title}</p>
-                <p className="pub-links">
-                  <code>{r.process}</code>
-                  <a className="pub-action" href={r.pdf} target="_blank" rel="noreferrer">
-                    {t.pubs.certificate}
-                  </a>
-                </p>
-              </div>
-            </li>
-          ))}
-        </ul>
-      </div>
-    </div>
   );
 }

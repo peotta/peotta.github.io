@@ -68,49 +68,128 @@
   min-width: 0;
 }
 
-/* O sumário tem rolagem própria quando é mais alto que a janela. */
+/* Painel do sumário: cabeçalho fixo com o progresso e lista com rolagem própria. */
 .guide-toc {
   position: sticky;
   top: 88px;
+  display: flex;
+  flex-direction: column;
   max-height: calc(100vh - 104px);
-  overflow-y: auto;
-  overscroll-behavior: contain;
-  padding: 0.4rem 0.4rem 1rem 0;
-  scrollbar-width: thin;
-  scrollbar-color: var(--card-border) transparent;
+  overflow: hidden;
+  border: 1px solid var(--linha);
+  border-top: 4px solid var(--azul-fundo);
+  border-radius: 12px;
+  background: var(--painel-unb);
+}
+
+.toc-head {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.85rem 1rem 0.8rem;
+  border-bottom: 1px solid var(--linha);
 }
 
 .toc-title {
-  margin-bottom: 0.6rem;
+  margin: 0;
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: var(--azul);
+}
+
+.toc-count {
   font-family: var(--mono);
-  font-size: 0.72rem;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  font-size: 0.75rem;
   color: var(--muted);
+}
+
+.toc-bar {
+  grid-column: 1 / -1;
+  height: 4px;
+  overflow: hidden;
+  border-radius: 2px;
+  background: var(--linha);
+}
+
+.toc-bar span {
+  display: block;
+  height: 100%;
+  background: var(--verde);
+  transform-origin: left center;
 }
 
 .guide-toc nav {
-  display: flex;
-  flex-direction: column;
-  border-left: 1px solid var(--card-border-soft);
+  min-height: 0;
+  padding: 0.6rem 0.5rem 0.75rem;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  scrollbar-color: var(--linha) transparent;
 }
 
-.guide-toc a {
-  margin-left: -1px;
-  padding: 0.38rem 0 0.38rem 0.9rem;
-  border-left: 2px solid transparent;
+/* Item com ponto na trilha: vazado (a ler), cheio (percorrido) e destaque (atual). */
+.guide-header .menu .toc-link,
+.toc-link {
+  position: relative;
+  display: block;
+  padding: 0.45rem 0.6rem 0.45rem 1.85rem;
+  border: 0;
+  border-radius: 8px;
   font-size: 0.9rem;
-  color: var(--muted);
-  transition: color 0.2s ease, border-color 0.2s ease;
+  line-height: 1.35;
+  color: var(--leitura);
+  transition: background-color 0.15s ease, color 0.15s ease;
 }
 
-.guide-toc a:hover {
-  color: var(--text-strong);
+.toc-link::before {
+  content: '';
+  position: absolute;
+  z-index: 1;
+  top: calc(0.45rem + 0.675em - 5px);
+  left: 0.6rem;
+  width: 10px;
+  height: 10px;
+  box-sizing: border-box;
+  border: 2px solid var(--muted);
+  border-radius: 50%;
+  background: var(--painel-unb);
 }
 
-.guide-toc a.is-active {
-  color: var(--primary);
-  border-left-color: var(--primary);
+.toc-link:not(:last-child)::after {
+  content: '';
+  position: absolute;
+  top: calc(0.45rem + 0.675em + 5px);
+  bottom: calc(-0.45rem - 0.675em + 5px);
+  left: calc(0.6rem + 4px);
+  width: 2px;
+  background: var(--linha);
+}
+
+.toc-link.is-past::before {
+  border-color: var(--verde);
+  background: var(--verde);
+}
+
+.toc-link.is-past::after {
+  background: var(--verde);
+}
+
+.toc-link:hover {
+  background: var(--superficie);
+  color: var(--azul);
+}
+
+.guide-header .menu .toc-link.is-active,
+.toc-link.is-active {
+  background: var(--azul-fundo);
+  color: #fff;
+  font-weight: 600;
+}
+
+.toc-link.is-active::before {
+  border-color: #fff;
+  background: var(--verde-fundo);
 }
 
 /* ---------- Seções ---------- */
@@ -558,6 +637,7 @@ table.tabela-ibge thead th {
 }
 
 .guide-toc .toc-group-label {
+  padding: 0.25rem 0.6rem;
   font-family: var(--mono);
   font-size: 0.72rem;
   letter-spacing: 0.05em;

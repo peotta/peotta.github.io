@@ -3,7 +3,9 @@
 export const SIMULNET = {
   url: 'https://peotta.github.io/Simul-Net/',
   repo: 'https://github.com/peotta/Simul-Net',
+  // Um SVG por tema, com as mesmas formas e tempos: ao mudar um, mudar o outro.
   image: '/assets/img/simul-net-unb.svg',
+  imageDark: '/assets/img/simul-net-unb-escuro.svg',
 };
 
 export default function SimulNet({ t }) {
@@ -27,7 +29,8 @@ export default function SimulNet({ t }) {
           </header>
 
           <a className="featured-stage" href={SIMULNET.url} tabIndex={-1} aria-hidden="true">
-            <img src={SIMULNET.image} alt="" width="1200" height="520" loading="lazy" />
+            <img className="so-claro" src={SIMULNET.image} alt="" width="1200" height="520" loading="lazy" />
+            <img className="so-escuro" src={SIMULNET.imageDark} alt="" width="1200" height="520" loading="lazy" />
           </a>
           <p className="sr-only">{f.imageAlt}</p>
 
@@ -40,7 +43,7 @@ export default function SimulNet({ t }) {
             <ul className="featured-labs" aria-label={f.labsLabel}>
               {f.ready.map(([name, id], i) => (
                 <li key={id} className="is-ready" style={{ '--i': i }}>
-                  <a href={`${SIMULNET.url}#/sim/${id}`}><span aria-hidden="true">✔</span> {name}</a>
+                  <a className="lab-chip" href={`${SIMULNET.url}#/sim/${id}`}><span aria-hidden="true">✔</span> {name}</a>
                 </li>
               ))}
             </ul>

@@ -3,6 +3,8 @@ import { CHANNEL_URL, interviews, OUTLET_ICONS } from '../entrevistas.js';
 import { normalize } from './Catalog.jsx';
 
 const KINDS = ['video', 'audio', 'news', 'all'];
+// Itens visiveis antes do botao "Ver mais".
+const LIMIT = 6;
 
 // Miniatura do YouTube; o player so e carregado (youtube-nocookie) quando a pessoa clica.
 function VideoThumb({ item, t }) {
@@ -86,6 +88,7 @@ function Card({ item, t }) {
 export default function Interviews({ t }) {
   const [kind, setKind] = useState('video');
   const [query, setQuery] = useState('');
+  const [expanded, setExpanded] = useState(false);
 
   const counts = useMemo(() => {
     const c = { all: interviews.length };
@@ -121,7 +124,7 @@ export default function Interviews({ t }) {
         <div className="catalog-toolbar pub-toolbar">
           <div className="filter-chips" role="group" aria-label={t.media.title}>
             {KINDS.map((k) => (
-              <button key={k} type="button" className={kind === k ? 'is-active' : undefined} aria-pressed={kind === k} onClick={() => setKind(k)}>
+              <button key={k} type="button" className={kind === k ? 'is-active' : undefined} aria-pressed={kind === k} onClick={() => { setKind(k); setExpanded(false); }}>
                 {t.media.kinds[k]}
                 <span className="chip-count">{counts[k]}</span>
               </button>
@@ -147,11 +150,20 @@ export default function Interviews({ t }) {
             </button>
           </div>
         ) : (
-          <ul className="media-grid">
-            {list.map((item) => (
-              <Card key={item.id} item={item} t={t} />
-            ))}
-          </ul>
+          <>
+            <ul className="media-grid" id="midia-lista">
+              {(expanded ? list : list.slice(0, LIMIT)).map((item) => (
+                <Card key={item.id} item={item} t={t} />
+              ))}
+            </ul>
+            {list.length > LIMIT && (
+              <p className="media-more">
+                <button type="button" className="button button-ghost" aria-expanded={expanded} aria-controls="midia-lista" onClick={() => setExpanded((v) => !v)}>
+                  {expanded ? t.media.less : t.media.more(list.length - LIMIT)}
+                </button>
+              </p>
+            )}
+          </>
         )}
       </div>
     </section>

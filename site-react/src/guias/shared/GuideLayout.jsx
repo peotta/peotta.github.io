@@ -6,7 +6,14 @@ import { FOOTER_TEXT } from '../../components/Sections.jsx';
 // Estrutura comum das páginas de guia: cabeçalho, sumário lateral agrupado, conteúdo e rodapé.
 // toc: [{ id, label?, secoes: [{ id, label }] }]
 
+// A trilha marca as seções anteriores à atual como percorridas.
 function TocLinks({ toc, active, onNavigate }) {
+  const ids = toc.flatMap((g) => g.secoes.map((s) => s.id));
+  const current = ids.indexOf(active);
+  const state = (id) => {
+    if (id === active) return ' is-active';
+    return ids.indexOf(id) < current ? ' is-past' : '';
+  };
   return toc.map((g) => (
     <div key={g.id} className="toc-group">
       {g.label && (
@@ -18,7 +25,7 @@ function TocLinks({ toc, active, onNavigate }) {
         <a
           key={s.id}
           href={`#${s.id}`}
-          className={active === s.id ? 'is-active' : undefined}
+          className={`toc-link${state(s.id)}`}
           aria-current={active === s.id ? 'true' : undefined}
           onClick={onNavigate}
         >
@@ -118,9 +125,17 @@ export default function GuideLayout({ toc, brandSub, menuLabel, hero, children }
       <main id="conteudo-guia">
         {hero}
         <div className="container guide-layout">
-          <aside ref={tocRef} className="guide-toc" aria-label="Nesta página">
-            <p className="toc-title">Nesta página</p>
-            <nav>
+          <aside className="guide-toc" aria-label="Nesta página">
+            <div className="toc-head">
+              <p className="toc-title">Nesta página</p>
+              <span className="toc-count" aria-hidden="true">
+                {`${Math.max(1, sectionIds.indexOf(active) + 1)}/${sectionIds.length}`}
+              </span>
+              <div className="toc-bar" aria-hidden="true">
+                <span style={{ transform: `scaleX(${progress})` }} />
+              </div>
+            </div>
+            <nav ref={tocRef}>
               <TocLinks toc={toc} active={active} />
             </nav>
           </aside>

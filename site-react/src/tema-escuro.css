@@ -41,7 +41,7 @@
 /* O logo da UnB é um JPG de fundo branco: vira uma placa clara com cantos arredondados. */
 [data-tema='escuro'] .brand-mark { background-color: #fff; border-radius: 6px; }
 [data-tema='escuro'] :is(.hero, .site-footer) { background: #0a2c52; border-color: var(--verde-fundo); }
-[data-tema='escuro'] :is(.card, .resource-card, .profile-card, .media-card, .recognition-list li, .featured-card) { border-top-color: #3f7ab8; }
+[data-tema='escuro'] :is(.card, .resource-card, .profile-card, .media-card, .recognition-list li, .featured-card, .podcast-grid) { border-top-color: #3f7ab8; }
 [data-tema='escuro'] .path-links button:hover { background: #24405f; }
 [data-tema='escuro'] .path-links button .chip-count { background: var(--azul-fundo); }
 [data-tema='escuro'] .path-links button[aria-current='true'] .chip-count { background: var(--verde-fundo); }
