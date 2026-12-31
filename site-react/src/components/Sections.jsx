@@ -191,7 +191,7 @@ export function Contact({ t }) {
                 <a className="profile-card" href={p.href} target="_blank" rel="noreferrer">
                   <span className="profile-icon" aria-hidden="true">{p.icon}</span>
                   <span className="profile-body">
-                    <strong>{p.label}</strong>
+                    <strong>{t.contact.profileLabels[p.id] ?? p.label}</strong>
                     <span className="muted">{t.contact.profiles[p.id]}</span>
                     <code>{p.value}</code>
                   </span>

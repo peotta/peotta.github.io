@@ -802,6 +802,7 @@ export const profiles = [
   { id: 'linkedin', icon: 'in', label: 'LinkedIn', value: 'linkedin.com/in/laertepeotta', href: 'https://linkedin.com/in/laertepeotta' },
   { id: 'orcid', icon: '◎', label: 'ORCID', value: '0000-0002-2075-6601', href: 'https://orcid.org/0000-0002-2075-6601' },
   { id: 'lattes', icon: '▣', label: 'Lattes', value: 'lattes.cnpq.br/0746844511320579', href: 'https://lattes.cnpq.br/0746844511320579' },
+  { id: 'scholar', icon: '◆', label: 'Google Acadêmico', value: 'Laerte Peotta', href: 'https://scholar.google.com/citations?user=-6hFEmYAAAAJ' },
   { id: 'dblp', icon: '◫', label: 'DBLP', value: 'dblp.org/pid/235/0910', href: 'https://dblp.org/pid/235/0910.html' },
   { id: 'ieee', icon: '◈', label: 'IEEE Xplore', value: 'author/37089176368', href: 'https://ieeexplore.ieee.org/author/37089176368' },
   { id: 'wos', icon: '◉', label: 'Web of Science', value: 'ResearcherID KYQ-7047-2024', href: 'https://www.webofscience.com/wos/author/rid/KYQ-7047-2024' },
