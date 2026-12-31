@@ -60,7 +60,6 @@ export const CERTIFICACOES = {
       ferramentas: 'Ferramentas e materiais',
       semanas: 'Visão das 8 semanas',
       labs: 'Laboratórios recomendados',
-      'labs-wireshark': 'Laboratórios Wireshark',
       checklist: 'Checklist antes da prova',
       prontidao: 'Critério para marcar a prova',
       exame: 'Exame e agendamento',

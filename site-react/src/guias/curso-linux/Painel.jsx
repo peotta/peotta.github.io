@@ -26,7 +26,7 @@ function IconeGitHub() {
   );
 }
 
-// Sessão do aluno: vincula o username do GitHub (verificado na API pública) a este navegador.
+// Identificação do aluno: guarda neste navegador o usuário do GitHub (consultado na API pública). Não é autenticação.
 function SessaoAluno() {
   const [sessao, setSessao] = useState(null);
   const [usuario, setUsuario] = useState('');
@@ -45,7 +45,7 @@ function SessaoAluno() {
     e.preventDefault();
     const login = usuario.trim().replace(/^@/, '');
     if (!login) {
-      setErro('Digite seu username do GitHub.');
+      setErro('Digite seu usuário do GitHub.');
       return;
     }
     setErro('');
@@ -72,7 +72,7 @@ function SessaoAluno() {
   };
 
   return (
-    <Card title="Sessão do aluno">
+    <Card title="Identificação do aluno">
       {sessao ? (
         <div className="curso-sessao">
           <div className="curso-perfil">
@@ -84,7 +84,7 @@ function SessaoAluno() {
             </div>
           </div>
           <p className="curso-sessao-ativa">
-            <strong>✓ Sessão ativa</strong> desde{' '}
+            <strong>✓ Identificado</strong> desde{' '}
             {new Date(sessao.since).toLocaleDateString('pt-BR', { day: '2-digit', month: 'short', year: 'numeric' })}
           </p>
           <div className="hero-actions">
@@ -92,18 +92,18 @@ function SessaoAluno() {
               <IconeGitHub /> Ver perfil
             </a>
             <button type="button" className="button button-ghost button-sm curso-sair" onClick={sair}>
-              Encerrar sessão
+              Remover identificação
             </button>
           </div>
         </div>
       ) : (
         <>
           <p className="curso-ajuda">
-            Autentique com sua conta GitHub para manter o progresso vinculado ao seu perfil. O progresso é salvo localmente neste
-            dispositivo.
+            Informe seu usuário do GitHub para identificar este painel com seu nome e foto. É opcional e não é um login: o progresso
+            fica salvo só neste navegador.
           </p>
           <button type="button" className="button button-primary curso-entrar" onClick={abrir}>
-            <IconeGitHub /> Entrar com GitHub
+            <IconeGitHub /> Informar usuário do GitHub
           </button>
         </>
       )}
@@ -116,26 +116,26 @@ function SessaoAluno() {
       >
         <form onSubmit={entrar}>
           <h3 id="gh-titulo">
-            <IconeGitHub /> Entrar com GitHub
+            <IconeGitHub /> Usuário do GitHub
           </h3>
           <p>
-            Digite seu <strong>username do GitHub</strong> para vincular sua sessão. O nome de usuário é verificado pela API pública do
-            GitHub.
+            Digite seu <strong>usuário do GitHub</strong>. O site consulta a API pública do GitHub só para confirmar que o usuário existe e
+            mostrar nome e foto.
           </p>
-          <label htmlFor="gh-input">GitHub username</label>
+          <label htmlFor="gh-input">Usuário do GitHub</label>
           <input id="gh-input" type="text" placeholder="seu-usuario" value={usuario} onChange={(e) => setUsuario(e.target.value)} autoFocus />
           <p className="curso-erro" role="alert">
             {erro}
           </p>
           <div className="hero-actions">
             <button type="submit" className="button button-primary" disabled={verificando}>
-              {verificando ? 'Verificando...' : 'Verificar e entrar'}
+              {verificando ? 'Verificando...' : 'Verificar e salvar'}
             </button>
             <button type="button" className="button button-ghost" onClick={() => dialogo.current?.close()}>
               Cancelar
             </button>
           </div>
-          <p className="curso-ajuda">Apenas o username é usado. Nenhuma senha ou token é solicitado.</p>
+          <p className="curso-ajuda">Nenhuma senha ou token é solicitado, e a identidade não é comprovada.</p>
         </form>
       </dialog>
     </Card>

@@ -38,7 +38,7 @@ table.tabela-ibge thead th { background: var(--superficie); color: var(--azul); 
 
 .disc-codes code { background: var(--azul-fundo); color: #fff; border: 0; }
 .disc-card { background: var(--painel-unb); border: 0; border-top: 4px solid var(--azul); }
-.disc-steps li::before { background: var(--verde-fundo); color: #fff; }
+.disc-steps li::before { background: var(--azul-fundo); color: #fff; }
 .phase-banner { background: var(--azul-fundo); border: 0; border-bottom: 5px solid var(--verde); color: #fff; }
 .phase-banner .phase-title { color: #fff; }
 .phase-banner .phase-foco { color: rgba(255, 255, 255, 0.85); }
@@ -48,10 +48,17 @@ table.tabela-ibge thead th { background: var(--superficie); color: var(--azul); 
 .doc-links a { background: var(--superficie); border-color: var(--linha); color: var(--azul); }
 .doc-links a:hover { border-color: var(--azul); color: var(--azul); }
 /* Quadrado com o número no centro; cresce só na largura em itens como 2.1. */
-.number-list li::before, .disc-steps li::before {
+main .number-list li::before, main .step-list li::before, main .disc-steps li::before, main .curso-conteudo ol > li::before, main .num-item {
   display: inline-grid; flex: none; place-items: center; box-sizing: border-box; min-width: 1.6em; height: 1.6em;
   padding: 0 0.3em; border-radius: 4px; font-size: 0.9em; line-height: 1; vertical-align: middle;
 }
+main .step-list li { grid-template-columns: auto 1fr; }
+main .step-list li::before { width: auto; }
+main .num-item, main .curso-conteudo ol > li::before {
+  background: var(--azul-fundo); color: #fff; font-family: var(--mono); font-weight: 700;
+}
+main .num-item { margin-right: 0.55rem; }
+main .timeline .num-item.num-item { color: #fff; }
 
 /* Texto de leitura em preto, para mais visibilidade (guias, laboratórios, certificações e orientação).
    O prefixo "main" vence as regras próprias de cada página. Ficam em cinza, de propósito: a navegação (menu, marca e

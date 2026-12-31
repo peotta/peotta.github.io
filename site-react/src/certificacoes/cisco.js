@@ -78,7 +78,7 @@ export const CISCO = {
       ['@dominios'],
       ['estrategia', 'rotina', 'ferramentas'],
       ['semanas', '@semanas'],
-      ['@praticas', 'labs', 'labs-wireshark'],
+      ['@praticas', 'labs'],
       ['checklist', 'prontidao', '@cronograma'],
       ['exame', 'referencias'],
     ],

@@ -321,7 +321,9 @@ export const publications = [
     year: 2010,
     title: 'Social Networks: Security and Privacy',
     authors: ['Laerte Peotta de Melo', 'Edna Dias Canedo', 'Robson de Oliveira Albuquerque', 'Rafael Timóteo de Sousa Júnior'],
-    venue: 'First International Conference on Forensic Computer Science Investigation (ICoFCS 2010)',
+    venue: 'Fifth International Conference on Forensic Computer Science (ICoFCS 2010)',
+    details: 'p. 67-72',
+    doi: '10.5769/c2010010',
   },
   {
     id: 'icofcs-2009-certificacao-digital',

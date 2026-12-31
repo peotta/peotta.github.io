@@ -1,23 +1,8 @@
-import { useMemo } from 'react';
-import { CATEGORY_ORDER, resources, searchable } from '../data.js';
+import { useEffect, useMemo, useState } from 'react';
+import { CATEGORY_ORDER, resources } from '../data.js';
+import { normalize, searchElsewhere, searchIn } from '../busca.js';
 
-export const normalize = (s) =>
-  s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
-
-function searchIn(list, query, lang) {
-  const q = normalize(query.trim());
-  if (!q) return list;
-  const terms = q.split(/\s+/);
-  return list.filter((r) => {
-    const hay = normalize(
-      [r.title[lang], r.text[lang], r.meta?.[lang] ?? '', r.code ?? '', ...(r.tags ?? [])].join(' '),
-    );
-    return terms.every((term) => hay.includes(term));
-  });
-}
-
-// Busca global (paleta de comandos): catalogo e simuladores.
-export const searchResources = (query, lang) => searchIn(searchable, query, lang);
+export { normalize };
 
 // A categoria so aparece com o filtro "Tudo"; nos demais, repetiria o filtro em cada card.
 export function ResourceCard({ r, lang, t, showCats }) {
@@ -62,6 +47,35 @@ export function ResourceCard({ r, lang, t, showCats }) {
   );
 }
 
+// Resultados fora do catalogo exibidos antes do botao "Ver mais".
+const LIMIT = 8;
+
+function Elsewhere({ items, t }) {
+  const [expanded, setExpanded] = useState(false);
+  useEffect(() => setExpanded(false), [items]);
+  return (
+    <div className="busca-site">
+      <h3>{t.catalog.elsewhere}</h3>
+      <ul id="busca-site-lista">
+        {(expanded ? items : items.slice(0, LIMIT)).map((r) => (
+          <li key={r.id}>
+            <a href={r.href} {...(r.external ? { target: '_blank', rel: 'noreferrer' } : {})}>
+              {r.label}
+              {r.external && <span className="sr-only"> ({t.catalog.external})</span>}
+            </a>
+            <small>{r.sub}</small>
+          </li>
+        ))}
+      </ul>
+      {items.length > LIMIT && (
+        <button type="button" className="button button-ghost" aria-expanded={expanded} aria-controls="busca-site-lista" onClick={() => setExpanded((v) => !v)}>
+          {expanded ? t.media.less : t.media.more(items.length - LIMIT)}
+        </button>
+      )}
+    </div>
+  );
+}
+
 export default function Catalog({ t, lang, filter, onFilter, query, onQuery }) {
   const counts = useMemo(() => {
     const c = { all: resources.length };
@@ -75,6 +89,8 @@ export default function Catalog({ t, lang, filter, onFilter, query, onQuery }) {
     const matched = searchIn(resources, query, lang);
     return filter === 'all' ? matched : matched.filter((r) => r.categories.includes(filter));
   }, [filter, query, lang]);
+
+  const elsewhere = useMemo(() => searchElsewhere(query, t, lang), [query, t, lang]);
 
   // Disciplinas primeiro e "Tudo" por ultimo.
   const chips = ['disciplines', ...CATEGORY_ORDER.filter((c) => c !== 'disciplines'), 'all'];
@@ -118,16 +134,18 @@ export default function Catalog({ t, lang, filter, onFilter, query, onQuery }) {
         </div>
 
         <p className="catalog-count" aria-live="polite">
-          {t.catalog.count(visible.length)}
+          {t.catalog.count(visible.length + elsewhere.length)}
         </p>
 
-        {visible.length > 0 ? (
+        {visible.length > 0 && (
           <div className="resource-grid">
             {visible.map((r) => (
               <ResourceCard key={r.id} r={r} lang={lang} t={t} showCats={filter === 'all'} />
             ))}
           </div>
-        ) : (
+        )}
+        {elsewhere.length > 0 && <Elsewhere items={elsewhere} t={t} />}
+        {visible.length + elsewhere.length === 0 && (
           <div className="empty-state">
             <p className="muted">{t.catalog.empty}</p>
             <button

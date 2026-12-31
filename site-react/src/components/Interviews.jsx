@@ -136,7 +136,12 @@ export default function Interviews({ t }) {
               <circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" strokeWidth="2" />
               <path d="m20 20-4.2-4.2" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
             </svg>
-            <input type="search" value={query} placeholder={t.media.searchPlaceholder} onChange={(e) => setQuery(e.target.value)} />
+            <input type="search" value={query} placeholder={t.media.searchPlaceholder} onChange={(e) => {
+              // A busca vale para todos os tipos; o filtro pode ser escolhido depois.
+              if (e.target.value.trim() && !query.trim()) setKind('all');
+              setQuery(e.target.value);
+              setExpanded(false);
+            }} />
           </label>
         </div>
 

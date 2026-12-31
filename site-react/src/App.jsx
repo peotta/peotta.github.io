@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useState } from 'react';
+import { useCallback, useEffect, useRef, useState } from 'react';
 import { LANGS, strings } from './i18n.js';
 import { readStorage, writeStorage, useActiveSection, useScrollProgress } from './hooks.js';
 import Nav, { SPY_IDS } from './components/Nav.jsx';
@@ -62,6 +62,19 @@ export default function App() {
     return () => window.removeEventListener('hashchange', applyHash);
   }, []);
 
+  // Ao digitar, a busca passa a valer para todas as categorias; ao limpar, volta o filtro anterior.
+  const filterBefore = useRef(null);
+  const onQuery = (value) => {
+    if (value.trim() && !query.trim()) {
+      filterBefore.current = filter;
+      setFilter('all');
+    } else if (!value.trim() && filterBefore.current) {
+      setFilter(filterBefore.current);
+      filterBefore.current = null;
+    }
+    setQuery(value);
+  };
+
   const openPalette = useCallback(() => setPaletteOpen(true), []);
 
   useEffect(() => {
@@ -90,7 +103,7 @@ export default function App() {
       <main id="conteudo-principal">
         <Hero t={t} />
         <About t={t} lang={lang} />
-        <Catalog t={t} lang={lang} filter={filter} onFilter={setFilter} query={query} onQuery={setQuery} />
+        <Catalog t={t} lang={lang} filter={filter} onFilter={setFilter} query={query} onQuery={onQuery} />
         <SimulNet t={t} />
         <Featured t={t} />
         <Ravens t={t} />

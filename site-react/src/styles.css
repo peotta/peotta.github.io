@@ -2121,3 +2121,32 @@ body:has(.records-dialog[open]) {
     width: 72px;
   }
 }
+
+/* Busca do catalogo: resultados de outras secoes do site */
+.busca-site {
+  margin-top: 1.6rem;
+}
+
+.busca-site h3 {
+  margin-bottom: 0.6rem;
+}
+
+.busca-site ul {
+  list-style: none;
+  margin: 0 0 1rem;
+  padding: 0;
+}
+
+.busca-site li {
+  padding: 0.65rem 0;
+  border-bottom: 1px solid var(--card-border-soft);
+}
+
+.busca-site a {
+  font-weight: 600;
+}
+
+.busca-site small {
+  display: block;
+  color: var(--muted);
+}

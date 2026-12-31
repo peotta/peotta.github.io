@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { searchResources, normalize } from './Catalog.jsx';
+import { normalize, searchSite } from '../busca.js';
 import { NAV_ITEMS } from './Nav.jsx';
 
 // Paleta de comandos (Ctrl/Cmd + K): navega por secoes e conteudos pelo teclado.
@@ -26,15 +26,7 @@ export default function CommandPalette({ open, onClose, t, lang }) {
       href: `#${s.id}`,
       icon: '#',
     }));
-    const found = searchResources(query, lang).map((r) => ({
-      group: 'results',
-      id: r.id,
-      label: r.title[lang],
-      sub: r.categories.map((c) => t.catalog.categories[c]).join(' / '),
-      href: r.href,
-      external: r.external,
-      icon: '›',
-    }));
+    const found = searchSite(query, t, lang).map((r) => ({ ...r, group: 'results', icon: '›' }));
     return [...sections, ...found];
   }, [query, lang, t]);
 
@@ -50,7 +42,10 @@ export default function CommandPalette({ open, onClose, t, lang }) {
     if (!item) return;
     onClose();
     if (item.external) window.open(item.href, '_blank', 'noopener');
-    else if (item.href.startsWith('#')) {
+    else if (item.href.startsWith('#') && !document.getElementById(item.href.slice(1))) {
+      // Ancora sem secao propria (lista de producao): o evento hashchange abre o popup.
+      window.location.hash = item.href;
+    } else if (item.href.startsWith('#')) {
       document.getElementById(item.href.slice(1))?.scrollIntoView({ behavior: 'smooth' });
       history.replaceState(null, '', item.href);
     } else window.location.href = item.href;

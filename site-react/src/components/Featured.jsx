@@ -3,6 +3,8 @@
 export const CRYPTONET = {
   url: 'https://peotta.github.io/CryptoNet/#/',
   repo: 'https://github.com/peotta/CryptoNet',
+  // Enderecos dos laboratorios, na mesma ordem de featured.ready em i18n.js (usados pela busca).
+  labs: ['cesar-afim', 'substituicao-frequencia', 'vigenere', 'playfair-hill', 'transposicao', 'enigma', 'enigma-bombe', 'otp', 'rsa', 'diffie-hellman', 'ecdh-assinaturas', 'ml-kem', 'dap', 'needham-schroeder', 'totp-hotp', 'kerberos', 'tls13', 'des', 'aes', 'chacha20', 'rc4', 'hash-hmac'],
   // Um SVG por tema, com as mesmas formas e tempos: ao mudar um, mudar o outro.
   image: '/assets/img/cryptonet-lab-unb.svg',
   imageDark: '/assets/img/cryptonet-lab-unb-escuro.svg',
