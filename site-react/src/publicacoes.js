@@ -196,11 +196,11 @@ export const publications = [
     id: 'risti-2025-pgfn',
     type: 'journal',
     year: 2025,
-    title: 'Automatização da Classificação de Textos Jurídicos: Desenvolvimento de um Sistema Baseado em Modelos de Inteligência Artificial para a PGFN',
+    title: 'PREVE_pet - Automatização da Classificação de Textos Jurídicos: Desenvolvimento de um Sistema Baseado em Modelos de Inteligência Artificial para a PGFN',
     // Autores pendentes: o PDF e uma imagem digitalizada, sem camada de texto.
-    authors: [],
+    authors: ['Bruno Justino Garcia Praciano', 'Fábio L. L. de Mendonça', 'Thiago Leite de Sousa', 'Flávio Garcia Praciano', 'Geraldo P. Rocha Filho', 'Laerte Peotta de Melo'],
     venue: 'RISTI: Revista Ibérica de Sistemas e Tecnologias de Informação',
-    details: 'n. E77',
+    details: 'n. E77, p. 117-131',
     pdf: `${PDF}2025-classificacao-textos-juridicos-ia-pgfn.pdf`,
   },
   {
@@ -308,6 +308,8 @@ export const publications = [
     title: 'Aquisição de Evidências Digitais em Smartphones Android',
     authors: ['André M. Simão', 'Fábio C. Sícoli', 'Laerte Peotta de Melo', 'Flávio G. Deus', 'Rafael Timóteo de Sousa Júnior'],
     venue: 'Sixth International Conference on Forensic Computer Science Investigation (ICoFCS 2011)',
+    details: 'p. 92-99',
+    doi: '10.5769/c2011009',
   },
   {
     id: 'icofcs-2011-apreensao',
@@ -316,6 +318,8 @@ export const publications = [
     title: 'Uma Nova Abordagem em Apreensão de Computadores',
     authors: ['P. Auler', 'Laerte Peotta de Melo', 'Flávio G. Deus', 'Rafael Timóteo de Sousa Júnior'],
     venue: 'Sixth International Conference on Forensic Computer Science Investigation (ICoFCS 2011)',
+    details: 'p. 161-165',
+    doi: '10.5769/c2011018',
   },
   {
     id: 'wgid-2011-gestao-identidade',
@@ -348,9 +352,11 @@ export const publications = [
     id: 'icofcs-2009-certificacao-digital',
     type: 'conference',
     year: 2009,
-    title: 'Uma Proposta para Regulamentação da Certificação Digital no Brasil',
+    title: 'Um modelo para as normas sobre certificação digital no Brasil',
     authors: ['V. Bertol', 'Rafael Timóteo de Sousa Júnior', 'Laerte Peotta de Melo'],
     venue: 'IV International Conference on Forensic Computer Science (ICoFCS 2009)',
+    details: 'p. 45-52',
+    doi: '10.5769/c2009006',
   },
   {
     id: 'ijofcs-2007-risk-assessment',
