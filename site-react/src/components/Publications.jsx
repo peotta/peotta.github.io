@@ -116,6 +116,11 @@ export function PubItem({ p, t, id, title: Title = 'p' }) {
               {t.pubs.bdex} <span aria-hidden="true">↗</span>
             </a>
           )}
+          {p.proceedingsUrl && (
+            <a className="pub-action" href={p.proceedingsUrl} target="_blank" rel="noreferrer">
+              {t.pubs.proceedings} <span aria-hidden="true">↗</span>
+            </a>
+          )}
           {p.publisherUrl && (
             <a className="pub-action" href={p.publisherUrl} target="_blank" rel="noreferrer">
               {t.pubs.publisherPage} <span aria-hidden="true">↗</span>

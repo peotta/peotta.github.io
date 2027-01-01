@@ -133,6 +133,11 @@
 
   <!-- Publicações (PDF) -->
   <url>
+    <loc>https://peotta.github.io/arquivos/publicacoes/2011-distributed-intrusion-detection-map-reduce.pdf</loc>
+    <priority>0.6</priority>
+    <changefreq>yearly</changefreq>
+  </url>
+  <url>
     <loc>https://peotta.github.io/arquivos/publicacoes/2021-study-apt-iot-networks.pdf</loc>
     <priority>0.6</priority>
     <changefreq>yearly</changefreq>

@@ -308,6 +308,17 @@ export const publications = [
     doi: '10.5769/j201101002',
   },
   {
+    id: 'iwt-2011-map-reduce',
+    type: 'conference',
+    year: 2011,
+    title: 'An architecture for distributed Network Intrusion Detection based on the Map-Reduce Framework',
+    authors: ['Marcelo D. Holtz', 'Bernardo M. David', 'Laerte Peotta', 'Rafael Timóteo de Sousa Júnior'],
+    venue: 'International Workshop on Telecommunications (IWT 2011)',
+    details: 'Inatel, Rio de Janeiro, p. 106-110, ISSN 1806-7662',
+    proceedingsUrl: 'https://inatel.br/iwt/documents/documents2011/ProceedingsIWT2011.pdf',
+    pdf: `${PDF}2011-distributed-intrusion-detection-map-reduce.pdf`,
+  },
+  {
     id: 'adf-2011-android',
     type: 'conference',
     year: 2011,
