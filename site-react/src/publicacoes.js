@@ -100,6 +100,17 @@ export const publications = [
     pdf: `${PDF}2026-agentes-llm-injecao-indireta-prompt.pdf`,
   },
   {
+    id: 'engproc-2026-6g-supply-chain',
+    type: 'conference',
+    year: 2026,
+    title: 'An AI-Native 6G Framework for Explainable Supply Chain Risk Detection Using OSINT and Graph Intelligence',
+    authors: ['Lucas Afonso da Silva', 'Robson de Oliveira Albuquerque', 'Daniel Alves da Silva', 'Laerte Peotta de Melo', 'Georges Daniel Amvame Nze', 'Fábio Lúcio Lopes de Mendonça'],
+    venue: 'First Summer School on Advances in 6G Networks (SP-6G 2026)',
+    details: 'Engineering Proceedings (MDPI), v. 170, art. 5',
+    doi: '10.3390/engproc2026170005',
+    pdf: `${PDF}2026-ai-native-6g-supply-chain-risk-osint.pdf`,
+  },
+  {
     id: 'semish-2026-fraud',
     type: 'conference',
     year: 2026,

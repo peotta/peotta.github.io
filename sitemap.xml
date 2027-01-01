@@ -193,6 +193,11 @@
     <changefreq>yearly</changefreq>
   </url>
   <url>
+    <loc>https://peotta.github.io/arquivos/publicacoes/2026-ai-native-6g-supply-chain-risk-osint.pdf</loc>
+    <priority>0.6</priority>
+    <changefreq>yearly</changefreq>
+  </url>
+  <url>
     <loc>https://peotta.github.io/arquivos/publicacoes/2026-systematic-review-prompt-injection-llm.pdf</loc>
     <priority>0.6</priority>
     <changefreq>yearly</changefreq>
