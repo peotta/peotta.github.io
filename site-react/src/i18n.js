@@ -18,7 +18,7 @@ export const strings = {
     },
     metrics: [
       { title: 'Ensino', text: 'Graduação, especialização, mestrado e doutorado em Cibersegurança, Engenharia de Redes e Ciência da Computação' },
-      { title: 'Inovação', text: 'Criador do BBCode para autorização segura de transações', link: 'https://peotta.github.io/CryptoNet/#/lab/dap', linkWord: 'BBCode' },
+      { title: 'Inovação', text: 'Criador do Dynamic Authorization Protocol (DAP), usado no Banco do Brasil como BBCode para autorizar transações no internet banking.', detail: 'O computador mostra um QR Code com os dados da transação, protegidos por criptografia; o cliente lê o código com o celular, confere o valor e o destino na tela do aparelho e recebe um código de uso único para autorizar a operação. Assim, a fraude pode ser percebida mesmo quando o computador está infectado. O uso de chaves simétricas, trocadas de maneira segura por dois canais separados, eleva a segurança dos sistemas bancários.', link: 'https://peotta.github.io/CryptoNet/#/categoria/dap', linkWord: 'BBCode' },
     ],
     featured: {
       kicker: 'Projeto em andamento',
@@ -189,7 +189,7 @@ export const strings = {
     },
     metrics: [
       { title: 'Teaching', text: 'Undergraduate, specialization, master’s, and doctoral education in Cybersecurity, Network Engineering, and Computer Science' },
-      { title: 'Innovation', text: 'Creator of BBCode for secure transaction authorization', link: 'https://peotta.github.io/CryptoNet/#/lab/dap', linkWord: 'BBCode' },
+      { title: 'Innovation', text: 'Creator of the Dynamic Authorization Protocol (DAP), used at Banco do Brasil as BBCode to authorize internet banking transactions.', detail: 'The computer displays a QR code with the transaction data, protected by cryptography; the customer scans it with a phone, checks the amount and the recipient on the phone screen, and receives a single-use code to authorize the operation. This way, fraud can be noticed even when the computer is infected. The use of symmetric keys, securely exchanged over two separate channels, raises the security of banking systems.', link: 'https://peotta.github.io/CryptoNet/#/categoria/dap', linkWord: 'BBCode' },
     ],
     featured: {
       kicker: 'Work in progress',
@@ -360,7 +360,7 @@ export const strings = {
     },
     metrics: [
       { title: 'Docencia', text: 'Grado, especialización, maestría y doctorado en Ciberseguridad, Ingeniería de Redes y Ciencias de la Computación' },
-      { title: 'Innovación', text: 'Creador de BBCode para autorización segura de transacciones', link: 'https://peotta.github.io/CryptoNet/#/lab/dap', linkWord: 'BBCode' },
+      { title: 'Innovación', text: 'Creador del Dynamic Authorization Protocol (DAP), usado en el Banco do Brasil como BBCode para autorizar transacciones en la banca por internet.', detail: 'El ordenador muestra un código QR con los datos de la transacción, protegidos con criptografía; el cliente lo lee con el móvil, comprueba el importe y el destinatario en la pantalla del aparato y recibe un código de un solo uso para autorizar la operación. Así, el fraude puede detectarse incluso cuando el ordenador está infectado. El uso de claves simétricas, intercambiadas de forma segura por dos canales separados, eleva la seguridad de los sistemas bancarios.', link: 'https://peotta.github.io/CryptoNet/#/categoria/dap', linkWord: 'BBCode' },
     ],
     featured: {
       kicker: 'Proyecto en curso',

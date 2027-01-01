@@ -93,6 +93,7 @@ export function About({ t, lang }) {
                       </>
                     ) : m.text}
                   </dd>
+                  {m.detail && <dd className="focus-detail">{m.detail}</dd>}
                 </div>
               ))}
             </dl>
