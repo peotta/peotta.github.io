@@ -1,5 +1,6 @@
 import GuideLayout from '../guias/shared/GuideLayout.jsx';
 import { GuideSection } from '../guias/shared/ui.jsx';
+import { ProfileCard } from '../components/Sections.jsx';
 import { Awards, PubItem, Registrations } from '../components/Publications.jsx';
 import { awards, pubGroup, publications, registrations } from '../publicacoes.js';
 import { profiles } from '../data.js';
@@ -60,7 +61,9 @@ function Hero() {
           </div>
           {GRUPOS.map((g) => (
             <div key={g.id} className="pub-resumo">
-              <dt>{t.pubs.types[g.tipo]}</dt>
+              <dt>
+                <a href={`#${g.id}`}>{t.pubs.types[g.tipo]}</a>
+              </dt>
               <dd>{g.itens.length}</dd>
             </div>
           ))}
@@ -94,14 +97,9 @@ export default function PublicacoesApp() {
         <Registrations t={t} />
       </GuideSection>
       <GuideSection id="perfis" title="Perfis acadêmicos">
-        <ul className="dash-list">
+        <ul className="profile-grid">
           {PERFIS.map((p) => (
-            <li key={p.id}>
-              <a className="inline-link" href={p.href} target="_blank" rel="noreferrer">
-                {p.label}
-              </a>
-              : {t.contact.profiles[p.id]}
-            </li>
+            <ProfileCard key={p.id} p={p} t={t} />
           ))}
         </ul>
       </GuideSection>

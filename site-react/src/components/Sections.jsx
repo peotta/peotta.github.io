@@ -187,21 +187,28 @@ export function Contact({ t }) {
           {profiles
             .filter((p) => p.id !== 'email')
             .map((p) => (
-              <li key={p.id}>
-                <a className="profile-card" href={p.href} target="_blank" rel="noreferrer">
-                  <span className="profile-icon" aria-hidden="true">{p.icon}</span>
-                  <span className="profile-body">
-                    <strong>{t.contact.profileLabels[p.id] ?? p.label}</strong>
-                    <span className="muted">{t.contact.profiles[p.id]}</span>
-                    <code>{p.value}</code>
-                  </span>
-                  <span className="profile-arrow" aria-hidden="true">↗</span>
-                </a>
-              </li>
+              <ProfileCard key={p.id} p={p} t={t} />
             ))}
         </ul>
       </div>
     </section>
+  );
+}
+
+// Cartão de perfil: usado no contato da página inicial e na página de publicações.
+export function ProfileCard({ p, t }) {
+  return (
+    <li>
+      <a className="profile-card" href={p.href} target="_blank" rel="noreferrer">
+        <span className="profile-icon" aria-hidden="true">{p.icon}</span>
+        <span className="profile-body">
+          <strong>{t.contact.profileLabels[p.id] ?? p.label}</strong>
+          <span className="muted">{t.contact.profiles[p.id]}</span>
+          <code>{p.value}</code>
+        </span>
+        <span className="profile-arrow" aria-hidden="true">↗</span>
+      </a>
+    </li>
   );
 }
 

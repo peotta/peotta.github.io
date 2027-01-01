@@ -2216,8 +2216,32 @@ body:has(.records-dialog[open]) {
 
 /* Totais por tipo: rotulo e numero na mesma linha, para o topo da pagina nao ficar alto. */
 .hero-summary .pub-resumo {
+  position: relative;
   display: flex;
   align-items: baseline;
   justify-content: space-between;
   gap: 1rem;
+}
+
+.hero-summary .pub-resumo a {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.25em;
+}
+
+/* A linha inteira leva à seção, inclusive o número. */
+.hero-summary .pub-resumo a::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+}
+
+.hero-summary .pub-resumo a:hover {
+  color: #fff;
+  text-decoration-thickness: 2px;
+}
+
+.guide-section .recognition-list li {
+  padding: 1rem 1.15rem;
 }
