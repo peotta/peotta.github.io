@@ -204,6 +204,21 @@ export const publications = [
     doi: '10.5281/zenodo.16935990',
   },
   {
+    id: 'interforensics-2025-inovacao',
+    type: 'chapter',
+    year: 2025,
+    title: 'Inovação no serviço público - case Banco do Brasil',
+    authors: ['Laerte Peotta de Melo'],
+    venue: 'InterForensics 2023: Reflexões, Evidências e Conhecimento',
+    editors: ['Gabriela Bielefeld Nardoto', 'Helio Buchmüller Lima', 'Meiga Áurea Mendes Menezes', 'Jesus Antonio Velho'],
+    publisher: 'Millennium',
+    details: 'p. 288 (resumo de palestra)',
+    isbn: '9788576254317',
+    doi: '10.29327/5653818.1-2',
+    publisherUrl: 'https://www.millenniumeditora.com.br/pericia-criminal/interforensics-2023-reflexoes-evidencias-e-conhecimento',
+    cover: '/assets/img/livros/interforensics-2023.jpg',
+  },
+  {
     id: 'cryptography-2024-ebank',
     type: 'journal',
     year: 2024,
@@ -459,6 +474,20 @@ export const awards = [
     link: 'https://doc-artefatos.github.io/sbseg2026/results.html',
   },
   {
+    id: 'unb-2026-professor-homenageado',
+    year: 2026,
+    title: {
+      pt: 'Professor Homenageado',
+      en: 'Honored Professor',
+      es: 'Profesor Homenajeado',
+    },
+    event: {
+      pt: 'Formandos 2026/1 do curso de Engenharia de Redes de Comunicação, Universidade de Brasília (UnB)',
+      en: 'Class of 2026/1, Communication Networks Engineering, University of Brasília (UnB)',
+      es: 'Graduandos 2026/1 de Ingeniería de Redes de Comunicación, Universidad de Brasilia (UnB)',
+    },
+  },
+  {
     id: 'sbseg-2025-reviewer',
     year: 2025,
     title: {
@@ -472,6 +501,20 @@ export const awards = [
       es: 'XXV Simposio Brasileño de Ciberseguridad (SBSeg 2025), Sociedad Brasileña de Computación',
     },
     pdf: '/arquivos/premios/2025-sbseg-melhor-revisor.pdf',
+  },
+  {
+    id: 'medalha-pacificador-2016',
+    year: 2016,
+    title: {
+      pt: 'Medalha do Pacificador',
+      en: 'Pacificador Medal (Medalha do Pacificador)',
+      es: 'Medalla del Pacificador (Medalha do Pacificador)',
+    },
+    event: {
+      pt: 'Exército Brasileiro',
+      en: 'Brazilian Army',
+      es: 'Ejército Brasileño',
+    },
   },
 ];
 

@@ -45,16 +45,20 @@ export function Awards({ t, lang }) {
           <div>
             <strong>{a.title[lang]}</strong>
             <p>{a.event[lang]}</p>
-            <p className="pub-links">
-              <a className="pub-action" href={a.pdf} target="_blank" rel="noreferrer">
-                {t.pubs.certificate}
-              </a>
-              {a.link && (
-                <a className="pub-action" href={a.link} target="_blank" rel="noreferrer">
-                  {t.pubs.results} <span aria-hidden="true">↗</span>
-                </a>
-              )}
-            </p>
+            {(a.pdf || a.link) && (
+              <p className="pub-links">
+                {a.pdf && (
+                  <a className="pub-action" href={a.pdf} target="_blank" rel="noreferrer">
+                    {t.pubs.certificate}
+                  </a>
+                )}
+                {a.link && (
+                  <a className="pub-action" href={a.link} target="_blank" rel="noreferrer">
+                    {t.pubs.results} <span aria-hidden="true">↗</span>
+                  </a>
+                )}
+              </p>
+            )}
           </div>
         </li>
       ))}
@@ -110,6 +114,11 @@ export function PubItem({ p, t, id, title: Title = 'p' }) {
           {p.link && (
             <a className="pub-action" href={p.link} target="_blank" rel="noreferrer">
               {t.pubs.bdex} <span aria-hidden="true">↗</span>
+            </a>
+          )}
+          {p.publisherUrl && (
+            <a className="pub-action" href={p.publisherUrl} target="_blank" rel="noreferrer">
+              {t.pubs.publisherPage} <span aria-hidden="true">↗</span>
             </a>
           )}
           {p.amazon && (
