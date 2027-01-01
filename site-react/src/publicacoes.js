@@ -197,11 +197,11 @@ export const publications = [
     type: 'journal',
     year: 2025,
     title: 'PREVE_pet - Automatização da Classificação de Textos Jurídicos: Desenvolvimento de um Sistema Baseado em Modelos de Inteligência Artificial para a PGFN',
-    // Autores pendentes: o PDF e uma imagem digitalizada, sem camada de texto.
     authors: ['Bruno Justino Garcia Praciano', 'Fábio L. L. de Mendonça', 'Thiago Leite de Sousa', 'Flávio Garcia Praciano', 'Geraldo P. Rocha Filho', 'Laerte Peotta de Melo'],
     venue: 'RISTI: Revista Ibérica de Sistemas e Tecnologias de Informação',
     details: 'n. E77, p. 117-131',
     pdf: `${PDF}2025-classificacao-textos-juridicos-ia-pgfn.pdf`,
+    doi: '10.5281/zenodo.16935990',
   },
   {
     id: 'cryptography-2024-ebank',
