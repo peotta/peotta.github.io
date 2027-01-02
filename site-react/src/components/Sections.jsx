@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
 import { engenhariasIv, profiles, SPOTIFY_URL } from '../data.js';
+import { lerHash } from '../hooks.js';
 import { awards, pubGroup, publications, registrations } from '../publicacoes.js';
 import Records from './Records.jsx';
 
@@ -30,7 +31,7 @@ export function About({ t, lang }) {
 
   useEffect(() => {
     const apply = () => {
-      const target = HASH_VIEW[decodeURIComponent(location.hash.slice(1))];
+      const target = HASH_VIEW[lerHash()];
       if (target) setView(target);
     };
     apply();
@@ -41,7 +42,7 @@ export function About({ t, lang }) {
   const close = () => {
     setView(null);
     // Sai da ancora do popup para que o mesmo link possa abrir de novo.
-    if (HASH_VIEW[decodeURIComponent(location.hash.slice(1))]) history.replaceState(null, '', '#sobre');
+    if (HASH_VIEW[lerHash()]) history.replaceState(null, '', '#sobre');
   };
   const current = (kind, type) => view?.kind === kind && (kind !== 'pubs' || view.type === type);
   const count = (type) => publications.filter((p) => pubGroup(p) === type).length;

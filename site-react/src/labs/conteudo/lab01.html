@@ -29,7 +29,7 @@ apt update && apt install -y kismet
 
 <span class="cm"># Verificar versão instalada</span>
 kismet --version
-<span class="cs">Kismet 2023-07-R1</span>
+<span class="cs">Kismet 2025-09-R1</span>
 
 <span class="cm"># Adicionar usuário ao grupo kismet (evita root)</span>
 usermod -aG kismet </code></pre>
@@ -93,12 +93,12 @@ kismet -c wlan0:channel=6</code></pre>
 <h2>4. Análise de resultados</h2>
 <h3>Exportar para Wireshark (PCAP)</h3>
     <pre><code><span class="cm"># Converter banco de dados Kismet para PCAP</span>
-kismetdb_to_wireshark --in kismet.kismet --out captura.pcap
+kismetdb_to_pcap --in kismet.kismet --out captura.pcapng
 
-<span class="cs">✓ captura.pcap exportado (1.2 MB, 4832 frames)</span>
+<span class="cs">✓ captura.pcapng exportado (1.2 MB, 4832 frames)</span>
 
 <span class="cm"># Abrir diretamente no Wireshark</span>
-wireshark captura.pcap &
+wireshark captura.pcapng &
 
 <span class="cm"># Filtros úteis no Wireshark para 802.11</span>
 wlan.fc.type_subtype == 8       <span class="cm"># Beacon frames</span>
@@ -108,23 +108,37 @@ eapol                            <span class="cm"># Handshakes WPA (4-way)</span
 
     <h3>Exportar lista de redes para CSV</h3>
     <pre><code><span class="cm"># Exportar redes detectadas</span>
-kismetdb_to_json --in kismet.kismet --out redes.json
+kismetdb_dump_devices --in kismet.kismet --out dispositivos.json
 
 <span class="cm"># Via Python: processar JSON e gerar CSV</span>
 python3 -c "
 import json,csv
-data=json.load(open('redes.json'))
-with open('redes.csv','w') as f:
+data=json.load(open('dispositivos.json'))
+with open('redes.csv','w',newline='') as f:
     w=csv.writer(f)
     w.writerow(['SSID','BSSID','Canal','Criptografia','Sinal'])
-    for ap in data:
-        w.writerow([ap.get('ssid'),ap.get('bssid'),ap.get('channel'),ap.get('crypt'),ap.get('signal')])
+    b='kismet.device.base.'
+    for d in data:
+        if d.get(b+'type')!='Wi-Fi AP': continue
+        sinal=(d.get(b+'signal') or {}).get('kismet.common.signal.last_signal')
+        w.writerow([d.get(b+'commonname'),d.get(b+'macaddr'),d.get(b+'channel'),d.get(b+'crypt'),sinal])
 print('redes.csv gerado')
 "</code></pre>
 
     <h3>Identificar probe requests - riscos de privacidade</h3>
-    <pre><code><span class="cm"># Listar dispositivos e redes que estão procurando</span>
-grep "probe" kismet.log | awk '{print $5, $8}'
+    <pre><code><span class="cm"># Extrair os dispositivos do log e listar os SSIDs procurados por cada um</span>
+kismetdb_dump_devices --in kismet.kismet --out dispositivos.json
+python3 -c "
+import json
+def ssids(x):
+    if isinstance(x,dict):
+        if x.get('dot11.probedssid.ssid'): yield x['dot11.probedssid.ssid']
+        for v in x.values(): yield from ssids(v)
+    elif isinstance(x,list):
+        for v in x: yield from ssids(v)
+for d in json.load(open('dispositivos.json')):
+    for s in sorted(set(ssids(d))): print('Device',d['kismet.device.base.macaddr'],' → ',s)
+"
 
 <span class="cs">Device AA:11:22:33:44:55  →  "CasaAntiga_WiFi"
 Device BB:66:77:88:99:00  →  "HotelABC_Guest"
@@ -147,14 +161,21 @@ Device CC:12:34:56:78:90  →  "Empresa_Corp_WiFi"</span>
 <h2>5. Kismet como IDS</h2>
 <p>O Kismet pode monitorar a <strong>própria rede</strong> e alertar sobre comportamentos anômalos como flood de desautenticação, rogue APs com SSID idêntico e clientes não autorizados.</p>
     <h3>Configurar alertas de segurança</h3>
-    <pre><code><span class="cm"># Alertar sobre flood de desautenticação (ataque DeAuth)</span>
-kismet -c wlan0 --alert DEAUTHFLOOD,5,1
+    <pre><code><span class="cm"># Os alertas já vêm ligados em /etc/kismet/kismet_alerts.conf.
+# Ajustes ficam em /etc/kismet/kismet_site.conf, que tem prioridade sobre os demais.
+# Formato: alert=NOME,limite/unidade,rajada/unidade</span>
+<span class="cm"># Flood de desautenticação (ataque DeAuth)</span>
+alert=DEAUTHFLOOD,5/min,2/sec
 
-<span class="cm"># Alertar sobre AP com SSID idêntico ao legítimo (Evil Twin)</span>
-kismet -c wlan0 --alert APSPOOF,10,60
+<span class="cm"># AP com SSID idêntico ao legítimo (Evil Twin): exige uma regra com o MAC autorizado</span>
+alert=APSPOOF,10/min,1/sec
+apspoof=LabRouter:ssid="LabRouter",validmacs="AA:BB:CC:44:55:66"
 
-<span class="cm"># Combinar múltiplos alertas</span>
-kismet -c wlan0   --alert DEAUTHFLOOD,5,1   --alert APSPOOF,10,60   --alert BSSTIMESTAMP,5,60</code></pre>
+<span class="cm"># Timestamp do AP fora de sequência, outro sinal de AP falso</span>
+alert=BSSTIMESTAMP,5/min,1/sec
+
+<span class="cm"># Reiniciar o Kismet para ler a configuração</span>
+kismet -c wlan0</code></pre>
 
     <h3>Exemplos de alertas gerados</h3>
     <pre><code><span class="cw">[ALERT] DEAUTHFLOOD: possível ataque de desautenticação detectado!
@@ -165,12 +186,11 @@ kismet -c wlan0   --alert DEAUTHFLOOD,5,1   --alert APSPOOF,10,60   --alert BSST
         BSSID legítimo: AA:BB:CC:44:55:66
         BSSID suspeito: FF:EE:DD:CC:BB:AA ← possível Evil Twin</span></code></pre>
 
-    <h3>Integrar alertas com syslog</h3>
-    <pre><code><span class="cm"># Redirecionar alertas para syslog</span>
-kismet -c wlan0 --log-types alert --log-prefix /var/log/kismet/
+    <h3>Consultar os alertas gravados</h3>
+    <pre><code><span class="cm"># Em tempo real: painel de alertas da interface web (http://localhost:2501)
 
-<span class="cm"># Monitorar em tempo real</span>
-tail -f /var/log/kismet/Kismet-*.alert.log</code></pre>
+# Depois da captura: os alertas ficam na tabela "alerts" do próprio log .kismet</span>
+sqlite3 kismet.kismet "SELECT datetime(ts_sec,'unixepoch'), header, devmac FROM alerts;"</code></pre>
 </section>
 
 <section id="atividades">

@@ -7,14 +7,15 @@ export const CERTIFICACOES = {
     arquivo: 'certificacoes/ccna.html',
     nome: 'CCNA',
     brandSub: 'certificações / CCNA',
-    eyebrow: 'Cisco CCNA 200-301 v1.1 • Plano de estudos',
+    eyebrow: 'Cisco CCNA 200-301 v2.0 • Plano de estudos',
     titulo: 'Preparação CCNA em 60 minutos por dia',
     lead: [
       'Roteiro progressivo de 16 semanas com teoria, laboratórios, revisão, questões, comandos Cisco IOS e simulado final, alinhado à rotina de estudo diária.',
+      'Atualizado para a versão 2.0 do exame, que começa em 3 de fevereiro de 2027. A versão 1.1 pode ser feita até 2 de fevereiro de 2027.',
     ],
-    tags: ['16 semanas', '112 horas', 'Laboratórios semanais', 'Subnetting recorrente'],
+    tags: ['16 semanas', '112 horas', 'Laboratórios semanais', 'OSPFv3', 'IA e Ansible'],
     stats: [
-      { rotulo: 'Exame', valor: '200-301 CCNA v1.1' },
+      { rotulo: 'Exame', valor: '200-301 CCNA v2.0' },
       { rotulo: 'Duração da prova', valor: '120 min' },
       { rotulo: 'Preço informado pela Cisco', valor: 'US$ 300' },
       { rotulo: 'Plano de estudo', valor: '16 semanas' },
@@ -22,6 +23,8 @@ export const CERTIFICACOES = {
     rotulos: {
       'plano-de-estudos-ccna-cisco-200-301': 'Ficha do plano',
       'objetivo-do-plano': 'Objetivo do plano',
+      'o-que-muda-na-v2': 'O que muda na v2.0',
+      'mapa-dos-topicos-oficiais': 'Tópicos por semana',
       'estratégia-geral-de-estudo': 'Estratégia geral',
       'organização-de-cada-sessão-de-60-minutos': 'Sessão de 60 minutos',
       'regra-de-estudo-para-subnetting': 'Regra para subnetting',

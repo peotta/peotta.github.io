@@ -458,11 +458,16 @@
       dados.slice(-10).reverse().forEach(item => {
         const linha = document.createElement("tr");
 
-        linha.innerHTML = `
-          <td>${item.dataHora}</td>
-          <td>${item.temperatura.toFixed(2)} °C</td>
-          <td>${item.umidade.toFixed(2)} %</td>
-        `;
+        // textContent: o que vem da planilha entra como texto, nunca como HTML.
+        [
+          item.dataHora,
+          `${item.temperatura.toFixed(2)} °C`,
+          `${item.umidade.toFixed(2)} %`
+        ].forEach(valor => {
+          const celula = document.createElement("td");
+          celula.textContent = valor;
+          linha.appendChild(celula);
+        });
 
         tabela.appendChild(linha);
       });

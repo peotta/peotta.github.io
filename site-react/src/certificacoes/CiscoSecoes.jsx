@@ -55,7 +55,7 @@ const LinkSemanas = ({ numeros, semanas }) =>
     );
   });
 
-export function Fontes({ fontes }) {
+export function Fontes({ fontes, consulta = CONSULTA }) {
   return (
     <p className="cert-fonte">
       Fonte: {fontes.map(([rotulo, url], i) => (
@@ -66,7 +66,7 @@ export function Fontes({ fontes }) {
           </a>
         </span>
       ))}{' '}
-      (consulta em {CONSULTA}).
+      (consulta em {consulta}).
     </p>
   );
 }
@@ -84,7 +84,7 @@ export function FichaExame({ cisco, kicker }) {
           ))}
         </dl>
         {cisco.avisoFicha && <p className="callout warning" dangerouslySetInnerHTML={{ __html: cisco.avisoFicha }} />}
-        <Fontes fontes={cisco.fontes} />
+        <Fontes fontes={cisco.fontes} consulta={cisco.consulta} />
       </div>
     </GuideSection>
   );
@@ -125,7 +125,7 @@ export function Dominios({ cisco, secao, semanas, kicker }) {
         </table>
         <p>{cisco.revisao}</p>
         {cisco.semPeso && <p className="callout">{cisco.semPeso}</p>}
-        <Fontes fontes={[cisco.fonteDominios]} />
+        <Fontes fontes={[cisco.fonteDominios]} consulta={cisco.consulta} />
       </div>
     </GuideSection>
   );

@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { LANGS, strings } from './i18n.js';
-import { readStorage, writeStorage, useActiveSection, useScrollProgress } from './hooks.js';
+import { readStorage, writeStorage, useActiveSection, useScrollProgress, lerHash } from './hooks.js';
 import Nav, { SPY_IDS } from './components/Nav.jsx';
 import Hero from './components/Hero.jsx';
 import Featured from './components/Featured.jsx';
@@ -48,7 +48,7 @@ export default function App({ idioma = 'pt' }) {
   // Suporte aos links antigos (#labs, #cursos...) e atalho de teclado da paleta.
   useEffect(() => {
     const applyHash = () => {
-      const key = decodeURIComponent(location.hash.slice(1));
+      const key = lerHash();
       if (LEGACY_HASH[key]) {
         setFilter(LEGACY_HASH[key]);
         setQuery('');

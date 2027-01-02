@@ -110,3 +110,12 @@ export function useTypewriter(words) {
   }, [words]);
   return text;
 }
+
+// Âncora da URL já decodificada. Uma âncora malformada (ex.: #%) vale como vazia, sem derrubar a página.
+export function lerHash() {
+  try {
+    return decodeURIComponent(location.hash.slice(1));
+  } catch {
+    return '';
+  }
+}

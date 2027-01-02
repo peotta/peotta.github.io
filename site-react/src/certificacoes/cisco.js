@@ -4,6 +4,7 @@
 //   @ficha (ficha do exame), @dominios (tabela de domínios), @semanas (todas as semanas),
 //   @praticas (resumo das práticas) e @cronograma (cronograma resumido, calculado das semanas).
 
+// Data padrão da consulta; um plano pode ter a sua no campo consulta.
 export const CONSULTA = '20/12/2026';
 
 export const PARTES = [
@@ -20,7 +21,7 @@ export const CISCO = {
   ccna: {
     partes: [
       ['plano-de-estudos-ccna-cisco-200-301', 'objetivo-do-plano', '@ficha'],
-      ['@dominios'],
+      ['@dominios', 'o-que-muda-na-v2', 'mapa-dos-topicos-oficiais'],
       [
         'estratégia-geral-de-estudo',
         'organização-de-cada-sessão-de-60-minutos',
@@ -34,40 +35,42 @@ export const CISCO = {
     ],
     secaoDominios: 'domínios-do-exame-ccna-200-301',
     secaoCronograma: 'cronograma-resumido',
+    consulta: '02/01/2027',
     ficha: [
-      ['Exame', '200-301 CCNA v1.1'],
+      ['Exame', '200-301 CCNA v2.0'],
+      ['Primeiro dia de prova', '3 de fevereiro de 2027'],
       ['Nome oficial', 'Implementing and Administering Cisco Solutions'],
       ['Duração', '120 minutos'],
       ['Preço', 'US$ 300 ou Cisco Learning Credits'],
-      ['Idioma', 'Inglês'],
+      ['Idiomas', 'Inglês e japonês'],
       ['Número de questões', 'Não informado pela Cisco'],
+      ['Tipos de questão', 'Vários, entre eles questões práticas, múltipla escolha e arrastar e soltar'],
       ['Resultado', 'Aprovado ou reprovado, disponível online em até 48 horas'],
       ['Pré-requisitos', 'Nenhum'],
       ['Validade', '3 anos'],
       ['Agendamento', 'Pearson VUE, parceira da Cisco que aplica o exame'],
     ],
     avisoFicha:
-      '<strong>Mudança de versão.</strong> Segundo a Cisco, a versão 1.1 do exame pode ser feita até <strong>2 de fevereiro de 2027</strong>. A partir de <strong>3 de fevereiro de 2027</strong> passa a valer a versão 2.0, com tópicos revistos. Este plano segue a versão 1.1.',
+      '<strong>Mudança de versão.</strong> Segundo a Cisco, a versão 1.1 pode ser feita até <strong>2 de fevereiro de 2027</strong> e a versão 2.0 vale a partir de <strong>3 de fevereiro de 2027</strong>. Este plano segue a versão 2.0. Veja <a href="#o-que-muda-na-v2">o que muda da v1.1 para a v2.0</a>.',
     fontes: [
       ['Página do exame 200-301 CCNA', 'https://www.cisco.com/site/us/en/learn/training-certifications/exams/ccna.html'],
       ['Página da certificação CCNA', 'https://www.cisco.com/site/us/en/learn/training-certifications/certifications/enterprise/ccna/index.html'],
     ],
-    fonteDominios: ['Tópicos oficiais do exame 200-301 CCNA v1.1', 'https://learningnetwork.cisco.com/s/ccna-v1-1-exam-topics'],
+    fonteDominios: ['Tópicos oficiais do exame 200-301 CCNA v2.0', 'https://learningnetwork.cisco.com/s/ccna-v2-exam-topics'],
     dominios: [
-      { nome: 'Network Fundamentals', peso: '20%', foco: 'Fundamentos de redes, IPv4, subnetting e IPv6', prioridade: 'Alta', semanas: [1, 2, 3] },
-      { nome: 'Network Access', peso: '20%', foco: 'Switching, VLANs e trunk, inter-VLAN routing, EtherChannel, STP, wireless, CDP e LLDP', prioridade: 'Alta', semanas: [4, 5, 6, 7, 13] },
-      { nome: 'IP Connectivity', peso: '25%', foco: 'Roteamento estático e OSPFv2 single-area', prioridade: 'Muito alta', semanas: [9, 10] },
-      { nome: 'IP Services', peso: '10%', foco: 'DHCP, DNS, NAT/PAT, NTP, Syslog, SNMP, QoS, backup de configuração e SSH', prioridade: 'Média', semanas: [11, 12, 13] },
-      { nome: 'Security Fundamentals', peso: '15%', foco: 'Segurança de camada 2, senhas, SSH, ACLs e VPNs', prioridade: 'Alta', semanas: [8, 14] },
-      { nome: 'Automation and Programmability', peso: '10%', foco: 'SDN, APIs REST, JSON, Ansible e Terraform', prioridade: 'Média', semanas: [15] },
+      { nome: 'Network Infrastructure and Connectivity', peso: '25%', foco: 'Cabos e interfaces, IPv4, IPv6, Wi-Fi, virtualização, clientes e DHCPv4', prioridade: 'Muito alta', semanas: [1, 2, 3, 8, 12] },
+      { nome: 'Switching and Network Access', peso: '25%', foco: 'Portas de borda, trunks, SVI, EtherChannel, CDP e LLDP, diagnóstico e Rapid PVST+', prioridade: 'Muito alta', semanas: [4, 5, 6, 7] },
+      { nome: 'IP Routing', peso: '20%', foco: 'Tabela de roteamento, rotas estáticas, OSPFv2, OSPFv3, HSRP e VRRP', prioridade: 'Alta', semanas: [9, 10, 11] },
+      { nome: 'Network Services and Security', peso: '20%', foco: 'AAA, SFTP e SCP, NAT/PAT, DNS, IPsec, ACLs e segurança de camada 2', prioridade: 'Alta', semanas: [12, 13, 14] },
+      { nome: 'AI, and Network Operations and Management', peso: '10%', foco: 'IA agêntica, prompts, modelos de gerência, SNMP, Ansible e syslog', prioridade: 'Média', semanas: [15] },
     ],
     revisao: 'A semana 16 revisa todos os domínios.',
     fases: [
-      { nome: 'Fundamentos de redes', semanas: [1, 2, 3] },
-      { nome: 'Switching e camada 2', semanas: [4, 5, 6, 7, 8] },
-      { nome: 'Roteamento', semanas: [9, 10] },
-      { nome: 'Serviços IP, wireless e gerenciamento', semanas: [11, 12, 13] },
-      { nome: 'Segurança e automação', semanas: [14, 15] },
+      { nome: 'Fundamentos e endereçamento', semanas: [1, 2, 3] },
+      { nome: 'Switching e acesso', semanas: [4, 5, 6, 7, 8] },
+      { nome: 'Roteamento', semanas: [9, 10, 11] },
+      { nome: 'Serviços e segurança', semanas: [12, 13, 14] },
+      { nome: 'IA e operação', semanas: [15] },
       { nome: 'Revisão final', semanas: [16] },
     ],
   },

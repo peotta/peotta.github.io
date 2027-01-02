@@ -145,6 +145,7 @@ export default function ComandosPage({ guia }) {
           actions={<CopiarBloco codigoId={t.codigoId} titulo={t.titulo} />}
         >
           <div className="cmd-bloco" dangerouslySetInnerHTML={{ __html: t.terminal }} />
+          {t.aParte && <div className="cmd-bloco" dangerouslySetInnerHTML={{ __html: t.aParte }} />}
           {t.linhasVisiveis.length > 0 && <MapaDeUso linhas={t.linhasVisiveis} />}
         </GuideSection>
       ))}

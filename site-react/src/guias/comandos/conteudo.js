@@ -9,7 +9,9 @@ const texto = (s) => decodifica(s.replace(/<[^>]+>/g, ' ')).replace(/\s+/g, ' ')
 
 // Divide o guia em temas. Cada <section> de conteudo/<guia>.html traz o cabeçalho do tema,
 // o bloco de comandos (div.terminal, renderizado como está) e o mapa rápido de uso (tabela).
-// Retorna [{ id, kicker, titulo, descricao, terminal, codigoId, linhas, busca }].
+// Um trecho opcional entre <!-- a-parte --> e <!-- /a-parte --> sai depois do bloco, fora do "Copiar bloco":
+// serve para comandos que exigem aviso antes.
+// Retorna [{ id, kicker, titulo, descricao, terminal, aParte, codigoId, linhas, busca }].
 export function temasDoGuia(guia) {
   const lista = [];
   const rx = /<section class="section" id="([^"]+)">([\s\S]*?)<\/section>/g;
@@ -35,6 +37,7 @@ export function temasDoGuia(guia) {
       titulo: decodifica(cab[2]),
       descricao: decodifica(cab[3]),
       terminal,
+      aParte: corpo.match(/<!-- a-parte -->([\s\S]*?)<!-- \/a-parte -->/)?.[1].trim() || '',
       codigoId: terminal.match(/<code id="([^"]+)"/)[1],
       linhas,
       busca: texto(corpo).toLowerCase(),

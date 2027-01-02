@@ -1,4 +1,4 @@
-import{M as e,T as t,j as n}from"./tema-escuro-C7yKXcO5.js";import{s as r,u as i}from"./theme-unb-guia-Dy9Nbh2_.js";import{t as a}from"./LabCard-BzQWJRH8.js";var o=e(),s=n(),c={lab01:{arquivo:`lab01-reconhecimento.html`,eyebrow:`Laboratório 01 · Reconhecimento Passivo`,titulo:`Reconhecimento Passivo com Kismet`,lead:`Mapeamento de redes IEEE 802.11 sem transmitir nenhum pacote. Identificação de access points, clientes, protocolos, probe requests e uso do Kismet como sistema de detecção de intrusão (IDS) na própria rede.`,badges:[`Kismet 2024`,`Monitor Mode`,`Passivo - sem injeção`,`WPA2 · WPA3 · WEP`,`Somente rede própria/autorizada`],stats:[{valor:`Passivo`,rotulo:`Modo de operação`},{valor:`0`,rotulo:`Pacotes transmitidos`},{valor:`2501`,rotulo:`Porta Web UI`},{valor:`IDS`,rotulo:`Função adicional`}],aviso:`Execute estas atividades <strong>somente em redes próprias</strong> ou com autorização explícita. Acesso não autorizado é crime - <strong>Lei 12.737/2012</strong> e <strong>Lei 12.965/2014</strong>.`},lab02:{arquivo:`lab02-captura.html`,eyebrow:`Laboratório 02 · Captura e Análise de Tráfego`,titulo:`Captura de Tráfego com Wireshark e tcpdump`,lead:`Captura e análise forense de frames IEEE 802.11 em modo monitor. Filtragem de handshakes EAPOL, beacons, probe requests e análise de capturas PCAP com Wireshark e tshark.`,badges:[`Wireshark 4.x`,`tshark · tcpdump`,`airodump-ng`,`Análise PCAP`,`Somente rede própria/autorizada`],stats:[{valor:`PCAP`,rotulo:`Formato de captura`},{valor:`EAPOL`,rotulo:`Protocolo de autenticação`},{valor:`802.11`,rotulo:`Frames capturados`},{valor:`4-Way`,rotulo:`Handshake WPA2`}],aviso:`Capture tráfego <strong>somente em redes próprias</strong> ou com autorização explícita. Lei 12.737/2012 e Lei 12.965/2014.`},lab03:{arquivo:`lab03-protocolos.html`,eyebrow:`Laboratório 03 · Protocolos e Criptografia`,titulo:`Análise de Protocolos WPA2 e WPA3`,lead:`Estudo aprofundado dos mecanismos de autenticação 802.11: 4-Way Handshake WPA2-PSK, SAE/Dragonfly (WPA3), Protected Management Frames (PMF) e o ataque PMKID sem cliente associado.`,badges:[`WPA2-CCMP · WPA3-SAE`,`4-Way Handshake`,`PMF · IEEE 802.11w`,`PMKID · hcxtools`,`Somente rede própria/autorizada`],stats:[{valor:`AES-128`,rotulo:`Criptografia WPA2`},{valor:`SAE`,rotulo:`Auth WPA3-Personal`},{valor:`PMF`,rotulo:`Proteção de mgmt frames`},{valor:`PMKID`,rotulo:`Captura sem cliente`}],aviso:`Atividades <strong>somente em redes próprias</strong> ou com autorização explícita. Lei 12.737/2012 e Lei 12.965/2014.`},lab04:{arquivo:`lab04-ataques.html`,eyebrow:`Laboratório 04 · Ataques e Contramedidas`,titulo:`Ataques a Redes Wi-Fi e Contramedidas`,lead:`Demonstração em ambiente isolado e autorizado dos principais vetores de ataque: desautenticação (DeAuth), Evil Twin / Rogue AP, captura de handshake WPA2 e ataque ao WPS PIN. Análise de impacto e contramedidas para cada vetor.`,badges:[`DeAuth · 802.11w`,`Evil Twin · Rogue AP`,`WPS PIN · Pixie Dust`,`Contramedidas práticas`,`Somente rede própria/autorizada`],stats:[{valor:`4`,rotulo:`Vetores de ataque`},{valor:`11k`,rotulo:`Tentativas máx. WPS`},{valor:`PMF`,rotulo:`Proteção contra DeAuth`},{valor:`WPA3`,rotulo:`Contramedida recomendada`}],aviso:`Execute <strong>somente em ambiente de laboratório isolado</strong>, em redes próprias e com autorização explícita. Ataques a redes de terceiros são crime - <strong>Lei 12.737/2012</strong> e <strong>Lei 12.965/2014</strong>. Nunca aplique estas técnicas fora do contexto educacional autorizado.`},lab05:{arquivo:`lab05-ferramentas.html`,eyebrow:`Laboratório 05 · Referência de Ferramentas`,titulo:`Laboratório de Segurança Wi-Fi com Kismet, Aircrack-ng, Reaver e Wifite`,lead:`Roteiro prático para análise e teste de segurança em redes IEEE 802.11, abrangendo reconhecimento passivo, captura de handshakes, ataque a WPS e automação de auditorias. Material voltado a pentests autorizados, disciplinas de segurança e preparação para certificações como CEH, eJPT e OSCP.`,badges:[`Kali Linux ou Parrot OS`,`WPA2 / WPA3`,`Monitor Mode`,`AP + smartphone/notebook`,`CEH · eJPT · OSCP`,`Somente uso autorizado`],stats:[{valor:`4`,rotulo:`Ferramentas cobertas`},{valor:`6`,rotulo:`Módulos do laboratório`},{valor:`802.11`,rotulo:`Padrão IEEE alvo`},{valor:`WPA2/3`,rotulo:`Protocolos abordados`},{valor:`AP`,rotulo:`Ambiente isolado de baixo custo`}],aviso:`Execute estas ferramentas <strong>somente em redes próprias</strong> ou com <strong>autorização explícita e por escrito</strong> do responsável pela rede. No Brasil, acesso não autorizado a sistemas é crime tipificado na <strong>Lei 12.737/2012</strong> (Lei Carolina Dieckmann) e no <strong>Marco Civil da Internet (Lei 12.965/2014)</strong>. Este material é exclusivamente educacional.`}},l={lab01:`<section id="objetivo">
+import{M as e,N as t,T as n}from"./tema-escuro-Bqjlh_s2.js";import{s as r,u as i}from"./theme-unb-guia-G2AsMOHp.js";import{t as a}from"./LabCard-DHyJy3Qc.js";var o=t(),s=e(),c={lab01:{arquivo:`lab01-reconhecimento.html`,eyebrow:`Laboratório 01 · Reconhecimento Passivo`,titulo:`Reconhecimento Passivo com Kismet`,lead:`Mapeamento de redes IEEE 802.11 sem transmitir nenhum pacote. Identificação de access points, clientes, protocolos, probe requests e uso do Kismet como sistema de detecção de intrusão (IDS) na própria rede.`,badges:[`Kismet 2024`,`Monitor Mode`,`Passivo - sem injeção`,`WPA2 · WPA3 · WEP`,`Somente rede própria/autorizada`],stats:[{valor:`Passivo`,rotulo:`Modo de operação`},{valor:`0`,rotulo:`Pacotes transmitidos`},{valor:`2501`,rotulo:`Porta Web UI`},{valor:`IDS`,rotulo:`Função adicional`}],aviso:`Execute estas atividades <strong>somente em redes próprias</strong> ou com autorização explícita. Acesso não autorizado é crime - <strong>Lei 12.737/2012</strong> e <strong>Lei 12.965/2014</strong>.`},lab02:{arquivo:`lab02-captura.html`,eyebrow:`Laboratório 02 · Captura e Análise de Tráfego`,titulo:`Captura de Tráfego com Wireshark e tcpdump`,lead:`Captura e análise forense de frames IEEE 802.11 em modo monitor. Filtragem de handshakes EAPOL, beacons, probe requests e análise de capturas PCAP com Wireshark e tshark.`,badges:[`Wireshark 4.x`,`tshark · tcpdump`,`airodump-ng`,`Análise PCAP`,`Somente rede própria/autorizada`],stats:[{valor:`PCAP`,rotulo:`Formato de captura`},{valor:`EAPOL`,rotulo:`Protocolo de autenticação`},{valor:`802.11`,rotulo:`Frames capturados`},{valor:`4-Way`,rotulo:`Handshake WPA2`}],aviso:`Capture tráfego <strong>somente em redes próprias</strong> ou com autorização explícita. Lei 12.737/2012 e Lei 12.965/2014.`},lab03:{arquivo:`lab03-protocolos.html`,eyebrow:`Laboratório 03 · Protocolos e Criptografia`,titulo:`Análise de Protocolos WPA2 e WPA3`,lead:`Estudo aprofundado dos mecanismos de autenticação 802.11: 4-Way Handshake WPA2-PSK, SAE/Dragonfly (WPA3), Protected Management Frames (PMF) e o ataque PMKID sem cliente associado.`,badges:[`WPA2-CCMP · WPA3-SAE`,`4-Way Handshake`,`PMF · IEEE 802.11w`,`PMKID · hcxtools`,`Somente rede própria/autorizada`],stats:[{valor:`AES-128`,rotulo:`Criptografia WPA2`},{valor:`SAE`,rotulo:`Auth WPA3-Personal`},{valor:`PMF`,rotulo:`Proteção de mgmt frames`},{valor:`PMKID`,rotulo:`Captura sem cliente`}],aviso:`Atividades <strong>somente em redes próprias</strong> ou com autorização explícita. Lei 12.737/2012 e Lei 12.965/2014.`},lab04:{arquivo:`lab04-ataques.html`,eyebrow:`Laboratório 04 · Ataques e Contramedidas`,titulo:`Ataques a Redes Wi-Fi e Contramedidas`,lead:`Demonstração em ambiente isolado e autorizado dos principais vetores de ataque: desautenticação (DeAuth), Evil Twin / Rogue AP, captura de handshake WPA2 e ataque ao WPS PIN. Análise de impacto e contramedidas para cada vetor.`,badges:[`DeAuth · 802.11w`,`Evil Twin · Rogue AP`,`WPS PIN · Pixie Dust`,`Contramedidas práticas`,`Somente rede própria/autorizada`],stats:[{valor:`4`,rotulo:`Vetores de ataque`},{valor:`11k`,rotulo:`Tentativas máx. WPS`},{valor:`PMF`,rotulo:`Proteção contra DeAuth`},{valor:`WPA3`,rotulo:`Contramedida recomendada`}],aviso:`Execute <strong>somente em ambiente de laboratório isolado</strong>, em redes próprias e com autorização explícita. Ataques a redes de terceiros são crime - <strong>Lei 12.737/2012</strong> e <strong>Lei 12.965/2014</strong>. Nunca aplique estas técnicas fora do contexto educacional autorizado.`},lab05:{arquivo:`lab05-ferramentas.html`,eyebrow:`Laboratório 05 · Referência de Ferramentas`,titulo:`Laboratório de Segurança Wi-Fi com Kismet, Aircrack-ng, Reaver e Wifite`,lead:`Roteiro prático para análise e teste de segurança em redes IEEE 802.11, abrangendo reconhecimento passivo, captura de handshakes, ataque a WPS e automação de auditorias. Material voltado a pentests autorizados, disciplinas de segurança e preparação para certificações como CEH, eJPT e OSCP.`,badges:[`Kali Linux ou Parrot OS`,`WPA2 / WPA3`,`Monitor Mode`,`AP + smartphone/notebook`,`CEH · eJPT · OSCP`,`Somente uso autorizado`],stats:[{valor:`4`,rotulo:`Ferramentas cobertas`},{valor:`6`,rotulo:`Módulos do laboratório`},{valor:`802.11`,rotulo:`Padrão IEEE alvo`},{valor:`WPA2/3`,rotulo:`Protocolos abordados`},{valor:`AP`,rotulo:`Ambiente isolado de baixo custo`}],aviso:`Execute estas ferramentas <strong>somente em redes próprias</strong> ou com <strong>autorização explícita e por escrito</strong> do responsável pela rede. No Brasil, acesso não autorizado a sistemas é crime tipificado na <strong>Lei 12.737/2012</strong> (Lei Carolina Dieckmann) e no <strong>Marco Civil da Internet (Lei 12.965/2014)</strong>. Este material é exclusivamente educacional.`}},l={lab01:`<section id="objetivo">
 <h2>1. Objetivo do laboratório</h2>
 <p>Este laboratório demonstra como realizar <strong>reconhecimento passivo</strong> de redes IEEE 802.11 sem enviar qualquer pacote ao meio. A abordagem passiva é fundamental em auditorias onde a discreta observação do ambiente é necessária antes de qualquer ação ativa.</p>
     <h3>O que você aprenderá</h3>
@@ -29,7 +29,7 @@ apt update && apt install -y kismet
 
 <span class="cm"># Verificar versão instalada</span>
 kismet --version
-<span class="cs">Kismet 2023-07-R1</span>
+<span class="cs">Kismet 2025-09-R1</span>
 
 <span class="cm"># Adicionar usuário ao grupo kismet (evita root)</span>
 usermod -aG kismet </code></pre>
@@ -93,12 +93,12 @@ kismet -c wlan0:channel=6</code></pre>
 <h2>4. Análise de resultados</h2>
 <h3>Exportar para Wireshark (PCAP)</h3>
     <pre><code><span class="cm"># Converter banco de dados Kismet para PCAP</span>
-kismetdb_to_wireshark --in kismet.kismet --out captura.pcap
+kismetdb_to_pcap --in kismet.kismet --out captura.pcapng
 
-<span class="cs">✓ captura.pcap exportado (1.2 MB, 4832 frames)</span>
+<span class="cs">✓ captura.pcapng exportado (1.2 MB, 4832 frames)</span>
 
 <span class="cm"># Abrir diretamente no Wireshark</span>
-wireshark captura.pcap &
+wireshark captura.pcapng &
 
 <span class="cm"># Filtros úteis no Wireshark para 802.11</span>
 wlan.fc.type_subtype == 8       <span class="cm"># Beacon frames</span>
@@ -108,23 +108,37 @@ eapol                            <span class="cm"># Handshakes WPA (4-way)</span
 
     <h3>Exportar lista de redes para CSV</h3>
     <pre><code><span class="cm"># Exportar redes detectadas</span>
-kismetdb_to_json --in kismet.kismet --out redes.json
+kismetdb_dump_devices --in kismet.kismet --out dispositivos.json
 
 <span class="cm"># Via Python: processar JSON e gerar CSV</span>
 python3 -c "
 import json,csv
-data=json.load(open('redes.json'))
-with open('redes.csv','w') as f:
+data=json.load(open('dispositivos.json'))
+with open('redes.csv','w',newline='') as f:
     w=csv.writer(f)
     w.writerow(['SSID','BSSID','Canal','Criptografia','Sinal'])
-    for ap in data:
-        w.writerow([ap.get('ssid'),ap.get('bssid'),ap.get('channel'),ap.get('crypt'),ap.get('signal')])
+    b='kismet.device.base.'
+    for d in data:
+        if d.get(b+'type')!='Wi-Fi AP': continue
+        sinal=(d.get(b+'signal') or {}).get('kismet.common.signal.last_signal')
+        w.writerow([d.get(b+'commonname'),d.get(b+'macaddr'),d.get(b+'channel'),d.get(b+'crypt'),sinal])
 print('redes.csv gerado')
 "</code></pre>
 
     <h3>Identificar probe requests - riscos de privacidade</h3>
-    <pre><code><span class="cm"># Listar dispositivos e redes que estão procurando</span>
-grep "probe" kismet.log | awk '{print $5, $8}'
+    <pre><code><span class="cm"># Extrair os dispositivos do log e listar os SSIDs procurados por cada um</span>
+kismetdb_dump_devices --in kismet.kismet --out dispositivos.json
+python3 -c "
+import json
+def ssids(x):
+    if isinstance(x,dict):
+        if x.get('dot11.probedssid.ssid'): yield x['dot11.probedssid.ssid']
+        for v in x.values(): yield from ssids(v)
+    elif isinstance(x,list):
+        for v in x: yield from ssids(v)
+for d in json.load(open('dispositivos.json')):
+    for s in sorted(set(ssids(d))): print('Device',d['kismet.device.base.macaddr'],' → ',s)
+"
 
 <span class="cs">Device AA:11:22:33:44:55  →  "CasaAntiga_WiFi"
 Device BB:66:77:88:99:00  →  "HotelABC_Guest"
@@ -147,14 +161,21 @@ Device CC:12:34:56:78:90  →  "Empresa_Corp_WiFi"</span>
 <h2>5. Kismet como IDS</h2>
 <p>O Kismet pode monitorar a <strong>própria rede</strong> e alertar sobre comportamentos anômalos como flood de desautenticação, rogue APs com SSID idêntico e clientes não autorizados.</p>
     <h3>Configurar alertas de segurança</h3>
-    <pre><code><span class="cm"># Alertar sobre flood de desautenticação (ataque DeAuth)</span>
-kismet -c wlan0 --alert DEAUTHFLOOD,5,1
+    <pre><code><span class="cm"># Os alertas já vêm ligados em /etc/kismet/kismet_alerts.conf.
+# Ajustes ficam em /etc/kismet/kismet_site.conf, que tem prioridade sobre os demais.
+# Formato: alert=NOME,limite/unidade,rajada/unidade</span>
+<span class="cm"># Flood de desautenticação (ataque DeAuth)</span>
+alert=DEAUTHFLOOD,5/min,2/sec
 
-<span class="cm"># Alertar sobre AP com SSID idêntico ao legítimo (Evil Twin)</span>
-kismet -c wlan0 --alert APSPOOF,10,60
+<span class="cm"># AP com SSID idêntico ao legítimo (Evil Twin): exige uma regra com o MAC autorizado</span>
+alert=APSPOOF,10/min,1/sec
+apspoof=LabRouter:ssid="LabRouter",validmacs="AA:BB:CC:44:55:66"
 
-<span class="cm"># Combinar múltiplos alertas</span>
-kismet -c wlan0   --alert DEAUTHFLOOD,5,1   --alert APSPOOF,10,60   --alert BSSTIMESTAMP,5,60</code></pre>
+<span class="cm"># Timestamp do AP fora de sequência, outro sinal de AP falso</span>
+alert=BSSTIMESTAMP,5/min,1/sec
+
+<span class="cm"># Reiniciar o Kismet para ler a configuração</span>
+kismet -c wlan0</code></pre>
 
     <h3>Exemplos de alertas gerados</h3>
     <pre><code><span class="cw">[ALERT] DEAUTHFLOOD: possível ataque de desautenticação detectado!
@@ -165,12 +186,11 @@ kismet -c wlan0   --alert DEAUTHFLOOD,5,1   --alert APSPOOF,10,60   --alert BSST
         BSSID legítimo: AA:BB:CC:44:55:66
         BSSID suspeito: FF:EE:DD:CC:BB:AA ← possível Evil Twin</span></code></pre>
 
-    <h3>Integrar alertas com syslog</h3>
-    <pre><code><span class="cm"># Redirecionar alertas para syslog</span>
-kismet -c wlan0 --log-types alert --log-prefix /var/log/kismet/
+    <h3>Consultar os alertas gravados</h3>
+    <pre><code><span class="cm"># Em tempo real: painel de alertas da interface web (http://localhost:2501)
 
-<span class="cm"># Monitorar em tempo real</span>
-tail -f /var/log/kismet/Kismet-*.alert.log</code></pre>
+# Depois da captura: os alertas ficam na tabela "alerts" do próprio log .kismet</span>
+sqlite3 kismet.kismet "SELECT datetime(ts_sec,'unixepoch'), header, devmac FROM alerts;"</code></pre>
 </section>
 
 <section id="atividades">
@@ -624,8 +644,8 @@ DeAuth frame 3/5 sent</span>
 <span class="cm"># DeAuth broadcast (desconecta TODOS os clientes)</span>
 aireplay-ng -0 5 -a AA:BB:CC:11:22:33 wlan0mon</code></pre>
     <h3>Detectar DeAuth com Kismet</h3>
-    <pre><code><span class="cm"># Kismet alerta automaticamente sobre flood de DeAuth</span>
-kismet -c wlan0 --alert DEAUTHFLOOD,5,1
+    <pre><code><span class="cm"># O alerta DEAUTHFLOOD já vem ligado no Kismet (/etc/kismet/kismet_alerts.conf)</span>
+kismet -c wlan0
 
 <span class="cw">[ALERT] DEAUTHFLOOD: 5 DeAuth frames em 1s - possível ataque</span>
 
@@ -667,8 +687,11 @@ hostapd /tmp/evil_twin.conf
 <span class="cm"># Observar clientes que se conectam ao AP falso</span>
 tail -f /var/log/hostapd.log</code></pre>
     <h3>Detecção de Evil Twin</h3>
-    <pre><code><span class="cm"># Kismet detecta AP com SSID duplicado e BSSID diferente</span>
-kismet -c wlan0 --alert APSPOOF,10,60
+    <pre><code><span class="cm"># Regra em /etc/kismet/kismet_site.conf: qual MAC pode anunciar este SSID</span>
+apspoof=Lab:ssid="Lab-WiFi-Seguro",validmacs="AA:BB:CC:11:22:33"
+
+<span class="cm"># Com a regra, o Kismet alerta quando outro BSSID usa o mesmo nome</span>
+kismet -c wlan0
 
 <span class="cw">[ALERT] APSPOOF: SSID "Lab-WiFi-Seguro" visto com BSSID diferente!
         BSSID legítimo:  AA:BB:CC:11:22:33
@@ -898,9 +921,9 @@ kismet -c wlan0
 
     <h3>Exportar dados para análise</h3>
     <pre><code><span class="cm"># Converter captura Kismet para PCAP (análise no Wireshark)</span>
-kismetdb_to_wireshark --in kismet.kismet --out captura.pcap
+kismetdb_to_pcap --in kismet.kismet --out captura.pcapng
 
-<span class="cs">✓ captura.pcap exportado (1.2 MB, 4832 frames)
+<span class="cs">✓ captura.pcapng exportado (1.2 MB, 4832 frames)
 ✓ redes.csv exportado (23 APs, 47 clientes)</span></code></pre>
 
     <h3>Identificar probe requests</h3>
@@ -909,15 +932,30 @@ kismetdb_to_wireshark --in kismet.kismet --out captura.pcap
       Esse tráfego revela histórico de conexões do usuário e pode ser explorado em ataques de
       engenharia social ou rogue AP.
     </p>
-    <pre><code><span class="cm"># Listar dispositivos e as redes que estão buscando</span>
-grep "probe" kismet.log | awk '{print $5, $8}'
+    <pre><code><span class="cm"># Extrair os dispositivos do log e listar os SSIDs procurados por cada um</span>
+kismetdb_dump_devices --in kismet.kismet --out dispositivos.json
+python3 -c "
+import json
+def ssids(x):
+    if isinstance(x,dict):
+        if x.get('dot11.probedssid.ssid'): yield x['dot11.probedssid.ssid']
+        for v in x.values(): yield from ssids(v)
+    elif isinstance(x,list):
+        for v in x: yield from ssids(v)
+for d in json.load(open('dispositivos.json')):
+    for s in sorted(set(ssids(d))): print('Device',d['kismet.device.base.macaddr'],' → ',s)
+"
 
 <span class="cs">Device AA:11:22:33:44:55  →  "CasaAntiga_WiFi"
 Device BB:66:77:88:99:00  →  "HotelABC_Guest"</span></code></pre>
 
     <h3>Kismet como IDS na própria rede</h3>
-    <pre><code><span class="cm"># Alertar sobre flood de desautenticação e rogue APs</span>
-kismet -c wlan0 --alert DEAUTHFLOOD,5,1 --alert APSPOOF,10,60
+    <pre><code><span class="cm"># Em /etc/kismet/kismet_site.conf: flood de desautenticação e rogue AP</span>
+alert=DEAUTHFLOOD,5/min,2/sec
+apspoof=Lab:ssid="Lab-WiFi-Seguro",validmacs="AA:BB:CC:11:22:33"
+
+<span class="cm"># Iniciar o Kismet já com esses alertas</span>
+kismet -c wlan0
 
 <span class="cw">[ALERT] DEAUTHFLOOD: possível ataque de desautenticação detectado!
         Origem: AA:BB:CC:11:22:33 → 5 frames em 1 segundo</span></code></pre>
@@ -1235,4 +1273,4 @@ echo -n "SuaSenha123" | sha1sum | cut -c1-5
       </div>
     </div>
 </section>
-`},u={"&amp;":`&`,"&lt;":`<`,"&gt;":`>`,"&quot;":`"`,"&#39;":`'`},d=e=>e.replace(/<[^>]+>/g,``).replace(/&(amp|lt|gt|quot|#39);/g,e=>u[e]).trim();function f(e){let t=l[e],n=[],r=/<section id="([^"]+)">\s*<h2>([\s\S]*?)<\/h2>([\s\S]*?)<\/section>/g,i;for(;i=r.exec(t);)n.push({id:i[1],titulo:i[2],rotulo:d(i[2]).replace(/^\d+\.\s*/,``),html:i[3].trim()});return n}var p=t(),m=`https://github.com/peotta/lab-wifi`;function h({lab:e}){let t=c[e],n=f(e),a=[{id:`topo`,label:`Roteiro`,secoes:[{id:`aviso`,label:`Aviso legal`},...n.map(e=>({id:e.id,label:e.rotulo}))]}];(0,o.useEffect)(()=>{window.ptTerminal?.()},[]);let s=(0,p.jsx)(`section`,{className:`hero guide-hero`,id:`topo`,"aria-labelledby":`lab-title`,children:(0,p.jsxs)(`div`,{className:`container hero-grid`,children:[(0,p.jsxs)(`div`,{className:`hero-copy`,children:[(0,p.jsx)(`p`,{className:`eyebrow`,children:t.eyebrow}),(0,p.jsx)(`h1`,{id:`lab-title`,children:t.titulo}),(0,p.jsx)(`p`,{className:`hero-text`,dangerouslySetInnerHTML:{__html:t.lead}}),(0,p.jsx)(`ul`,{className:`tag-cloud tag-cloud-sm lab-badges`,"aria-label":`Características do laboratório`,children:t.badges.map(e=>(0,p.jsx)(`li`,{children:e},e))}),(0,p.jsxs)(`div`,{className:`hero-actions`,children:[(0,p.jsxs)(`a`,{className:`button button-primary`,href:`/labs/index.html`,children:[(0,p.jsx)(`span`,{"aria-hidden":`true`,children:`←`}),` Todos os laboratórios`]}),(0,p.jsxs)(`a`,{className:`button button-ghost`,href:m,target:`_blank`,rel:`noreferrer`,children:[`Material no GitHub `,(0,p.jsx)(`span`,{"aria-hidden":`true`,children:`↗`})]})]})]}),(0,p.jsx)(`dl`,{className:`card hero-summary`,children:t.stats.map(e=>(0,p.jsxs)(`div`,{children:[(0,p.jsx)(`dt`,{children:e.rotulo}),(0,p.jsx)(`dd`,{children:e.valor})]},e.rotulo))})]})});return(0,p.jsxs)(i,{toc:a,brandSub:`laboratórios / segurança Wi-Fi`,menuLabel:`Seções do roteiro`,hero:s,children:[(0,p.jsx)(r,{id:`aviso`,title:`Aviso legal`,children:(0,p.jsx)(`p`,{className:`callout`,dangerouslySetInnerHTML:{__html:t.aviso}})}),n.map(e=>(0,p.jsx)(r,{id:e.id,title:(0,p.jsx)(`span`,{dangerouslySetInnerHTML:{__html:e.titulo}}),children:(0,p.jsx)(`div`,{className:`lab-conteudo`,dangerouslySetInnerHTML:{__html:e.html}})},e.id))]})}var g=[{id:`lab01`,num:`Laboratório 01`,titulo:`Reconhecimento Passivo com Kismet`,texto:`Mapeamento de redes IEEE 802.11 sem emitir quadros, detecção de access points e clientes ocultos, e configuração de IDS sem fio.`,topicos:[`Kismet`,`802.11`,`WIDS`,`RF Recon`],href:`/labs/lab01-reconhecimento.html`},{id:`lab02`,num:`Laboratório 02`,titulo:`Captura & Análise com Wireshark`,texto:`Inspeção profunda de frames de gerenciamento, controle e dados 802.11, beacon frames e decodificação do handshake EAPOL de 4 vias.`,topicos:[`Wireshark`,`EAPOL`,`Beacon Frames`,`PCAP`],href:`/labs/lab02-captura.html`},{id:`lab03`,num:`Laboratório 03`,titulo:`Protocolos & Handshakes WPA2 / WPA3`,texto:`Estudo comparativo entre a segurança do WPA2-PSK (troca EAPOL e vulnerabilidade a dicionário) e o WPA3 SAE (Dragonfly / ECC).`,topicos:[`WPA2`,`WPA3-SAE`,`Dragonfly`,`Criptografia`],href:`/labs/lab03-protocolos.html`},{id:`lab04`,num:`Laboratório 04`,titulo:`Simulação de Ataques & Defesa`,texto:`Análise de ataques de desautenticação (Deauth), Evil Twin, Rogue AP e implementação de contra-medidas defensivas com 802.11w (PMF).`,topicos:[`Deauth Attack`,`Rogue AP`,`802.11w PMF`,`Hardening`],href:`/labs/lab04-ataques.html`},{id:`lab05`,num:`Laboratório 05`,titulo:`Arsenal de Ferramentas & Pentest`,texto:`Domínio das ferramentas de auditoria e pentest wireless: Aircrack-ng, Airodump-ng, Aireplay-ng, Reaver, Hashcat e fluxos profissionais.`,topicos:[`Aircrack-ng`,`Kali Linux`,`Hashcat`,`Pentest`],href:`/labs/lab05-ferramentas.html`}],_=[{id:`wireshark-unb`,num:`Repositório & Roteiros • UnB`,titulo:`Análise de Tráfego com Wireshark`,texto:`Laboratórios práticos de captura e dissecação de protocolos TCP/IP, DNS, HTTP/HTTPS, Telnet/SSH e análise de tráfego de rede desenvolvidos na Universidade de Brasília.`,topicos:[`Wireshark`,`TCP/IP`,`DNS`,`Forense de Rede`],href:`https://github.com/peotta/lab-wireshark-unb/tree/main`},{id:`kali-docker`,num:`Ambiente em Contêiner`,titulo:`Kali Linux em Contêiner Docker`,texto:`Ambiente de experimentação prático, leve e isolado para testes de invasão e auditoria de segurança baseado em Docker e Kali Linux para estudantes e pesquisadores.`,topicos:[`Kali Linux`,`Docker`,`Contêineres`,`Pentest`],href:`https://github.com/peotta/lab-kali-docker`}],v=[{id:`topo`,label:`Laboratórios`,secoes:[{id:`roteiros`,label:`Roteiros de segurança Wi-Fi`},{id:`repositorios`,label:`Repositórios e ambientes`}]}];function y(){return(0,p.jsx)(`section`,{className:`hero guide-hero`,id:`topo`,"aria-labelledby":`labs-title`,children:(0,p.jsxs)(`div`,{className:`container hero-grid`,children:[(0,p.jsxs)(`div`,{className:`hero-copy`,children:[(0,p.jsx)(`p`,{className:`eyebrow`,children:`Ambiente Prático de Ensino & Pesquisa`}),(0,p.jsx)(`h1`,{id:`labs-title`,children:`Laboratórios Práticos de Redes & Segurança`}),(0,p.jsx)(`p`,{className:`hero-text`,children:`Roteiros estruturados para experimentação controlada em cibersegurança, análise de tráfego, protocolos IEEE 802.11, ataques de autenticação e mitigação defensiva.`}),(0,p.jsxs)(`div`,{className:`hero-actions`,children:[(0,p.jsx)(`a`,{className:`button button-primary`,href:`#roteiros`,children:`Ver roteiros`}),(0,p.jsx)(`a`,{className:`button button-ghost`,href:`/guias/wifi.html`,children:`Guia Wi-Fi`}),(0,p.jsx)(`a`,{className:`button button-ghost`,href:`/Simul-Net/`,children:`Simul-Net`}),(0,p.jsx)(`a`,{className:`button button-ghost`,href:`/certificacoes/ccna.html`,children:`CCNA`})]})]}),(0,p.jsxs)(`dl`,{className:`card hero-summary`,children:[(0,p.jsxs)(`div`,{children:[(0,p.jsx)(`dt`,{children:`Roteiros de segurança Wi-Fi`}),(0,p.jsx)(`dd`,{children:`5 laboratórios, do reconhecimento à defesa`})]}),(0,p.jsxs)(`div`,{children:[(0,p.jsx)(`dt`,{children:`Repositórios e ambientes`}),(0,p.jsx)(`dd`,{children:`Wireshark (UnB) e Kali Linux em Docker`})]})]})]})})}function b(){return(0,p.jsxs)(i,{toc:v,brandSub:`laboratórios práticos`,menuLabel:`Seções da página`,hero:(0,p.jsx)(y,{}),children:[(0,p.jsx)(r,{id:`roteiros`,title:`Roteiros de segurança Wi-Fi`,children:(0,p.jsx)(`div`,{className:`g2`,children:g.map(e=>(0,p.jsx)(a,{...e,acao:`Iniciar ${e.num}`},e.id))})}),(0,p.jsx)(r,{id:`repositorios`,title:`Repositórios e ambientes`,children:(0,p.jsx)(`div`,{className:`g2`,children:_.map(e=>(0,p.jsx)(a,{...e,acao:`Acessar no GitHub`,externo:!0},e.id))})})]})}function x(e){return e===`indice`?(0,p.jsx)(b,{}):(0,p.jsx)(h,{lab:e})}var S=document.getElementById(`root`),C=(0,p.jsx)(o.StrictMode,{children:x(S.dataset.pagina)});S.hasChildNodes()?(0,s.hydrateRoot)(S,C):(0,s.createRoot)(S).render(C);
+`},u={"&amp;":`&`,"&lt;":`<`,"&gt;":`>`,"&quot;":`"`,"&#39;":`'`},d=e=>e.replace(/<[^>]+>/g,``).replace(/&(amp|lt|gt|quot|#39);/g,e=>u[e]).trim();function f(e){let t=l[e],n=[],r=/<section id="([^"]+)">\s*<h2>([\s\S]*?)<\/h2>([\s\S]*?)<\/section>/g,i;for(;i=r.exec(t);)n.push({id:i[1],titulo:i[2],rotulo:d(i[2]).replace(/^\d+\.\s*/,``),html:i[3].trim()});return n}var p=n(),m=`https://github.com/peotta/lab-wifi`;function h({lab:e}){let t=c[e],n=f(e),a=[{id:`topo`,label:`Roteiro`,secoes:[{id:`aviso`,label:`Aviso legal`},...n.map(e=>({id:e.id,label:e.rotulo}))]}];(0,o.useEffect)(()=>{window.ptTerminal?.()},[]);let s=(0,p.jsx)(`section`,{className:`hero guide-hero`,id:`topo`,"aria-labelledby":`lab-title`,children:(0,p.jsxs)(`div`,{className:`container hero-grid`,children:[(0,p.jsxs)(`div`,{className:`hero-copy`,children:[(0,p.jsx)(`p`,{className:`eyebrow`,children:t.eyebrow}),(0,p.jsx)(`h1`,{id:`lab-title`,children:t.titulo}),(0,p.jsx)(`p`,{className:`hero-text`,dangerouslySetInnerHTML:{__html:t.lead}}),(0,p.jsx)(`ul`,{className:`tag-cloud tag-cloud-sm lab-badges`,"aria-label":`Características do laboratório`,children:t.badges.map(e=>(0,p.jsx)(`li`,{children:e},e))}),(0,p.jsxs)(`div`,{className:`hero-actions`,children:[(0,p.jsxs)(`a`,{className:`button button-primary`,href:`/labs/index.html`,children:[(0,p.jsx)(`span`,{"aria-hidden":`true`,children:`←`}),` Todos os laboratórios`]}),(0,p.jsxs)(`a`,{className:`button button-ghost`,href:m,target:`_blank`,rel:`noreferrer`,children:[`Material no GitHub `,(0,p.jsx)(`span`,{"aria-hidden":`true`,children:`↗`})]})]})]}),(0,p.jsx)(`dl`,{className:`card hero-summary`,children:t.stats.map(e=>(0,p.jsxs)(`div`,{children:[(0,p.jsx)(`dt`,{children:e.rotulo}),(0,p.jsx)(`dd`,{children:e.valor})]},e.rotulo))})]})});return(0,p.jsxs)(i,{toc:a,brandSub:`laboratórios / segurança Wi-Fi`,menuLabel:`Seções do roteiro`,hero:s,children:[(0,p.jsx)(r,{id:`aviso`,title:`Aviso legal`,children:(0,p.jsx)(`p`,{className:`callout`,dangerouslySetInnerHTML:{__html:t.aviso}})}),n.map(e=>(0,p.jsx)(r,{id:e.id,title:(0,p.jsx)(`span`,{dangerouslySetInnerHTML:{__html:e.titulo}}),children:(0,p.jsx)(`div`,{className:`lab-conteudo`,dangerouslySetInnerHTML:{__html:e.html}})},e.id))]})}var g=[{id:`lab01`,num:`Laboratório 01`,titulo:`Reconhecimento Passivo com Kismet`,texto:`Mapeamento de redes IEEE 802.11 sem emitir quadros, detecção de access points e clientes ocultos, e configuração de IDS sem fio.`,topicos:[`Kismet`,`802.11`,`WIDS`,`RF Recon`],href:`/labs/lab01-reconhecimento.html`},{id:`lab02`,num:`Laboratório 02`,titulo:`Captura & Análise com Wireshark`,texto:`Inspeção profunda de frames de gerenciamento, controle e dados 802.11, beacon frames e decodificação do handshake EAPOL de 4 vias.`,topicos:[`Wireshark`,`EAPOL`,`Beacon Frames`,`PCAP`],href:`/labs/lab02-captura.html`},{id:`lab03`,num:`Laboratório 03`,titulo:`Protocolos & Handshakes WPA2 / WPA3`,texto:`Estudo comparativo entre a segurança do WPA2-PSK (troca EAPOL e vulnerabilidade a dicionário) e o WPA3 SAE (Dragonfly / ECC).`,topicos:[`WPA2`,`WPA3-SAE`,`Dragonfly`,`Criptografia`],href:`/labs/lab03-protocolos.html`},{id:`lab04`,num:`Laboratório 04`,titulo:`Simulação de Ataques & Defesa`,texto:`Análise de ataques de desautenticação (Deauth), Evil Twin, Rogue AP e implementação de contra-medidas defensivas com 802.11w (PMF).`,topicos:[`Deauth Attack`,`Rogue AP`,`802.11w PMF`,`Hardening`],href:`/labs/lab04-ataques.html`},{id:`lab05`,num:`Laboratório 05`,titulo:`Arsenal de Ferramentas & Pentest`,texto:`Domínio das ferramentas de auditoria e pentest wireless: Aircrack-ng, Airodump-ng, Aireplay-ng, Reaver, Hashcat e fluxos profissionais.`,topicos:[`Aircrack-ng`,`Kali Linux`,`Hashcat`,`Pentest`],href:`/labs/lab05-ferramentas.html`}],_=[{id:`wireshark-unb`,num:`Repositório & Roteiros • UnB`,titulo:`Análise de Tráfego com Wireshark`,texto:`Laboratórios práticos de captura e dissecação de protocolos TCP/IP, DNS, HTTP/HTTPS, Telnet/SSH e análise de tráfego de rede desenvolvidos na Universidade de Brasília.`,topicos:[`Wireshark`,`TCP/IP`,`DNS`,`Forense de Rede`],href:`https://github.com/peotta/lab-wireshark-unb/tree/main`},{id:`kali-docker`,num:`Ambiente em Contêiner`,titulo:`Kali Linux em Contêiner Docker`,texto:`Ambiente de experimentação prático, leve e isolado para testes de invasão e auditoria de segurança baseado em Docker e Kali Linux para estudantes e pesquisadores.`,topicos:[`Kali Linux`,`Docker`,`Contêineres`,`Pentest`],href:`https://github.com/peotta/lab-kali-docker`}],v=[{id:`topo`,label:`Laboratórios`,secoes:[{id:`roteiros`,label:`Roteiros de segurança Wi-Fi`},{id:`repositorios`,label:`Repositórios e ambientes`}]}];function y(){return(0,p.jsx)(`section`,{className:`hero guide-hero`,id:`topo`,"aria-labelledby":`labs-title`,children:(0,p.jsxs)(`div`,{className:`container hero-grid`,children:[(0,p.jsxs)(`div`,{className:`hero-copy`,children:[(0,p.jsx)(`p`,{className:`eyebrow`,children:`Ambiente Prático de Ensino & Pesquisa`}),(0,p.jsx)(`h1`,{id:`labs-title`,children:`Laboratórios Práticos de Redes & Segurança`}),(0,p.jsx)(`p`,{className:`hero-text`,children:`Roteiros estruturados para experimentação controlada em cibersegurança, análise de tráfego, protocolos IEEE 802.11, ataques de autenticação e mitigação defensiva.`}),(0,p.jsxs)(`div`,{className:`hero-actions`,children:[(0,p.jsx)(`a`,{className:`button button-primary`,href:`#roteiros`,children:`Ver roteiros`}),(0,p.jsx)(`a`,{className:`button button-ghost`,href:`/guias/wifi.html`,children:`Guia Wi-Fi`}),(0,p.jsx)(`a`,{className:`button button-ghost`,href:`/Simul-Net/`,children:`Simul-Net`}),(0,p.jsx)(`a`,{className:`button button-ghost`,href:`/certificacoes/ccna.html`,children:`CCNA`})]})]}),(0,p.jsxs)(`dl`,{className:`card hero-summary`,children:[(0,p.jsxs)(`div`,{children:[(0,p.jsx)(`dt`,{children:`Roteiros de segurança Wi-Fi`}),(0,p.jsx)(`dd`,{children:`5 laboratórios, do reconhecimento à defesa`})]}),(0,p.jsxs)(`div`,{children:[(0,p.jsx)(`dt`,{children:`Repositórios e ambientes`}),(0,p.jsx)(`dd`,{children:`Wireshark (UnB) e Kali Linux em Docker`})]})]})]})})}function b(){return(0,p.jsxs)(i,{toc:v,brandSub:`laboratórios práticos`,menuLabel:`Seções da página`,hero:(0,p.jsx)(y,{}),children:[(0,p.jsx)(r,{id:`roteiros`,title:`Roteiros de segurança Wi-Fi`,children:(0,p.jsx)(`div`,{className:`g2`,children:g.map(e=>(0,p.jsx)(a,{...e,acao:`Iniciar ${e.num}`},e.id))})}),(0,p.jsx)(r,{id:`repositorios`,title:`Repositórios e ambientes`,children:(0,p.jsx)(`div`,{className:`g2`,children:_.map(e=>(0,p.jsx)(a,{...e,acao:`Acessar no GitHub`,externo:!0},e.id))})})]})}function x(e){return e===`indice`?(0,p.jsx)(b,{}):(0,p.jsx)(h,{lab:e})}var S=document.getElementById(`root`),C=(0,p.jsx)(o.StrictMode,{children:x(S.dataset.pagina)});S.hasChildNodes()?(0,s.hydrateRoot)(S,C):(0,s.createRoot)(S).render(C);

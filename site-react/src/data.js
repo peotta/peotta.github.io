@@ -107,9 +107,9 @@ const allItems = [
     meta: certMeta,
     title: { pt: 'Certificação CCNA Cisco 200-301', en: 'Cisco CCNA 200-301 Certification', es: 'Certificación Cisco CCNA 200-301' },
     text: {
-      pt: 'Plano de estudos para preparação à certificação Cisco CCNA 200-301, com organização semanal, laboratórios, comandos e revisão.',
-      en: 'Study plan for Cisco CCNA 200-301 certification preparation, including weekly organization, labs, commands, and review.',
-      es: 'Plan de estudios para la preparación de la certificación Cisco CCNA 200-301, con organización semanal, laboratorios, comandos y revisión.',
+      pt: 'Plano de estudos para preparação à certificação Cisco CCNA 200-301 v2.0, com organização semanal, laboratórios, comandos e revisão.',
+      en: 'Study plan for Cisco CCNA 200-301 v2.0 certification preparation, including weekly organization, labs, commands, and review.',
+      es: 'Plan de estudios para la preparación de la certificación Cisco CCNA 200-301 v2.0, con organización semanal, laboratorios, comandos y revisión.',
     },
     tags: ['Cisco', '200-301'],
   },

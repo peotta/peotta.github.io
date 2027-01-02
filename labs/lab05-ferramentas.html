@@ -26,10 +26,10 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="/assets/css/terminal.css" />
     <script defer src="/assets/js/terminal.js"></script>
-    <script type="module" crossorigin src="/assets/react/tema-escuro-C7yKXcO5.js"></script>
-    <script type="module" crossorigin src="/assets/react/theme-unb-guia-Dy9Nbh2_.js"></script>
-    <script type="module" crossorigin src="/assets/react/LabCard-BzQWJRH8.js"></script>
-    <script type="module" crossorigin src="/assets/react/main-DwfZ1rGw.js"></script>
+    <script type="module" crossorigin src="/assets/react/tema-escuro-Bqjlh_s2.js"></script>
+    <script type="module" crossorigin src="/assets/react/theme-unb-guia-G2AsMOHp.js"></script>
+    <script type="module" crossorigin src="/assets/react/LabCard-DHyJy3Qc.js"></script>
+    <script type="module" crossorigin src="/assets/react/main-Dgp30iMm.js"></script>
     <link rel="stylesheet" crossorigin href="/assets/react/tema-escuro-B6AtClkW.css">
     <link rel="stylesheet" crossorigin href="/assets/react/theme-unb-guia-B5vvdeuv.css">
     <link rel="stylesheet" crossorigin href="/assets/react/main-BaXSbiF1.css">
@@ -127,9 +127,9 @@ kismet -c wlan0
 
     <h3>Exportar dados para análise</h3>
     <pre><code><span class="cm"># Converter captura Kismet para PCAP (análise no Wireshark)</span>
-kismetdb_to_wireshark --in kismet.kismet --out captura.pcap
+kismetdb_to_pcap --in kismet.kismet --out captura.pcapng
 
-<span class="cs">✓ captura.pcap exportado (1.2 MB, 4832 frames)
+<span class="cs">✓ captura.pcapng exportado (1.2 MB, 4832 frames)
 ✓ redes.csv exportado (23 APs, 47 clientes)</span></code></pre>
 
     <h3>Identificar probe requests</h3>
@@ -138,15 +138,30 @@ kismetdb_to_wireshark --in kismet.kismet --out captura.pcap
       Esse tráfego revela histórico de conexões do usuário e pode ser explorado em ataques de
       engenharia social ou rogue AP.
     </p>
-    <pre><code><span class="cm"># Listar dispositivos e as redes que estão buscando</span>
-grep "probe" kismet.log | awk '{print $5, $8}'
+    <pre><code><span class="cm"># Extrair os dispositivos do log e listar os SSIDs procurados por cada um</span>
+kismetdb_dump_devices --in kismet.kismet --out dispositivos.json
+python3 -c "
+import json
+def ssids(x):
+    if isinstance(x,dict):
+        if x.get('dot11.probedssid.ssid'): yield x['dot11.probedssid.ssid']
+        for v in x.values(): yield from ssids(v)
+    elif isinstance(x,list):
+        for v in x: yield from ssids(v)
+for d in json.load(open('dispositivos.json')):
+    for s in sorted(set(ssids(d))): print('Device',d['kismet.device.base.macaddr'],' → ',s)
+"
 
 <span class="cs">Device AA:11:22:33:44:55  →  "CasaAntiga_WiFi"
 Device BB:66:77:88:99:00  →  "HotelABC_Guest"</span></code></pre>
 
     <h3>Kismet como IDS na própria rede</h3>
-    <pre><code><span class="cm"># Alertar sobre flood de desautenticação e rogue APs</span>
-kismet -c wlan0 --alert DEAUTHFLOOD,5,1 --alert APSPOOF,10,60
+    <pre><code><span class="cm"># Em /etc/kismet/kismet_site.conf: flood de desautenticação e rogue AP</span>
+alert=DEAUTHFLOOD,5/min,2/sec
+apspoof=Lab:ssid="Lab-WiFi-Seguro",validmacs="AA:BB:CC:11:22:33"
+
+<span class="cm"># Iniciar o Kismet já com esses alertas</span>
+kismet -c wlan0
 
 <span class="cw">[ALERT] DEAUTHFLOOD: possível ataque de desautenticação detectado!
         Origem: AA:BB:CC:11:22:33 → 5 frames em 1 segundo</span></code></pre>

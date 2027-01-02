@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import { useActiveSection, useScrollProgress } from '../../hooks.js';
+import { useActiveSection, useScrollProgress, lerHash } from '../../hooks.js';
 import ThemeToggle from '../../components/ThemeToggle.jsx';
 import { FOOTER_TEXT } from '../../components/Sections.jsx';
 
@@ -112,7 +112,7 @@ export default function GuideLayout({ toc, brandSub, menuLabel, hero, children }
 
   // O navegador tenta rolar para a ancora antes do React renderizar; repete apos o render.
   useEffect(() => {
-    const key = decodeURIComponent(location.hash.slice(1));
+    const key = lerHash();
     if (key) requestAnimationFrame(() => document.getElementById(key)?.scrollIntoView());
   }, []);
 

@@ -52,8 +52,8 @@ DeAuth frame 3/5 sent</span>
 <span class="cm"># DeAuth broadcast (desconecta TODOS os clientes)</span>
 aireplay-ng -0 5 -a AA:BB:CC:11:22:33 wlan0mon</code></pre>
     <h3>Detectar DeAuth com Kismet</h3>
-    <pre><code><span class="cm"># Kismet alerta automaticamente sobre flood de DeAuth</span>
-kismet -c wlan0 --alert DEAUTHFLOOD,5,1
+    <pre><code><span class="cm"># O alerta DEAUTHFLOOD já vem ligado no Kismet (/etc/kismet/kismet_alerts.conf)</span>
+kismet -c wlan0
 
 <span class="cw">[ALERT] DEAUTHFLOOD: 5 DeAuth frames em 1s - possível ataque</span>
 
@@ -95,8 +95,11 @@ hostapd /tmp/evil_twin.conf
 <span class="cm"># Observar clientes que se conectam ao AP falso</span>
 tail -f /var/log/hostapd.log</code></pre>
     <h3>Detecção de Evil Twin</h3>
-    <pre><code><span class="cm"># Kismet detecta AP com SSID duplicado e BSSID diferente</span>
-kismet -c wlan0 --alert APSPOOF,10,60
+    <pre><code><span class="cm"># Regra em /etc/kismet/kismet_site.conf: qual MAC pode anunciar este SSID</span>
+apspoof=Lab:ssid="Lab-WiFi-Seguro",validmacs="AA:BB:CC:11:22:33"
+
+<span class="cm"># Com a regra, o Kismet alerta quando outro BSSID usa o mesmo nome</span>
+kismet -c wlan0
 
 <span class="cw">[ALERT] APSPOOF: SSID "Lab-WiFi-Seguro" visto com BSSID diferente!
         BSSID legítimo:  AA:BB:CC:11:22:33
