@@ -33,7 +33,7 @@
   background: var(--t-bar);
 }
 .pt-term-label {
-  font: 700 0.85rem/1.4 "JetBrains Mono", Consolas, "Courier New", monospace;
+  font: 700 0.85rem/1.4 "JetBrains Mono", "JetBrains Mono reserva", Consolas, "Courier New", monospace;
   color: var(--t-label);
 }
 .pt-term-copy {
@@ -59,7 +59,7 @@ pre.pt-term-pre {
   color: var(--t-fg) !important;
   max-height: none !important;
   overflow-x: auto;
-  font: 0.92rem/1.65 "JetBrains Mono", Consolas, "Courier New", monospace !important;
+  font: 0.92rem/1.65 "JetBrains Mono", "JetBrains Mono reserva", Consolas, "Courier New", monospace !important;
 }
 .pt-term pre::before,
 .pt-term pre::after { content: none !important; display: none !important; }

@@ -18,6 +18,7 @@ const mime = {
   '.css': 'text/css',
   '.js': 'text/javascript',
   '.pdf': 'application/pdf',
+  '.woff2': 'font/woff2',
 };
 
 // Em desenvolvimento, serve as paginas e imagens do repositorio para que os links funcionem.

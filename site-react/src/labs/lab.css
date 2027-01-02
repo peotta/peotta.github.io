@@ -225,7 +225,7 @@
   background: #1b4a7f;
   box-shadow: 0 4px 14px rgba(1, 36, 86, 0.18);
   color: #dbe5f2;
-  font: 0.86rem/1.6 "JetBrains Mono", Consolas, "Courier New", monospace;
+  font: 0.86rem/1.6 "JetBrains Mono", "JetBrains Mono reserva", Consolas, "Courier New", monospace;
 }
 
 .lab-conteudo pre:not(.pt-term-pre) code {

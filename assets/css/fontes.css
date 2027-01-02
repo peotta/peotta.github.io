@@ -1,0 +1,79 @@
+/* Fontes do portal, servidas pelo proprio site (sem chamada ao Google).
+   Inter: Copyright 2016 The Inter Project Authors (https://github.com/rsms/inter)
+   JetBrains Mono: Copyright 2020 The JetBrains Mono Project Authors (https://github.com/JetBrains/JetBrainsMono)
+   Ambas sob a SIL Open Font License 1.1 (textos em /assets/fonts/licenca-*.txt). */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400 800;
+  font-display: swap;
+  src: url('/assets/fonts/inter-latin-ext.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400 800;
+  font-display: swap;
+  src: url('/assets/fonts/inter-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url('/assets/fonts/jetbrains-mono-latin-ext.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url('/assets/fonts/jetbrains-mono-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+/* Reservas com as medidas das fontes acima: o texto nao muda de lugar quando elas carregam.
+   Valem so para letras; setas e simbolos continuam vindo da fonte do sistema. */
+@font-face {
+  font-family: 'Inter reserva';
+  font-weight: 400 500;
+  src: local('Arial');
+  size-adjust: 106.22%;
+  ascent-override: 91.2%;
+  descent-override: 22.71%;
+  line-gap-override: 0%;
+  unicode-range: U+0000-024F, U+2010-2027;
+}
+@font-face {
+  font-family: 'Inter reserva';
+  font-weight: 600 700;
+  src: local('Arial Bold'), local('Arial-BoldMT');
+  size-adjust: 101.4%;
+  ascent-override: 95.54%;
+  descent-override: 23.79%;
+  line-gap-override: 0%;
+  unicode-range: U+0000-024F, U+2010-2027;
+}
+@font-face {
+  font-family: 'Inter reserva';
+  font-weight: 800;
+  src: local('Arial Bold'), local('Arial-BoldMT');
+  size-adjust: 102.86%;
+  ascent-override: 94.18%;
+  descent-override: 23.45%;
+  line-gap-override: 0%;
+  unicode-range: U+0000-024F, U+2010-2027;
+}
+@font-face {
+  font-family: 'JetBrains Mono reserva';
+  font-weight: 400 700;
+  src: local('Courier New');
+  size-adjust: 100%;
+  ascent-override: 102%;
+  descent-override: 30%;
+  line-gap-override: 0%;
+  unicode-range: U+0000-024F, U+2010-2027;
+}

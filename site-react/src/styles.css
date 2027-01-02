@@ -21,8 +21,8 @@
   --max: 1180px;
   /* Tamanho comum da foto de perfil, da capa do podcast e do logo do RAVENS. */
   --photo: 340px;
-  --mono: 'JetBrains Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-  --sans: Inter, system-ui, -apple-system, sans-serif;
+  --mono: 'JetBrains Mono', 'JetBrains Mono reserva', SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --sans: Inter, 'Inter reserva', system-ui, -apple-system, sans-serif;
   color-scheme: dark;
 }
 
