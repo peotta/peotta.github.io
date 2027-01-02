@@ -346,9 +346,6 @@ main .curso-conteudo ol > li::before {
   font-weight: 700;
 }
 
-.curso-conteudo .st-sleep { color: var(--c-teal); }
-.curso-conteudo .st-zombie { color: var(--c-vermelho); }
-.curso-conteudo .st-stop { color: var(--c-ambar); }
 
 /* Glossário */
 .curso-conteudo .terms-grid {

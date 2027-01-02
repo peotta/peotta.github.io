@@ -214,6 +214,13 @@ export function ProfileCard({ p, t }) {
   );
 }
 
+// Comeca igual ao HTML pre-renderizado e atualiza depois de montar (a hidratacao nao troca o texto sozinha).
+export function Ano() {
+  const [ano, setAno] = useState(__ANO_BUILD__);
+  useEffect(() => setAno(new Date().getFullYear()), []);
+  return <span>{ano}</span>;
+}
+
 // Linha do rodapé de todas as páginas React (a mesma em pt, en e es).
 export const FOOTER_TEXT = 'Prof. Dr. Laerte Peotta de Melo - Universidade de Brasília (UnB) - Departamento de Engenharia Elétrica.';
 
@@ -222,7 +229,7 @@ export function Footer({ t }) {
     <footer className="site-footer">
       <div className="container footer-inner">
         <p>
-          <span className="prompt">©</span> <span suppressHydrationWarning>{new Date().getFullYear()}</span> {FOOTER_TEXT}
+          <span className="prompt">©</span> <Ano /> {FOOTER_TEXT}
         </p>
         <div className="footer-links">
           <a href="#topo">{t.footer.top} ↑</a>

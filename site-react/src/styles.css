@@ -2045,13 +2045,6 @@ body:has(.records-dialog[open]) {
   gap: 1rem;
 }
 
-.featured-note {
-  margin: 0;
-  max-width: 640px;
-  color: var(--muted);
-  font-size: 0.9rem;
-}
-
 .featured-actions {
   display: flex;
   flex-wrap: wrap;

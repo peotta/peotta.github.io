@@ -50,6 +50,5 @@
 [data-tema='escuro'] mark { background: #5c4a12; color: #fff; }
 [data-tema='escuro'] .code-box { border-color: var(--linha); }
 [data-tema='escuro'] .cmd-mapa tbody tr:hover td { background: #213a57; }
-[data-tema='escuro'] .cert-conteudo .week-card[data-week]::before { color: rgba(127, 209, 160, 0.14); }
 /* Os desenhos SVG do curso foram feitos para fundo claro: a moldura segue branca. */
 [data-tema='escuro'] main .guide-body .svg-wrap figcaption { color: #333; }

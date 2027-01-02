@@ -44,6 +44,8 @@ function serveLegacySite() {
 // as paginas HTML para a raiz do repositorio e os bundles para assets/react/.
 export default defineConfig({
   base: '/',
+  // Ano do build: e o que sai no HTML pre-renderizado; no navegador o rodape passa ao ano atual.
+  define: { __ANO_BUILD__: new Date().getFullYear() },
   plugins: [react(), serveLegacySite()],
   build: {
     outDir: 'dist',

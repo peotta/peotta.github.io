@@ -142,7 +142,6 @@
 
 .cert-conteudo .card,
 .cert-conteudo .mini-card,
-.cert-conteudo .week-card,
 .cert-conteudo .link-card,
 .cert-conteudo .mini-summary {
   min-width: 0;
@@ -153,8 +152,7 @@
 }
 
 .cert-conteudo .card > * + *,
-.cert-conteudo .mini-card > * + *,
-.cert-conteudo .week-card > * + * {
+.cert-conteudo .mini-card > * + * {
   margin-top: 0.7rem;
 }
 
@@ -165,36 +163,6 @@
 
 .cert-conteudo .mini-card table {
   font-size: 0.9rem;
-}
-
-/* Semanas do plano (CCST e CCNA Cybersecurity) */
-.cert-conteudo .weeks {
-  display: grid;
-  gap: 1rem;
-}
-
-.cert-conteudo .week-card {
-  position: relative;
-  overflow: hidden;
-  scroll-margin-top: 96px;
-}
-
-.cert-conteudo .week-card[data-week]::before {
-  content: attr(data-week);
-  position: absolute;
-  top: 0.4rem;
-  right: 1rem;
-  font-family: var(--mono);
-  font-size: 2.6rem;
-  font-weight: 800;
-  color: rgba(0, 102, 51, 0.08);
-  pointer-events: none;
-}
-
-.cert-conteudo .week-card h3 {
-  margin-top: 0;
-  padding-right: 3.5rem;
-  color: var(--green);
 }
 
 .cert-conteudo .exam-link {

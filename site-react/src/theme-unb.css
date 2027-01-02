@@ -146,7 +146,7 @@ h1, h2, h3 { color: var(--azul); }
 .podcast-grid { border-top: 6px solid var(--azul); }
 .featured-head h2 { color: var(--azul); }
 .featured-head h2 span { color: var(--verde); }
-.featured-subtitle, .featured-note { color: var(--muted); }
+.featured-subtitle { color: var(--muted); }
 .featured-goal { color: var(--text); }
 .featured-goal strong { color: var(--verde); }
 .featured-kicker { border-color: var(--ambar); color: var(--ambar); background: var(--superficie); }

@@ -552,8 +552,18 @@ export const registrations = [
 export const pubGroup = (p) => (p.type === 'chapter' ? 'book' : p.type);
 
 // Gera uma referencia BibTeX simples para o botao "Citar".
+const baseBibtex = (p) =>
+  `${(p.authors[0] || 'peotta').split(' ').pop().normalize('NFD').replace(/[^A-Za-z]/g, '').toLowerCase()}${p.year}${p.id.split('-').pop()}`;
+
+// Se dois trabalhos gerariam a mesma chave, o sufixo passa a incluir tambem o veiculo (ex.: adfandroid).
+function chaveBibtex(p) {
+  const base = baseBibtex(p);
+  if (!publications.some((q) => q.id !== p.id && baseBibtex(q) === base)) return base;
+  return base.slice(0, base.length - p.id.split('-').pop().length) + p.id.replace(`-${p.year}-`, '').replace(/[^A-Za-z0-9]/g, '');
+}
+
 export function toBibtex(p) {
-  const key = `${(p.authors[0] || 'peotta').split(' ').pop().normalize('NFD').replace(/[^A-Za-z]/g, '').toLowerCase()}${p.year}${p.id.split('-').pop()}`;
+  const key = chaveBibtex(p);
   const entry = { journal: 'article', conference: 'inproceedings', chapter: 'incollection', book: 'book' }[p.type];
   const fields = [
     ['title', p.title],

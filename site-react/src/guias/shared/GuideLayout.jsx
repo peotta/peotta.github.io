@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { useActiveSection, useScrollProgress, lerHash } from '../../hooks.js';
 import ThemeToggle from '../../components/ThemeToggle.jsx';
-import { FOOTER_TEXT } from '../../components/Sections.jsx';
+import { Ano, FOOTER_TEXT } from '../../components/Sections.jsx';
 
 // Estrutura comum das páginas de guia: cabeçalho, sumário lateral agrupado, conteúdo e rodapé.
 // toc: [{ id, label?, secoes: [{ id, label }] }]
@@ -145,7 +145,7 @@ export default function GuideLayout({ toc, brandSub, menuLabel, hero, children }
       <footer className="site-footer">
         <div className="container footer-inner">
           <p>
-            <span className="prompt">©</span> <span suppressHydrationWarning>{new Date().getFullYear()}</span> {FOOTER_TEXT}
+            <span className="prompt">©</span> <Ano /> {FOOTER_TEXT}
           </p>
           <div className="footer-links">
             <a href="#topo">Voltar ao topo ↑</a>
