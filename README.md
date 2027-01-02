@@ -117,6 +117,16 @@ Acesse em seu navegador: `http://localhost:8000`.
 
 ---
 
+## Licença
+
+- **Textos e material didático:** [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.pt-br) (crédito ao autor, sem uso comercial, mesma licença nas adaptações).
+- **Código:** MIT.
+- **Fora dessas licenças:** artigos, capítulos e demais PDFs em `arquivos/`, imagens, fotos, capas, logotipos e marcas, que seguem os direitos dos respectivos titulares. As fontes em `assets/fonts/` têm licença própria.
+
+O texto completo e as condições estão em [LICENSE](LICENSE).
+
+---
+
 ## Uso de Inteligência Artificial
 
 Em conformidade com a Política de Uso Responsável da IA da FT/UnB, declara-se que este material foi elaborado com apoio de ferramentas de inteligência artificial generativa (Claude, ChatGPT e Gemini), sob revisão e responsabilidade do professor.

@@ -132,6 +132,10 @@ export default function CertPage({ cert }) {
   return (
     <GuideLayout toc={toc} brandSub={meta.brandSub} menuLabel="Seções do plano" hero={hero}>
       {corpo}
+      <p className="callout cert-aviso">
+        Material de estudo independente, sem vínculo, patrocínio ou aprovação da {CISCO[cert] ? 'Cisco' : 'Fortinet'}.{' '}
+        {CISCO[cert] ? 'Cisco, CCNA e CCST são marcas da Cisco Systems, Inc.' : 'Fortinet e NSE são marcas da Fortinet, Inc.'}
+      </p>
       <p className="callout cert-outras">
         Outros planos de certificação:{' '}
         {outras.map(([chave, c], i) => (
