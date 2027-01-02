@@ -1,0 +1,22 @@
+// Paginas geradas pelo Vite (mesmas entradas de rollupOptions.input em vite.config.js).
+export const PAGES = [
+  'index.html',
+  'publicacoes.html',
+  'guias/dicas.html',
+  'orientacao/mestrado-ppee.html',
+  'guias/wifi.html',
+  'labs/index.html',
+  'labs/lab01-reconhecimento.html',
+  'labs/lab02-captura.html',
+  'labs/lab03-protocolos.html',
+  'labs/lab04-ataques.html',
+  'labs/lab05-ferramentas.html',
+  'guias/linux.html',
+  'guias/windows-redes.html',
+  'guias/index-linux.html',
+  'guias/ravens.html',
+  'certificacoes/ccna.html',
+  'certificacoes/ccna-cybersecurity.html',
+  'certificacoes/ccst.html',
+  'certificacoes/fortinet.html',
+];

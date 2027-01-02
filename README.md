@@ -103,6 +103,16 @@ npm install
 npm run build   # gera o bundle e atualiza as 19 paginas React na raiz (index.html, publicacoes.html, guias/, certificacoes/, labs/ e orientacao/) e assets/react/
 ```
 
+### Testes
+
+```bash
+cd site-react
+npm run verificar   # gera o site e roda os testes
+npm test            # so os testes, sobre o site ja gerado
+```
+
+Os testes conferem links internos, metadados, sitemap, chaves BibTeX, traduções e as questões do curso Linux, e abrem as 19 páginas no Chrome (360 e 1280 px), a busca e uma avaliação do curso. Usam o Node e o Chrome instalados, sem dependências extras (se o Chrome não for encontrado, informe o caminho na variável `CHROME`).
+
 ### Opção 1: Live Server (VS Code)
 1. Abra a pasta do projeto no VS Code.
 2. Clique com o botão direito em `index.html` e selecione **"Open with Live Server"**.
