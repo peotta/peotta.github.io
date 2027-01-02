@@ -20,7 +20,21 @@ export default function Avaliacao({ modulo, onNota }) {
   const [respostas, setRespostas] = useState({});
   const [resultado, setResultado] = useState(null);
 
+  const [faltam, setFaltam] = useState([]);
+
+  const responder = (i, j) => {
+    setRespostas((r) => ({ ...r, [i]: j }));
+    setFaltam([]);
+    setResultado(null);
+  };
+
   const corrigir = () => {
+    const vazias = questoes.map((_, i) => i).filter((i) => respostas[i] === undefined);
+    setFaltam(vazias);
+    if (vazias.length) {
+      setResultado(null);
+      return;
+    }
     const ok = questoes.filter((q, i) => respostas[i] === q[2]).length;
     const pct = Math.round((ok / questoes.length) * 100);
     try {
@@ -48,17 +62,24 @@ export default function Avaliacao({ modulo, onNota }) {
                 name={`${modulo}-${i}`}
                 value={j}
                 checked={respostas[i] === j}
-                onChange={() => setRespostas((r) => ({ ...r, [i]: j }))}
+                onChange={() => responder(i, j)}
               />{' '}
               {alternativas[j]}
             </label>
           ))}
+          {resultado && (
+            <p className={`curso-retorno ${respostas[i] === certa ? 'is-ok' : 'is-erro'}`}>
+              {respostas[i] === certa ? 'Resposta certa.' : 'Resposta errada: revise este ponto e tente de novo.'}
+            </p>
+          )}
         </fieldset>
       ))}
       <button type="button" className="button button-primary" onClick={corrigir}>
         Corrigir avaliação
       </button>
-      <p className={`curso-resultado${resultado ? (resultado.pct >= 70 ? ' is-ok' : ' is-erro') : ''}`} aria-live="polite">
+      <p className={`curso-resultado${resultado ? (resultado.pct >= 70 ? ' is-ok' : ' is-erro') : faltam.length ? ' is-erro' : ''}`} aria-live="polite">
+        {faltam.length > 0 &&
+          `Responda todas as questões antes de corrigir. Sem resposta: ${faltam.map((i) => i + 1).join(', ')}.`}
         {resultado &&
           `Resultado: ${resultado.ok}/${questoes.length} (${resultado.pct}%). ${resultado.pct >= 70 ? 'Aprovado.' : 'Revisar o módulo antes de avançar.'}`}
       </p>

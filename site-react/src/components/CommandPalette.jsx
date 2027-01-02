@@ -8,12 +8,18 @@ export default function CommandPalette({ open, onClose, t, lang }) {
   const [index, setIndex] = useState(0);
   const inputRef = useRef(null);
   const listRef = useRef(null);
+  const voltarPara = useRef(null);
 
   useEffect(() => {
     if (open) {
+      voltarPara.current = document.activeElement;
       setQuery('');
       setIndex(0);
       requestAnimationFrame(() => inputRef.current?.focus());
+    } else {
+      // Ao fechar, o foco volta para onde estava antes de abrir a busca.
+      voltarPara.current?.focus?.({ preventScroll: true });
+      voltarPara.current = null;
     }
   }, [open]);
 
@@ -62,7 +68,11 @@ export default function CommandPalette({ open, onClose, t, lang }) {
       e.preventDefault();
       go(items[index]);
     } else if (e.key === 'Escape') {
+      e.preventDefault();
       onClose();
+    } else if (e.key === 'Tab') {
+      // O campo é o único elemento focável do diálogo: o foco não sai para a página coberta.
+      e.preventDefault();
     }
   };
 

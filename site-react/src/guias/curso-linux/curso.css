@@ -658,3 +658,18 @@ main .curso-conteudo ol > li::before {
 .curso-resultado.is-erro {
   color: var(--vermelho);
 }
+
+/* Retorno por questão depois da correção */
+.curso-avaliacao .curso-retorno {
+  margin: 0.5rem 0 0;
+  font-size: 0.92rem;
+  font-weight: 600;
+}
+
+.curso-avaliacao .curso-retorno.is-ok {
+  color: var(--verde);
+}
+
+.curso-avaliacao .curso-retorno.is-erro {
+  color: var(--vermelho);
+}
