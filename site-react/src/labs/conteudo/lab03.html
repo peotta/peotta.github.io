@@ -19,7 +19,7 @@
       <div class="flow-step">WEP (1997)</div><div class="flow-arr">→</div>
       <div class="flow-step">WPA-TKIP (2003)</div><div class="flow-arr">→</div>
       <div class="flow-step">WPA2-CCMP (2004)</div><div class="flow-arr">→</div>
-      <div class="flow-step">WPA2+PMF (2013)</div><div class="flow-arr">→</div>
+      <div class="flow-step">WPA2+PMF (2009)</div><div class="flow-arr">→</div>
       <div class="flow-step">WPA3-SAE (2018)</div>
     </div>
     <h3>Por que o WEP falhou</h3>
@@ -37,12 +37,12 @@ WPA2 PN: 2^48 → 281 trilhões de combinações → sem colisão prática</span
 
 <section id="wpa2">
 <h2>3. WPA2 - 4-Way Handshake em detalhe</h2>
-<p>O WPA2-PSK deriva a PMK (Pairwise Master Key) a partir da senha e do SSID via PBKDF2-SHA1 (4096 iterações). A PTK (sessão) é derivada via PRF-512 com ANonce, SNonce, MACs do AP e do cliente.</p>
+<p>O WPA2-PSK deriva a PMK (Pairwise Master Key) a partir da senha e do SSID via PBKDF2-SHA1 (4096 iterações). A PTK (sessão) é derivada via PRF, que no WPA2-CCMP gera 384 bits, com ANonce, SNonce, MACs do AP e do cliente.</p>
     <h3>Hierarquia de chaves WPA2</h3>
     <div class="table-wrap"><table>
       <tr><th>Chave</th><th>Derivação</th><th>Papel</th></tr>
       <tr><td>PMK</td><td>PBKDF2(passphrase, SSID, 4096, 32)</td><td>Chave mestre de 256 bits - derivada da senha</td></tr>
-      <tr><td>PTK</td><td>PRF-512(PMK, ANonce, SNonce, MACs)</td><td>Chave de sessão - única por associação</td></tr>
+      <tr><td>PTK</td><td>PRF-384(PMK, ANonce, SNonce, MACs) no CCMP</td><td>Chave de sessão - única por associação</td></tr>
       <tr><td>KCK</td><td>PTK[0:16]</td><td>Chave de confirmação - usada no MIC do handshake</td></tr>
       <tr><td>KEK</td><td>PTK[16:32]</td><td>Chave de encriptação - protege GTK no M3</td></tr>
       <tr><td>TK</td><td>PTK[32:48]</td><td>Chave de tráfego - encripta frames de dados</td></tr>

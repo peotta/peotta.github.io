@@ -29,7 +29,7 @@
     <script type="module" crossorigin src="/assets/react/tema-escuro-C6uFzR9G.js"></script>
     <script type="module" crossorigin src="/assets/react/theme-unb-guia-nfAt7AGX.js"></script>
     <script type="module" crossorigin src="/assets/react/LabCard-DkP1cJ17.js"></script>
-    <script type="module" crossorigin src="/assets/react/main-U4tyaKnc.js"></script>
+    <script type="module" crossorigin src="/assets/react/main-CsuH7lEI.js"></script>
     <link rel="stylesheet" crossorigin href="/assets/react/tema-escuro-uI9P5Tfe.css">
     <link rel="stylesheet" crossorigin href="/assets/react/theme-unb-guia-B5vvdeuv.css">
     <link rel="stylesheet" crossorigin href="/assets/react/main-BEtdowni.css">
@@ -49,7 +49,7 @@
       <div class="flow-step">WEP (1997)</div><div class="flow-arr">→</div>
       <div class="flow-step">WPA-TKIP (2003)</div><div class="flow-arr">→</div>
       <div class="flow-step">WPA2-CCMP (2004)</div><div class="flow-arr">→</div>
-      <div class="flow-step">WPA2+PMF (2013)</div><div class="flow-arr">→</div>
+      <div class="flow-step">WPA2+PMF (2009)</div><div class="flow-arr">→</div>
       <div class="flow-step">WPA3-SAE (2018)</div>
     </div>
     <h3>Por que o WEP falhou</h3>
@@ -62,12 +62,12 @@ airodump-ng wlan0mon --bssid AA:BB:CC:77:88:99 -c 1
 
 <span class="cm"># Calcular espaço de chaves WEP vs WPA2</span>
 <span class="cs">WEP  IV: 2^24 = 16.777.216 combinações → colisão garantida
-WPA2 PN: 2^48 → 281 trilhões de combinações → sem colisão prática</span></code></pre></div></section><section id="wpa2" class="guide-section" aria-labelledby="wpa2-title"><div class="section-head"><h2 id="wpa2-title"><span>3. WPA2 - 4-Way Handshake em detalhe</span></h2></div><div class="lab-conteudo"><p>O WPA2-PSK deriva a PMK (Pairwise Master Key) a partir da senha e do SSID via PBKDF2-SHA1 (4096 iterações). A PTK (sessão) é derivada via PRF-512 com ANonce, SNonce, MACs do AP e do cliente.</p>
+WPA2 PN: 2^48 → 281 trilhões de combinações → sem colisão prática</span></code></pre></div></section><section id="wpa2" class="guide-section" aria-labelledby="wpa2-title"><div class="section-head"><h2 id="wpa2-title"><span>3. WPA2 - 4-Way Handshake em detalhe</span></h2></div><div class="lab-conteudo"><p>O WPA2-PSK deriva a PMK (Pairwise Master Key) a partir da senha e do SSID via PBKDF2-SHA1 (4096 iterações). A PTK (sessão) é derivada via PRF, que no WPA2-CCMP gera 384 bits, com ANonce, SNonce, MACs do AP e do cliente.</p>
     <h3>Hierarquia de chaves WPA2</h3>
     <div class="table-wrap"><table>
       <tr><th>Chave</th><th>Derivação</th><th>Papel</th></tr>
       <tr><td>PMK</td><td>PBKDF2(passphrase, SSID, 4096, 32)</td><td>Chave mestre de 256 bits - derivada da senha</td></tr>
-      <tr><td>PTK</td><td>PRF-512(PMK, ANonce, SNonce, MACs)</td><td>Chave de sessão - única por associação</td></tr>
+      <tr><td>PTK</td><td>PRF-384(PMK, ANonce, SNonce, MACs) no CCMP</td><td>Chave de sessão - única por associação</td></tr>
       <tr><td>KCK</td><td>PTK[0:16]</td><td>Chave de confirmação - usada no MIC do handshake</td></tr>
       <tr><td>KEK</td><td>PTK[16:32]</td><td>Chave de encriptação - protege GTK no M3</td></tr>
       <tr><td>TK</td><td>PTK[32:48]</td><td>Chave de tráfego - encripta frames de dados</td></tr>

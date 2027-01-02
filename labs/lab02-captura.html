@@ -29,7 +29,7 @@
     <script type="module" crossorigin src="/assets/react/tema-escuro-C6uFzR9G.js"></script>
     <script type="module" crossorigin src="/assets/react/theme-unb-guia-nfAt7AGX.js"></script>
     <script type="module" crossorigin src="/assets/react/LabCard-DkP1cJ17.js"></script>
-    <script type="module" crossorigin src="/assets/react/main-U4tyaKnc.js"></script>
+    <script type="module" crossorigin src="/assets/react/main-CsuH7lEI.js"></script>
     <link rel="stylesheet" crossorigin href="/assets/react/tema-escuro-uI9P5Tfe.css">
     <link rel="stylesheet" crossorigin href="/assets/react/theme-unb-guia-B5vvdeuv.css">
     <link rel="stylesheet" crossorigin href="/assets/react/main-BEtdowni.css">
@@ -113,7 +113,7 @@ HomeRouter      DD:EE:FF:77:88:99  1</span>
 tshark -r captura.pcap -Y "wlan.fc.type_subtype==4"   -T fields -e frame.time -e wlan.sa -e wlan.ssid
 
 <span class="cm"># Contar frames por tipo</span>
-tshark -r captura.pcap -q -z wlan,stat,wlan0mon</code></pre></div></section><section id="eapol" class="guide-section" aria-labelledby="eapol-title"><div class="section-head"><h2 id="eapol-title"><span>6. Identificar handshakes EAPOL (WPA2 4-Way)</span></h2></div><div class="lab-conteudo"><p>O handshake EAPOL é a sequência de 4 mensagens que estabelece a chave de sessão (PTK) entre cliente e AP após a autenticação WPA2-PSK. Capturá-lo é o primeiro passo para tentativa de recuperação offline da senha.</p>
+tshark -r captura.pcap -q -z wlan,stat</code></pre></div></section><section id="eapol" class="guide-section" aria-labelledby="eapol-title"><div class="section-head"><h2 id="eapol-title"><span>6. Identificar handshakes EAPOL (WPA2 4-Way)</span></h2></div><div class="lab-conteudo"><p>O handshake EAPOL é a sequência de 4 mensagens que estabelece a chave de sessão (PTK) entre cliente e AP após a autenticação WPA2-PSK. Capturá-lo é o primeiro passo para tentativa de recuperação offline da senha.</p>
     <h3>Estrutura do 4-Way Handshake</h3>
     <div class="table-wrap"><table>
       <tr><th>Mensagem</th><th>Direção</th><th>Conteúdo</th></tr>

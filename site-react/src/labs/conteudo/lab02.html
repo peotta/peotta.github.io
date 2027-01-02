@@ -98,7 +98,7 @@ HomeRouter      DD:EE:FF:77:88:99  1</span>
 tshark -r captura.pcap -Y "wlan.fc.type_subtype==4"   -T fields -e frame.time -e wlan.sa -e wlan.ssid
 
 <span class="cm"># Contar frames por tipo</span>
-tshark -r captura.pcap -q -z wlan,stat,wlan0mon</code></pre>
+tshark -r captura.pcap -q -z wlan,stat</code></pre>
 </section>
 
 <section id="eapol">

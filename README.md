@@ -100,7 +100,7 @@ Por se tratar de um site estático publicado no GitHub Pages, não há dependên
 ```bash
 cd site-react
 npm install
-npm run build   # gera o bundle e atualiza index.html, guias/dicas.html e orientacao/mestrado-ppee.html
+npm run build   # gera o bundle e atualiza as 19 paginas React na raiz (index.html, publicacoes.html, guias/, certificacoes/, labs/ e orientacao/) e assets/react/
 ```
 
 ### Opção 1: Live Server (VS Code)

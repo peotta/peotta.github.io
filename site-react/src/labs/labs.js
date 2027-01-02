@@ -8,7 +8,7 @@ export const LAB_META = {
     "titulo": "Reconhecimento Passivo com Kismet",
     "lead": "Mapeamento de redes IEEE 802.11 sem transmitir nenhum pacote. Identificação de access points, clientes, protocolos, probe requests e uso do Kismet como sistema de detecção de intrusão (IDS) na própria rede.",
     "badges": [
-      "Kismet 2024",
+      "Kismet 2025-09",
       "Monitor Mode",
       "Passivo - sem injeção",
       "WPA2 · WPA3 · WEP",

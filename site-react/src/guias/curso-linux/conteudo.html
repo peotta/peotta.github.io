@@ -65,7 +65,7 @@ Em laboratórios acadêmicos, prefira <strong>Ubuntu Server LTS</strong> (suport
 <span class="tok-prompt">$</span> <span class="tok-cmd">hostnamectl</span>       <span class="tok-comment"># Hostname, distro, kernel e tipo de virtualização</span>
 <span class="tok-prompt">$</span> <span class="tok-cmd">lsb_release</span> <span class="tok-opt">-a</span>   <span class="tok-comment"># Resumo da distro (requer lsb-release instalado)</span>
 <span class="tok-prompt">$</span> <span class="tok-cmd">whoami</span>            <span class="tok-comment"># Usuário efetivo da sessão</span></code></pre>
-<pre class="output"><code>Linux debian 6.1.0-21-amd64 #1 SMP PREEMPT_DYNAMIC Debian 6.1.90-1 x86_64 GNU/Linux
+<pre class="output"><code>Linux srv-redes 6.1.0-21-amd64 #1 SMP PREEMPT_DYNAMIC Debian 6.1.90-1 x86_64 GNU/Linux
 PRETTY_NAME="Debian GNU/Linux 12 (bookworm)"
 NAME="Debian GNU/Linux"
 VERSION_ID="12"
@@ -402,7 +402,7 @@ connect(3, {sa_family=AF_INET, sin_port=htons(80), sin_addr=...}, 16)</code></pr
 <h4>Comandos explicados</h4>
 <pre class="cmd"><code><span class="tok-prompt">$</span> <span class="tok-cmd">ls</span> <span class="tok-opt">-lah</span> <span class="tok-path">/</span>                          <span class="tok-comment"># Lista raiz com tamanhos legíveis</span>
 <span class="tok-prompt">$</span> <span class="tok-cmd">find</span> <span class="tok-path">/etc</span> <span class="tok-opt">-maxdepth</span> 1 <span class="tok-opt">-type</span> f <span class="tok-op">|</span> <span class="tok-cmd">head</span> <span class="tok-comment"># Arquivos diretos em /etc</span>
-<span class="tok-prompt">$</span> <span class="tok-cmd">cat</span> <span class="tok-path">/proc/net/if_inet6</span>              <span class="tok-comment"># Interfaces IPv6 via sysfs virtual</span>
+<span class="tok-prompt">$</span> <span class="tok-cmd">cat</span> <span class="tok-path">/proc/net/if_inet6</span>              <span class="tok-comment"># Interfaces IPv6 via procfs virtual</span>
 <span class="tok-prompt">$</span> <span class="tok-cmd">ls</span> <span class="tok-path">/sys/class/net</span>                   <span class="tok-comment"># Interfaces de rede expostas pelo kernel</span>
 <span class="tok-prompt">$</span> <span class="tok-cmd">stat</span> <span class="tok-path">/etc/passwd</span>                    <span class="tok-comment"># Inode, permissões e timestamps de arquivo</span>
 <span class="tok-prompt">$</span> <span class="tok-cmd">df</span> <span class="tok-opt">-hT</span>                               <span class="tok-comment"># Sistemas de arquivos montados com tipo</span>
@@ -506,7 +506,7 @@ connect(3, {sa_family=AF_INET, sin_port=htons(80), sin_addr=...}, 16)</code></pr
 <ul>
   <li><strong>UID (User ID):</strong> número inteiro que identifica unicamente um usuário no kernel. O kernel trabalha apenas com UIDs; nomes são resolvidos por bibliotecas. UID 0 = root.</li>
   <li><strong>GID (Group ID):</strong> análogo ao UID para grupos. Um usuário tem um GID primário e pode pertencer a vários grupos suplementares.</li>
-  <li><strong>Contas de serviço (UIDs 1-999):</strong> criadas para daemons (www-data, sshd, nobody). Não têm shell interativo (<code>/usr/sbin/nologin</code>) e não devem ter senha válida.</li>
+  <li><strong>Contas de serviço (UIDs 1-999):</strong> criadas para daemons (www-data, sshd); o usuario nobody fica fora dessa faixa, no UID 65534. Não têm shell interativo (<code>/usr/sbin/nologin</code>) e não devem ter senha válida.</li>
   <li><strong>Contas de usuários (UIDs ≥ 1000):</strong> contas humanas com diretório home e shell válido.</li>
   <li><strong>Princípio do menor privilégio:</strong> cada processo, serviço e usuário deve ter apenas as permissões mínimas necessárias para sua função.</li>
 </ul>
@@ -529,7 +529,7 @@ usuario : x : UID : GID : GECOS : home : shell
 /etc/shadow  - Hashes de senha (apenas root)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 usuario : $6$salt$hash : last : min : max : warn : inactive : expire : :
-           └─ $6$ = SHA-512 (recomendado)
+           └─ $6$ = SHA-512; o padrao atual do Debian 12+ e do Ubuntu 22.04+ e o yescrypt ($y$)
 
 /etc/group   - Grupos
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -967,7 +967,7 @@ lo               UNKNOWN 127.0.0.1/8 ::1/128
 </table>
 
 <h4>Comandos explicados</h4>
-<pre class="cmd"><code><span class="tok-prompt">$</span> <span class="tok-cmd">ss</span> <span class="tok-opt">-tulpen</span>                          <span class="tok-comment"># TCP+UDP em escuta, processos, usuário, socket</span>
+<pre class="cmd"><code><span class="tok-prompt">$</span> <span class="tok-cmd">sudo</span> <span class="tok-cmd">ss</span> <span class="tok-opt">-tulpen</span>                          <span class="tok-comment"># TCP+UDP em escuta, processos, usuário, socket</span>
 <span class="tok-prompt">$</span> <span class="tok-cmd">ss</span> <span class="tok-opt">-tan</span> state established            <span class="tok-comment"># Conexões TCP ativas estabelecidas</span>
 <span class="tok-prompt">$</span> <span class="tok-cmd">ss</span> <span class="tok-opt">-s</span>                                <span class="tok-comment"># Resumo estatístico de todos os sockets</span>
 <span class="tok-prompt">$</span> <span class="tok-cmd">lsof</span> <span class="tok-opt">-i</span> :22                          <span class="tok-comment"># Processos usando porta 22</span>
@@ -976,7 +976,7 @@ lo               UNKNOWN 127.0.0.1/8 ::1/128
 <pre class="output"><code>Netid  State   Recv-Q  Send-Q  Local Address:Port   Peer Address:Port  Process
 tcp    LISTEN  0       128     0.0.0.0:22            0.0.0.0:*         users:(("sshd",pid=892,fd=3))
 tcp    LISTEN  0       511     0.0.0.0:80            0.0.0.0:*         users:(("nginx",pid=1024,fd=6))
-udp    UNCONN  0       0       127.0.0.53:53         0.0.0.0:*         users:(("systemd-r",pid=512,fd=12))</code></pre>
+udp    UNCONN  0       0       127.0.0.53:53         0.0.0.0:*         users:(("systemd-resolve",pid=512,fd=12))</code></pre>
 <div class="callout callout-warn">
 <strong>Atenção - superfície de ataque</strong>
 Cada porta em LISTEN é um ponto de entrada potencial. Servidores mínimos devem expor apenas as portas necessárias. Verifique periodicamente com <code>ss -tulpen</code> se há novos serviços que não deveriam estar ouvindo - isso pode indicar comprometimento.
@@ -1053,12 +1053,12 @@ Cada porta em LISTEN é um ponto de entrada potencial. Servidores mínimos devem
 <table class="table">
 <thead><tr><th>Tipo</th><th>Função</th><th>Exemplo</th></tr></thead>
 <tbody>
-<tr><td><code>A</code></td><td>Nome → IPv4</td><td><code>www.unb.br → 164.41.0.1</code></td></tr>
+<tr><td><code>A</code></td><td>Nome → IPv4</td><td><code>www.unb.br → 164.41.102.69</code></td></tr>
 <tr><td><code>AAAA</code></td><td>Nome → IPv6</td><td><code>www.unb.br → 2001:db8::1</code></td></tr>
-<tr><td><code>CNAME</code></td><td>Alias → nome canônico</td><td><code>mail.unb.br → ghs.google.com</code></td></tr>
-<tr><td><code>MX</code></td><td>Servidor de e-mail do domínio</td><td><code>unb.br → aspmx.l.google.com (prioridade 1)</code></td></tr>
-<tr><td><code>PTR</code></td><td>IP → nome (DNS reverso)</td><td><code>1.0.41.164.in-addr.arpa → www.unb.br</code></td></tr>
-<tr><td><code>NS</code></td><td>Servidores autoritativos do domínio</td><td><code>unb.br → ns1.unb.br, ns2.unb.br</code></td></tr>
+<tr><td><code>CNAME</code></td><td>Alias → nome canônico</td><td><code>loja.exemplo.br → exemplo.github.io</code></td></tr>
+<tr><td><code>MX</code></td><td>Servidor de e-mail do domínio</td><td><code>unb.br → unb-br.mail.protection.outlook.com (prioridade 0)</code></td></tr>
+<tr><td><code>PTR</code></td><td>IP → nome (DNS reverso)</td><td><code>69.102.41.164.in-addr.arpa → www.unb.br</code></td></tr>
+<tr><td><code>NS</code></td><td>Servidores autoritativos do domínio</td><td><code>unb.br → dns1.unb.br, dns2.unb.br</code></td></tr>
 <tr><td><code>TXT</code></td><td>Texto livre (SPF, DKIM, verificação)</td><td><code>unb.br → "v=spf1 include:..."</code></td></tr>
 <tr><td><code>SOA</code></td><td>Informações de autoridade da zona</td><td>Serial, refresh, retry, expire, TTL mínimo</td></tr>
 </tbody>
@@ -1071,12 +1071,12 @@ Cada porta em LISTEN é um ponto de entrada potencial. Servidores mínimos devem
 <span class="tok-prompt">$</span> <span class="tok-cmd">dig</span> <span class="tok-opt">-t</span> MX unb.br                     <span class="tok-comment"># Servidores de e-mail do domínio</span>
 <span class="tok-prompt">$</span> <span class="tok-cmd">dig</span> <span class="tok-opt">+trace</span> www.unb.br               <span class="tok-comment"># Rastreia cada passo da resolução recursiva</span>
 <span class="tok-prompt">$</span> <span class="tok-cmd">dig</span> <span class="tok-opt">+short</span> www.unb.br @8.8.8.8      <span class="tok-comment"># Consulta no resolver do Google, saída curta</span>
-<span class="tok-prompt">$</span> <span class="tok-cmd">dig</span> <span class="tok-opt">-x</span> 164.41.0.1                    <span class="tok-comment"># DNS reverso: IP -> nome</span>
+<span class="tok-prompt">$</span> <span class="tok-cmd">dig</span> <span class="tok-opt">-x</span> 164.41.102.69                    <span class="tok-comment"># DNS reverso: IP -> nome</span>
 <span class="tok-prompt">$</span> <span class="tok-cmd">ping</span> <span class="tok-opt">-c</span> 4 8.8.8.8 <span class="tok-op">&amp;&amp;</span> <span class="tok-cmd">ping</span> <span class="tok-opt">-c</span> 4 www.unb.br <span class="tok-comment"># Testa IP e DNS separados</span></code></pre>
 <div class="activity"><h4>Atividade prática exigida</h4><ol>
 <li>Use <code>dig +trace</code> em um domínio e identifique cada nível hierárquico consultado.</li>
 <li>Consulte registros A, MX, NS e TXT de um domínio acadêmico e explique cada resultado.</li>
-<li>Simule falha de DNS adicionando entrada errada em <code>/etc/hosts</code> e verifique o comportamento.</li>
+<li>Aponte um nome para um IP errado em <code>/etc/hosts</code> e compare o <code>ping</code>, que usa o arquivo, com o <code>dig</code>, que o ignora.</li>
 <li>Explique como o TTL impacta a propagação de mudanças de DNS em produção.</li>
 </ol><p><strong>Entrega:</strong> relatório Markdown com comando, saída, interpretação e conclusão.</p></div>
 </article>
@@ -1238,7 +1238,7 @@ Jan 15 03:21:48 sshd[4523]: Failed password for admin from 185.234.x.x port 4826
 ... (centenas de linhas em minutos = ataque de força bruta confirmado)
 
 Top IPs com falha:
-    847 from=185.234.x.x   ← ataque em andamento
+    847 185.234.x.x   ← ataque em andamento
       3 from=10.0.0.5       ← provável erro de digitação local</code></pre>
 <div class="activity"><h4>Atividade prática exigida</h4><ol>
 <li>Construa linha do tempo de autenticação do dia: quem, quando, de onde, resultado.</li>
@@ -1693,7 +1693,7 @@ WSL2 usa NAT e não expõe a interface de rede diretamente. Comandos como tcpdum
 <section id="rubrica">
 <div class="module-title"><span class="num">Avaliação</span><h2>Rubrica das atividades práticas</h2></div>
 <table class="table">
-<thead><tr><th>Critério</th><th>Peso</th><th>Excelente (100%)</th><th>Suficiente (70%)</th><th>Insuficiente (&lt;50%)</th></tr></thead>
+<thead><tr><th>Critério</th><th>Peso</th><th>Excelente (100%)</th><th>Suficiente (70%)</th><th>Insuficiente (&lt;70%)</th></tr></thead>
 <tbody>
 <tr><td>Compreensão conceitual</td><td>30%</td><td>Explica o recurso, relaciona com camada do modelo TCP/IP, kernel, permissões ou segurança.</td><td>Explica com pequenas imprecisões.</td><td>Apenas copia comandos sem explicar.</td></tr>
 <tr><td>Execução técnica</td><td>30%</td><td>Executa corretamente, registra saída real, evita ações destrutivas.</td><td>Executa com ajuda externa documentada.</td><td>Executa sem validar ou documenta saída falsa.</td></tr>
