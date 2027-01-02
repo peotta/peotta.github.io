@@ -129,6 +129,13 @@ export default function CursoLinuxApp() {
         observando, <em>por que</em> aquele comando existe e <em>qual risco</em> está sendo gerenciado.
       </p>
 
+      <p className="callout">
+        <strong>Carga horária:</strong> 40 horas.{' '}
+        <strong>Pré-requisitos:</strong> noções de redes (modelo TCP/IP, endereço IPv4 e máscara de sub-rede) e um computador com
+        virtualização habilitada, 8 GB de RAM e 50 GB livres em disco para as duas máquinas virtuais do laboratório. Não é
+        necessário conhecer Linux.
+      </p>
+
       <GuideSection id="dashboard" kicker="Painel" title="Dashboard do aluno">
         <Painel notas={notas} />
       </GuideSection>
