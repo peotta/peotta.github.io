@@ -12,7 +12,6 @@ const LINKS_MATRICULA = [
 
 const LINKS_BANCA = [
   { href: `${ENE}/secretaria/#tcc_banca`, label: 'Solicitação de banca na Secretaria do ENE' },
-  { href: `${ENE}/wp-content/uploads/2025/04/Ata_PFG_-_Eng_Redes.pdf`, label: 'Ata de defesa (Redes)' },
 ];
 
 export function Matricula() {

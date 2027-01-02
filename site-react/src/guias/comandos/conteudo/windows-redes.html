@@ -544,10 +544,10 @@ wevtutil cl System<span class="ps-comment">   # limpar log do sistema</span></co
 <span class="ps-cmd">ping</span> 8.8.8.8<span class="ps-comment">                       # 4. Internet responde (IP direto, sem DNS)?</span>
 <span class="ps-cmd">ping</span> google.com<span class="ps-comment">                    # 5. DNS resolve? Se 4 OK e 5 não, problema de DNS</span>
 <span class="ps-cmd">ipconfig</span> <span class="ps-param">/flushdns</span><span class="ps-comment">                 # 6. Limpar cache DNS corrompido</span>
-<span class="ps-cmd">netsh</span> winsock reset<span class="ps-comment">                # 7. [Admin] Reset Winsock - problemas de stack</span>
-<span class="ps-cmd">netsh</span> int ip reset<span class="ps-comment">                 # 8. [Admin] Reset configuração IP</span>
-<span class="ps-cmd">ipconfig</span> <span class="ps-param">/release</span><span class="ps-comment">                  # 9. Liberar o endereço DHCP (derruba acesso remoto)</span>
-<span class="ps-cmd">ipconfig</span> <span class="ps-param">/renew</span><span class="ps-comment">                    #    e pedir outro</span>
+<span class="ps-comment"># 7. Renovar o endereço DHCP. CUIDADO: derruba o acesso remoto. Tire o # e execute:
+# ipconfig /release
+# ipconfig /renew
+# 8. Nada resolveu? Siga o Fluxo 6, no fim deste tema: ele começa pelo backup.</span>
 
 <span class="ps-comment">## FLUXO 2 - DNS não resolve</span>
 <span class="ps-cmd">nslookup</span> google.com<span class="ps-comment">                # 1. Testar DNS padrão</span>

@@ -81,7 +81,8 @@ telnet 192.168.1.10 25
 
 <span class="sh-comment"># 02. Ativar ou desativar interface - Coloca a interface em estado UP ou DOWN.</span>
 <span class="sh-sudo">sudo</span> <span class="sh-cmd">ip</span> <span class="sh-sub">link</span> <span class="sh-sub">set</span> eth0 <span class="sh-sub">up</span>
-<span class="sh-sudo">sudo</span> <span class="sh-cmd">ip</span> <span class="sh-sub">link</span> <span class="sh-sub">set</span> eth0 <span class="sh-sub">down</span>
+<span class="sh-comment"># CUIDADO: o próximo comando corta a rede; por SSH, você perde o acesso. Tire o # só com acesso local.
+# sudo ip link set eth0 down</span>
 
 <span class="sh-comment"># 03. Adicionar rota estática - Cria rota temporária para uma rede ou host específico.</span>
 <span class="sh-sudo">sudo</span> <span class="sh-cmd">ip</span> <span class="sh-sub">route</span> <span class="sh-sub">add</span> 10.20.0.0/16 via 192.168.1.1
@@ -89,7 +90,8 @@ telnet 192.168.1.10 25
 
 <span class="sh-comment"># 04. Remover rota - Remove rota incorreta ou obsoleta da tabela de roteamento.</span>
 <span class="sh-sudo">sudo</span> <span class="sh-cmd">ip</span> <span class="sh-sub">route</span> <span class="sh-sub">del</span> 10.20.0.0/16
-<span class="sh-sudo">sudo</span> <span class="sh-cmd">ip</span> <span class="sh-sub">route</span> <span class="sh-sub">del</span> default
+<span class="sh-comment"># CUIDADO: sem a rota padrão, o host perde a saída para outras redes (e o SSH vindo delas). Tire o # só com acesso local.
+# sudo ip route del default</span>
 
 <span class="sh-comment"># 05. Habilitar roteamento no Linux - Permite que o host encaminhe pacotes entre interfaces.</span>
 <span class="sh-sudo">sudo</span> sysctl <span class="sh-flag">-w</span> net.ipv4.ip_forward=1
@@ -1038,10 +1040,10 @@ wevtutil cl System<span class="ps-comment">   # limpar log do sistema</span></co
 <span class="ps-cmd">ping</span> 8.8.8.8<span class="ps-comment">                       # 4. Internet responde (IP direto, sem DNS)?</span>
 <span class="ps-cmd">ping</span> google.com<span class="ps-comment">                    # 5. DNS resolve? Se 4 OK e 5 não, problema de DNS</span>
 <span class="ps-cmd">ipconfig</span> <span class="ps-param">/flushdns</span><span class="ps-comment">                 # 6. Limpar cache DNS corrompido</span>
-<span class="ps-cmd">netsh</span> winsock reset<span class="ps-comment">                # 7. [Admin] Reset Winsock - problemas de stack</span>
-<span class="ps-cmd">netsh</span> int ip reset<span class="ps-comment">                 # 8. [Admin] Reset configuração IP</span>
-<span class="ps-cmd">ipconfig</span> <span class="ps-param">/release</span><span class="ps-comment">                  # 9. Liberar o endereço DHCP (derruba acesso remoto)</span>
-<span class="ps-cmd">ipconfig</span> <span class="ps-param">/renew</span><span class="ps-comment">                    #    e pedir outro</span>
+<span class="ps-comment"># 7. Renovar o endereço DHCP. CUIDADO: derruba o acesso remoto. Tire o # e execute:
+# ipconfig /release
+# ipconfig /renew
+# 8. Nada resolveu? Siga o Fluxo 6, no fim deste tema: ele começa pelo backup.</span>
 
 <span class="ps-comment">## FLUXO 2 - DNS não resolve</span>
 <span class="ps-cmd">nslookup</span> google.com<span class="ps-comment">                # 1. Testar DNS padrão</span>
