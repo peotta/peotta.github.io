@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { useActiveSection, useScrollProgress, lerHash } from '../../hooks.js';
 import ThemeToggle from '../../components/ThemeToggle.jsx';
-import { Ano, FOOTER_TEXT } from '../../components/Sections.jsx';
+import { Ano, FOOTER_TEXT } from '../../components/Rodape.jsx';
 
 // Estrutura comum das páginas de guia: cabeçalho, sumário lateral agrupado, conteúdo e rodapé.
 // toc: [{ id, label?, secoes: [{ id, label }] }]

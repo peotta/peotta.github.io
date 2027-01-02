@@ -3,6 +3,7 @@ import { engenhariasIv, profiles, SPOTIFY_URL } from '../data.js';
 import { lerHash } from '../hooks.js';
 import { awards, pubGroup, publications, registrations } from '../publicacoes.js';
 import Records from './Records.jsx';
+import { Ano, FOOTER_TEXT } from './Rodape.jsx';
 
 function SectionHead({ id, title, lead }) {
   return (
@@ -213,16 +214,6 @@ export function ProfileCard({ p, t }) {
     </li>
   );
 }
-
-// Comeca igual ao HTML pre-renderizado e atualiza depois de montar (a hidratacao nao troca o texto sozinha).
-export function Ano() {
-  const [ano, setAno] = useState(__ANO_BUILD__);
-  useEffect(() => setAno(new Date().getFullYear()), []);
-  return <span>{ano}</span>;
-}
-
-// Linha do rodapé de todas as páginas React (a mesma em pt, en e es).
-export const FOOTER_TEXT = 'Prof. Dr. Laerte Peotta de Melo - Universidade de Brasília (UnB) - Departamento de Engenharia Elétrica.';
 
 export function Footer({ t }) {
   return (
