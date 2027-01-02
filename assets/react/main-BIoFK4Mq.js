@@ -1,4 +1,4 @@
-import{M as e,N as t,T as n}from"./tema-escuro-Bqjlh_s2.js";import{s as r,u as i}from"./theme-unb-guia-G2AsMOHp.js";var a=t(),o=e(),s={ccna:{arquivo:`certificacoes/ccna.html`,nome:`CCNA`,brandSub:`certificações / CCNA`,eyebrow:`Cisco CCNA 200-301 v2.0 • Plano de estudos`,titulo:`Preparação CCNA em 60 minutos por dia`,lead:[`Roteiro progressivo de 16 semanas com teoria, laboratórios, revisão, questões, comandos Cisco IOS e simulado final, alinhado à rotina de estudo diária.`,`Atualizado para a versão 2.0 do exame, que começa em 3 de fevereiro de 2027. A versão 1.1 pode ser feita até 2 de fevereiro de 2027.`],tags:[`16 semanas`,`112 horas`,`Laboratórios semanais`,`OSPFv3`,`IA e Ansible`],stats:[{rotulo:`Exame`,valor:`200-301 CCNA v2.0`},{rotulo:`Duração da prova`,valor:`120 min`},{rotulo:`Preço informado pela Cisco`,valor:`US$ 300`},{rotulo:`Plano de estudo`,valor:`16 semanas`}],rotulos:{"plano-de-estudos-ccna-cisco-200-301":`Ficha do plano`,"objetivo-do-plano":`Objetivo do plano`,"o-que-muda-na-v2":`O que muda na v2.0`,"mapa-dos-topicos-oficiais":`Tópicos por semana`,"estratégia-geral-de-estudo":`Estratégia geral`,"organização-de-cada-sessão-de-60-minutos":`Sessão de 60 minutos`,"regra-de-estudo-para-subnetting":`Regra para subnetting`,"ferramentas-recomendadas":`Ferramentas e materiais`,"plano-semanal-completo-16-semanas":`Visão das 16 semanas`,"checklist-de-comandos-essenciais":`Checklist de comandos`,"temas-prioritários-para-aprovação":`Temas prioritários`,"critério-para-marcar-a-prova":`Critério para marcar a prova`,"observações-finais":`Observações finais`,exame:`Exame e agendamento`,referencias:`Referências`}},"ccna-cybersecurity":{arquivo:`certificacoes/ccna-cybersecurity.html`,nome:`CCNA Cybersecurity`,brandSub:`certificações / CCNA Cybersecurity`,eyebrow:`Cisco CCNA Cybersecurity 200-201 CCNACBR • Plano de estudos`,titulo:`Preparação para CCNA Cybersecurity com foco em SOC`,lead:[`Roteiro progressivo de 8 semanas para estudar fundamentos, monitoramento, análise em host, análise de intrusão em rede e procedimentos de resposta.`,`A proposta combina teoria curta, revisão, laboratórios defensivos, análise de logs, leitura de PCAP e simulados.`],tags:[`8 semanas`,`SOC`,`Wireshark`,`Logs`,`200-201 CCNACBR`],stats:[{rotulo:`Exame`,valor:`200-201 CCNACBR v1.2`},{rotulo:`Duração da prova`,valor:`120 min`},{rotulo:`Preço informado pela Cisco`,valor:`US$ 300`},{rotulo:`Plano de estudo`,valor:`8 semanas`}],rotulos:{objetivo:`Objetivo do plano`,netacad:`Turma na NetAcad`,estrategia:`Estratégia geral`,rotina:`Rotina semanal`,ferramentas:`Ferramentas e materiais`,semanas:`Visão das 8 semanas`,labs:`Laboratórios recomendados`,checklist:`Checklist antes da prova`,prontidao:`Critério para marcar a prova`,exame:`Exame e agendamento`,referencias:`Referências`}},ccst:{arquivo:`certificacoes/ccst.html`,nome:`CCST Cybersecurity`,brandSub:`certificações / CCST Cybersecurity`,eyebrow:`Cisco CCST Cybersecurity 100-160 • Plano de estudos`,titulo:`Preparação CCST Cybersecurity em 60 minutos por dia`,lead:[`Roteiro progressivo de 6 semanas com teoria, revisão, laboratórios defensivos, vocabulário essencial, questões e simulado final para a certificação Cisco Certified Support Technician Cybersecurity.`],tags:[`6 semanas`,`42 horas`,`Labs defensivos`,`SOC nível 1`],stats:[{rotulo:`Exame`,valor:`100-160 CCST Cybersecurity`},{rotulo:`Duração da prova`,valor:`50 min`},{rotulo:`Preço informado pela Cisco`,valor:`US$ 125`},{rotulo:`Plano de estudo`,valor:`6 semanas`}],rotulos:{objetivo:`Objetivo do plano`,estrategia:`Estratégia geral`,rotina:`Sessão de 60 minutos`,ferramentas:`Ferramentas e materiais`,semanas:`Visão das 6 semanas`,checklist:`Checklist essencial`,prontidao:`Critério para marcar a prova`,exame:`Exame e agendamento`,referencias:`Referências`}},fortinet:{arquivo:`certificacoes/fortinet.html`,nome:`Fortinet NSE`,brandSub:`certificações / Fortinet NSE`,eyebrow:`Redes • Cibersegurança • Fortinet`,titulo:`Guia de Estudos Fortinet NSE 1 a NSE 3`,lead:[`Roteiro para iniciar a trilha Fortinet no programa em vigor desde julho de 2026: requisitos e cursos do NSE 1, NSE 2 e NSE 3, cadastro no portal, custos e plano de estudo.`],tags:[],stats:[{rotulo:`Cibersegurança e firewall`,valor:`NSE 1 e 2`},{rotulo:`Operação básica com FortiGate`,valor:`NSE 3`},{rotulo:`Da base ao especialista`,valor:`8 níveis`},{rotulo:`Validade de cada certificação`,valor:`2 anos`}],grupos:[{label:`Trilha`,ids:[`visao-geral`,`niveis`,`trilha`,`cadastro`,`badges`]},{label:`Estudo`,ids:[`topicos`,`custos`,`cronograma`,`links`,`checklist`]}],rotulos:{niveis:`Níveis da certificação`,trilha:`Trilha NSE 1 a NSE 3`,cadastro:`Cadastro no portal`,badges:`FCF e FCA antigas`,topicos:`Tópicos cobrados`,custos:`Custos e acesso`,cronograma:`Plano de estudo`}}},c=`20/12/2026`,l=[`A certificação`,`O que cai na prova`,`Como estudar`,`Plano semanal`,`Prática`,`Reta final`,`Exame e agendamento`],u={ccna:{partes:[[`plano-de-estudos-ccna-cisco-200-301`,`objetivo-do-plano`,`@ficha`],[`@dominios`,`o-que-muda-na-v2`,`mapa-dos-topicos-oficiais`],[`estratégia-geral-de-estudo`,`organização-de-cada-sessão-de-60-minutos`,`regra-de-estudo-para-subnetting`,`ferramentas-recomendadas`],[`plano-semanal-completo-16-semanas`,`@semanas`],[`@praticas`,`checklist-de-comandos-essenciais`],[`temas-prioritários-para-aprovação`,`critério-para-marcar-a-prova`,`@cronograma`,`observações-finais`],[`exame`,`referencias`]],secaoDominios:`domínios-do-exame-ccna-200-301`,secaoCronograma:`cronograma-resumido`,consulta:`02/01/2027`,ficha:[[`Exame`,`200-301 CCNA v2.0`],[`Primeiro dia de prova`,`3 de fevereiro de 2027`],[`Nome oficial`,`Implementing and Administering Cisco Solutions`],[`Duração`,`120 minutos`],[`Preço`,`US$ 300 ou Cisco Learning Credits`],[`Idiomas`,`Inglês e japonês`],[`Número de questões`,`Não informado pela Cisco`],[`Tipos de questão`,`Vários, entre eles questões práticas, múltipla escolha e arrastar e soltar`],[`Resultado`,`Aprovado ou reprovado, disponível online em até 48 horas`],[`Pré-requisitos`,`Nenhum`],[`Validade`,`3 anos`],[`Agendamento`,`Pearson VUE, parceira da Cisco que aplica o exame`]],avisoFicha:`<strong>Mudança de versão.</strong> Segundo a Cisco, a versão 1.1 pode ser feita até <strong>2 de fevereiro de 2027</strong> e a versão 2.0 vale a partir de <strong>3 de fevereiro de 2027</strong>. Este plano segue a versão 2.0. Veja <a href="#o-que-muda-na-v2">o que muda da v1.1 para a v2.0</a>.`,fontes:[[`Página do exame 200-301 CCNA`,`https://www.cisco.com/site/us/en/learn/training-certifications/exams/ccna.html`],[`Página da certificação CCNA`,`https://www.cisco.com/site/us/en/learn/training-certifications/certifications/enterprise/ccna/index.html`]],fonteDominios:[`Tópicos oficiais do exame 200-301 CCNA v2.0`,`https://learningnetwork.cisco.com/s/ccna-v2-exam-topics`],dominios:[{nome:`Network Infrastructure and Connectivity`,peso:`25%`,foco:`Cabos e interfaces, IPv4, IPv6, Wi-Fi, virtualização, clientes e DHCPv4`,prioridade:`Muito alta`,semanas:[1,2,3,8,12]},{nome:`Switching and Network Access`,peso:`25%`,foco:`Portas de borda, trunks, SVI, EtherChannel, CDP e LLDP, diagnóstico e Rapid PVST+`,prioridade:`Muito alta`,semanas:[4,5,6,7]},{nome:`IP Routing`,peso:`20%`,foco:`Tabela de roteamento, rotas estáticas, OSPFv2, OSPFv3, HSRP e VRRP`,prioridade:`Alta`,semanas:[9,10,11]},{nome:`Network Services and Security`,peso:`20%`,foco:`AAA, SFTP e SCP, NAT/PAT, DNS, IPsec, ACLs e segurança de camada 2`,prioridade:`Alta`,semanas:[12,13,14]},{nome:`AI, and Network Operations and Management`,peso:`10%`,foco:`IA agêntica, prompts, modelos de gerência, SNMP, Ansible e syslog`,prioridade:`Média`,semanas:[15]}],revisao:`A semana 16 revisa todos os domínios.`,fases:[{nome:`Fundamentos e endereçamento`,semanas:[1,2,3]},{nome:`Switching e acesso`,semanas:[4,5,6,7,8]},{nome:`Roteamento`,semanas:[9,10,11]},{nome:`Serviços e segurança`,semanas:[12,13,14]},{nome:`IA e operação`,semanas:[15]},{nome:`Revisão final`,semanas:[16]}]},"ccna-cybersecurity":{partes:[[`objetivo`,`netacad`,`@ficha`],[`@dominios`],[`estrategia`,`rotina`,`ferramentas`],[`semanas`,`@semanas`],[`@praticas`,`labs`],[`checklist`,`prontidao`,`@cronograma`],[`exame`,`referencias`]],secaoDominios:`dominios`,secaoCronograma:`cronograma`,ficha:[[`Exame`,`200-201 CCNACBR v1.2`],[`Nome oficial`,`Understanding Cisco Cybersecurity Operations Fundamentals`],[`Duração`,`120 minutos`],[`Preço`,`US$ 300 ou Cisco Learning Credits`],[`Idioma`,`Inglês`],[`Número de questões`,`Não informado pela Cisco`],[`Resultado`,`Aprovado ou reprovado, disponível online em até 48 horas`],[`Certificação obtida`,`CCNA Cybersecurity (o exame também vale para recertificação)`]],fontes:[[`Página do exame 200-201 CCNACBR`,`https://www.cisco.com/site/us/en/learn/training-certifications/exams/ccnacbr.html`],[`CCNA Cybersecurity: exames e treinamento`,`https://www.cisco.com/site/us/en/learn/training-certifications/certifications/cybersecurity/ccna-cybersecurity/exams-and-training.html`]],fonteDominios:[`Tópicos oficiais do exame 200-201 CCNACBR`,`https://learningnetwork.cisco.com/s/ccnacbr-exam-topics`],dominios:[{nome:`Security Concepts`,foco:`CIA, risco, ameaças, vulnerabilidades, malware, criptografia, identidade e controles.`,peso:`20%`,prioridade:`Alta`,semanas:[1,2]},{nome:`Security Monitoring`,foco:`Logs, SIEM, alertas, eventos, incidentes, IoC, falso positivo e falso negativo.`,peso:`25%`,prioridade:`Muito alta`,semanas:[3]},{nome:`Host-Based Analysis`,foco:`Processos, serviços, autenticação, arquivos suspeitos, persistência e evidências em endpoint.`,peso:`20%`,prioridade:`Muito alta`,semanas:[4]},{nome:`Network Intrusion Analysis`,foco:`PCAP, NetFlow, TCP/IP, portas, protocolos, IDS, assinaturas e padrões de ataque.`,peso:`20%`,prioridade:`Muito alta`,semanas:[5]},{nome:`Security Policies and Procedures`,foco:`Resposta a incidentes, escalonamento, severidade, cadeia de custódia, relatórios e conformidade.`,peso:`15%`,prioridade:`Alta`,semanas:[6]}],revisao:`As semanas 7 e 8 revisam todos os domínios.`,fases:[{nome:`Fundamentos`,semanas:[1,2]},{nome:`Monitoramento e análise`,semanas:[3,4,5]},{nome:`Políticas e resposta`,semanas:[6]},{nome:`Revisão e simulados`,semanas:[7,8]}]},ccst:{partes:[[`objetivo`,`@ficha`],[`@dominios`],[`estrategia`,`rotina`,`ferramentas`],[`semanas`,`@semanas`],[`@praticas`],[`checklist`,`prontidao`,`@cronograma`],[`exame`,`referencias`]],secaoDominios:`dominios`,secaoCronograma:`cronograma`,ficha:[[`Exame`,`100-160 CCST Cybersecurity`],[`Nome oficial`,`Cisco Certified Support Technician Cybersecurity`],[`Duração`,`50 minutos`],[`Preço`,`US$ 125`],[`Idiomas`,`Inglês, árabe, chinês, espanhol, francês, japonês e português`],[`Número de questões`,`Não informado pela Cisco`]],fontes:[[`Página do exame 100-160 CCST Cybersecurity`,`https://www.cisco.com/site/us/en/learn/training-certifications/exams/ccst-cybersecurity.html`]],fonteDominios:[`Tópicos oficiais do exame 100-160 CCST Cybersecurity`,`https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics`],semPeso:`A Cisco lista os cinco domínios do exame, mas não divulga o peso de cada um.`,dominios:[{nome:`Essential Security Principles`,foco:`CIA, ameaças, vulnerabilidades, risco, controles e conceitos básicos`,prioridade:`Alta`,semanas:[1]},{nome:`Basic Network Security Concepts`,foco:`Firewall, IDS/IPS, VPN, segmentação, portas, protocolos e tráfego`,prioridade:`Muito alta`,semanas:[2]},{nome:`Endpoint Security Concepts`,foco:`Antivírus, EDR, hardening, patching, backup e proteção de dispositivos`,prioridade:`Alta`,semanas:[3]},{nome:`Vulnerability Assessment and Risk Management`,foco:`CVE, CVSS, scanner, exposição, probabilidade, impacto e tratamento de risco`,prioridade:`Alta`,semanas:[4]},{nome:`Incident Handling`,foco:`Eventos, incidentes, logs, escalonamento, contenção, erradicação e recuperação`,prioridade:`Muito alta`,semanas:[5]}],revisao:`A semana 6 revisa todos os domínios.`,fases:[{nome:`Princípios e redes`,semanas:[1,2]},{nome:`Endpoints e risco`,semanas:[3,4]},{nome:`Incidentes`,semanas:[5]},{nome:`Revisão final`,semanas:[6]}]}},d={ccna:`<section id="plano-de-estudos-ccna-cisco-200-301">
+import{M as e,N as t,T as n}from"./tema-escuro-Bqjlh_s2.js";import{s as r,u as i}from"./theme-unb-guia-G2AsMOHp.js";var a=t(),o=e(),s={ccna:{arquivo:`certificacoes/ccna.html`,nome:`CCNA`,brandSub:`certificações / CCNA`,eyebrow:`Cisco CCNA 200-301 v2.0 • Plano de estudos`,titulo:`Preparação CCNA em 60 minutos por dia`,lead:[`Roteiro progressivo de 16 semanas com teoria, laboratórios, revisão, questões, comandos Cisco IOS e simulado final, alinhado à rotina de estudo diária.`,`Atualizado para a versão 2.0 do exame, que começa em 3 de fevereiro de 2027. A versão 1.1 pode ser feita até 2 de fevereiro de 2027.`],tags:[`16 semanas`,`112 horas`,`Laboratórios semanais`,`OSPFv3`,`IA e Ansible`],stats:[{rotulo:`Exame`,valor:`200-301 CCNA v2.0`},{rotulo:`Duração da prova`,valor:`120 min`},{rotulo:`Preço informado pela Cisco`,valor:`US$ 300`},{rotulo:`Plano de estudo`,valor:`16 semanas`}],rotulos:{"plano-de-estudos-ccna-cisco-200-301":`Ficha do plano`,"objetivo-do-plano":`Objetivo do plano`,"o-que-muda-na-v2":`O que muda na v2.0`,"mapa-dos-topicos-oficiais":`Tópicos por semana`,"estratégia-geral-de-estudo":`Estratégia geral`,"organização-de-cada-sessão-de-60-minutos":`Sessão de 60 minutos`,"regra-de-estudo-para-subnetting":`Regra para subnetting`,"ferramentas-recomendadas":`Ferramentas e materiais`,"plano-semanal-completo-16-semanas":`Visão das 16 semanas`,"checklist-de-comandos-essenciais":`Checklist de comandos`,"temas-prioritários-para-aprovação":`Temas prioritários`,"critério-para-marcar-a-prova":`Critério para marcar a prova`,"observações-finais":`Observações finais`,exame:`Exame e agendamento`,referencias:`Referências`}},"ccna-cybersecurity":{arquivo:`certificacoes/ccna-cybersecurity.html`,nome:`CCNA Cybersecurity`,brandSub:`certificações / CCNA Cybersecurity`,eyebrow:`Cisco CCNA Cybersecurity 200-201 CCNACBR • Plano de estudos`,titulo:`Preparação para CCNA Cybersecurity com foco em SOC`,lead:[`Roteiro progressivo de 10 semanas para estudar fundamentos, monitoramento, análise em host, análise de intrusão em rede e procedimentos de resposta.`,`A proposta combina teoria curta, revisão, laboratórios defensivos, análise de logs, leitura de PCAP e simulados.`],tags:[`10 semanas`,`60 horas`,`SOC`,`Wireshark`,`Logs`,`200-201 CCNACBR`],stats:[{rotulo:`Exame`,valor:`200-201 CCNACBR v1.2`},{rotulo:`Duração da prova`,valor:`120 min`},{rotulo:`Preço informado pela Cisco`,valor:`US$ 300`},{rotulo:`Plano de estudo`,valor:`10 semanas`}],rotulos:{objetivo:`Objetivo do plano`,netacad:`Turma na NetAcad`,"mapa-dos-topicos-oficiais":`Tópicos por semana`,estrategia:`Estratégia geral`,rotina:`Rotina semanal`,ferramentas:`Ferramentas e materiais`,semanas:`Visão das 10 semanas`,labs:`Laboratórios recomendados`,checklist:`Checklist antes da prova`,prontidao:`Critério para marcar a prova`,exame:`Exame e agendamento`,referencias:`Referências`}},ccst:{arquivo:`certificacoes/ccst.html`,nome:`CCST Cybersecurity`,brandSub:`certificações / CCST Cybersecurity`,eyebrow:`Cisco CCST Cybersecurity 100-160 • Plano de estudos`,titulo:`Preparação CCST Cybersecurity em 60 minutos por dia`,lead:[`Roteiro progressivo de 6 semanas com teoria, revisão, laboratórios defensivos, vocabulário essencial, questões e simulado final para a certificação Cisco Certified Support Technician Cybersecurity.`],tags:[`6 semanas`,`42 horas`,`Labs defensivos`,`SOC nível 1`],stats:[{rotulo:`Exame`,valor:`100-160 CCST Cybersecurity`},{rotulo:`Duração da prova`,valor:`50 min`},{rotulo:`Preço informado pela Cisco`,valor:`US$ 125`},{rotulo:`Plano de estudo`,valor:`6 semanas`}],rotulos:{objetivo:`Objetivo do plano`,estrategia:`Estratégia geral`,rotina:`Sessão de 60 minutos`,ferramentas:`Ferramentas e materiais`,semanas:`Visão das 6 semanas`,checklist:`Checklist essencial`,prontidao:`Critério para marcar a prova`,exame:`Exame e agendamento`,referencias:`Referências`}},fortinet:{arquivo:`certificacoes/fortinet.html`,nome:`Fortinet NSE`,brandSub:`certificações / Fortinet NSE`,eyebrow:`Redes • Cibersegurança • Fortinet`,titulo:`Guia de Estudos Fortinet NSE 1 a NSE 3`,lead:[`Roteiro para iniciar a trilha Fortinet no programa em vigor desde julho de 2026: requisitos e cursos do NSE 1, NSE 2 e NSE 3, cadastro no portal, custos e plano de estudo.`],tags:[],stats:[{rotulo:`Cibersegurança e firewall`,valor:`NSE 1 e 2`},{rotulo:`Operação básica com FortiGate`,valor:`NSE 3`},{rotulo:`Da base ao especialista`,valor:`8 níveis`},{rotulo:`Validade de cada certificação`,valor:`2 anos`}],grupos:[{label:`Trilha`,ids:[`visao-geral`,`niveis`,`trilha`,`cadastro`,`badges`]},{label:`Estudo`,ids:[`topicos`,`custos`,`cronograma`,`links`,`checklist`]}],rotulos:{niveis:`Níveis da certificação`,trilha:`Trilha NSE 1 a NSE 3`,cadastro:`Cadastro no portal`,badges:`FCF e FCA antigas`,topicos:`Tópicos cobrados`,custos:`Custos e acesso`,cronograma:`Plano de estudo`}}},c=`20/12/2026`,l=[`A certificação`,`O que cai na prova`,`Como estudar`,`Plano semanal`,`Prática`,`Reta final`,`Exame e agendamento`],u={ccna:{partes:[[`plano-de-estudos-ccna-cisco-200-301`,`objetivo-do-plano`,`@ficha`],[`@dominios`,`o-que-muda-na-v2`,`mapa-dos-topicos-oficiais`],[`estratégia-geral-de-estudo`,`organização-de-cada-sessão-de-60-minutos`,`regra-de-estudo-para-subnetting`,`ferramentas-recomendadas`],[`plano-semanal-completo-16-semanas`,`@semanas`],[`@praticas`,`checklist-de-comandos-essenciais`],[`temas-prioritários-para-aprovação`,`critério-para-marcar-a-prova`,`@cronograma`,`observações-finais`],[`exame`,`referencias`]],secaoDominios:`domínios-do-exame-ccna-200-301`,secaoCronograma:`cronograma-resumido`,consulta:`02/01/2027`,ficha:[[`Exame`,`200-301 CCNA v2.0`],[`Primeiro dia de prova`,`3 de fevereiro de 2027`],[`Nome oficial`,`Implementing and Administering Cisco Solutions`],[`Duração`,`120 minutos`],[`Preço`,`US$ 300 ou Cisco Learning Credits`],[`Idiomas`,`Inglês e japonês`],[`Número de questões`,`Não informado pela Cisco`],[`Tipos de questão`,`Vários, entre eles questões práticas, múltipla escolha e arrastar e soltar`],[`Resultado`,`Aprovado ou reprovado, disponível online em até 48 horas`],[`Pré-requisitos`,`Nenhum`],[`Validade`,`3 anos`],[`Agendamento`,`Pearson VUE, parceira da Cisco que aplica o exame`]],avisoFicha:`<strong>Mudança de versão.</strong> Segundo a Cisco, a versão 1.1 pode ser feita até <strong>2 de fevereiro de 2027</strong> e a versão 2.0 vale a partir de <strong>3 de fevereiro de 2027</strong>. Este plano segue a versão 2.0. Veja <a href="#o-que-muda-na-v2">o que muda da v1.1 para a v2.0</a>.`,fontes:[[`Página do exame 200-301 CCNA`,`https://www.cisco.com/site/us/en/learn/training-certifications/exams/ccna.html`],[`Página da certificação CCNA`,`https://www.cisco.com/site/us/en/learn/training-certifications/certifications/enterprise/ccna/index.html`]],fonteDominios:[`Tópicos oficiais do exame 200-301 CCNA v2.0`,`https://learningnetwork.cisco.com/s/ccna-v2-exam-topics`],dominios:[{nome:`Network Infrastructure and Connectivity`,peso:`25%`,foco:`Cabos e interfaces, IPv4, IPv6, Wi-Fi, virtualização, clientes e DHCPv4`,prioridade:`Muito alta`,semanas:[1,2,3,8,12]},{nome:`Switching and Network Access`,peso:`25%`,foco:`Portas de borda, trunks, SVI, EtherChannel, CDP e LLDP, diagnóstico e Rapid PVST+`,prioridade:`Muito alta`,semanas:[4,5,6,7]},{nome:`IP Routing`,peso:`20%`,foco:`Tabela de roteamento, rotas estáticas, OSPFv2, OSPFv3, HSRP e VRRP`,prioridade:`Alta`,semanas:[9,10,11]},{nome:`Network Services and Security`,peso:`20%`,foco:`AAA, SFTP e SCP, NAT/PAT, DNS, IPsec, ACLs e segurança de camada 2`,prioridade:`Alta`,semanas:[12,13,14]},{nome:`AI, and Network Operations and Management`,peso:`10%`,foco:`IA agêntica, prompts, modelos de gerência, SNMP, Ansible e syslog`,prioridade:`Média`,semanas:[15]}],revisao:`A semana 16 revisa todos os domínios.`,fases:[{nome:`Fundamentos e endereçamento`,semanas:[1,2,3]},{nome:`Switching e acesso`,semanas:[4,5,6,7,8]},{nome:`Roteamento`,semanas:[9,10,11]},{nome:`Serviços e segurança`,semanas:[12,13,14]},{nome:`IA e operação`,semanas:[15]},{nome:`Revisão final`,semanas:[16]}]},"ccna-cybersecurity":{partes:[[`objetivo`,`netacad`,`@ficha`],[`@dominios`,`mapa-dos-topicos-oficiais`],[`estrategia`,`rotina`,`ferramentas`],[`semanas`,`@semanas`],[`@praticas`,`labs`],[`checklist`,`prontidao`,`@cronograma`],[`exame`,`referencias`]],secaoDominios:`dominios`,secaoCronograma:`cronograma`,consulta:`02/01/2027`,ficha:[[`Exame`,`200-201 CCNACBR v1.2`],[`Nome oficial`,`Understanding Cisco Cybersecurity Operations Fundamentals`],[`Duração`,`120 minutos`],[`Preço`,`US$ 300 ou Cisco Learning Credits`],[`Idioma`,`Inglês`],[`Número de questões`,`Não informado pela Cisco`],[`Tipos de questão`,`Vários, entre eles questões práticas, múltipla escolha e arrastar e soltar`],[`Resultado`,`Aprovado ou reprovado, disponível online em até 48 horas`],[`Pré-requisitos`,`Nenhum`],[`Validade`,`3 anos`],[`Certificação obtida`,`CCNA Cybersecurity (o exame também vale para recertificação)`]],fontes:[[`Página do exame 200-201 CCNACBR`,`https://www.cisco.com/site/us/en/learn/training-certifications/exams/ccnacbr.html`],[`CCNA Cybersecurity: exames e treinamento`,`https://www.cisco.com/site/us/en/learn/training-certifications/certifications/cybersecurity/ccna-cybersecurity/exams-and-training.html`]],fonteDominios:[`Tópicos oficiais do exame 200-201 CCNACBR`,`https://learningnetwork.cisco.com/s/ccnacbr-exam-topics`],dominios:[{nome:`Security Concepts`,peso:`20%`,foco:`CIA, risco, defesa em profundidade, controle de acesso, CVSS, visibilidade e detecção`,prioridade:`Alta`,semanas:[1,2,3,8]},{nome:`Security Monitoring`,peso:`25%`,foco:`Fontes de dados, visibilidade, ataques de rede, web e endpoint, evasão, PKI e TLS`,prioridade:`Muito alta`,semanas:[1,3,4,5]},{nome:`Host-Based Analysis`,peso:`20%`,foco:`Windows, Linux, proteção do host, atribuição, tipos de evidência, logs e sandbox`,prioridade:`Muito alta`,semanas:[6]},{nome:`Network Intrusion Analysis`,peso:`20%`,foco:`PCAP, cabeçalhos, extração de arquivos, alertas, NetFlow e expressões regulares`,prioridade:`Muito alta`,semanas:[7,8]},{nome:`Security Policies and Procedures`,peso:`15%`,foco:`NIST SP 800-61 e 800-86, perfis, dados protegidos, Kill Chain, Modelo Diamante e métricas`,prioridade:`Alta`,semanas:[2,5,9]}],revisao:`A semana 10 revisa todos os domínios.`,fases:[{nome:`Fundamentos`,semanas:[1,2]},{nome:`Monitoramento e ataques`,semanas:[3,4,5]},{nome:`Análise em host e rede`,semanas:[6,7,8]},{nome:`Políticas e resposta`,semanas:[9]},{nome:`Revisão e simulados`,semanas:[10]}]},ccst:{partes:[[`objetivo`,`@ficha`],[`@dominios`],[`estrategia`,`rotina`,`ferramentas`],[`semanas`,`@semanas`],[`@praticas`],[`checklist`,`prontidao`,`@cronograma`],[`exame`,`referencias`]],secaoDominios:`dominios`,secaoCronograma:`cronograma`,ficha:[[`Exame`,`100-160 CCST Cybersecurity`],[`Nome oficial`,`Cisco Certified Support Technician Cybersecurity`],[`Duração`,`50 minutos`],[`Preço`,`US$ 125`],[`Idiomas`,`Inglês, árabe, chinês, espanhol, francês, japonês e português`],[`Número de questões`,`Não informado pela Cisco`]],fontes:[[`Página do exame 100-160 CCST Cybersecurity`,`https://www.cisco.com/site/us/en/learn/training-certifications/exams/ccst-cybersecurity.html`]],fonteDominios:[`Tópicos oficiais do exame 100-160 CCST Cybersecurity`,`https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics`],semPeso:`A Cisco lista os cinco domínios do exame, mas não divulga o peso de cada um.`,dominios:[{nome:`Essential Security Principles`,foco:`CIA, ameaças, vulnerabilidades, risco, controles e conceitos básicos`,prioridade:`Alta`,semanas:[1]},{nome:`Basic Network Security Concepts`,foco:`Firewall, IDS/IPS, VPN, segmentação, portas, protocolos e tráfego`,prioridade:`Muito alta`,semanas:[2]},{nome:`Endpoint Security Concepts`,foco:`Antivírus, EDR, hardening, patching, backup e proteção de dispositivos`,prioridade:`Alta`,semanas:[3]},{nome:`Vulnerability Assessment and Risk Management`,foco:`CVE, CVSS, scanner, exposição, probabilidade, impacto e tratamento de risco`,prioridade:`Alta`,semanas:[4]},{nome:`Incident Handling`,foco:`Eventos, incidentes, logs, escalonamento, contenção, erradicação e recuperação`,prioridade:`Muito alta`,semanas:[5]}],revisao:`A semana 6 revisa todos os domínios.`,fases:[{nome:`Princípios e redes`,semanas:[1,2]},{nome:`Endpoints e risco`,semanas:[3,4]},{nome:`Incidentes`,semanas:[5]},{nome:`Revisão final`,semanas:[6]}]}},d={ccna:`<section id="plano-de-estudos-ccna-cisco-200-301">
 <h2>Plano de Estudos CCNA Cisco 200-301 v2.0</h2>
 <p><strong>Prof:</strong> Dr. Laerte Peotta de Melo<br />
 <strong>Certificação:</strong> Cisco Certified Network Associate - CCNA 200-301<br />
@@ -1207,384 +1207,657 @@ copy running-config startup-config</code></pre>
         <li><a href="https://www.pearsonvue.com/us/en/cisco.html" target="_blank" rel="noreferrer">Pearson VUE - Cisco certification exams</a></li>
 </ul>
 </section>
-`,"ccna-cybersecurity":`<section id="netacad">\r
-<h2>Turma específica na NetAcad</h2>\r
-<p>O professor abrirá uma turma específica na <strong>Cisco Networking Academy</strong>.</p>\r
-      <p>O curso utilizado será o <strong>CyberOps Associate</strong>.</p>\r
-      <p>Essa turma apoiará a preparação para a <strong>CCNA Cybersecurity 200-201 CCNACBR</strong>.</p>\r
-      <p>Os alunos deverão acompanhar os módulos, atividades e avaliações diretamente na plataforma NetAcad.</p>\r
-\r
-      <div class="grid-3">\r
-        <div class="mini-card">\r
-          <h3>Curso-base</h3>\r
-          <p><strong>CyberOps Associate</strong></p>\r
-          <p>Conteúdo alinhado a operações de segurança e rotina de SOC.</p>\r
-        </div>\r
-        <div class="mini-card">\r
-          <h3>Uso na disciplina</h3>\r
-          <p>A turma funcionará como ambiente de apoio.</p>\r
-          <p>O estudo será complementado com laboratórios, logs, PCAP e discussão de casos.</p>\r
-        </div>\r
-        <div class="mini-card">\r
-          <h3>Acesso</h3>\r
-          <p>O link de inscrição será informado pelo professor após a criação da turma.</p>\r
-          <p><a class="exam-link" href="https://www.netacad.com/" target="_blank" rel="noreferrer">Acessar Cisco Networking Academy</a></p>\r
-        </div>\r
-      </div>\r
-</section>\r
-\r
-<section id="objetivo">\r
-<h2>Plano de Estudos CCNA Cybersecurity</h2>\r
-<p><strong>Prof:</strong> Dr. Laerte Peotta de Melo</p>\r
-      <p><strong>Certificação:</strong> CCNA Cybersecurity</p>\r
-      <p><strong>Exame:</strong> 200-201 CCNACBR v1.2</p>\r
-      <p><strong>Nome do exame:</strong> Understanding Cisco Cybersecurity Operations Fundamentals</p>\r
-      <p><strong>Duração sugerida:</strong> 8 semanas</p>\r
-      <p><strong>Carga sugerida:</strong> 6 horas por semana</p>\r
-      <p><strong>Perfil:</strong> aluno com base em redes e interesse em SOC, monitoramento, análise de alertas e resposta a incidentes.</p>\r
-\r
-      <div class="callout">\r
-        <strong>Objetivo do plano.</strong> Preparar o aluno para compreender a rotina de operações de segurança e interpretar evidências básicas em redes, hosts, logs e alertas.\r
-      </div>\r
-\r
-      <div class="callout warning">\r
-        <strong>Turma específica na Cisco Networking Academy.</strong> O professor abrirá uma turma própria na NetAcad para o curso <strong>CyberOps Associate</strong>. Essa turma servirá como apoio estruturado ao estudo da CCNA Cybersecurity.\r
-      </div>\r
-</section>\r
-\r
-<section id="dominios">\r
-<h2>Domínios do exame</h2>\r
-<p>O exame avalia competências fundamentais para operações de segurança.</p>\r
-      <p>O foco é interpretar eventos, identificar ameaças e aplicar procedimentos de análise e resposta.</p>\r
-      <table>\r
-        <thead>\r
-          <tr><th>Domínio</th><th>Foco de estudo</th><th>Prioridade</th></tr>\r
-        </thead>\r
-        <tbody>\r
-          <tr><td>Security Concepts</td><td>CIA, risco, ameaças, vulnerabilidades, malware, criptografia, identidade e controles.</td><td>Alta</td></tr>\r
-          <tr><td>Security Monitoring</td><td>Logs, SIEM, alertas, eventos, incidentes, IoC, falso positivo e falso negativo.</td><td>Muito alta</td></tr>\r
-          <tr><td>Host-Based Analysis</td><td>Processos, serviços, autenticação, arquivos suspeitos, persistência e evidências em endpoint.</td><td>Muito alta</td></tr>\r
-          <tr><td>Network Intrusion Analysis</td><td>PCAP, NetFlow, TCP/IP, portas, protocolos, IDS, assinaturas e padrões de ataque.</td><td>Muito alta</td></tr>\r
-          <tr><td>Security Policies and Procedures</td><td>Resposta a incidentes, escalonamento, severidade, cadeia de custódia, relatórios e conformidade.</td><td>Alta</td></tr>\r
-        </tbody>\r
-      </table>\r
-</section>\r
-\r
-<section id="estrategia">\r
-<h2>Estratégia geral de estudo</h2>\r
-<p>Estude com ciclos curtos.</p>\r
-      <p>Leia, pratique, registre evidências e revise os erros.</p>\r
-      <p>Não concentre a preparação apenas em teoria.</p>\r
-      <p>A prova exige leitura de cenário e raciocínio operacional.</p>\r
-      <table>\r
-        <thead>\r
-          <tr><th>Etapa</th><th>Finalidade</th><th>Resultado esperado</th></tr>\r
-        </thead>\r
-        <tbody>\r
-          <tr><td>Teoria</td><td>Entender conceitos e vocabulário.</td><td>Explicar sem consulta.</td></tr>\r
-          <tr><td>Laboratório</td><td>Aplicar conceitos em tráfego, logs e hosts.</td><td>Gerar evidências simples.</td></tr>\r
-          <tr><td>Questões</td><td>Treinar interpretação de cenário.</td><td>Identificar pontos fracos.</td></tr>\r
-          <tr><td>Revisão</td><td>Corrigir erros recorrentes.</td><td>Aumentar retenção.</td></tr>\r
-          <tr><td>Simulado</td><td>Treinar tempo e tomada de decisão.</td><td>Medir prontidão.</td></tr>\r
-        </tbody>\r
-      </table>\r
-</section>\r
-\r
-<section id="rotina">\r
-<h2>Rotina semanal sugerida</h2>\r
-<div class="grid-3">\r
-        <div class="mini-card">\r
-          <h3>Segunda e terça</h3>\r
-          <p>Estudo teórico do domínio da semana.</p>\r
-          <p>Resumo curto em Markdown.</p>\r
-          <p>Criação de flashcards.</p>\r
-        </div>\r
-        <div class="mini-card">\r
-          <h3>Quarta e quinta</h3>\r
-          <p>Laboratório prático.</p>\r
-          <p>Análise de logs, PCAP ou host.</p>\r
-          <p>Registro das evidências encontradas.</p>\r
-        </div>\r
-        <div class="mini-card">\r
-          <h3>Sexta e sábado</h3>\r
-          <p>Questões de revisão.</p>\r
-          <p>Correção dos erros.</p>\r
-          <p>Revisão acumulada.</p>\r
-        </div>\r
-      </div>\r
-      <div class="callout">\r
-        <strong>Domingo.</strong> Use 30 minutos para revisão leve ou descanso. Evite estudar somente por memorização.\r
-      </div>\r
-</section>\r
-\r
-<section id="ferramentas">\r
-<h2>Ferramentas recomendadas</h2>\r
-<div class="grid-2">\r
-        <div class="mini-card">\r
-          <h3>Prática técnica</h3>\r
-          <ul>\r
-            <li>Wireshark para análise de pacotes.</li>\r
-            <li>Packet Tracer para cenários de rede.</li>\r
-            <li>Linux para comandos de rede e logs.</li>\r
-            <li>Windows Event Viewer para eventos de host.</li>\r
-            <li>Arquivos PCAP públicos para treinamento defensivo.</li>\r
-          </ul>\r
-        </div>\r
-        <div class="mini-card">\r
-          <h3>Organização</h3>\r
-          <ul>\r
-            <li>Markdown para resumos semanais.</li>\r
-            <li>Planilha para controle de simulados.</li>\r
-            <li>Flashcards para portas, termos e fases de resposta.</li>\r
-            <li>Checklist de prontidão antes da prova.</li>\r
-          </ul>\r
-        </div>\r
-      </div>\r
-</section>\r
-\r
-<section id="semanas">\r
-<h2>Plano semanal completo - 8 semanas</h2>\r
-\r
-</section>\r
-\r
-<section id="semana-1">\r
-<h2>Semana 1 - Fundamentos de segurança</h2>\r
-<p><strong>Objetivo:</strong> revisar os conceitos essenciais de cibersegurança.</p>\r
-<h3>Conteúdos</h3>\r
-<table>\r
-<tr><th>Tema</th><th>Estudo</th></tr>\r
-<tr><td>Tríade CIA</td><td>Confidencialidade, integridade e disponibilidade.</td></tr>\r
-<tr><td>Ameaças</td><td>Malware, phishing, engenharia social, brute force, DoS e DDoS.</td></tr>\r
-<tr><td>Risco</td><td>Diferença entre ameaça, vulnerabilidade, impacto e probabilidade.</td></tr>\r
-<tr><td>Controles</td><td>Preventivos, detectivos e corretivos.</td></tr>\r
-<tr><td>Threat intelligence</td><td>IoC, TTP, adversário, campanha e indicador.</td></tr>\r
-</table>\r
-<h3>Prática da semana</h3>\r
-<p>Monte uma tabela com ameaça, vulnerabilidade, risco, controle e impacto.</p>\r
-</section>\r
-\r
-<section id="semana-2">\r
-<h2>Semana 2 - Segurança de redes e infraestrutura</h2>\r
-<p><strong>Objetivo:</strong> conectar fundamentos de redes com operações defensivas.</p>\r
-<h3>Conteúdos</h3>\r
-<table>\r
-<tr><th>Tema</th><th>Estudo</th></tr>\r
-<tr><td>TCP/IP</td><td>IP, TCP, UDP, ICMP, DNS, HTTP e HTTPS.</td></tr>\r
-<tr><td>Portas</td><td>Serviços comuns usados em análise de tráfego.</td></tr>\r
-<tr><td>Firewall</td><td>ACL, inspeção e regras de entrada e saída.</td></tr>\r
-<tr><td>IDS e IPS</td><td>Diferença entre detecção e prevenção.</td></tr>\r
-<tr><td>Segmentação</td><td>VLAN, DMZ, redes internas e externas.</td></tr>\r
-</table>\r
-<h3>Prática da semana</h3>\r
-<p>Capture tráfego ICMP, DNS e TCP no Wireshark.</p>\r
-</section>\r
-\r
-<section id="semana-3">\r
-<h2>Semana 3 - Monitoramento de segurança</h2>\r
-<p><strong>Objetivo:</strong> entender como eventos viram alertas e incidentes.</p>\r
-<h3>Conteúdos</h3>\r
-<table>\r
-<tr><th>Tema</th><th>Estudo</th></tr>\r
-<tr><td>Logs</td><td>Firewall, proxy, sistema operacional, IDS e endpoint.</td></tr>\r
-<tr><td>SIEM</td><td>Coleta, normalização, correlação e alerta.</td></tr>\r
-<tr><td>Eventos</td><td>Diferença entre registro, alerta e incidente.</td></tr>\r
-<tr><td>IoC</td><td>IP, domínio, URL, hash e artefatos.</td></tr>\r
-<tr><td>Triagem</td><td>Severidade, prioridade e falso positivo.</td></tr>\r
-</table>\r
-<h3>Prática da semana</h3>\r
-<h4>Mini-playbook</h4>\r
-<pre data-sem-terminal><code>Alerta: conexão com domínio suspeito.\r
-1. Validar origem do alerta\r
-2. Identificar host afetado\r
-3. Consultar usuário logado\r
-4. Verificar processo responsável\r
-5. Coletar logs\r
-6. Escalar, se necessário</code></pre>\r
-</section>\r
-\r
-<section id="semana-4">\r
-<h2>Semana 4 - Análise baseada em host</h2>\r
-<p><strong>Objetivo:</strong> identificar evidências em endpoints Windows e Linux.</p>\r
-<h3>Conteúdos</h3>\r
-<table>\r
-<tr><th>Tema</th><th>Estudo</th></tr>\r
-<tr><td>Processos</td><td>Nome, caminho, hash e comportamento.</td></tr>\r
-<tr><td>Persistência</td><td>Serviços, tarefas agendadas e inicialização.</td></tr>\r
-<tr><td>Arquivos suspeitos</td><td>Extensão, localização, assinatura e hash.</td></tr>\r
-<tr><td>Autenticação</td><td>Falhas, logins incomuns e usuários privilegiados.</td></tr>\r
-<tr><td>Endpoint security</td><td>Antivírus, EDR, hardening e patching.</td></tr>\r
-</table>\r
-<h3>Comandos e ferramentas</h3>\r
-<pre data-sem-terminal><code>Windows: tasklist, netstat, PowerShell, Event Viewer\r
-Linux: ps aux, ss -tunap, journalctl, last, who</code></pre>\r
-</section>\r
-\r
-<section id="semana-5">\r
-<h2>Semana 5 - Análise de intrusão em rede</h2>\r
-<p><strong>Objetivo:</strong> interpretar pacotes, fluxos e alertas de rede.</p>\r
-<h3>Conteúdos</h3>\r
-<table>\r
-<tr><th>Tema</th><th>Estudo</th></tr>\r
-<tr><td>PCAP</td><td>Cabeçalhos, payload, fluxo e sessão.</td></tr>\r
-<tr><td>TCP handshake</td><td>SYN, SYN/ACK, ACK e encerramento.</td></tr>\r
-<tr><td>Reconhecimento</td><td>Varredura, enumeração e padrões anormais.</td></tr>\r
-<tr><td>NetFlow</td><td>Fluxos, origem, destino, portas e volume.</td></tr>\r
-<tr><td>IDS signatures</td><td>Leitura de alertas e correlação com tráfego.</td></tr>\r
-</table>\r
-<h3>Prática da semana</h3>\r
-<h4>Perguntas para o PCAP</h4>\r
-<pre data-sem-terminal><code>Quem iniciou a comunicação?\r
-Qual protocolo foi usado?\r
-Qual porta foi acessada?\r
-Há tráfego DNS incomum?\r
-Existe padrão de varredura?\r
-O alerta parece verdadeiro ou falso positivo?</code></pre>\r
-</section>\r
-\r
-<section id="semana-6">\r
-<h2>Semana 6 - Políticas e resposta a incidentes</h2>\r
-<p><strong>Objetivo:</strong> organizar a resposta operacional a eventos de segurança.</p>\r
-<h3>Conteúdos</h3>\r
-<table>\r
-<tr><th>Tema</th><th>Estudo</th></tr>\r
-<tr><td>Fases</td><td>Preparação, identificação, contenção, erradicação, recuperação e lições aprendidas.</td></tr>\r
-<tr><td>Escalonamento</td><td>Quando acionar SOC nível 2, CSIRT ou gestão.</td></tr>\r
-<tr><td>Severidade</td><td>Impacto, urgência e criticidade do ativo.</td></tr>\r
-<tr><td>Evidência</td><td>Preservação, registro e cadeia de custódia.</td></tr>\r
-<tr><td>Comunicação</td><td>Relatório técnico, registro de ticket e stakeholders.</td></tr>\r
-</table>\r
-<h3>Prática da semana</h3>\r
-<p>Crie uma matriz com tipo de evento, severidade e ação inicial.</p>\r
-</section>\r
-\r
-<section id="semana-7">\r
-<h2>Semana 7 - Revisão por domínio</h2>\r
-<p><strong>Objetivo:</strong> revisar os cinco domínios do exame.</p>\r
-<h3>Conteúdos</h3>\r
-<table>\r
-<tr><th>Dia</th><th>Revisão</th></tr>\r
-<tr><td>Dia 1</td><td>Security Concepts.</td></tr>\r
-<tr><td>Dia 2</td><td>Security Monitoring.</td></tr>\r
-<tr><td>Dia 3</td><td>Host-Based Analysis.</td></tr>\r
-<tr><td>Dia 4</td><td>Network Intrusion Analysis.</td></tr>\r
-<tr><td>Dia 5</td><td>Security Policies and Procedures.</td></tr>\r
-<tr><td>Dia 6</td><td>Simulado parcial.</td></tr>\r
-<tr><td>Dia 7</td><td>Correção dos erros.</td></tr>\r
-</table>\r
-</section>\r
-\r
-<section id="semana-8">\r
-<h2>Semana 8 - Simulados e preparação final</h2>\r
-<p><strong>Objetivo:</strong> consolidar conhecimento e treinar tomada de decisão.</p>\r
-<h3>Conteúdos</h3>\r
-<table>\r
-<tr><th>Atividade</th><th>Meta</th></tr>\r
-<tr><td>Simulado 1</td><td>Fazer sem consulta.</td></tr>\r
-<tr><td>Correção</td><td>Classificar erros por domínio.</td></tr>\r
-<tr><td>Revisão focada</td><td>Estudar somente pontos fracos.</td></tr>\r
-<tr><td>Simulado 2</td><td>Refazer com tempo controlado.</td></tr>\r
-<tr><td>Revisão final</td><td>Conceitos, portas, logs, PCAP e procedimentos.</td></tr>\r
-<tr><td>Agendamento</td><td>Conferir documento, horário e requisitos.</td></tr>\r
-</table>\r
-</section>\r
-\r
-<section id="labs">\r
-<h2>Laboratórios recomendados</h2>\r
-<div class="grid-2">\r
-        <div class="mini-card">\r
-          <h3><span class="num-item">1</span>Wireshark básico</h3>\r
-          <p>Capture ICMP, DNS, TCP e HTTP.</p>\r
-          <p>Identifique IP de origem, IP de destino, portas e protocolo.</p>\r
-        </div>\r
-        <div class="mini-card">\r
-          <h3><span class="num-item">2</span>Logs Linux</h3>\r
-          <p>Analise autenticação, sessões e conexões ativas.</p>\r
-          <p>Use journalctl, last, who, ss e ps.</p>\r
-        </div>\r
-        <div class="mini-card">\r
-          <h3><span class="num-item">3</span>Logs Windows</h3>\r
-          <p>Use Event Viewer e PowerShell.</p>\r
-          <p>Procure falhas de login, processos incomuns e alertas.</p>\r
-        </div>\r
-        <div class="mini-card">\r
-          <h3><span class="num-item">4</span>Mini-SOC</h3>\r
-          <p>Simule a triagem de um alerta.</p>\r
-          <p>Responda o que aconteceu, qual host foi afetado e qual ação inicial tomar.</p>\r
-        </div>\r
-      </div>\r
-</section>\r
-\r
-<section id="checklist">\r
-<h2>Checklist antes da prova</h2>\r
-<div class="grid-2">\r
-        <div class="mini-card">\r
-          <h3>Conceitos</h3>\r
-          <ul>\r
-            <li>Ameaça, vulnerabilidade, risco e incidente.</li>\r
-            <li>Malware, exploit, IoC, TTP e threat hunting.</li>\r
-            <li>Firewall, IDS, IPS, proxy, VPN e SIEM.</li>\r
-            <li>Falso positivo e falso negativo.</li>\r
-            <li>Fases da resposta a incidentes.</li>\r
-          </ul>\r
-        </div>\r
-        <div class="mini-card">\r
-          <h3>Prática</h3>\r
-          <ul>\r
-            <li>Interpretar logs de autenticação.</li>\r
-            <li>Analisar tráfego básico no Wireshark.</li>\r
-            <li>Identificar evidências em Windows e Linux.</li>\r
-            <li>Classificar severidade e prioridade.</li>\r
-            <li>Escalar um incidente dentro de um SOC.</li>\r
-          </ul>\r
-        </div>\r
-      </div>\r
-</section>\r
-\r
-<section id="prontidao">\r
-<h2>Critério para marcar a prova</h2>\r
-<p>Recomenda-se marcar a prova quando o aluno atingir 80% ou mais em simulados e conseguir justificar os erros corrigidos.</p>\r
-</section>\r
-\r
-<section id="exame">\r
-<h2>Informações do exame e agendamento</h2>\r
-<p>O exame <strong>200-201 CCNACBR v1.2</strong> tem duração oficial de <strong>120 minutos</strong>.</p>\r
-      <p>A Cisco informa o preço de <strong>US$ 300</strong> ou uso de Cisco Learning Credits.</p>\r
-      <p>O idioma informado é <strong>inglês</strong>.</p>\r
-      <p>O agendamento é realizado pela <strong>Pearson VUE</strong>, parceira autorizada da Cisco.</p>\r
-\r
-      <div class="grid-3">\r
-        <div class="mini-card">\r
-          <h3>Onde fazer</h3>\r
-          <p>Centros autorizados Pearson VUE.</p>\r
-          <p>Modalidade OnVUE online supervisionada, quando disponível.</p>\r
-          <p><a class="exam-link" href="https://www.pearsonvue.com/us/en/cisco.html" target="_blank" rel="noreferrer">Agendar pela Pearson VUE</a></p>\r
-        </div>\r
-      </div>\r
-\r
-      <div class="grid-2" style="margin-top: 18px;">\r
-        <div class="mini-card">\r
-          <h3>Link oficial Cisco</h3>\r
-          <p>Página oficial do exame 200-201 CCNACBR.</p>\r
-          <p><a class="exam-link" href="https://www.cisco.com/site/us/en/learn/training-certifications/exams/ccnacbr.html" target="_blank" rel="noreferrer">Ver exame na Cisco</a></p>\r
-        </div>\r
-        <div class="mini-card">\r
-          <h3>Tópicos oficiais</h3>\r
-          <p>Lista oficial de tópicos do exame no Cisco Learning Network.</p>\r
-          <p><a class="exam-link" href="https://learningnetwork.cisco.com/s/ccnacbr-exam-topics" target="_blank" rel="noreferrer">Ver tópicos do exame</a></p>\r
-        </div>\r
-      </div>\r
-</section>\r
-\r
-<section id="referencias">\r
-<h2>Referências e links úteis</h2>\r
-<ul>\r
-        <li><a href="https://www.cisco.com/site/us/en/learn/training-certifications/exams/ccnacbr.html" target="_blank" rel="noopener">Página oficial Cisco - 200-201 CCNACBR</a></li>\r
-        <li><a href="https://learningnetwork.cisco.com/s/ccnacbr-exam-topics" target="_blank" rel="noopener">Cisco Learning Network - tópicos do exame</a></li>\r
-        <li><a href="https://www.cisco.com/site/us/en/learn/training-certifications/certifications/cybersecurity/ccna-cybersecurity/exams-and-training.html" target="_blank" rel="noopener">Cisco - CCNA Cybersecurity exam and training</a></li>\r
-        <li><a href="https://www.pearsonvue.com/us/en/cisco.html" target="_blank" rel="noopener">Pearson VUE - Cisco certification exams</a></li>\r
-        <li><a href="https://www.netacad.com/courses/cyberops-associate" target="_blank" rel="noopener">Cisco Networking Academy - curso CyberOps Associate</a></li>\r
-      </ul>\r
-</section>\r
+`,"ccna-cybersecurity":`<section id="netacad">
+<h2>Turma específica na NetAcad</h2>
+<p>O professor abrirá uma turma específica na <strong>Cisco Networking Academy</strong>.</p>
+      <p>O curso utilizado será o <strong>CyberOps Associate</strong>.</p>
+      <p>Essa turma apoiará a preparação para a <strong>CCNA Cybersecurity 200-201 CCNACBR</strong>.</p>
+      <p>Os alunos deverão acompanhar os módulos, atividades e avaliações diretamente na plataforma NetAcad.</p>
+
+      <div class="grid-3">
+        <div class="mini-card">
+          <h3>Curso-base</h3>
+          <p><strong>CyberOps Associate</strong></p>
+          <p>Conteúdo alinhado a operações de segurança e rotina de SOC.</p>
+        </div>
+        <div class="mini-card">
+          <h3>Uso na disciplina</h3>
+          <p>A turma funcionará como ambiente de apoio.</p>
+          <p>O estudo será complementado com laboratórios, logs, PCAP e discussão de casos.</p>
+        </div>
+        <div class="mini-card">
+          <h3>Acesso</h3>
+          <p>O link de inscrição será informado pelo professor após a criação da turma.</p>
+          <p><a class="exam-link" href="https://www.netacad.com/" target="_blank" rel="noreferrer">Acessar Cisco Networking Academy</a></p>
+        </div>
+      </div>
+</section>
+
+<section id="objetivo">
+<h2>Plano de Estudos CCNA Cybersecurity</h2>
+<p><strong>Prof:</strong> Dr. Laerte Peotta de Melo</p>
+      <p><strong>Certificação:</strong> CCNA Cybersecurity</p>
+      <p><strong>Exame:</strong> 200-201 CCNACBR v1.2</p>
+      <p><strong>Nome do exame:</strong> Understanding Cisco Cybersecurity Operations Fundamentals</p>
+      <p><strong>Duração sugerida:</strong> 10 semanas</p>
+      <p><strong>Carga sugerida:</strong> 6 horas por semana, 60 horas no total</p>
+      <p><strong>Perfil:</strong> aluno com base em redes e interesse em SOC, monitoramento, análise de alertas e resposta a incidentes.</p>
+
+      <div class="callout">
+        <strong>Objetivo do plano.</strong> Preparar o aluno para compreender a rotina de operações de segurança e interpretar evidências básicas em redes, hosts, logs e alertas.
+      </div>
+
+      <div class="callout warning">
+        <strong>Turma específica na Cisco Networking Academy.</strong> O professor abrirá uma turma própria na NetAcad para o curso <strong>CyberOps Associate</strong>. Essa turma servirá como apoio estruturado ao estudo da CCNA Cybersecurity.
+      </div>
+</section>
+
+<section id="dominios">
+<h2>Domínios do exame</h2>
+<p>O exame avalia competências fundamentais para operações de segurança.</p>
+      <p>O foco é interpretar eventos, identificar ameaças e aplicar procedimentos de análise e resposta.</p>
+</section>
+
+<section id="mapa-dos-topicos-oficiais">
+<h2>Onde cada tópico oficial é estudado</h2>
+<p>Os 49 tópicos da v1.2, resumidos em português, e a semana em que aparecem. A Cisco avisa que a prova pode trazer outros tópicos relacionados.</p>
+<table>
+<thead>
+<tr><th>Tópico</th><th>Assunto</th><th>Semana</th></tr>
+</thead>
+<tbody>
+<tr><td>1.1</td><td>Tríade CIA</td><td><a href="#semana-1">1</a></td></tr>
+<tr><td>1.2</td><td>Implantações de segurança</td><td><a href="#semana-2">2</a></td></tr>
+<tr><td>1.3</td><td>Termos de segurança</td><td><a href="#semana-1">1</a></td></tr>
+<tr><td>1.4</td><td>Risco, ameaça, vulnerabilidade e exploit</td><td><a href="#semana-1">1</a></td></tr>
+<tr><td>1.5</td><td>Defesa em profundidade</td><td><a href="#semana-1">1</a></td></tr>
+<tr><td>1.6</td><td>Modelos de controle de acesso</td><td><a href="#semana-2">2</a></td></tr>
+<tr><td>1.7</td><td>Termos do CVSS</td><td><a href="#semana-2">2</a></td></tr>
+<tr><td>1.8</td><td>Desafios de visibilidade</td><td><a href="#semana-3">3</a></td></tr>
+<tr><td>1.9</td><td>Perda de dados pelo perfil de tráfego</td><td><a href="#semana-3">3</a></td></tr>
+<tr><td>1.10</td><td>5-tupla para isolar um host</td><td><a href="#semana-8">8</a></td></tr>
+<tr><td>1.11</td><td>Detecção por regra, comportamental e estatística</td><td><a href="#semana-8">8</a></td></tr>
+<tr><td>2.1</td><td>Superfície de ataque e vulnerabilidade</td><td><a href="#semana-1">1</a></td></tr>
+<tr><td>2.2</td><td>Dados que cada tecnologia fornece</td><td><a href="#semana-3">3</a></td></tr>
+<tr><td>2.3</td><td>Impacto das tecnologias na visibilidade</td><td><a href="#semana-3">3</a></td></tr>
+<tr><td>2.4</td><td>Tipos de dados no monitoramento</td><td><a href="#semana-3">3</a></td></tr>
+<tr><td>2.5</td><td>Ataques de rede</td><td><a href="#semana-4">4</a></td></tr>
+<tr><td>2.6</td><td>Ataques a aplicações web</td><td><a href="#semana-4">4</a></td></tr>
+<tr><td>2.7</td><td>Engenharia social, manual e com IA</td><td><a href="#semana-4">4</a></td></tr>
+<tr><td>2.8</td><td>Ataques a endpoint</td><td><a href="#semana-4">4</a></td></tr>
+<tr><td>2.9</td><td>Evasão e ofuscação</td><td><a href="#semana-4">4</a></td></tr>
+<tr><td>2.10</td><td>Impacto dos certificados e PKI</td><td><a href="#semana-5">5</a></td></tr>
+<tr><td>2.11</td><td>Componentes do certificado e do TLS</td><td><a href="#semana-5">5</a></td></tr>
+<tr><td>3.1</td><td>Tecnologias de proteção do host</td><td><a href="#semana-6">6</a></td></tr>
+<tr><td>3.2</td><td>Componentes do sistema operacional</td><td><a href="#semana-6">6</a></td></tr>
+<tr><td>3.3</td><td>Atribuição em uma investigação</td><td><a href="#semana-6">6</a></td></tr>
+<tr><td>3.4</td><td>Tipos de evidência</td><td><a href="#semana-6">6</a></td></tr>
+<tr><td>3.5</td><td>Logs de sistema, SIEM e SOAR</td><td><a href="#semana-6">6</a></td></tr>
+<tr><td>3.6</td><td>Relatório de sandbox</td><td><a href="#semana-6">6</a></td></tr>
+<tr><td>4.1</td><td>Eventos e suas fontes</td><td><a href="#semana-8">8</a></td></tr>
+<tr><td>4.2</td><td>Positivos, negativos e evento benigno</td><td><a href="#semana-8">8</a></td></tr>
+<tr><td>4.3</td><td>Inspeção profunda, filtro e firewall com estado</td><td><a href="#semana-8">8</a></td></tr>
+<tr><td>4.4</td><td>Inline, TAP e monitoramento</td><td><a href="#semana-8">8</a></td></tr>
+<tr><td>4.5</td><td>Dados de TAP e de NetFlow</td><td><a href="#semana-8">8</a></td></tr>
+<tr><td>4.6</td><td>Extração de arquivos de um PCAP</td><td><a href="#semana-7">7</a></td></tr>
+<tr><td>4.7</td><td>Elementos de uma intrusão no PCAP</td><td><a href="#semana-7">7</a></td></tr>
+<tr><td>4.8</td><td>Campos dos cabeçalhos</td><td><a href="#semana-7">7</a></td></tr>
+<tr><td>4.9</td><td>Artefatos que identificam um alerta</td><td><a href="#semana-8">8</a></td></tr>
+<tr><td>4.10</td><td>Expressões regulares básicas</td><td><a href="#semana-8">8</a></td></tr>
+<tr><td>5.1</td><td>Conceitos de gestão</td><td><a href="#semana-2">2</a></td></tr>
+<tr><td>5.2</td><td>Plano de resposta (SP 800-61)</td><td><a href="#semana-9">9</a></td></tr>
+<tr><td>5.3</td><td>Processo de tratamento do incidente</td><td><a href="#semana-9">9</a></td></tr>
+<tr><td>5.4</td><td>Etapas da análise</td><td><a href="#semana-9">9</a></td></tr>
+<tr><td>5.5</td><td>Partes interessadas e categorias do NIST</td><td><a href="#semana-9">9</a></td></tr>
+<tr><td>5.6</td><td>Coleta e preservação (SP 800-86)</td><td><a href="#semana-9">9</a></td></tr>
+<tr><td>5.7</td><td>Perfil de rede</td><td><a href="#semana-9">9</a></td></tr>
+<tr><td>5.8</td><td>Perfil de servidor</td><td><a href="#semana-9">9</a></td></tr>
+<tr><td>5.9</td><td>Dados protegidos</td><td><a href="#semana-5">5</a></td></tr>
+<tr><td>5.10</td><td>Cyber Kill Chain e Modelo Diamante</td><td><a href="#semana-9">9</a></td></tr>
+<tr><td>5.11</td><td>Métricas do SOC</td><td><a href="#semana-9">9</a></td></tr>
+</tbody>
+</table>
+<p class="cert-fonte">Fonte: <a href="https://learningcontent.cisco.com/documents/marketing/exam-topics/200-201-CCNACBR-v1.2_02July2025.pdf" target="_blank" rel="noreferrer">tópicos da v1.2 (PDF da Cisco, julho de 2025)</a> (consulta em 02/01/2027).</p>
+</section>
+
+<section id="estrategia">
+<h2>Estratégia geral de estudo</h2>
+<p>Estude com ciclos curtos.</p>
+      <p>Leia, pratique, registre evidências e revise os erros.</p>
+      <p>Não concentre a preparação apenas em teoria.</p>
+      <p>A prova exige leitura de cenário e raciocínio operacional.</p>
+      <table>
+        <thead>
+          <tr><th>Etapa</th><th>Finalidade</th><th>Resultado esperado</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Teoria</td><td>Entender conceitos e vocabulário.</td><td>Explicar sem consulta.</td></tr>
+          <tr><td>Laboratório</td><td>Aplicar conceitos em tráfego, logs e hosts.</td><td>Gerar evidências simples.</td></tr>
+          <tr><td>Questões</td><td>Treinar interpretação de cenário.</td><td>Identificar pontos fracos.</td></tr>
+          <tr><td>Revisão</td><td>Corrigir erros recorrentes.</td><td>Aumentar retenção.</td></tr>
+          <tr><td>Simulado</td><td>Treinar tempo e tomada de decisão.</td><td>Medir prontidão.</td></tr>
+        </tbody>
+      </table>
+</section>
+
+<section id="rotina">
+<h2>Rotina semanal sugerida</h2>
+<div class="grid-3">
+        <div class="mini-card">
+          <h3>Segunda e terça</h3>
+          <p>Estudo teórico do domínio da semana.</p>
+          <p>Resumo curto em Markdown.</p>
+          <p>Criação de flashcards.</p>
+        </div>
+        <div class="mini-card">
+          <h3>Quarta e quinta</h3>
+          <p>Laboratório prático.</p>
+          <p>Análise de logs, PCAP ou host.</p>
+          <p>Registro das evidências encontradas.</p>
+        </div>
+        <div class="mini-card">
+          <h3>Sexta e sábado</h3>
+          <p>Questões de revisão.</p>
+          <p>Correção dos erros.</p>
+          <p>Revisão acumulada.</p>
+        </div>
+      </div>
+      <div class="callout">
+        <strong>Domingo.</strong> Use 30 minutos para revisão leve ou descanso. Evite estudar somente por memorização.
+      </div>
+</section>
+
+<section id="ferramentas">
+<h2>Ferramentas recomendadas</h2>
+<div class="grid-2">
+        <div class="mini-card">
+          <h3>Prática técnica</h3>
+          <ul>
+            <li>Wireshark para análise de pacotes.</li>
+            <li>Packet Tracer para cenários de rede.</li>
+            <li>Linux para comandos de rede e logs.</li>
+            <li>Windows Event Viewer para eventos de host.</li>
+            <li>Arquivos PCAP públicos para treinamento defensivo.</li>
+          </ul>
+        </div>
+        <div class="mini-card">
+          <h3>Organização</h3>
+          <ul>
+            <li>Markdown para resumos semanais.</li>
+            <li>Planilha para controle de simulados.</li>
+            <li>Flashcards para portas, termos e fases de resposta.</li>
+            <li>Checklist de prontidão antes da prova.</li>
+          </ul>
+        </div>
+      </div>
+</section>
+
+<section id="semanas">
+<h2>Plano semanal completo - 10 semanas</h2>
+<p>Cada semana indica os tópicos oficiais e os módulos do curso CyberOps Associate que a apoiam. Faça as práticas só em equipamentos seus ou autorizados.</p>
+</section>
+
+<section id="semana-1">
+<h2>Semana 1 - Conceitos, risco e defesa em profundidade</h2>
+<p><strong>Objetivo:</strong> usar com precisão o vocabulário de um SOC.</p>
+<p><strong>Tópicos oficiais da v1.2:</strong> 1.1, 1.3, 1.4, 1.5 e 2.1.<br />
+<strong>Módulos do CyberOps Associate:</strong> 1, 2, 18 e 20.</p>
+<h3>Conteúdos</h3>
+<table>
+<thead>
+<tr><th>Assunto</th><th>Tempo</th></tr>
+</thead>
+<tbody>
+<tr><td>Tríade CIA: confidencialidade, integridade e disponibilidade</td><td>1h</td></tr>
+<tr><td>Ameaça, vulnerabilidade, exploit e risco; superfície de ataque</td><td>1h</td></tr>
+<tr><td>Risco: avaliação, pontuação, ponderação e redução</td><td>1h</td></tr>
+<tr><td>Inteligência de ameaças, caça a ameaças, ator de ameaça e modelagem de ameaças</td><td>1h</td></tr>
+<tr><td>Análise de malware, engenharia reversa, automação de run book, DevSecOps e janela deslizante</td><td>1h</td></tr>
+<tr><td>Defesa em profundidade e questões</td><td>1h</td></tr>
+<tr><td><strong>Total semanal</strong></td><td><strong>6h</strong></td></tr>
+</tbody>
+</table>
+<h3>Prática da semana</h3>
+<p>Escolher um serviço conhecido, como o portal de uma universidade, e montar uma tabela com:</p>
+<ul>
+<li>ativo, ameaça, vulnerabilidade e exploit possível;</li>
+<li>risco, com probabilidade e impacto;</li>
+<li>controle preventivo, detectivo e corretivo;</li>
+<li>camada da defesa em profundidade em que cada controle atua.</li>
+</ul>
+</section>
+
+<section id="semana-2">
+<h2>Semana 2 - Implantações, controle de acesso, gestão e CVSS</h2>
+<p><strong>Objetivo:</strong> comparar arquiteturas de proteção e ler um vetor CVSS.</p>
+<p><strong>Tópicos oficiais da v1.2:</strong> 1.2, 1.6, 1.7 e 5.1.<br />
+<strong>Módulos do CyberOps Associate:</strong> 12, 19, 22 e 23.</p>
+<h3>Conteúdos</h3>
+<table>
+<thead>
+<tr><th>Assunto</th><th>Tempo</th></tr>
+</thead>
+<tbody>
+<tr><td>Proteção de rede, endpoint e aplicação; com e sem agente</td><td>1h</td></tr>
+<tr><td>SIEM, SOAR, gestão de logs, contêineres, virtualização e nuvem</td><td>1h</td></tr>
+<tr><td>Controle de acesso: DAC, MAC, não discricionário, RBAC, ABAC, por regra e por horário; AAA</td><td>1h</td></tr>
+<tr><td>CVSS: vetor de ataque, complexidade, privilégios, interação, escopo, métricas temporais e ambientais</td><td>1h</td></tr>
+<tr><td>Gestão de ativos, configuração, dispositivos móveis, correções e vulnerabilidades</td><td>1h</td></tr>
+<tr><td>Laboratório e questões</td><td>1h</td></tr>
+<tr><td><strong>Total semanal</strong></td><td><strong>6h</strong></td></tr>
+</tbody>
+</table>
+<h3>Prática da semana</h3>
+<p>Ler e comparar vulnerabilidades pelo CVSS:</p>
+<ul>
+<li>interpretar cada campo de <code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code> (9,8, crítica);</li>
+<li>trocar <code>AV:N</code> por <code>AV:L</code> na calculadora do FIRST e explicar a queda;</li>
+<li>escolher duas CVEs reais e justificar qual corrigir primeiro;</li>
+<li>indicar o modelo de controle de acesso de quatro situações do dia a dia.</li>
+</ul>
+<p class="callout">Os termos da lista oficial, como escopo e métricas temporais, são do CVSS 3.x. O CVSS 4.0 retirou o escopo e trocou o grupo temporal pelo de ameaça. Estude a 3.1 para a prova e conheça a 4.0 para o trabalho.</p>
+</section>
+
+<section id="semana-3">
+<h2>Semana 3 - Fontes de dados e visibilidade</h2>
+<p><strong>Objetivo:</strong> saber o que cada tecnologia mostra e o que ela esconde.</p>
+<p><strong>Tópicos oficiais da v1.2:</strong> 1.8, 1.9, 2.2, 2.3 e 2.4.<br />
+<strong>Módulos do CyberOps Associate:</strong> 15, 24 e 25.</p>
+<h3>Conteúdos</h3>
+<table>
+<thead>
+<tr><th>Assunto</th><th>Tempo</th></tr>
+</thead>
+<tbody>
+<tr><td>Captura completa, sessão, transação, estatística, metadados e alertas</td><td>1h</td></tr>
+<tr><td>tcpdump, NetFlow, firewall com estado, firewall de próxima geração, filtros web e de e-mail</td><td>1h</td></tr>
+<tr><td>O que reduz a visibilidade: NAT, túneis, criptografia, TOR, P2P, encapsulamento, balanceamento e ACLs</td><td>1h</td></tr>
+<tr><td>Visibilidade em rede, host e nuvem</td><td>1h</td></tr>
+<tr><td>Perda de dados percebida pelo perfil de tráfego</td><td>1h</td></tr>
+<tr><td>Laboratório e questões</td><td>1h</td></tr>
+<tr><td><strong>Total semanal</strong></td><td><strong>6h</strong></td></tr>
+</tbody>
+</table>
+<h3>Prática da semana</h3>
+<p>Capturar o próprio tráfego por dez minutos e comparar as visões:</p>
+<ul>
+<li>captura completa no Wireshark;</li>
+<li>lista de sessões, como faria o NetFlow;</li>
+<li>hierarquia de protocolos;</li>
+<li>o que continua visível em uma conexão HTTPS;</li>
+<li>qual sinal indicaria saída anormal de dados.</li>
+</ul>
+<h3>Comandos e ferramentas</h3>
+<pre><code># capturar só no seu computador ou na rede do laboratório
+tshark -i eth0 -a duration:600 -w captura.pcapng
+tshark -r captura.pcapng -q -z conv,tcp
+tshark -r captura.pcapng -q -z io,phs
+tshark -r captura.pcapng -Y "tls.handshake.extensions_server_name" -T fields -e ip.dst -e tls.handshake.extensions_server_name</code></pre>
+</section>
+
+<section id="semana-4">
+<h2>Semana 4 - Ataques e técnicas de evasão</h2>
+<p><strong>Objetivo:</strong> reconhecer os ataques cobrados na prova pelo rastro que deixam.</p>
+<p><strong>Tópicos oficiais da v1.2:</strong> 2.5 a 2.9.<br />
+<strong>Módulos do CyberOps Associate:</strong> 13, 14, 16 e 17.</p>
+<h3>Conteúdos</h3>
+<table>
+<thead>
+<tr><th>Assunto</th><th>Tempo</th></tr>
+</thead>
+<tbody>
+<tr><td>Ataques de rede: a protocolos, DoS, DDoS e homem no meio</td><td>1h</td></tr>
+<tr><td>Ataques web: injeção de SQL, injeção de comandos e cross-site scripting</td><td>1h</td></tr>
+<tr><td>Engenharia social manual e com IA generativa</td><td>1h</td></tr>
+<tr><td>Ataques a endpoint: estouro de buffer, comando e controle, malware e ransomware</td><td>1h</td></tr>
+<tr><td>Evasão e ofuscação: túneis, criptografia e proxies</td><td>1h</td></tr>
+<tr><td>Laboratório e questões</td><td>1h</td></tr>
+<tr><td><strong>Total semanal</strong></td><td><strong>6h</strong></td></tr>
+</tbody>
+</table>
+<h3>Prática da semana</h3>
+<p>Receber dez descrições curtas de eventos e, para cada uma:</p>
+<ul>
+<li>identificar o tipo de ataque;</li>
+<li>apontar a fonte de dados que o mostraria;</li>
+<li>escrever uma evidência esperada;</li>
+<li>propor uma contramedida.</li>
+</ul>
+<p>Os roteiros de <a href="/labs/index.html">segurança Wi-Fi</a> e os simuladores de ataques do <a href="https://peotta.github.io/Simul-Net/">Simul-Net</a> ajudam a visualizar os ataques de rede.</p>
+</section>
+
+<section id="semana-5">
+<h2>Semana 5 - Criptografia, certificados e dados protegidos</h2>
+<p><strong>Objetivo:</strong> analisar uma conexão TLS e classificar dados sensíveis.</p>
+<p><strong>Tópicos oficiais da v1.2:</strong> 2.10, 2.11 e 5.9.<br />
+<strong>Módulos do CyberOps Associate:</strong> 21.</p>
+<h3>Conteúdos</h3>
+<table>
+<thead>
+<tr><th>Assunto</th><th>Tempo</th></tr>
+</thead>
+<tbody>
+<tr><td>Criptografia simétrica, assimétrica e funções hash</td><td>1h</td></tr>
+<tr><td>PKI: autoridade certificadora, cadeia de confiança e revogação</td><td>1h</td></tr>
+<tr><td>Certificado X.509, formatos PKCS e uso das chaves pública e privada</td><td>1h</td></tr>
+<tr><td>Versão do protocolo, conjunto de cifras e troca de chaves no TLS</td><td>1h</td></tr>
+<tr><td>Dados protegidos: PII, PHI, PSI e propriedade intelectual</td><td>1h</td></tr>
+<tr><td>Laboratório e questões</td><td>1h</td></tr>
+<tr><td><strong>Total semanal</strong></td><td><strong>6h</strong></td></tr>
+</tbody>
+</table>
+<h3>Prática da semana</h3>
+<p>Examinar o certificado de três sites e anotar:</p>
+<ul>
+<li>emissor, titular, validade e nomes alternativos;</li>
+<li>versão do TLS e conjunto de cifras negociado;</li>
+<li>como ocorre a troca de chaves;</li>
+<li>o que muda para o SOC quando o tráfego é criptografado;</li>
+<li>que erro aparece em um certificado vencido ou com nome errado.</li>
+</ul>
+<h3>Comandos e ferramentas</h3>
+<pre><code>openssl s_client -connect peotta.github.io:443 -servername peotta.github.io -brief &lt;/dev/null
+openssl s_client -connect peotta.github.io:443 -servername peotta.github.io &lt;/dev/null 2&gt;/dev/null | openssl x509 -noout -subject -issuer -dates -ext subjectAltName</code></pre>
+<p class="callout">A lista da Cisco usa a sigla PSI. Nos materiais da área ela costuma indicar informação pessoal sensível. No Brasil, compare com os dados pessoais e os dados pessoais sensíveis da LGPD.</p>
+</section>
+
+<section id="semana-6">
+<h2>Semana 6 - Análise baseada em host</h2>
+<p><strong>Objetivo:</strong> encontrar e classificar evidências em Windows e Linux.</p>
+<p><strong>Tópicos oficiais da v1.2:</strong> 3.1 a 3.6.<br />
+<strong>Módulos do CyberOps Associate:</strong> 3, 4 e 22.</p>
+<h3>Conteúdos</h3>
+<table>
+<thead>
+<tr><th>Assunto</th><th>Tempo</th></tr>
+</thead>
+<tbody>
+<tr><td>Detecção no host: HIDS, antimalware e firewall local; regras, assinaturas e IA preditiva</td><td>1h</td></tr>
+<tr><td>Windows: processos, serviços, registro, tarefas e log de eventos</td><td>1h</td></tr>
+<tr><td>Linux: processos, serviços, permissões, journal e autenticação</td><td>1h</td></tr>
+<tr><td>Atribuição: ativo, ator, indicador de comprometimento, indicador de ataque e cadeia de custódia</td><td>1h</td></tr>
+<tr><td>Melhor evidência (best evidence, a original), corroborativa e indireta; relatório de sandbox</td><td>1h</td></tr>
+<tr><td>Laboratório e questões</td><td>1h</td></tr>
+<tr><td><strong>Total semanal</strong></td><td><strong>6h</strong></td></tr>
+</tbody>
+</table>
+<h3>Prática da semana</h3>
+<p>Em uma máquina virtual própria, gerar e investigar eventos:</p>
+<ul>
+<li>errar a senha três vezes e achar o registro;</li>
+<li>criar uma tarefa agendada inofensiva e localizá-la;</li>
+<li>ligar um processo à conexão que ele abriu;</li>
+<li>calcular o hash de um arquivo e consultá-lo em relatório público, sem enviar o arquivo;</li>
+<li>classificar cada evidência encontrada.</li>
+</ul>
+<h3>Windows (PowerShell como administrador)</h3>
+<pre><code>Get-WinEvent -FilterHashtable @{LogName='Security'; Id=4625} -MaxEvents 20
+Get-CimInstance Win32_Process | Select-Object ProcessId, ParentProcessId, Name, CommandLine
+Get-NetTCPConnection -State Established | Select-Object RemoteAddress, RemotePort, OwningProcess
+Get-ScheduledTask | Where-Object State -ne 'Disabled'
+Get-FileHash .\\arquivo.exe -Algorithm SHA256</code></pre>
+<h3>Linux</h3>
+<pre><code>sudo journalctl -u ssh --since today
+sudo ss -tunap
+ps -eo pid,ppid,user,lstart,cmd --sort=start_time
+last -F
+systemctl list-timers --all
+sha256sum arquivo</code></pre>
+</section>
+
+<section id="semana-7">
+<h2>Semana 7 - Análise de intrusão em rede: protocolos e PCAP</h2>
+<p><strong>Objetivo:</strong> ler uma captura e extrair os elementos de uma intrusão.</p>
+<p><strong>Tópicos oficiais da v1.2:</strong> 4.6, 4.7 e 4.8.<br />
+<strong>Módulos do CyberOps Associate:</strong> 5 a 11.</p>
+<h3>Conteúdos</h3>
+<table>
+<thead>
+<tr><th>Assunto</th><th>Tempo</th></tr>
+</thead>
+<tbody>
+<tr><td>Cabeçalhos Ethernet, ARP, IPv4, IPv6 e ICMP</td><td>1h</td></tr>
+<tr><td>TCP e UDP: portas, flags, sequência e encerramento</td><td>1h</td></tr>
+<tr><td>DNS, HTTP, HTTPS e HTTP/2</td><td>1h</td></tr>
+<tr><td>SMTP, POP3 e IMAP</td><td>1h</td></tr>
+<tr><td>Extração de arquivo de um fluxo TCP no Wireshark</td><td>1h</td></tr>
+<tr><td>Laboratório e questões</td><td>1h</td></tr>
+<tr><td><strong>Total semanal</strong></td><td><strong>6h</strong></td></tr>
+</tbody>
+</table>
+<h3>Prática da semana</h3>
+<p>Em um PCAP público de treinamento, aberto em máquina virtual isolada, responder:</p>
+<ul>
+<li>quem iniciou a comunicação e com qual protocolo;</li>
+<li>endereços, portas e carga útil relevantes;</li>
+<li>se há varredura de portas ou DNS incomum;</li>
+<li>qual arquivo foi transferido e qual é o hash dele;</li>
+<li>quais campos do cabeçalho sustentam a conclusão.</li>
+</ul>
+<h3>Comandos e ferramentas</h3>
+<pre><code>tshark -r captura.pcapng -Y "tcp.flags.syn==1 &amp;&amp; tcp.flags.ack==0" -T fields -e ip.src -e ip.dst -e tcp.dstport
+tshark -r captura.pcapng -Y "dns.flags.response==0" -T fields -e ip.src -e dns.qry.name
+tshark -r captura.pcapng -q -z follow,tcp,ascii,0
+tshark -r captura.pcapng --export-objects http,arquivos-extraidos</code></pre>
+<p class="callout warning"><strong>Cuidado:</strong> PCAPs de treinamento podem conter malware real. Não abra nem execute o arquivo extraído; calcule só o hash.</p>
+</section>
+
+<section id="semana-8">
+<h2>Semana 8 - Alertas, correlação e expressões regulares</h2>
+<p><strong>Objetivo:</strong> ligar eventos à fonte certa e decidir se um alerta procede.</p>
+<p><strong>Tópicos oficiais da v1.2:</strong> 1.10, 1.11, 4.1 a 4.5, 4.9 e 4.10.<br />
+<strong>Módulos do CyberOps Associate:</strong> 26 e 27.</p>
+<h3>Conteúdos</h3>
+<table>
+<thead>
+<tr><th>Assunto</th><th>Tempo</th></tr>
+</thead>
+<tbody>
+<tr><td>Eventos e fontes: IDS/IPS, firewall, controle de aplicação, proxy, antivírus e NetFlow</td><td>1h</td></tr>
+<tr><td>Verdadeiro e falso, positivo e negativo; evento benigno; impacto de cada caso</td><td>1h</td></tr>
+<tr><td>Inspeção profunda, filtro de pacotes e firewall com estado; inline, TAP e espelhamento</td><td>1h</td></tr>
+<tr><td>Detecção por regra, comportamental e estatística; 5-tupla para isolar um host</td><td>1h</td></tr>
+<tr><td>Expressões regulares básicas</td><td>1h</td></tr>
+<tr><td>Laboratório e questões</td><td>1h</td></tr>
+<tr><td><strong>Total semanal</strong></td><td><strong>6h</strong></td></tr>
+</tbody>
+</table>
+<h3>Prática da semana</h3>
+<p>Fazer a triagem de um conjunto de logs de firewall, proxy e autenticação:</p>
+<ul>
+<li>filtrar os eventos com expressões regulares;</li>
+<li>usar a 5-tupla (IP e porta de origem, IP e porta de destino, protocolo) para seguir a mesma conexão;</li>
+<li>apontar o host comprometido;</li>
+<li>classificar cinco alertas e explicar o impacto de errar cada um;</li>
+<li>escrever o registro de escalonamento.</li>
+</ul>
+<h3>Comandos e ferramentas</h3>
+<pre><code># IPs com mais senhas erradas no SSH
+grep -E "Failed password" auth.log | grep -oE "([0-9]{1,3}\\.){3}[0-9]{1,3}" | sort | uniq -c | sort -rn
+# linhas com hash SHA-256
+grep -E "\\b[a-f0-9]{64}\\b" eventos.log
+# domínios terminados em .top ou .xyz no log do proxy
+grep -E "https?://[^/ ]+\\.(top|xyz)(/| |$)" proxy.log</code></pre>
+</section>
+
+<section id="semana-9">
+<h2>Semana 9 - Políticas, resposta a incidentes e modelos</h2>
+<p><strong>Objetivo:</strong> aplicar o processo do NIST a um incidente e classificá-lo.</p>
+<p><strong>Tópicos oficiais da v1.2:</strong> 5.2 a 5.8, 5.10 e 5.11.<br />
+<strong>Módulos do CyberOps Associate:</strong> 28.</p>
+<h3>Conteúdos</h3>
+<table>
+<thead>
+<tr><th>Assunto</th><th>Tempo</th></tr>
+</thead>
+<tbody>
+<tr><td>Plano e processo de resposta do NIST SP 800-61; partes interessadas e CMMC</td><td>2h</td></tr>
+<tr><td>NIST SP 800-86: ordem de coleta, dados voláteis, integridade e preservação</td><td>1h</td></tr>
+<tr><td>Perfil de rede e perfil de servidor</td><td>1h</td></tr>
+<tr><td>Cyber Kill Chain, Modelo Diamante e métricas do SOC</td><td>1h</td></tr>
+<tr><td>Laboratório e questões</td><td>1h</td></tr>
+<tr><td><strong>Total semanal</strong></td><td><strong>6h</strong></td></tr>
+</tbody>
+</table>
+<h3>Prática da semana</h3>
+<p>Conduzir, no papel, um incidente de phishing que levou a ransomware:</p>
+<ul>
+<li>separar as ações nas quatro fases do NIST;</li>
+<li>dizer quem participa de cada fase;</li>
+<li>listar a ordem de coleta, do mais volátil ao menos volátil;</li>
+<li>posicionar os eventos na Cyber Kill Chain e no Modelo Diamante;</li>
+<li>calcular o tempo para detectar, conter e responder;</li>
+<li>comparar o perfil normal do servidor com o do dia do ataque.</li>
+</ul>
+<h3>As fases cobradas na prova</h3>
+<table>
+<thead>
+<tr><th>Fase</th><th>O que acontece</th></tr>
+</thead>
+<tbody>
+<tr><td>Preparação</td><td>Plano, equipe, ferramentas, contatos e treinamento</td></tr>
+<tr><td>Detecção e análise</td><td>Triagem, confirmação, escopo, prioridade e registro</td></tr>
+<tr><td>Contenção, erradicação e recuperação</td><td>Isolar, remover a causa, restaurar e acompanhar</td></tr>
+<tr><td>Atividade pós-incidente</td><td>Lições aprendidas, métricas e ajuste do plano</td></tr>
+</tbody>
+</table>
+<p class="callout">Essas fases são do NIST SP 800-61 Revisão 2. O NIST a substituiu em abril de 2025 pela <a href="https://nvlpubs.nist.gov/nistpubs/specialpublications/nist.sp.800-61r3.pdf" target="_blank" rel="noreferrer">Revisão 3</a>, organizada pelas funções do CSF 2.0. A lista da Cisco ainda usa as quatro fases: estude-as para a prova e conheça a Revisão 3 para o trabalho.</p>
+</section>
+
+<section id="semana-10">
+<h2>Semana 10 - Revisão e simulados</h2>
+<p><strong>Objetivo:</strong> consolidar os cinco domínios e medir a prontidão.</p>
+<p><strong>Tópicos oficiais da v1.2:</strong> todos.</p>
+<h3>Conteúdos</h3>
+<table>
+<thead>
+<tr><th>Assunto</th><th>Tempo</th></tr>
+</thead>
+<tbody>
+<tr><td>Revisão de conceitos e monitoramento (domínios 1 e 2)</td><td>1h</td></tr>
+<tr><td>Revisão de host e rede (domínios 3 e 4)</td><td>1h</td></tr>
+<tr><td>Revisão de políticas e procedimentos (domínio 5)</td><td>1h</td></tr>
+<tr><td>Simulado completo, sem consulta e com tempo marcado</td><td>2h</td></tr>
+<tr><td>Correção por domínio e plano de reforço</td><td>1h</td></tr>
+<tr><td><strong>Total semanal</strong></td><td><strong>6h</strong></td></tr>
+</tbody>
+</table>
+<h3>Prática da semana</h3>
+<p>Conduzir um caso completo, do alerta ao relatório:</p>
+<ul>
+<li>triagem do alerta no log;</li>
+<li>confirmação no PCAP e no host;</li>
+<li>classificação pela Cyber Kill Chain;</li>
+<li>linha do tempo com evidências e hashes;</li>
+<li>relatório de uma página com as recomendações.</li>
+</ul>
+</section>
+
+<section id="labs">
+<h2>Laboratórios recomendados</h2>
+<div class="grid-2">
+        <div class="mini-card">
+          <h3><span class="num-item">1</span>Wireshark básico</h3>
+          <p>Capture ICMP, DNS, TCP e HTTP.</p>
+          <p>Identifique IP de origem, IP de destino, portas e protocolo.</p>
+        </div>
+        <div class="mini-card">
+          <h3><span class="num-item">2</span>Logs Linux</h3>
+          <p>Analise autenticação, sessões e conexões ativas.</p>
+          <p>Use journalctl, last, who, ss e ps.</p>
+        </div>
+        <div class="mini-card">
+          <h3><span class="num-item">3</span>Logs Windows</h3>
+          <p>Use Event Viewer e PowerShell.</p>
+          <p>Procure falhas de login, processos incomuns e alertas.</p>
+        </div>
+        <div class="mini-card">
+          <h3><span class="num-item">4</span>Mini-SOC</h3>
+          <p>Simule a triagem de um alerta.</p>
+          <p>Responda o que aconteceu, qual host foi afetado e qual ação inicial tomar.</p>
+        </div>
+      </div>
+</section>
+
+<section id="checklist">
+<h2>Checklist antes da prova</h2>
+<div class="grid-2">
+        <div class="mini-card">
+          <h3>Conceitos</h3>
+          <ul>
+            <li>Ameaça, vulnerabilidade, risco e incidente.</li>
+            <li>Malware, exploit, IoC, TTP e threat hunting.</li>
+            <li>Firewall, IDS, IPS, proxy, VPN e SIEM.</li>
+            <li>Falso positivo e falso negativo.</li>
+            <li>Vetor CVSS 3.1, PKI e certificado X.509.</li>
+            <li>Cyber Kill Chain e Modelo Diamante.</li>
+            <li>Fases do NIST SP 800-61 e coleta segundo o SP 800-86.</li>
+          </ul>
+        </div>
+        <div class="mini-card">
+          <h3>Prática</h3>
+          <ul>
+            <li>Interpretar logs de autenticação.</li>
+            <li>Analisar tráfego básico no Wireshark.</li>
+            <li>Identificar evidências em Windows e Linux.</li>
+            <li>Extrair um arquivo de um PCAP e calcular o hash.</li>
+            <li>Escrever expressões regulares simples.</li>
+            <li>Classificar severidade e prioridade.</li>
+            <li>Escalar um incidente dentro de um SOC.</li>
+          </ul>
+        </div>
+      </div>
+</section>
+
+<section id="prontidao">
+<h2>Critério para marcar a prova</h2>
+<p>Recomenda-se marcar a prova quando o aluno atingir 80% ou mais em simulados e conseguir justificar os erros corrigidos.</p>
+</section>
+
+<section id="exame">
+<h2>Informações do exame e agendamento</h2>
+<p>O exame <strong>200-201 CCNACBR v1.2</strong> tem duração oficial de <strong>120 minutos</strong>.</p>
+      <p>A Cisco informa o preço de <strong>US$ 300</strong> ou uso de Cisco Learning Credits.</p>
+      <p>O idioma informado é <strong>inglês</strong>.</p>
+      <p>O agendamento é realizado pela <strong>Pearson VUE</strong>, parceira autorizada da Cisco.</p>
+
+      <div class="grid-3">
+        <div class="mini-card">
+          <h3>Onde fazer</h3>
+          <p>Centros autorizados Pearson VUE.</p>
+          <p>Modalidade OnVUE online supervisionada, quando disponível.</p>
+          <p><a class="exam-link" href="https://www.pearsonvue.com/us/en/cisco.html" target="_blank" rel="noreferrer">Agendar pela Pearson VUE</a></p>
+        </div>
+      </div>
+
+      <div class="grid-2" style="margin-top: 18px;">
+        <div class="mini-card">
+          <h3>Link oficial Cisco</h3>
+          <p>Página oficial do exame 200-201 CCNACBR.</p>
+          <p><a class="exam-link" href="https://www.cisco.com/site/us/en/learn/training-certifications/exams/ccnacbr.html" target="_blank" rel="noreferrer">Ver exame na Cisco</a></p>
+        </div>
+        <div class="mini-card">
+          <h3>Tópicos oficiais</h3>
+          <p>Lista oficial de tópicos do exame no Cisco Learning Network.</p>
+          <p><a class="exam-link" href="https://learningnetwork.cisco.com/s/ccnacbr-exam-topics" target="_blank" rel="noreferrer">Ver tópicos do exame</a></p>
+        </div>
+      </div>
+</section>
+
+<section id="referencias">
+<h2>Referências e links úteis</h2>
+<ul>
+        <li><a href="https://www.cisco.com/site/us/en/learn/training-certifications/exams/ccnacbr.html" target="_blank" rel="noopener">Página oficial Cisco - 200-201 CCNACBR</a></li>
+        <li><a href="https://learningnetwork.cisco.com/s/ccnacbr-exam-topics" target="_blank" rel="noopener">Cisco Learning Network - tópicos do exame</a></li>
+        <li><a href="https://learningcontent.cisco.com/documents/marketing/exam-topics/200-201-CCNACBR-v1.2_02July2025.pdf" target="_blank" rel="noopener">Cisco - tópicos detalhados da v1.2 (PDF)</a></li>
+        <li><a href="https://csrc.nist.gov/pubs/sp/800/86/final" target="_blank" rel="noopener">NIST SP 800-86 - técnicas forenses na resposta a incidentes</a></li>
+        <li><a href="https://csrc.nist.gov/pubs/sp/800/61/r3/final" target="_blank" rel="noopener">NIST SP 800-61 Revisão 3 - resposta a incidentes</a></li>
+        <li><a href="https://www.first.org/cvss/v3.1/specification-document" target="_blank" rel="noopener">FIRST - especificação do CVSS 3.1</a></li>
+        <li><a href="https://www.cisco.com/site/us/en/learn/training-certifications/certifications/cybersecurity/ccna-cybersecurity/exams-and-training.html" target="_blank" rel="noopener">Cisco - CCNA Cybersecurity exam and training</a></li>
+        <li><a href="https://www.pearsonvue.com/us/en/cisco.html" target="_blank" rel="noopener">Pearson VUE - Cisco certification exams</a></li>
+        <li><a href="https://www.netacad.com/courses/cyberops-associate" target="_blank" rel="noopener">Cisco Networking Academy - curso CyberOps Associate</a></li>
+      </ul>
+</section>
 `,ccst:`<section id="objetivo">
 <h2>Plano de Estudos CCST Cybersecurity 100-160</h2>
 <p><strong>Prof:</strong> Dr. Laerte Peotta de Melo</p>

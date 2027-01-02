@@ -78,7 +78,7 @@ export const CISCO = {
   'ccna-cybersecurity': {
     partes: [
       ['objetivo', 'netacad', '@ficha'],
-      ['@dominios'],
+      ['@dominios', 'mapa-dos-topicos-oficiais'],
       ['estrategia', 'rotina', 'ferramentas'],
       ['semanas', '@semanas'],
       ['@praticas', 'labs'],
@@ -87,6 +87,7 @@ export const CISCO = {
     ],
     secaoDominios: 'dominios',
     secaoCronograma: 'cronograma',
+    consulta: '02/01/2027',
     ficha: [
       ['Exame', '200-201 CCNACBR v1.2'],
       ['Nome oficial', 'Understanding Cisco Cybersecurity Operations Fundamentals'],
@@ -94,7 +95,10 @@ export const CISCO = {
       ['Preço', 'US$ 300 ou Cisco Learning Credits'],
       ['Idioma', 'Inglês'],
       ['Número de questões', 'Não informado pela Cisco'],
+      ['Tipos de questão', 'Vários, entre eles questões práticas, múltipla escolha e arrastar e soltar'],
       ['Resultado', 'Aprovado ou reprovado, disponível online em até 48 horas'],
+      ['Pré-requisitos', 'Nenhum'],
+      ['Validade', '3 anos'],
       ['Certificação obtida', 'CCNA Cybersecurity (o exame também vale para recertificação)'],
     ],
     fontes: [
@@ -103,18 +107,19 @@ export const CISCO = {
     ],
     fonteDominios: ['Tópicos oficiais do exame 200-201 CCNACBR', 'https://learningnetwork.cisco.com/s/ccnacbr-exam-topics'],
     dominios: [
-      { nome: 'Security Concepts', foco: 'CIA, risco, ameaças, vulnerabilidades, malware, criptografia, identidade e controles.', peso: '20%', prioridade: 'Alta', semanas: [1, 2] },
-      { nome: 'Security Monitoring', foco: 'Logs, SIEM, alertas, eventos, incidentes, IoC, falso positivo e falso negativo.', peso: '25%', prioridade: 'Muito alta', semanas: [3] },
-      { nome: 'Host-Based Analysis', foco: 'Processos, serviços, autenticação, arquivos suspeitos, persistência e evidências em endpoint.', peso: '20%', prioridade: 'Muito alta', semanas: [4] },
-      { nome: 'Network Intrusion Analysis', foco: 'PCAP, NetFlow, TCP/IP, portas, protocolos, IDS, assinaturas e padrões de ataque.', peso: '20%', prioridade: 'Muito alta', semanas: [5] },
-      { nome: 'Security Policies and Procedures', foco: 'Resposta a incidentes, escalonamento, severidade, cadeia de custódia, relatórios e conformidade.', peso: '15%', prioridade: 'Alta', semanas: [6] },
+      { nome: 'Security Concepts', peso: '20%', foco: 'CIA, risco, defesa em profundidade, controle de acesso, CVSS, visibilidade e detecção', prioridade: 'Alta', semanas: [1, 2, 3, 8] },
+      { nome: 'Security Monitoring', peso: '25%', foco: 'Fontes de dados, visibilidade, ataques de rede, web e endpoint, evasão, PKI e TLS', prioridade: 'Muito alta', semanas: [1, 3, 4, 5] },
+      { nome: 'Host-Based Analysis', peso: '20%', foco: 'Windows, Linux, proteção do host, atribuição, tipos de evidência, logs e sandbox', prioridade: 'Muito alta', semanas: [6] },
+      { nome: 'Network Intrusion Analysis', peso: '20%', foco: 'PCAP, cabeçalhos, extração de arquivos, alertas, NetFlow e expressões regulares', prioridade: 'Muito alta', semanas: [7, 8] },
+      { nome: 'Security Policies and Procedures', peso: '15%', foco: 'NIST SP 800-61 e 800-86, perfis, dados protegidos, Kill Chain, Modelo Diamante e métricas', prioridade: 'Alta', semanas: [2, 5, 9] },
     ],
-    revisao: 'As semanas 7 e 8 revisam todos os domínios.',
+    revisao: 'A semana 10 revisa todos os domínios.',
     fases: [
       { nome: 'Fundamentos', semanas: [1, 2] },
-      { nome: 'Monitoramento e análise', semanas: [3, 4, 5] },
-      { nome: 'Políticas e resposta', semanas: [6] },
-      { nome: 'Revisão e simulados', semanas: [7, 8] },
+      { nome: 'Monitoramento e ataques', semanas: [3, 4, 5] },
+      { nome: 'Análise em host e rede', semanas: [6, 7, 8] },
+      { nome: 'Políticas e resposta', semanas: [9] },
+      { nome: 'Revisão e simulados', semanas: [10] },
     ],
   },
 

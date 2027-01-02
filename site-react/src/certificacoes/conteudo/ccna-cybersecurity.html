@@ -30,8 +30,8 @@
       <p><strong>Certificação:</strong> CCNA Cybersecurity</p>
       <p><strong>Exame:</strong> 200-201 CCNACBR v1.2</p>
       <p><strong>Nome do exame:</strong> Understanding Cisco Cybersecurity Operations Fundamentals</p>
-      <p><strong>Duração sugerida:</strong> 8 semanas</p>
-      <p><strong>Carga sugerida:</strong> 6 horas por semana</p>
+      <p><strong>Duração sugerida:</strong> 10 semanas</p>
+      <p><strong>Carga sugerida:</strong> 6 horas por semana, 60 horas no total</p>
       <p><strong>Perfil:</strong> aluno com base em redes e interesse em SOC, monitoramento, análise de alertas e resposta a incidentes.</p>
 
       <div class="callout">
@@ -47,18 +47,68 @@
 <h2>Domínios do exame</h2>
 <p>O exame avalia competências fundamentais para operações de segurança.</p>
       <p>O foco é interpretar eventos, identificar ameaças e aplicar procedimentos de análise e resposta.</p>
-      <table>
-        <thead>
-          <tr><th>Domínio</th><th>Foco de estudo</th><th>Prioridade</th></tr>
-        </thead>
-        <tbody>
-          <tr><td>Security Concepts</td><td>CIA, risco, ameaças, vulnerabilidades, malware, criptografia, identidade e controles.</td><td>Alta</td></tr>
-          <tr><td>Security Monitoring</td><td>Logs, SIEM, alertas, eventos, incidentes, IoC, falso positivo e falso negativo.</td><td>Muito alta</td></tr>
-          <tr><td>Host-Based Analysis</td><td>Processos, serviços, autenticação, arquivos suspeitos, persistência e evidências em endpoint.</td><td>Muito alta</td></tr>
-          <tr><td>Network Intrusion Analysis</td><td>PCAP, NetFlow, TCP/IP, portas, protocolos, IDS, assinaturas e padrões de ataque.</td><td>Muito alta</td></tr>
-          <tr><td>Security Policies and Procedures</td><td>Resposta a incidentes, escalonamento, severidade, cadeia de custódia, relatórios e conformidade.</td><td>Alta</td></tr>
-        </tbody>
-      </table>
+</section>
+
+<section id="mapa-dos-topicos-oficiais">
+<h2>Onde cada tópico oficial é estudado</h2>
+<p>Os 49 tópicos da v1.2, resumidos em português, e a semana em que aparecem. A Cisco avisa que a prova pode trazer outros tópicos relacionados.</p>
+<table>
+<thead>
+<tr><th>Tópico</th><th>Assunto</th><th>Semana</th></tr>
+</thead>
+<tbody>
+<tr><td>1.1</td><td>Tríade CIA</td><td><a href="#semana-1">1</a></td></tr>
+<tr><td>1.2</td><td>Implantações de segurança</td><td><a href="#semana-2">2</a></td></tr>
+<tr><td>1.3</td><td>Termos de segurança</td><td><a href="#semana-1">1</a></td></tr>
+<tr><td>1.4</td><td>Risco, ameaça, vulnerabilidade e exploit</td><td><a href="#semana-1">1</a></td></tr>
+<tr><td>1.5</td><td>Defesa em profundidade</td><td><a href="#semana-1">1</a></td></tr>
+<tr><td>1.6</td><td>Modelos de controle de acesso</td><td><a href="#semana-2">2</a></td></tr>
+<tr><td>1.7</td><td>Termos do CVSS</td><td><a href="#semana-2">2</a></td></tr>
+<tr><td>1.8</td><td>Desafios de visibilidade</td><td><a href="#semana-3">3</a></td></tr>
+<tr><td>1.9</td><td>Perda de dados pelo perfil de tráfego</td><td><a href="#semana-3">3</a></td></tr>
+<tr><td>1.10</td><td>5-tupla para isolar um host</td><td><a href="#semana-8">8</a></td></tr>
+<tr><td>1.11</td><td>Detecção por regra, comportamental e estatística</td><td><a href="#semana-8">8</a></td></tr>
+<tr><td>2.1</td><td>Superfície de ataque e vulnerabilidade</td><td><a href="#semana-1">1</a></td></tr>
+<tr><td>2.2</td><td>Dados que cada tecnologia fornece</td><td><a href="#semana-3">3</a></td></tr>
+<tr><td>2.3</td><td>Impacto das tecnologias na visibilidade</td><td><a href="#semana-3">3</a></td></tr>
+<tr><td>2.4</td><td>Tipos de dados no monitoramento</td><td><a href="#semana-3">3</a></td></tr>
+<tr><td>2.5</td><td>Ataques de rede</td><td><a href="#semana-4">4</a></td></tr>
+<tr><td>2.6</td><td>Ataques a aplicações web</td><td><a href="#semana-4">4</a></td></tr>
+<tr><td>2.7</td><td>Engenharia social, manual e com IA</td><td><a href="#semana-4">4</a></td></tr>
+<tr><td>2.8</td><td>Ataques a endpoint</td><td><a href="#semana-4">4</a></td></tr>
+<tr><td>2.9</td><td>Evasão e ofuscação</td><td><a href="#semana-4">4</a></td></tr>
+<tr><td>2.10</td><td>Impacto dos certificados e PKI</td><td><a href="#semana-5">5</a></td></tr>
+<tr><td>2.11</td><td>Componentes do certificado e do TLS</td><td><a href="#semana-5">5</a></td></tr>
+<tr><td>3.1</td><td>Tecnologias de proteção do host</td><td><a href="#semana-6">6</a></td></tr>
+<tr><td>3.2</td><td>Componentes do sistema operacional</td><td><a href="#semana-6">6</a></td></tr>
+<tr><td>3.3</td><td>Atribuição em uma investigação</td><td><a href="#semana-6">6</a></td></tr>
+<tr><td>3.4</td><td>Tipos de evidência</td><td><a href="#semana-6">6</a></td></tr>
+<tr><td>3.5</td><td>Logs de sistema, SIEM e SOAR</td><td><a href="#semana-6">6</a></td></tr>
+<tr><td>3.6</td><td>Relatório de sandbox</td><td><a href="#semana-6">6</a></td></tr>
+<tr><td>4.1</td><td>Eventos e suas fontes</td><td><a href="#semana-8">8</a></td></tr>
+<tr><td>4.2</td><td>Positivos, negativos e evento benigno</td><td><a href="#semana-8">8</a></td></tr>
+<tr><td>4.3</td><td>Inspeção profunda, filtro e firewall com estado</td><td><a href="#semana-8">8</a></td></tr>
+<tr><td>4.4</td><td>Inline, TAP e monitoramento</td><td><a href="#semana-8">8</a></td></tr>
+<tr><td>4.5</td><td>Dados de TAP e de NetFlow</td><td><a href="#semana-8">8</a></td></tr>
+<tr><td>4.6</td><td>Extração de arquivos de um PCAP</td><td><a href="#semana-7">7</a></td></tr>
+<tr><td>4.7</td><td>Elementos de uma intrusão no PCAP</td><td><a href="#semana-7">7</a></td></tr>
+<tr><td>4.8</td><td>Campos dos cabeçalhos</td><td><a href="#semana-7">7</a></td></tr>
+<tr><td>4.9</td><td>Artefatos que identificam um alerta</td><td><a href="#semana-8">8</a></td></tr>
+<tr><td>4.10</td><td>Expressões regulares básicas</td><td><a href="#semana-8">8</a></td></tr>
+<tr><td>5.1</td><td>Conceitos de gestão</td><td><a href="#semana-2">2</a></td></tr>
+<tr><td>5.2</td><td>Plano de resposta (SP 800-61)</td><td><a href="#semana-9">9</a></td></tr>
+<tr><td>5.3</td><td>Processo de tratamento do incidente</td><td><a href="#semana-9">9</a></td></tr>
+<tr><td>5.4</td><td>Etapas da análise</td><td><a href="#semana-9">9</a></td></tr>
+<tr><td>5.5</td><td>Partes interessadas e categorias do NIST</td><td><a href="#semana-9">9</a></td></tr>
+<tr><td>5.6</td><td>Coleta e preservação (SP 800-86)</td><td><a href="#semana-9">9</a></td></tr>
+<tr><td>5.7</td><td>Perfil de rede</td><td><a href="#semana-9">9</a></td></tr>
+<tr><td>5.8</td><td>Perfil de servidor</td><td><a href="#semana-9">9</a></td></tr>
+<tr><td>5.9</td><td>Dados protegidos</td><td><a href="#semana-5">5</a></td></tr>
+<tr><td>5.10</td><td>Cyber Kill Chain e Modelo Diamante</td><td><a href="#semana-9">9</a></td></tr>
+<tr><td>5.11</td><td>Métricas do SOC</td><td><a href="#semana-9">9</a></td></tr>
+</tbody>
+</table>
+<p class="cert-fonte">Fonte: <a href="https://learningcontent.cisco.com/documents/marketing/exam-topics/200-201-CCNACBR-v1.2_02July2025.pdf" target="_blank" rel="noreferrer">tópicos da v1.2 (PDF da Cisco, julho de 2025)</a> (consulta em 02/01/2027).</p>
 </section>
 
 <section id="estrategia">
@@ -134,149 +184,364 @@
 </section>
 
 <section id="semanas">
-<h2>Plano semanal completo - 8 semanas</h2>
-
+<h2>Plano semanal completo - 10 semanas</h2>
+<p>Cada semana indica os tópicos oficiais e os módulos do curso CyberOps Associate que a apoiam. Faça as práticas só em equipamentos seus ou autorizados.</p>
 </section>
 
 <section id="semana-1">
-<h2>Semana 1 - Fundamentos de segurança</h2>
-<p><strong>Objetivo:</strong> revisar os conceitos essenciais de cibersegurança.</p>
+<h2>Semana 1 - Conceitos, risco e defesa em profundidade</h2>
+<p><strong>Objetivo:</strong> usar com precisão o vocabulário de um SOC.</p>
+<p><strong>Tópicos oficiais da v1.2:</strong> 1.1, 1.3, 1.4, 1.5 e 2.1.<br />
+<strong>Módulos do CyberOps Associate:</strong> 1, 2, 18 e 20.</p>
 <h3>Conteúdos</h3>
 <table>
-<tr><th>Tema</th><th>Estudo</th></tr>
-<tr><td>Tríade CIA</td><td>Confidencialidade, integridade e disponibilidade.</td></tr>
-<tr><td>Ameaças</td><td>Malware, phishing, engenharia social, brute force, DoS e DDoS.</td></tr>
-<tr><td>Risco</td><td>Diferença entre ameaça, vulnerabilidade, impacto e probabilidade.</td></tr>
-<tr><td>Controles</td><td>Preventivos, detectivos e corretivos.</td></tr>
-<tr><td>Threat intelligence</td><td>IoC, TTP, adversário, campanha e indicador.</td></tr>
+<thead>
+<tr><th>Assunto</th><th>Tempo</th></tr>
+</thead>
+<tbody>
+<tr><td>Tríade CIA: confidencialidade, integridade e disponibilidade</td><td>1h</td></tr>
+<tr><td>Ameaça, vulnerabilidade, exploit e risco; superfície de ataque</td><td>1h</td></tr>
+<tr><td>Risco: avaliação, pontuação, ponderação e redução</td><td>1h</td></tr>
+<tr><td>Inteligência de ameaças, caça a ameaças, ator de ameaça e modelagem de ameaças</td><td>1h</td></tr>
+<tr><td>Análise de malware, engenharia reversa, automação de run book, DevSecOps e janela deslizante</td><td>1h</td></tr>
+<tr><td>Defesa em profundidade e questões</td><td>1h</td></tr>
+<tr><td><strong>Total semanal</strong></td><td><strong>6h</strong></td></tr>
+</tbody>
 </table>
 <h3>Prática da semana</h3>
-<p>Monte uma tabela com ameaça, vulnerabilidade, risco, controle e impacto.</p>
+<p>Escolher um serviço conhecido, como o portal de uma universidade, e montar uma tabela com:</p>
+<ul>
+<li>ativo, ameaça, vulnerabilidade e exploit possível;</li>
+<li>risco, com probabilidade e impacto;</li>
+<li>controle preventivo, detectivo e corretivo;</li>
+<li>camada da defesa em profundidade em que cada controle atua.</li>
+</ul>
 </section>
 
 <section id="semana-2">
-<h2>Semana 2 - Segurança de redes e infraestrutura</h2>
-<p><strong>Objetivo:</strong> conectar fundamentos de redes com operações defensivas.</p>
+<h2>Semana 2 - Implantações, controle de acesso, gestão e CVSS</h2>
+<p><strong>Objetivo:</strong> comparar arquiteturas de proteção e ler um vetor CVSS.</p>
+<p><strong>Tópicos oficiais da v1.2:</strong> 1.2, 1.6, 1.7 e 5.1.<br />
+<strong>Módulos do CyberOps Associate:</strong> 12, 19, 22 e 23.</p>
 <h3>Conteúdos</h3>
 <table>
-<tr><th>Tema</th><th>Estudo</th></tr>
-<tr><td>TCP/IP</td><td>IP, TCP, UDP, ICMP, DNS, HTTP e HTTPS.</td></tr>
-<tr><td>Portas</td><td>Serviços comuns usados em análise de tráfego.</td></tr>
-<tr><td>Firewall</td><td>ACL, inspeção e regras de entrada e saída.</td></tr>
-<tr><td>IDS e IPS</td><td>Diferença entre detecção e prevenção.</td></tr>
-<tr><td>Segmentação</td><td>VLAN, DMZ, redes internas e externas.</td></tr>
+<thead>
+<tr><th>Assunto</th><th>Tempo</th></tr>
+</thead>
+<tbody>
+<tr><td>Proteção de rede, endpoint e aplicação; com e sem agente</td><td>1h</td></tr>
+<tr><td>SIEM, SOAR, gestão de logs, contêineres, virtualização e nuvem</td><td>1h</td></tr>
+<tr><td>Controle de acesso: DAC, MAC, não discricionário, RBAC, ABAC, por regra e por horário; AAA</td><td>1h</td></tr>
+<tr><td>CVSS: vetor de ataque, complexidade, privilégios, interação, escopo, métricas temporais e ambientais</td><td>1h</td></tr>
+<tr><td>Gestão de ativos, configuração, dispositivos móveis, correções e vulnerabilidades</td><td>1h</td></tr>
+<tr><td>Laboratório e questões</td><td>1h</td></tr>
+<tr><td><strong>Total semanal</strong></td><td><strong>6h</strong></td></tr>
+</tbody>
 </table>
 <h3>Prática da semana</h3>
-<p>Capture tráfego ICMP, DNS e TCP no Wireshark.</p>
+<p>Ler e comparar vulnerabilidades pelo CVSS:</p>
+<ul>
+<li>interpretar cada campo de <code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code> (9,8, crítica);</li>
+<li>trocar <code>AV:N</code> por <code>AV:L</code> na calculadora do FIRST e explicar a queda;</li>
+<li>escolher duas CVEs reais e justificar qual corrigir primeiro;</li>
+<li>indicar o modelo de controle de acesso de quatro situações do dia a dia.</li>
+</ul>
+<p class="callout">Os termos da lista oficial, como escopo e métricas temporais, são do CVSS 3.x. O CVSS 4.0 retirou o escopo e trocou o grupo temporal pelo de ameaça. Estude a 3.1 para a prova e conheça a 4.0 para o trabalho.</p>
 </section>
 
 <section id="semana-3">
-<h2>Semana 3 - Monitoramento de segurança</h2>
-<p><strong>Objetivo:</strong> entender como eventos viram alertas e incidentes.</p>
+<h2>Semana 3 - Fontes de dados e visibilidade</h2>
+<p><strong>Objetivo:</strong> saber o que cada tecnologia mostra e o que ela esconde.</p>
+<p><strong>Tópicos oficiais da v1.2:</strong> 1.8, 1.9, 2.2, 2.3 e 2.4.<br />
+<strong>Módulos do CyberOps Associate:</strong> 15, 24 e 25.</p>
 <h3>Conteúdos</h3>
 <table>
-<tr><th>Tema</th><th>Estudo</th></tr>
-<tr><td>Logs</td><td>Firewall, proxy, sistema operacional, IDS e endpoint.</td></tr>
-<tr><td>SIEM</td><td>Coleta, normalização, correlação e alerta.</td></tr>
-<tr><td>Eventos</td><td>Diferença entre registro, alerta e incidente.</td></tr>
-<tr><td>IoC</td><td>IP, domínio, URL, hash e artefatos.</td></tr>
-<tr><td>Triagem</td><td>Severidade, prioridade e falso positivo.</td></tr>
+<thead>
+<tr><th>Assunto</th><th>Tempo</th></tr>
+</thead>
+<tbody>
+<tr><td>Captura completa, sessão, transação, estatística, metadados e alertas</td><td>1h</td></tr>
+<tr><td>tcpdump, NetFlow, firewall com estado, firewall de próxima geração, filtros web e de e-mail</td><td>1h</td></tr>
+<tr><td>O que reduz a visibilidade: NAT, túneis, criptografia, TOR, P2P, encapsulamento, balanceamento e ACLs</td><td>1h</td></tr>
+<tr><td>Visibilidade em rede, host e nuvem</td><td>1h</td></tr>
+<tr><td>Perda de dados percebida pelo perfil de tráfego</td><td>1h</td></tr>
+<tr><td>Laboratório e questões</td><td>1h</td></tr>
+<tr><td><strong>Total semanal</strong></td><td><strong>6h</strong></td></tr>
+</tbody>
 </table>
 <h3>Prática da semana</h3>
-<h4>Mini-playbook</h4>
-<pre data-sem-terminal><code>Alerta: conexão com domínio suspeito.
-1. Validar origem do alerta
-2. Identificar host afetado
-3. Consultar usuário logado
-4. Verificar processo responsável
-5. Coletar logs
-6. Escalar, se necessário</code></pre>
+<p>Capturar o próprio tráfego por dez minutos e comparar as visões:</p>
+<ul>
+<li>captura completa no Wireshark;</li>
+<li>lista de sessões, como faria o NetFlow;</li>
+<li>hierarquia de protocolos;</li>
+<li>o que continua visível em uma conexão HTTPS;</li>
+<li>qual sinal indicaria saída anormal de dados.</li>
+</ul>
+<h3>Comandos e ferramentas</h3>
+<pre><code># capturar só no seu computador ou na rede do laboratório
+tshark -i eth0 -a duration:600 -w captura.pcapng
+tshark -r captura.pcapng -q -z conv,tcp
+tshark -r captura.pcapng -q -z io,phs
+tshark -r captura.pcapng -Y "tls.handshake.extensions_server_name" -T fields -e ip.dst -e tls.handshake.extensions_server_name</code></pre>
 </section>
 
 <section id="semana-4">
-<h2>Semana 4 - Análise baseada em host</h2>
-<p><strong>Objetivo:</strong> identificar evidências em endpoints Windows e Linux.</p>
+<h2>Semana 4 - Ataques e técnicas de evasão</h2>
+<p><strong>Objetivo:</strong> reconhecer os ataques cobrados na prova pelo rastro que deixam.</p>
+<p><strong>Tópicos oficiais da v1.2:</strong> 2.5 a 2.9.<br />
+<strong>Módulos do CyberOps Associate:</strong> 13, 14, 16 e 17.</p>
 <h3>Conteúdos</h3>
 <table>
-<tr><th>Tema</th><th>Estudo</th></tr>
-<tr><td>Processos</td><td>Nome, caminho, hash e comportamento.</td></tr>
-<tr><td>Persistência</td><td>Serviços, tarefas agendadas e inicialização.</td></tr>
-<tr><td>Arquivos suspeitos</td><td>Extensão, localização, assinatura e hash.</td></tr>
-<tr><td>Autenticação</td><td>Falhas, logins incomuns e usuários privilegiados.</td></tr>
-<tr><td>Endpoint security</td><td>Antivírus, EDR, hardening e patching.</td></tr>
+<thead>
+<tr><th>Assunto</th><th>Tempo</th></tr>
+</thead>
+<tbody>
+<tr><td>Ataques de rede: a protocolos, DoS, DDoS e homem no meio</td><td>1h</td></tr>
+<tr><td>Ataques web: injeção de SQL, injeção de comandos e cross-site scripting</td><td>1h</td></tr>
+<tr><td>Engenharia social manual e com IA generativa</td><td>1h</td></tr>
+<tr><td>Ataques a endpoint: estouro de buffer, comando e controle, malware e ransomware</td><td>1h</td></tr>
+<tr><td>Evasão e ofuscação: túneis, criptografia e proxies</td><td>1h</td></tr>
+<tr><td>Laboratório e questões</td><td>1h</td></tr>
+<tr><td><strong>Total semanal</strong></td><td><strong>6h</strong></td></tr>
+</tbody>
 </table>
-<h3>Comandos e ferramentas</h3>
-<pre data-sem-terminal><code>Windows: tasklist, netstat, PowerShell, Event Viewer
-Linux: ps aux, ss -tunap, journalctl, last, who</code></pre>
+<h3>Prática da semana</h3>
+<p>Receber dez descrições curtas de eventos e, para cada uma:</p>
+<ul>
+<li>identificar o tipo de ataque;</li>
+<li>apontar a fonte de dados que o mostraria;</li>
+<li>escrever uma evidência esperada;</li>
+<li>propor uma contramedida.</li>
+</ul>
+<p>Os roteiros de <a href="/labs/index.html">segurança Wi-Fi</a> e os simuladores de ataques do <a href="https://peotta.github.io/Simul-Net/">Simul-Net</a> ajudam a visualizar os ataques de rede.</p>
 </section>
 
 <section id="semana-5">
-<h2>Semana 5 - Análise de intrusão em rede</h2>
-<p><strong>Objetivo:</strong> interpretar pacotes, fluxos e alertas de rede.</p>
+<h2>Semana 5 - Criptografia, certificados e dados protegidos</h2>
+<p><strong>Objetivo:</strong> analisar uma conexão TLS e classificar dados sensíveis.</p>
+<p><strong>Tópicos oficiais da v1.2:</strong> 2.10, 2.11 e 5.9.<br />
+<strong>Módulos do CyberOps Associate:</strong> 21.</p>
 <h3>Conteúdos</h3>
 <table>
-<tr><th>Tema</th><th>Estudo</th></tr>
-<tr><td>PCAP</td><td>Cabeçalhos, payload, fluxo e sessão.</td></tr>
-<tr><td>TCP handshake</td><td>SYN, SYN/ACK, ACK e encerramento.</td></tr>
-<tr><td>Reconhecimento</td><td>Varredura, enumeração e padrões anormais.</td></tr>
-<tr><td>NetFlow</td><td>Fluxos, origem, destino, portas e volume.</td></tr>
-<tr><td>IDS signatures</td><td>Leitura de alertas e correlação com tráfego.</td></tr>
+<thead>
+<tr><th>Assunto</th><th>Tempo</th></tr>
+</thead>
+<tbody>
+<tr><td>Criptografia simétrica, assimétrica e funções hash</td><td>1h</td></tr>
+<tr><td>PKI: autoridade certificadora, cadeia de confiança e revogação</td><td>1h</td></tr>
+<tr><td>Certificado X.509, formatos PKCS e uso das chaves pública e privada</td><td>1h</td></tr>
+<tr><td>Versão do protocolo, conjunto de cifras e troca de chaves no TLS</td><td>1h</td></tr>
+<tr><td>Dados protegidos: PII, PHI, PSI e propriedade intelectual</td><td>1h</td></tr>
+<tr><td>Laboratório e questões</td><td>1h</td></tr>
+<tr><td><strong>Total semanal</strong></td><td><strong>6h</strong></td></tr>
+</tbody>
 </table>
 <h3>Prática da semana</h3>
-<h4>Perguntas para o PCAP</h4>
-<pre data-sem-terminal><code>Quem iniciou a comunicação?
-Qual protocolo foi usado?
-Qual porta foi acessada?
-Há tráfego DNS incomum?
-Existe padrão de varredura?
-O alerta parece verdadeiro ou falso positivo?</code></pre>
+<p>Examinar o certificado de três sites e anotar:</p>
+<ul>
+<li>emissor, titular, validade e nomes alternativos;</li>
+<li>versão do TLS e conjunto de cifras negociado;</li>
+<li>como ocorre a troca de chaves;</li>
+<li>o que muda para o SOC quando o tráfego é criptografado;</li>
+<li>que erro aparece em um certificado vencido ou com nome errado.</li>
+</ul>
+<h3>Comandos e ferramentas</h3>
+<pre><code>openssl s_client -connect peotta.github.io:443 -servername peotta.github.io -brief &lt;/dev/null
+openssl s_client -connect peotta.github.io:443 -servername peotta.github.io &lt;/dev/null 2&gt;/dev/null | openssl x509 -noout -subject -issuer -dates -ext subjectAltName</code></pre>
+<p class="callout">A lista da Cisco usa a sigla PSI. Nos materiais da área ela costuma indicar informação pessoal sensível. No Brasil, compare com os dados pessoais e os dados pessoais sensíveis da LGPD.</p>
 </section>
 
 <section id="semana-6">
-<h2>Semana 6 - Políticas e resposta a incidentes</h2>
-<p><strong>Objetivo:</strong> organizar a resposta operacional a eventos de segurança.</p>
+<h2>Semana 6 - Análise baseada em host</h2>
+<p><strong>Objetivo:</strong> encontrar e classificar evidências em Windows e Linux.</p>
+<p><strong>Tópicos oficiais da v1.2:</strong> 3.1 a 3.6.<br />
+<strong>Módulos do CyberOps Associate:</strong> 3, 4 e 22.</p>
 <h3>Conteúdos</h3>
 <table>
-<tr><th>Tema</th><th>Estudo</th></tr>
-<tr><td>Fases</td><td>Preparação, identificação, contenção, erradicação, recuperação e lições aprendidas.</td></tr>
-<tr><td>Escalonamento</td><td>Quando acionar SOC nível 2, CSIRT ou gestão.</td></tr>
-<tr><td>Severidade</td><td>Impacto, urgência e criticidade do ativo.</td></tr>
-<tr><td>Evidência</td><td>Preservação, registro e cadeia de custódia.</td></tr>
-<tr><td>Comunicação</td><td>Relatório técnico, registro de ticket e stakeholders.</td></tr>
+<thead>
+<tr><th>Assunto</th><th>Tempo</th></tr>
+</thead>
+<tbody>
+<tr><td>Detecção no host: HIDS, antimalware e firewall local; regras, assinaturas e IA preditiva</td><td>1h</td></tr>
+<tr><td>Windows: processos, serviços, registro, tarefas e log de eventos</td><td>1h</td></tr>
+<tr><td>Linux: processos, serviços, permissões, journal e autenticação</td><td>1h</td></tr>
+<tr><td>Atribuição: ativo, ator, indicador de comprometimento, indicador de ataque e cadeia de custódia</td><td>1h</td></tr>
+<tr><td>Melhor evidência (best evidence, a original), corroborativa e indireta; relatório de sandbox</td><td>1h</td></tr>
+<tr><td>Laboratório e questões</td><td>1h</td></tr>
+<tr><td><strong>Total semanal</strong></td><td><strong>6h</strong></td></tr>
+</tbody>
 </table>
 <h3>Prática da semana</h3>
-<p>Crie uma matriz com tipo de evento, severidade e ação inicial.</p>
+<p>Em uma máquina virtual própria, gerar e investigar eventos:</p>
+<ul>
+<li>errar a senha três vezes e achar o registro;</li>
+<li>criar uma tarefa agendada inofensiva e localizá-la;</li>
+<li>ligar um processo à conexão que ele abriu;</li>
+<li>calcular o hash de um arquivo e consultá-lo em relatório público, sem enviar o arquivo;</li>
+<li>classificar cada evidência encontrada.</li>
+</ul>
+<h3>Windows (PowerShell como administrador)</h3>
+<pre><code>Get-WinEvent -FilterHashtable @{LogName='Security'; Id=4625} -MaxEvents 20
+Get-CimInstance Win32_Process | Select-Object ProcessId, ParentProcessId, Name, CommandLine
+Get-NetTCPConnection -State Established | Select-Object RemoteAddress, RemotePort, OwningProcess
+Get-ScheduledTask | Where-Object State -ne 'Disabled'
+Get-FileHash .\arquivo.exe -Algorithm SHA256</code></pre>
+<h3>Linux</h3>
+<pre><code>sudo journalctl -u ssh --since today
+sudo ss -tunap
+ps -eo pid,ppid,user,lstart,cmd --sort=start_time
+last -F
+systemctl list-timers --all
+sha256sum arquivo</code></pre>
 </section>
 
 <section id="semana-7">
-<h2>Semana 7 - Revisão por domínio</h2>
-<p><strong>Objetivo:</strong> revisar os cinco domínios do exame.</p>
+<h2>Semana 7 - Análise de intrusão em rede: protocolos e PCAP</h2>
+<p><strong>Objetivo:</strong> ler uma captura e extrair os elementos de uma intrusão.</p>
+<p><strong>Tópicos oficiais da v1.2:</strong> 4.6, 4.7 e 4.8.<br />
+<strong>Módulos do CyberOps Associate:</strong> 5 a 11.</p>
 <h3>Conteúdos</h3>
 <table>
-<tr><th>Dia</th><th>Revisão</th></tr>
-<tr><td>Dia 1</td><td>Security Concepts.</td></tr>
-<tr><td>Dia 2</td><td>Security Monitoring.</td></tr>
-<tr><td>Dia 3</td><td>Host-Based Analysis.</td></tr>
-<tr><td>Dia 4</td><td>Network Intrusion Analysis.</td></tr>
-<tr><td>Dia 5</td><td>Security Policies and Procedures.</td></tr>
-<tr><td>Dia 6</td><td>Simulado parcial.</td></tr>
-<tr><td>Dia 7</td><td>Correção dos erros.</td></tr>
+<thead>
+<tr><th>Assunto</th><th>Tempo</th></tr>
+</thead>
+<tbody>
+<tr><td>Cabeçalhos Ethernet, ARP, IPv4, IPv6 e ICMP</td><td>1h</td></tr>
+<tr><td>TCP e UDP: portas, flags, sequência e encerramento</td><td>1h</td></tr>
+<tr><td>DNS, HTTP, HTTPS e HTTP/2</td><td>1h</td></tr>
+<tr><td>SMTP, POP3 e IMAP</td><td>1h</td></tr>
+<tr><td>Extração de arquivo de um fluxo TCP no Wireshark</td><td>1h</td></tr>
+<tr><td>Laboratório e questões</td><td>1h</td></tr>
+<tr><td><strong>Total semanal</strong></td><td><strong>6h</strong></td></tr>
+</tbody>
 </table>
+<h3>Prática da semana</h3>
+<p>Em um PCAP público de treinamento, aberto em máquina virtual isolada, responder:</p>
+<ul>
+<li>quem iniciou a comunicação e com qual protocolo;</li>
+<li>endereços, portas e carga útil relevantes;</li>
+<li>se há varredura de portas ou DNS incomum;</li>
+<li>qual arquivo foi transferido e qual é o hash dele;</li>
+<li>quais campos do cabeçalho sustentam a conclusão.</li>
+</ul>
+<h3>Comandos e ferramentas</h3>
+<pre><code>tshark -r captura.pcapng -Y "tcp.flags.syn==1 &amp;&amp; tcp.flags.ack==0" -T fields -e ip.src -e ip.dst -e tcp.dstport
+tshark -r captura.pcapng -Y "dns.flags.response==0" -T fields -e ip.src -e dns.qry.name
+tshark -r captura.pcapng -q -z follow,tcp,ascii,0
+tshark -r captura.pcapng --export-objects http,arquivos-extraidos</code></pre>
+<p class="callout warning"><strong>Cuidado:</strong> PCAPs de treinamento podem conter malware real. Não abra nem execute o arquivo extraído; calcule só o hash.</p>
 </section>
 
 <section id="semana-8">
-<h2>Semana 8 - Simulados e preparação final</h2>
-<p><strong>Objetivo:</strong> consolidar conhecimento e treinar tomada de decisão.</p>
+<h2>Semana 8 - Alertas, correlação e expressões regulares</h2>
+<p><strong>Objetivo:</strong> ligar eventos à fonte certa e decidir se um alerta procede.</p>
+<p><strong>Tópicos oficiais da v1.2:</strong> 1.10, 1.11, 4.1 a 4.5, 4.9 e 4.10.<br />
+<strong>Módulos do CyberOps Associate:</strong> 26 e 27.</p>
 <h3>Conteúdos</h3>
 <table>
-<tr><th>Atividade</th><th>Meta</th></tr>
-<tr><td>Simulado 1</td><td>Fazer sem consulta.</td></tr>
-<tr><td>Correção</td><td>Classificar erros por domínio.</td></tr>
-<tr><td>Revisão focada</td><td>Estudar somente pontos fracos.</td></tr>
-<tr><td>Simulado 2</td><td>Refazer com tempo controlado.</td></tr>
-<tr><td>Revisão final</td><td>Conceitos, portas, logs, PCAP e procedimentos.</td></tr>
-<tr><td>Agendamento</td><td>Conferir documento, horário e requisitos.</td></tr>
+<thead>
+<tr><th>Assunto</th><th>Tempo</th></tr>
+</thead>
+<tbody>
+<tr><td>Eventos e fontes: IDS/IPS, firewall, controle de aplicação, proxy, antivírus e NetFlow</td><td>1h</td></tr>
+<tr><td>Verdadeiro e falso, positivo e negativo; evento benigno; impacto de cada caso</td><td>1h</td></tr>
+<tr><td>Inspeção profunda, filtro de pacotes e firewall com estado; inline, TAP e espelhamento</td><td>1h</td></tr>
+<tr><td>Detecção por regra, comportamental e estatística; 5-tupla para isolar um host</td><td>1h</td></tr>
+<tr><td>Expressões regulares básicas</td><td>1h</td></tr>
+<tr><td>Laboratório e questões</td><td>1h</td></tr>
+<tr><td><strong>Total semanal</strong></td><td><strong>6h</strong></td></tr>
+</tbody>
 </table>
+<h3>Prática da semana</h3>
+<p>Fazer a triagem de um conjunto de logs de firewall, proxy e autenticação:</p>
+<ul>
+<li>filtrar os eventos com expressões regulares;</li>
+<li>usar a 5-tupla (IP e porta de origem, IP e porta de destino, protocolo) para seguir a mesma conexão;</li>
+<li>apontar o host comprometido;</li>
+<li>classificar cinco alertas e explicar o impacto de errar cada um;</li>
+<li>escrever o registro de escalonamento.</li>
+</ul>
+<h3>Comandos e ferramentas</h3>
+<pre><code># IPs com mais senhas erradas no SSH
+grep -E "Failed password" auth.log | grep -oE "([0-9]{1,3}\.){3}[0-9]{1,3}" | sort | uniq -c | sort -rn
+# linhas com hash SHA-256
+grep -E "\b[a-f0-9]{64}\b" eventos.log
+# domínios terminados em .top ou .xyz no log do proxy
+grep -E "https?://[^/ ]+\.(top|xyz)(/| |$)" proxy.log</code></pre>
+</section>
+
+<section id="semana-9">
+<h2>Semana 9 - Políticas, resposta a incidentes e modelos</h2>
+<p><strong>Objetivo:</strong> aplicar o processo do NIST a um incidente e classificá-lo.</p>
+<p><strong>Tópicos oficiais da v1.2:</strong> 5.2 a 5.8, 5.10 e 5.11.<br />
+<strong>Módulos do CyberOps Associate:</strong> 28.</p>
+<h3>Conteúdos</h3>
+<table>
+<thead>
+<tr><th>Assunto</th><th>Tempo</th></tr>
+</thead>
+<tbody>
+<tr><td>Plano e processo de resposta do NIST SP 800-61; partes interessadas e CMMC</td><td>2h</td></tr>
+<tr><td>NIST SP 800-86: ordem de coleta, dados voláteis, integridade e preservação</td><td>1h</td></tr>
+<tr><td>Perfil de rede e perfil de servidor</td><td>1h</td></tr>
+<tr><td>Cyber Kill Chain, Modelo Diamante e métricas do SOC</td><td>1h</td></tr>
+<tr><td>Laboratório e questões</td><td>1h</td></tr>
+<tr><td><strong>Total semanal</strong></td><td><strong>6h</strong></td></tr>
+</tbody>
+</table>
+<h3>Prática da semana</h3>
+<p>Conduzir, no papel, um incidente de phishing que levou a ransomware:</p>
+<ul>
+<li>separar as ações nas quatro fases do NIST;</li>
+<li>dizer quem participa de cada fase;</li>
+<li>listar a ordem de coleta, do mais volátil ao menos volátil;</li>
+<li>posicionar os eventos na Cyber Kill Chain e no Modelo Diamante;</li>
+<li>calcular o tempo para detectar, conter e responder;</li>
+<li>comparar o perfil normal do servidor com o do dia do ataque.</li>
+</ul>
+<h3>As fases cobradas na prova</h3>
+<table>
+<thead>
+<tr><th>Fase</th><th>O que acontece</th></tr>
+</thead>
+<tbody>
+<tr><td>Preparação</td><td>Plano, equipe, ferramentas, contatos e treinamento</td></tr>
+<tr><td>Detecção e análise</td><td>Triagem, confirmação, escopo, prioridade e registro</td></tr>
+<tr><td>Contenção, erradicação e recuperação</td><td>Isolar, remover a causa, restaurar e acompanhar</td></tr>
+<tr><td>Atividade pós-incidente</td><td>Lições aprendidas, métricas e ajuste do plano</td></tr>
+</tbody>
+</table>
+<p class="callout">Essas fases são do NIST SP 800-61 Revisão 2. O NIST a substituiu em abril de 2025 pela <a href="https://nvlpubs.nist.gov/nistpubs/specialpublications/nist.sp.800-61r3.pdf" target="_blank" rel="noreferrer">Revisão 3</a>, organizada pelas funções do CSF 2.0. A lista da Cisco ainda usa as quatro fases: estude-as para a prova e conheça a Revisão 3 para o trabalho.</p>
+</section>
+
+<section id="semana-10">
+<h2>Semana 10 - Revisão e simulados</h2>
+<p><strong>Objetivo:</strong> consolidar os cinco domínios e medir a prontidão.</p>
+<p><strong>Tópicos oficiais da v1.2:</strong> todos.</p>
+<h3>Conteúdos</h3>
+<table>
+<thead>
+<tr><th>Assunto</th><th>Tempo</th></tr>
+</thead>
+<tbody>
+<tr><td>Revisão de conceitos e monitoramento (domínios 1 e 2)</td><td>1h</td></tr>
+<tr><td>Revisão de host e rede (domínios 3 e 4)</td><td>1h</td></tr>
+<tr><td>Revisão de políticas e procedimentos (domínio 5)</td><td>1h</td></tr>
+<tr><td>Simulado completo, sem consulta e com tempo marcado</td><td>2h</td></tr>
+<tr><td>Correção por domínio e plano de reforço</td><td>1h</td></tr>
+<tr><td><strong>Total semanal</strong></td><td><strong>6h</strong></td></tr>
+</tbody>
+</table>
+<h3>Prática da semana</h3>
+<p>Conduzir um caso completo, do alerta ao relatório:</p>
+<ul>
+<li>triagem do alerta no log;</li>
+<li>confirmação no PCAP e no host;</li>
+<li>classificação pela Cyber Kill Chain;</li>
+<li>linha do tempo com evidências e hashes;</li>
+<li>relatório de uma página com as recomendações.</li>
+</ul>
 </section>
 
 <section id="labs">
@@ -315,7 +580,9 @@ O alerta parece verdadeiro ou falso positivo?</code></pre>
             <li>Malware, exploit, IoC, TTP e threat hunting.</li>
             <li>Firewall, IDS, IPS, proxy, VPN e SIEM.</li>
             <li>Falso positivo e falso negativo.</li>
-            <li>Fases da resposta a incidentes.</li>
+            <li>Vetor CVSS 3.1, PKI e certificado X.509.</li>
+            <li>Cyber Kill Chain e Modelo Diamante.</li>
+            <li>Fases do NIST SP 800-61 e coleta segundo o SP 800-86.</li>
           </ul>
         </div>
         <div class="mini-card">
@@ -324,6 +591,8 @@ O alerta parece verdadeiro ou falso positivo?</code></pre>
             <li>Interpretar logs de autenticação.</li>
             <li>Analisar tráfego básico no Wireshark.</li>
             <li>Identificar evidências em Windows e Linux.</li>
+            <li>Extrair um arquivo de um PCAP e calcular o hash.</li>
+            <li>Escrever expressões regulares simples.</li>
             <li>Classificar severidade e prioridade.</li>
             <li>Escalar um incidente dentro de um SOC.</li>
           </ul>
@@ -371,6 +640,10 @@ O alerta parece verdadeiro ou falso positivo?</code></pre>
 <ul>
         <li><a href="https://www.cisco.com/site/us/en/learn/training-certifications/exams/ccnacbr.html" target="_blank" rel="noopener">Página oficial Cisco - 200-201 CCNACBR</a></li>
         <li><a href="https://learningnetwork.cisco.com/s/ccnacbr-exam-topics" target="_blank" rel="noopener">Cisco Learning Network - tópicos do exame</a></li>
+        <li><a href="https://learningcontent.cisco.com/documents/marketing/exam-topics/200-201-CCNACBR-v1.2_02July2025.pdf" target="_blank" rel="noopener">Cisco - tópicos detalhados da v1.2 (PDF)</a></li>
+        <li><a href="https://csrc.nist.gov/pubs/sp/800/86/final" target="_blank" rel="noopener">NIST SP 800-86 - técnicas forenses na resposta a incidentes</a></li>
+        <li><a href="https://csrc.nist.gov/pubs/sp/800/61/r3/final" target="_blank" rel="noopener">NIST SP 800-61 Revisão 3 - resposta a incidentes</a></li>
+        <li><a href="https://www.first.org/cvss/v3.1/specification-document" target="_blank" rel="noopener">FIRST - especificação do CVSS 3.1</a></li>
         <li><a href="https://www.cisco.com/site/us/en/learn/training-certifications/certifications/cybersecurity/ccna-cybersecurity/exams-and-training.html" target="_blank" rel="noopener">Cisco - CCNA Cybersecurity exam and training</a></li>
         <li><a href="https://www.pearsonvue.com/us/en/cisco.html" target="_blank" rel="noopener">Pearson VUE - Cisco certification exams</a></li>
         <li><a href="https://www.netacad.com/courses/cyberops-associate" target="_blank" rel="noopener">Cisco Networking Academy - curso CyberOps Associate</a></li>

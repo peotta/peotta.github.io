@@ -472,3 +472,8 @@
     grid-template-columns: 9rem 1fr;
   }
 }
+
+/* Código longo sem espaços (ex.: vetor CVSS) quebra em telas estreitas */
+.cert-conteudo :not(pre) > code {
+  overflow-wrap: anywhere;
+}
